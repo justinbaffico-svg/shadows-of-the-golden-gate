@@ -1,0 +1,233 @@
+{
+  "lineId": "phone_nate_063",
+  "speakerId": "partner",
+  "ttsContentHash": "cf32254e78b7905439cc3e056430500e0fcd4ae1597b0519d36e190f233b0653",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5ffac1da10c8c4f392b01155eec7d8c582b8d657d5748cc80d1c250ef4c485da",
+    "listCostUsd": 0.0020615,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:12:54.737Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 223,
+      "word": "get",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 411,
+      "word": "this:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 662,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 787,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 975,
+      "word": "1930s,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1288,
+      "word": "plans",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1601,
+      "word": "called",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1977,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2165,
+      "word": "demolishing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2854,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3418,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3606,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3794,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4170,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4421,
+      "word": "Bridge",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4797,
+      "word": "anchorage—until",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5674,
+      "word": "Chief",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5987,
+      "word": "Engineer",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6488,
+      "word": "Joseph",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6864,
+      "word": "Strauss",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7302,
+      "word": "visited",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7740,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7928,
+      "word": "brick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8241,
+      "word": "arches,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8617,
+      "word": "fell",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8868,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8993,
+      "word": "love",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9244,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9495,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9683,
+      "word": "masonry,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10121,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10309,
+      "word": "redesigned",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10935,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11060,
+      "word": "giant",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11373,
+      "word": "steel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11686,
+      "word": "arch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11937,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12250,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 12501,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12689,
+      "word": "roof!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12980,
+      "mouthShape": "REST"
+    }
+  ]
+}

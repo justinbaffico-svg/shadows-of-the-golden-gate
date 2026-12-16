@@ -1,0 +1,133 @@
+{
+  "lineId": "phone_cousins_late_094",
+  "speakerId": "sleuth",
+  "ttsContentHash": "40037a81185df4699f9a59bd157aa62b9505e8e62790a2bcfe8623212945b06a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0b8625d4d8de0559208b8971c3fb660fc63b720d054e536fc4736ea4be158bc3",
+    "listCostUsd": 0.0011055,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:10:05.670Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Someone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 465,
+      "word": "pulled",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 833,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1017,
+      "word": "main",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "cartridge",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1815,
+      "word": "fuse",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2061,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2429,
+      "word": "Alcatraz's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3043,
+      "word": "coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3473,
+      "word": "powerhouse",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4087,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4210,
+      "word": "seal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4456,
+      "word": "Broadway",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4947,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5315,
+      "word": "them,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5561,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5745,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5929,
+      "word": "synchroscope",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6666,
+      "word": "dial",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6912,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7035,
+      "word": "spinning",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7526,
+      "word": "wild!",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7812,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "lineId": "act1_julian_014",
+  "speakerId": "sleuth",
+  "ttsContentHash": "31ac36191365760e38e5a0f7282f2c4fb8911f9d47277067c0f6bb80742b3909",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "67337e552b844286e1f4ad9f162bfdc0248e788acf83b87ccc08142558306dd6",
+    "listCostUsd": 0.0035345,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:41:05.888Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "We",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 162,
+      "word": "need",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 415,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 542,
+      "word": "talk",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 795,
+      "word": "about",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1111,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1301,
+      "word": "Napa",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1554,
+      "word": "lawsuit",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1997,
+      "word": "arrears",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2440,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2567,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2820,
+      "word": "blueprint",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3389,
+      "word": "closet,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3769,
+      "word": "Julian—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4338,
+      "word": "why",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4528,
+      "word": "North",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4844,
+      "word": "Beach",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5160,
+      "word": "Architectural",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5982,
+      "word": "Salvage",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6425,
+      "word": "paid",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6678,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6868,
+      "word": "cash",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7121,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7311,
+      "word": "1886",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7564,
+      "word": "redwood",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8007,
+      "word": "moldings",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8513,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8640,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8830,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9146,
+      "word": "night",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9462,
+      "word": "Eleanor's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10031,
+      "word": "cellar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10411,
+      "word": "sensor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10791,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10981,
+      "word": "unhooked.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11527,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "lineId": "bark_act4_palace_007",
+  "speakerId": "sleuth",
+  "ttsContentHash": "e158f96d3d027ca8deab463813fca9f7827ed5e725b27ee60df1cd049d3ba661",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "dbb2c61e160b7faee9fc73eb9cef4495e41bf8b329adf2d56f3e9b580a67a245",
+    "listCostUsd": 0.00125475,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:06:29.382Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 348,
+      "word": "silent",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 724,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1225,
+      "word": "Autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1851,
+      "word": "EVs",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2039,
+      "word": "lined",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2352,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2477,
+      "word": "nose-to-tail",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3103,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3228,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3416,
+      "word": "fog,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3604,
+      "word": "spinning",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4105,
+      "word": "their",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4418,
+      "word": "roof",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4669,
+      "word": "LiDAR",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4982,
+      "word": "domes",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5295,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5420,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5608,
+      "word": "swans.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5921,
+      "word": "Only",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6172,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6485,
+      "word": "Francisco.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7089,
+      "mouthShape": "REST"
+    }
+  ]
+}

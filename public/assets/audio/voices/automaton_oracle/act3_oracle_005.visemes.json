@@ -1,0 +1,118 @@
+{
+  "lineId": "act3_oracle_005",
+  "speakerId": "automaton_oracle",
+  "ttsContentHash": "d614b90ad5eda0e6c703ca80197be94be0933d4d8533f6114d569ffe90bcc193",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0936db3b99d7f42c1a393aef0f49ddb22fd1138aca99b7b9814b0681d99799ec",
+    "listCostUsd": 0.0017945,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:00:12.174Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Optical",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 487,
+      "word": "occlusion",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1068,
+      "word": "detected...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "Verifying",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2166,
+      "word": "custodian",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2747,
+      "word": "ground-truth:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3457,
+      "word": "state",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3780,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3974,
+      "word": "morning",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4426,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4620,
+      "word": "eight-story",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5266,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5589,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5912,
+      "word": "fell",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6170,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6299,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6493,
+      "word": "Great",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6816,
+      "word": "1906",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7074,
+      "word": "Earthquake.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7760,
+      "mouthShape": "REST"
+    }
+  ]
+}

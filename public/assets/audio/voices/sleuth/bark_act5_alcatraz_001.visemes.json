@@ -1,0 +1,123 @@
+{
+  "lineId": "bark_act5_alcatraz_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "07e29c40e7ee3156acf57f19208b39c12b86b637cb0c7872835e558c2ca0c433",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "befc34bd50588fda50a842b89757796fedfbae4e9b2b765012aec2fed75dafd2",
+    "listCostUsd": 0.0011135,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:06:33.822Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 552,
+      "word": "Light",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 875,
+      "word": "cutting",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1327,
+      "word": "white",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1650,
+      "word": "blades",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2038,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2490,
+      "word": "midnight",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3007,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3395,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3653,
+      "word": "fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3847,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4170,
+      "word": "five",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4428,
+      "word": "seconds—and",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5074,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5268,
+      "word": "mainland",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5785,
+      "word": "looks",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6108,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "hundred",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6689,
+      "word": "miles",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7012,
+      "word": "away.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7310,
+      "mouthShape": "REST"
+    }
+  ]
+}

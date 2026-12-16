@@ -1,0 +1,223 @@
+{
+  "lineId": "phone_cousins_late_024",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "40e43b69456c180a81394ab06e39f928a1e73291de9c0f74f276ef358ec12b05",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5eba91bc2330ca9d1411be8cf39862f7d5445c196b129da66d5a92b57094bbe2",
+    "listCostUsd": 0.0043695,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-12-14T17:06:14.365Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Mount",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 348,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 536,
+      "word": "beveled",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 974,
+      "word": "optical",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1412,
+      "word": "prism",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1725,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1913,
+      "word": "rotate",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2289,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2414,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2539,
+      "word": "57",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2664,
+      "word": "degrees",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3102,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3415,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3603,
+      "word": "infrared",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4104,
+      "word": "glare",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4417,
+      "word": "saturates",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4981,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5169,
+      "word": "eye.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5357,
+      "word": "Next,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5608,
+      "word": "select",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5984,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6172,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6360,
+      "word": "contradictory",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7174,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7487,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7800,
+      "word": "records—the",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8426,
+      "word": "faked",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8739,
+      "word": "1906",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8990,
+      "word": "earthquake",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9616,
+      "word": "loss",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9867,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10055,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10243,
+      "word": "real",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10494,
+      "word": "September",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11058,
+      "word": "7,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11183,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11434,
+      "word": "fire—and",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 11872,
+      "word": "submit",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12248,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12436,
+      "word": "contradiction.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13290,
+      "mouthShape": "REST"
+    }
+  ]
+}

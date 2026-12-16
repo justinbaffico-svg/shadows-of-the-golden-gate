@@ -1,0 +1,93 @@
+{
+  "lineId": "phone_cousins_early_035",
+  "speakerId": "sleuth",
+  "ttsContentHash": "5ce9f7a14f833ad2f328a6e4a52d84eb821099cba8ebdba8d80420aaed985e4b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "3f67eac34b8deebc466def87442f861b8be999daa1fb1cef50cb0e964cf66c1d",
+    "listCostUsd": 0.000595,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T07:08:30.784Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Give",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 278,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 400,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 582,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 886,
+      "word": "step-by-step—I",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1555,
+      "word": "want",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1798,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1920,
+      "word": "nail",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2163,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2406,
+      "word": "cleanly",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2831,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2953,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "next",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3378,
+      "word": "try.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3600,
+      "mouthShape": "REST"
+    }
+  ]
+}

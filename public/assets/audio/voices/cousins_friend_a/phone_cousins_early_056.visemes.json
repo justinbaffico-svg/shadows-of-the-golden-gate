@@ -1,0 +1,178 @@
+{
+  "lineId": "phone_cousins_early_056",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "a16c4e5a60b956fc31197763828d7985df8413f53fb2744a1a56f7d701ff1c02",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9947022243336c2ef2a185c77c08796e4ed70e3808d5a5891106842abb7c60e5",
+    "listCostUsd": 0.001586,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:09:18.123Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Promise",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 456,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 576,
+      "word": "there's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 997,
+      "word": "no",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1117,
+      "word": "black",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1418,
+      "word": "powder",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1779,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1899,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2140,
+      "word": "barrel,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2501,
+      "word": "Nancy!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2802,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3223,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3765,
+      "word": "used",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4006,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4187,
+      "word": "cannon's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4669,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4970,
+      "word": "bore-sight",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5512,
+      "word": "as",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5632,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5752,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5993,
+      "word": "surveyor's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6595,
+      "word": "pointer",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7016,
+      "word": "aimed",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7317,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7437,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7618,
+      "word": "disguised",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8160,
+      "word": "stone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8461,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8581,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8762,
+      "word": "outer",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9063,
+      "word": "seawall.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9524,
+      "mouthShape": "REST"
+    }
+  ]
+}

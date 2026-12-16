@@ -1,0 +1,178 @@
+{
+  "lineId": "phone_brothers_026",
+  "speakerId": "brother_a",
+  "ttsContentHash": "7cb5a4abc7e7301c675f6c99b25cca96652fd93acdf44d30035bf9f0855de68d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b6bd7457b03cff7100813092ea8cb235a3dce54a7c4a062591e8bc304d42d33b",
+    "listCostUsd": 0.00187225,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:07:02.817Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Funny",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 339,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 521,
+      "word": "ask!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 703,
+      "word": "Three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1007,
+      "word": "days",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1250,
+      "word": "ago",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1432,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1614,
+      "word": "customs",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2039,
+      "word": "contact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2464,
+      "word": "flagged",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2889,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "encrypted",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3558,
+      "word": "broker",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3923,
+      "word": "handle—'FERRYMAN-SF'—shopping",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5503,
+      "word": "uncirculated",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6232,
+      "word": "1854",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6475,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6657,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7204,
+      "word": "Assay",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7508,
+      "word": "Office",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7873,
+      "word": "octagonal",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8420,
+      "word": "$50",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8542,
+      "word": "gold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8785,
+      "word": "slugs",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9089,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9211,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9333,
+      "word": "private",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9758,
+      "word": "free-port",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10244,
+      "word": "vault",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10548,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10670,
+      "word": "Geneva!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11075,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "lineId": "phone_cousins_early_067",
+  "speakerId": "sleuth",
+  "ttsContentHash": "b3c27e2f397d9f257f37318eb3fc5a44899d49d01dcce30cb31ee1a11df7fa42",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f77202b3b8be78085c8a3822ae39fda16067afb6ff3f94954e0c7dfe24fd9633",
+    "listCostUsd": 0.0009935,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:09:19.290Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Keep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 281,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 527,
+      "word": "voices",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 895,
+      "word": "low—I",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1141,
+      "word": "found",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1448,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1632,
+      "word": "Bastion",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2062,
+      "word": "Ring,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2308,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2492,
+      "word": "someone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2922,
+      "word": "outside",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3352,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3598,
+      "word": "slammed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4028,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4212,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4458,
+      "word": "munition",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4949,
+      "word": "grate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5256,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5440,
+      "word": "wedged",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5808,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5992,
+      "word": "outer",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6299,
+      "word": "drop-bar!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6769,
+      "mouthShape": "REST"
+    }
+  ]
+}

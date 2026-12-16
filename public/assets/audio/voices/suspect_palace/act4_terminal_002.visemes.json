@@ -1,0 +1,123 @@
+{
+  "lineId": "act4_terminal_002",
+  "speakerId": "suspect_palace",
+  "ttsContentHash": "03b61776783cc21a6b561c55779987f577cb8f98caf2ca6f2a25360eb485efed",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "87ccc14b11e884c83901f55fdd40c503c2dc2a972ad2a286106a9b771c07275a",
+    "listCostUsd": 0.001001,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:03:30.397Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Now",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 210,
+      "word": "THAT",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 444,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 561,
+      "word": "investor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1029,
+      "word": "cinema!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1380,
+      "word": "Sound",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1672,
+      "word": "crew,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1906,
+      "word": "give",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2140,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2257,
+      "word": "five",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2491,
+      "word": "full",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2725,
+      "word": "minutes",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3134,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3251,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3426,
+      "word": "floating",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3894,
+      "word": "lagoon",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4245,
+      "word": "podium—nobody",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4947,
+      "word": "interrupt",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5473,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5707,
+      "word": "take!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5981,
+      "mouthShape": "REST"
+    }
+  ]
+}

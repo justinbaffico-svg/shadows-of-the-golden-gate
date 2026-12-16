@@ -1,0 +1,128 @@
+{
+  "lineId": "bark_act2_wharf_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "1dce65e3604f509f4ce42e274a4723dae4d607e4df63f6d3583a79f073454ce2",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9f497837fcc609ffb42396859513ee4f8c4feed3239474bca04dc1a7a3662ff7",
+    "listCostUsd": 0.00134875,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:06:20.157Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 158,
+      "word": "whole",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 465,
+      "word": "display",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 895,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1018,
+      "word": "Coco",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1264,
+      "word": "Fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1448,
+      "word": "Sourdough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2000,
+      "word": "Crisp",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2307,
+      "word": "Bars—dark",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2798,
+      "word": "chocolate,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3350,
+      "word": "flaky",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3657,
+      "word": "Pacific",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4087,
+      "word": "sea",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4271,
+      "word": "salt,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4517,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4701,
+      "word": "toasted",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5131,
+      "word": "sourdough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5683,
+      "word": "crunch.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6051,
+      "word": "Classic",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6481,
+      "word": "Gripman",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6911,
+      "word": "fuel.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7197,
+      "mouthShape": "REST"
+    }
+  ]
+}

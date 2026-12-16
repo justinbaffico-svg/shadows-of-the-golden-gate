@@ -1,0 +1,178 @@
+{
+  "lineId": "act1_bedroom_007",
+  "speakerId": "sleuth",
+  "ttsContentHash": "a36c51243bcd78f915393cb9015d28435e1eb2b66154faaa265e1aa91363e23d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "301d623d8feab149245cbff4f8624bcd9bdfb24cc3a8643c7134e4e71817ac72",
+    "listCostUsd": 0.0028015,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T06:40:04.883Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 223,
+      "word": "cobblestone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 912,
+      "word": "tradesman's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1601,
+      "word": "alley",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1914,
+      "word": "empties",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2352,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2853,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3104,
+      "word": "Steiner",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3542,
+      "word": "Street—right",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4231,
+      "word": "where",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4544,
+      "word": "tire",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4795,
+      "word": "treads",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5171,
+      "word": "meet",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5422,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5610,
+      "word": "curb",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5861,
+      "word": "cut.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6049,
+      "word": "Whoever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6487,
+      "word": "bolted",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6863,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7051,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7239,
+      "word": "cellar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7615,
+      "word": "door",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7866,
+      "word": "last",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8117,
+      "word": "night",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8430,
+      "word": "reached",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8868,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9056,
+      "word": "street",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9432,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9557,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9870,
+      "word": "ten",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10058,
+      "word": "seconds.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10536,
+      "mouthShape": "REST"
+    }
+  ]
+}

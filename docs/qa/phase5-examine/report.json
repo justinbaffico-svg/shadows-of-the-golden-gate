@@ -1,0 +1,567 @@
+{
+  "generatedBy": "scripts/qa-examine.mjs",
+  "stills": [
+    {
+      "file": "sheet-desktop-01-front.jpg",
+      "label": "front",
+      "face": "front",
+      "transform": "transform: rotateX(0deg) rotateY(0deg)",
+      "caption": "Turn it over. Look closer.",
+      "controls": [
+        {
+          "label": "Zoom out",
+          "w": 48,
+          "h": 48
+        },
+        {
+          "label": "Zoom in",
+          "w": 48,
+          "h": 48
+        },
+        {
+          "label": "Flip",
+          "w": 55,
+          "h": 48
+        },
+        {
+          "label": "Reset",
+          "w": 65,
+          "h": 48
+        },
+        {
+          "label": "Close",
+          "w": 66,
+          "h": 48
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "sheet-desktop-02-turned-45.jpg",
+      "label": "turned 45 degrees (keyboard)",
+      "face": "front",
+      "transform": "transform: rotateX(0deg) rotateY(45deg)",
+      "caption": "Turn it over. Look closer.",
+      "controls": [
+        {
+          "label": "Zoom out",
+          "w": 48,
+          "h": 48
+        },
+        {
+          "label": "Zoom in",
+          "w": 48,
+          "h": 48
+        },
+        {
+          "label": "Flip",
+          "w": 55,
+          "h": 48
+        },
+        {
+          "label": "Reset",
+          "w": 65,
+          "h": 48
+        },
+        {
+          "label": "Close",
+          "w": 66,
+          "h": 48
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "sheet-desktop-03-back.jpg",
+      "label": "back (F)",
+      "face": "back",
+      "transform": "transform: rotateX(0deg) rotateY(180deg)",
+      "caption": "Turn it over. Look closer.",
+      "controls": [
+        {
+          "label": "Zoom out",
+          "w": 48,
+          "h": 48
+        },
+        {
+          "label": "Zoom in",
+          "w": 48,
+          "h": 48
+        },
+        {
+          "label": "Flip",
+          "w": 55,
+          "h": 48
+        },
+        {
+          "label": "Reset",
+          "w": 65,
+          "h": 48
+        },
+        {
+          "label": "Close",
+          "w": 66,
+          "h": 48
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "sheet-desktop-04-zoom3-caption.jpg",
+      "label": "zoom 3, back detail read by Tab + Enter (doc_1864_point_lobos_wigwag_telegram__fixture_back)",
+      "face": "back",
+      "transform": "transform: rotateX(0deg) rotateY(180deg)",
+      "caption": "Sample detail on the back face, readable from 2x zoom.",
+      "controls": [
+        {
+          "label": "Zoom out",
+          "w": 48,
+          "h": 48
+        },
+        {
+          "label": "Zoom in",
+          "w": 48,
+          "h": 48
+        },
+        {
+          "label": "Flip",
+          "w": 55,
+          "h": 48
+        },
+        {
+          "label": "Reset",
+          "w": 65,
+          "h": 48
+        },
+        {
+          "label": "Close",
+          "w": 66,
+          "h": 48
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "cutout-desktop-01-front.jpg",
+      "label": "front",
+      "face": "front",
+      "transform": "transform: rotateX(0deg) rotateY(0deg)",
+      "caption": "Turn it over. Look closer.",
+      "controls": [
+        {
+          "label": "Zoom out",
+          "w": 48,
+          "h": 48
+        },
+        {
+          "label": "Zoom in",
+          "w": 48,
+          "h": 48
+        },
+        {
+          "label": "Flip",
+          "w": 55,
+          "h": 48
+        },
+        {
+          "label": "Reset",
+          "w": 65,
+          "h": 48
+        },
+        {
+          "label": "Close",
+          "w": 66,
+          "h": 48
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "cutout-desktop-02-turned-45.jpg",
+      "label": "turned 45 degrees (keyboard)",
+      "face": "front",
+      "transform": "transform: rotateX(0deg) rotateY(45deg)",
+      "caption": "Turn it over. Look closer.",
+      "controls": [
+        {
+          "label": "Zoom out",
+          "w": 48,
+          "h": 48
+        },
+        {
+          "label": "Zoom in",
+          "w": 48,
+          "h": 48
+        },
+        {
+          "label": "Flip",
+          "w": 55,
+          "h": 48
+        },
+        {
+          "label": "Reset",
+          "w": 65,
+          "h": 48
+        },
+        {
+          "label": "Close",
+          "w": 66,
+          "h": 48
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "cutout-desktop-03-back.jpg",
+      "label": "back (F)",
+      "face": "back",
+      "transform": "transform: rotateX(0deg) rotateY(180deg)",
+      "caption": "Turn it over. Look closer.",
+      "controls": [
+        {
+          "label": "Zoom out",
+          "w": 48,
+          "h": 48
+        },
+        {
+          "label": "Zoom in",
+          "w": 48,
+          "h": 48
+        },
+        {
+          "label": "Flip",
+          "w": 55,
+          "h": 48
+        },
+        {
+          "label": "Reset",
+          "w": 65,
+          "h": 48
+        },
+        {
+          "label": "Close",
+          "w": 66,
+          "h": 48
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "cutout-desktop-04-zoom3-caption.jpg",
+      "label": "zoom 3, back detail read by Tab + Enter (item_artifact_bastion_ring__fixture_back)",
+      "face": "back",
+      "transform": "transform: rotateX(0deg) rotateY(180deg)",
+      "caption": "Sample detail on the back face, readable from 2x zoom.",
+      "controls": [
+        {
+          "label": "Zoom out",
+          "w": 48,
+          "h": 48
+        },
+        {
+          "label": "Zoom in",
+          "w": 48,
+          "h": 48
+        },
+        {
+          "label": "Flip",
+          "w": 55,
+          "h": 48
+        },
+        {
+          "label": "Reset",
+          "w": 65,
+          "h": 48
+        },
+        {
+          "label": "Close",
+          "w": 66,
+          "h": 48
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "sheet-mobile-01-front.jpg",
+      "label": "front",
+      "face": "front",
+      "transform": "transform: rotateX(0deg) rotateY(0deg)",
+      "caption": "Turn it over. Look closer.",
+      "controls": [
+        {
+          "label": "Zoom out",
+          "w": 44,
+          "h": 44
+        },
+        {
+          "label": "Zoom in",
+          "w": 44,
+          "h": 44
+        },
+        {
+          "label": "Flip",
+          "w": 47,
+          "h": 44
+        },
+        {
+          "label": "Reset",
+          "w": 57,
+          "h": 44
+        },
+        {
+          "label": "Close",
+          "w": 58,
+          "h": 44
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "sheet-mobile-02-turned-45.jpg",
+      "label": "turned 45 degrees (one-finger drag)",
+      "face": "front",
+      "transform": "transform: rotateX(0deg) rotateY(44.8deg)",
+      "caption": "Turn it over. Look closer.",
+      "controls": [
+        {
+          "label": "Zoom out",
+          "w": 44,
+          "h": 44
+        },
+        {
+          "label": "Zoom in",
+          "w": 44,
+          "h": 44
+        },
+        {
+          "label": "Flip",
+          "w": 47,
+          "h": 44
+        },
+        {
+          "label": "Reset",
+          "w": 57,
+          "h": 44
+        },
+        {
+          "label": "Close",
+          "w": 58,
+          "h": 44
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "sheet-mobile-03-back.jpg",
+      "label": "back (Flip button)",
+      "face": "back",
+      "transform": "transform: rotateX(0deg) rotateY(180deg)",
+      "caption": "Turn it over. Look closer.",
+      "controls": [
+        {
+          "label": "Zoom out",
+          "w": 44,
+          "h": 44
+        },
+        {
+          "label": "Zoom in",
+          "w": 44,
+          "h": 44
+        },
+        {
+          "label": "Flip",
+          "w": 47,
+          "h": 44
+        },
+        {
+          "label": "Reset",
+          "w": 57,
+          "h": 44
+        },
+        {
+          "label": "Close",
+          "w": 58,
+          "h": 44
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "sheet-mobile-04-zoom3-caption.jpg",
+      "label": "zoom 3 by Zoom in taps, back detail tapped",
+      "face": "back",
+      "transform": "transform: rotateX(0deg) rotateY(180deg)",
+      "caption": "Sample detail on the back face, readable from 2x zoom.",
+      "controls": [
+        {
+          "label": "Zoom out",
+          "w": 44,
+          "h": 44
+        },
+        {
+          "label": "Zoom in",
+          "w": 44,
+          "h": 44
+        },
+        {
+          "label": "Flip",
+          "w": 47,
+          "h": 44
+        },
+        {
+          "label": "Reset",
+          "w": 57,
+          "h": 44
+        },
+        {
+          "label": "Close",
+          "w": 58,
+          "h": 44
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "cutout-mobile-01-front.jpg",
+      "label": "front",
+      "face": "front",
+      "transform": "transform: rotateX(0deg) rotateY(0deg)",
+      "caption": "Turn it over. Look closer.",
+      "controls": [
+        {
+          "label": "Zoom out",
+          "w": 44,
+          "h": 44
+        },
+        {
+          "label": "Zoom in",
+          "w": 44,
+          "h": 44
+        },
+        {
+          "label": "Flip",
+          "w": 47,
+          "h": 44
+        },
+        {
+          "label": "Reset",
+          "w": 57,
+          "h": 44
+        },
+        {
+          "label": "Close",
+          "w": 58,
+          "h": 44
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "cutout-mobile-02-turned-45.jpg",
+      "label": "turned 45 degrees (one-finger drag)",
+      "face": "front",
+      "transform": "transform: rotateX(0deg) rotateY(44.8deg)",
+      "caption": "Turn it over. Look closer.",
+      "controls": [
+        {
+          "label": "Zoom out",
+          "w": 44,
+          "h": 44
+        },
+        {
+          "label": "Zoom in",
+          "w": 44,
+          "h": 44
+        },
+        {
+          "label": "Flip",
+          "w": 47,
+          "h": 44
+        },
+        {
+          "label": "Reset",
+          "w": 57,
+          "h": 44
+        },
+        {
+          "label": "Close",
+          "w": 58,
+          "h": 44
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "cutout-mobile-03-back.jpg",
+      "label": "back (Flip button)",
+      "face": "back",
+      "transform": "transform: rotateX(0deg) rotateY(180deg)",
+      "caption": "Turn it over. Look closer.",
+      "controls": [
+        {
+          "label": "Zoom out",
+          "w": 44,
+          "h": 44
+        },
+        {
+          "label": "Zoom in",
+          "w": 44,
+          "h": 44
+        },
+        {
+          "label": "Flip",
+          "w": 47,
+          "h": 44
+        },
+        {
+          "label": "Reset",
+          "w": 57,
+          "h": 44
+        },
+        {
+          "label": "Close",
+          "w": 58,
+          "h": 44
+        }
+      ],
+      "problems": []
+    },
+    {
+      "file": "cutout-mobile-04-zoom3-caption.jpg",
+      "label": "zoom 3 by Zoom in taps, back detail tapped",
+      "face": "back",
+      "transform": "transform: rotateX(0deg) rotateY(180deg)",
+      "caption": "Sample detail on the back face, readable from 2x zoom.",
+      "controls": [
+        {
+          "label": "Zoom out",
+          "w": 44,
+          "h": 44
+        },
+        {
+          "label": "Zoom in",
+          "w": 44,
+          "h": 44
+        },
+        {
+          "label": "Flip",
+          "w": 47,
+          "h": 44
+        },
+        {
+          "label": "Reset",
+          "w": 57,
+          "h": 44
+        },
+        {
+          "label": "Close",
+          "w": 58,
+          "h": 44
+        }
+      ],
+      "problems": []
+    }
+  ],
+  "consoleErrors": [],
+  "failures": []
+}

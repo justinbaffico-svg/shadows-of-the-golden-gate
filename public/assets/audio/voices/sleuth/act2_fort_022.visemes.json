@@ -1,0 +1,148 @@
+{
+  "lineId": "act2_fort_022",
+  "speakerId": "sleuth",
+  "ttsContentHash": "819591cf9470470a012d37e721b00504725f2cc08d781af9ced13aed61becc85",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "aaa3c8b8dae9aa022449c358f9ac31582f5b29c64bfcb8cab132057b0f84108e",
+    "listCostUsd": 0.0014855,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T06:58:45.419Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Okay,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 278,
+      "word": "think",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 582,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 825,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 947,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1190,
+      "word": "ordnance",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1676,
+      "word": "engineer,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2162,
+      "word": "Nancy.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2466,
+      "word": "There's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2891,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3013,
+      "word": "open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3256,
+      "word": "brick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3560,
+      "word": "ventilation",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4229,
+      "word": "embrasure",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4776,
+      "word": "above",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5080,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5262,
+      "word": "grate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5566,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5748,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5870,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6113,
+      "word": "ringbolt",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6599,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6721,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6903,
+      "word": "outer",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7207,
+      "word": "arch.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7490,
+      "mouthShape": "REST"
+    }
+  ]
+}

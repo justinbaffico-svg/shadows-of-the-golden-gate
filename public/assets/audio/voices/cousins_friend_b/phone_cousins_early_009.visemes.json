@@ -1,0 +1,273 @@
+{
+  "lineId": "phone_cousins_early_009",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "59cb21f3994d18baa75ef8139d658dae5e6967434e6ecefde0ffeab056c1e046",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "8fdf1b6123ecb4c6e924552d60e1412b6341d11961ca6c2464e1550e151fd107",
+    "listCostUsd": 0.005004,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-12-14T17:02:43.533Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Use",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 221,
+      "word": "amps",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 469,
+      "word": "equals",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 841,
+      "word": "watts",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1151,
+      "word": "divided",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1709,
+      "word": "volts!",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "At",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "110",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "volts,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2825,
+      "word": "1,650-watt",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "dumbwaiter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "motor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "pulls",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4561,
+      "word": "15",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4685,
+      "word": "amps",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4933,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "hoist",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "brake",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "coil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "must",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "share",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6731,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6917,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7227,
+      "word": "same",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7475,
+      "word": "riser—so",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7909,
+      "word": "pair",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8157,
+      "word": "them",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8405,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8529,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8777,
+      "word": "heaviest",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9273,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9583,
+      "word": "fuse,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9831,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10017,
+      "word": "group",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10327,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10513,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10885,
+      "word": "lights",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11257,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11381,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11567,
+      "word": "second",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11939,
+      "word": "riser",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12249,
+      "word": "without",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12683,
+      "word": "exceeding",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13241,
+      "word": "either",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13613,
+      "word": "rating,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 13985,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 14109,
+      "word": "pop!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14335,
+      "mouthShape": "REST"
+    }
+  ]
+}

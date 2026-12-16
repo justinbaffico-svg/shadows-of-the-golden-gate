@@ -1,0 +1,33 @@
+{
+  "id": "S5",
+  "treeId": "tree_act5_fail_cellar_fuse_arc",
+  "startNodeId": "fail_cellar_fuse",
+  "nodeIds": [
+    "fail_cellar_fuse"
+  ],
+  "shots": [
+    {
+      "id": "hazard",
+      "kind": "ENGINE",
+      "syncLineIds": [
+        "act5_fail_fuse_001",
+        "act5_fail_fuse_002"
+      ],
+      "durationMs": "line",
+      "zoneId": "zone_1d_cellar_workshop",
+      "cameraNode": "cellar_fuse_box_wall",
+      "move": "hold",
+      "letterbox": false,
+      "audioCue": "sfx_glass_fuse_blow",
+      "fadeOut": {
+        "color": "black",
+        "ms": 400
+      },
+      "nodeId": "fail_cellar_fuse"
+    }
+  ],
+  "handoff": {
+    "mode": "secondChance"
+  },
+  "maxDurationMs": 6000
+}

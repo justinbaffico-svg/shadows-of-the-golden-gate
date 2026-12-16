@@ -1,0 +1,208 @@
+{
+  "lineId": "doc_1851_watch_bells_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "8162dc49d780a613c0009432a82447f573a8188aad78b6733eba97c937c5d91d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "6ed1e9d4ea73f0893ca6eac31205abece1660ae5b9cd76aca87fb71e3856ac91",
+    "listCostUsd": 0.002957,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-12-14T17:01:36.787Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "My",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 158,
+      "word": "Brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 465,
+      "word": "Cable",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 772,
+      "word": "Car",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 956,
+      "word": "Bell",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1202,
+      "word": "Charm",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1509,
+      "word": "has",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1693,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1877,
+      "word": "watches",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2307,
+      "word": "around",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2675,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2859,
+      "word": "rim.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3043,
+      "word": "If",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3166,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3289,
+      "word": "count",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3596,
+      "word": "half",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3842,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3965,
+      "word": "hour",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4211,
+      "word": "per",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4395,
+      "word": "bell",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4641,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4887,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5071,
+      "word": "start",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5378,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5501,
+      "word": "each",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5747,
+      "word": "watch,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6054,
+      "word": "I'll",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6300,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6546,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6730,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7037,
+      "word": "hours",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7344,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7528,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7712,
+      "word": "safe.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7958,
+      "word": "Port,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8204,
+      "word": "starboard,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8756,
+      "word": "port.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9042,
+      "mouthShape": "REST"
+    }
+  ]
+}

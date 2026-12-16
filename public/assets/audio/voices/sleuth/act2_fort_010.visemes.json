@@ -1,0 +1,123 @@
+{
+  "lineId": "act2_fort_010",
+  "speakerId": "sleuth",
+  "ttsContentHash": "6685f829828987a64a9884afdfa059b2b39e6adc1fc5d2879edcf16b6b93e47e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "878e945a661a7ac916fb26b2d8b6414c0a811eb96a5f3e72ae4df7bb1d26a93d",
+    "listCostUsd": 0.00119225,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T06:58:36.631Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Bullseye!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 521,
+      "word": "Crosshairs",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1129,
+      "word": "fall",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1372,
+      "word": "dead-center",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1980,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2102,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2284,
+      "word": "granite",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2709,
+      "word": "ashlar",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3074,
+      "word": "stone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3378,
+      "word": "carved",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3743,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3986,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4168,
+      "word": "mason's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4593,
+      "word": "compass-rose",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5262,
+      "word": "keystone",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5748,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5991,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6113,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6295,
+      "word": "counterscarp",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7024,
+      "word": "drain.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7368,
+      "mouthShape": "REST"
+    }
+  ]
+}

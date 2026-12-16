@@ -1,0 +1,178 @@
+{
+  "lineId": "act1_battery_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "a901d94ed2b1015e0335784146c116ba6f31711239603c8aea745c1875202395",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b1ae216311ff87c91db32a910cad5eb2e9dcd5fd865b0254b605957ca5d6017a",
+    "listCostUsd": 0.00312,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T06:38:39.198Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Eucalyptus",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 661,
+      "word": "mist",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 912,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1100,
+      "word": "straight-off-the-Pacific",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2415,
+      "word": "wind.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2666,
+      "word": "From",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2917,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3168,
+      "word": "concrete",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3669,
+      "word": "gun",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3857,
+      "word": "pit",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4045,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4170,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4358,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4859,
+      "word": "bluff,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5172,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5360,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5611,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5924,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6175,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6426,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6677,
+      "word": "Point's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7115,
+      "word": "brick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7428,
+      "word": "ramparts",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7929,
+      "word": "tucked",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8305,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8618,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8806,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9182,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9433,
+      "word": "Bridge's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9934,
+      "word": "south",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10247,
+      "word": "arch.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10538,
+      "mouthShape": "REST"
+    }
+  ]
+}

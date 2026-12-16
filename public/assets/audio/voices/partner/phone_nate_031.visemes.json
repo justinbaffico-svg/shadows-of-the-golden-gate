@@ -1,0 +1,153 @@
+{
+  "lineId": "phone_nate_031",
+  "speakerId": "partner",
+  "ttsContentHash": "2190980490c854e789857dd9f8130414c5cde89d95c16d60576c2a9b2daaffe9",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a43c52269020121c8d21c618924da4865a17f361908ffa86ed5499c3b2a591a8",
+    "listCostUsd": 0.0011515,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T07:12:44.328Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Slot",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 283,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 531,
+      "word": "ground",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 903,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "meniscus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1709,
+      "word": "lens",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "overhead",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "periscope",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "tube",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "first—without",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "second",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4995,
+      "word": "lens",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5243,
+      "word": "element,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5677,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5863,
+      "word": "ocean",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "image",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "can't",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6793,
+      "word": "converge",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7289,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7537,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7723,
+      "word": "concave",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8157,
+      "word": "plaster",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8591,
+      "word": "table.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8941,
+      "mouthShape": "REST"
+    }
+  ]
+}

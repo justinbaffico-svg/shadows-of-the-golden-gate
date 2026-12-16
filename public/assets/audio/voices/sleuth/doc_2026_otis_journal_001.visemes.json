@@ -1,0 +1,208 @@
+{
+  "lineId": "doc_2026_otis_journal_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "7d9994bd8ccd0553eace55c0914cadfd1aef9c607da65efe152a98be9673a96a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "008d5d6a9cc93b9f38a7de7203ad5da70ee45ec1e0f4c820791c34ea7e3c0c36",
+    "listCostUsd": 0.0026665,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:06:52.450Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Otis",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 281,
+      "word": "'Grip'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 649,
+      "word": "Kowalski's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "log",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1447,
+      "word": "spells",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1815,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1999,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2183,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2490,
+      "word": "600-volt",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2920,
+      "word": "safety",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3288,
+      "word": "order—trip",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3840,
+      "word": "Feeder",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4208,
+      "word": "Relays",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4576,
+      "word": "1,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4699,
+      "word": "2,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4822,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5006,
+      "word": "3",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5129,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5497,
+      "word": "pulling",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5927,
+      "word": "Main",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "Disconnect",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6787,
+      "word": "402-DC,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7094,
+      "word": "tension",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7524,
+      "word": "pulleys",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7954,
+      "word": "A,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8077,
+      "word": "C,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8200,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8384,
+      "word": "E",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8507,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8630,
+      "word": "14,500",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8937,
+      "word": "pounds,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9305,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9489,
+      "word": "trace",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9796,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10042,
+      "word": "parasitic",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10594,
+      "word": "915-megahertz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11331,
+      "word": "tap.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11555,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "lineId": "act1_turret_008",
+  "speakerId": "sleuth",
+  "ttsContentHash": "e43c0e10fae62b0b4c02c3162fb09eadc24c8e85687771e71fc0549049fd037f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a9e7fbfcfc3a0665efa2818ac2c8de2728c641a5e8ecd2343a67c207743eecc1",
+    "listCostUsd": 0.001832,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:57:55.915Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 217,
+      "word": "tambour",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 642,
+      "word": "slats",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 946,
+      "word": "roll",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1189,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1493,
+      "word": "up!",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1615,
+      "word": "Inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1980,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2162,
+      "word": "pigeonholes:",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2831,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2953,
+      "word": "90-degree",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3439,
+      "word": "silvered",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3925,
+      "word": "crown-glass",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4533,
+      "word": "prism",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4837,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5080,
+      "word": "Eleanor's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5627,
+      "word": "optical",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6052,
+      "word": "lamp",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6295,
+      "word": "rig—I'll",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6720,
+      "word": "tuck",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6963,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7206,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7449,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7571,
+      "word": "coat—and",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7996,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8118,
+      "word": "printed",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8543,
+      "word": "Alamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8847,
+      "word": "Square",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9212,
+      "word": "neighborhood",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9941,
+      "word": "street-sensor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10670,
+      "word": "log",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10852,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 11095,
+      "word": "last",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11338,
+      "word": "night!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11682,
+      "mouthShape": "REST"
+    }
+  ]
+}

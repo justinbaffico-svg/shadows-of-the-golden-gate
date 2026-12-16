@@ -1,0 +1,103 @@
+{
+  "lineId": "act2_oracle_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "532504db983923886705deb8901a4d3508321a8d96c92d4ec72a4c5628b712cc",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "72497405cddce38f2d0489890ea0214d68106738f55f30b2d030eb6217807f92",
+    "listCostUsd": 0.00075725,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:58:47.963Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Wait—I",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 336,
+      "word": "haven't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 757,
+      "word": "even",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 998,
+      "word": "dropped",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1419,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1539,
+      "word": "quarter",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1960,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2080,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2261,
+      "word": "slot.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2502,
+      "word": "Why",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2683,
+      "word": "did",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2864,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3045,
+      "word": "porcelain",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3587,
+      "word": "head",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3828,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4069,
+      "word": "move?",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4350,
+      "mouthShape": "REST"
+    }
+  ]
+}

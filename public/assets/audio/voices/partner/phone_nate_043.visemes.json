@@ -1,0 +1,188 @@
+{
+  "lineId": "phone_nate_043",
+  "speakerId": "partner",
+  "ttsContentHash": "77dbabc611533cf48d992f5a043e84bc71130c394d47f59fe0063514c8c672d3",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "30cf0e95716692475933cdaf1d0c7e4d872c8b60ec8e2f0bf99592bfd59dc896",
+    "listCostUsd": 0.002496,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-12-14T17:11:32.632Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 283,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 407,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 531,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 717,
+      "word": "sculpted",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "weeping-maiden",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "figures",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "atop",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2701,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "eight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "colonnade",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "planters!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "Half",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4499,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "them",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4871,
+      "word": "face",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "outward",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5553,
+      "word": "toward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "lagoon,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6669,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "cardinal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7599,
+      "word": "piers",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7909,
+      "word": "face",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8157,
+      "word": "INWARD",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8529,
+      "word": "toward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8901,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9087,
+      "word": "center",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9459,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9583,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9769,
+      "word": "dome.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10057,
+      "mouthShape": "REST"
+    }
+  ]
+}

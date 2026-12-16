@@ -1,0 +1,208 @@
+{
+  "lineId": "phone_cousins_late_090",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "a916b7b03206860bed497ab35158b8eb12f2e12a85546d9af885295c217242dd",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "43f3ed1a6c985d3172f03426c45996ba6b73783cf99e8e90f6ea9ede1f5eb79d",
+    "listCostUsd": 0.0032455,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-12-14T17:10:07.886Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "First",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 339,
+      "word": "seat",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 582,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 825,
+      "word": "400-amp",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1190,
+      "word": "copper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1555,
+      "word": "cartridge",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2102,
+      "word": "fuse",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2345,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2588,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2770,
+      "word": "dock,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3013,
+      "word": "then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3256,
+      "word": "equalize",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3742,
+      "word": "manifold",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4228,
+      "word": "pressure",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4714,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5079,
+      "word": "Lines",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5383,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5505,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5687,
+      "word": "B",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5809,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5991,
+      "word": "route",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6295,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6477,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6781,
+      "word": "feeder",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7146,
+      "word": "knife",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7450,
+      "word": "switches",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7936,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8301,
+      "word": "touching",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8787,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8969,
+      "word": "breaker—closing",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9820,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10002,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10124,
+      "word": "phase",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10428,
+      "word": "trips",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10732,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10914,
+      "word": "whole",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11218,
+      "word": "bus!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11440,
+      "mouthShape": "REST"
+    }
+  ]
+}

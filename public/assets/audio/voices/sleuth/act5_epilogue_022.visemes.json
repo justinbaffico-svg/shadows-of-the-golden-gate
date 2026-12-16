@@ -1,0 +1,183 @@
+{
+  "lineId": "act5_epilogue_022",
+  "speakerId": "sleuth",
+  "ttsContentHash": "43bee1f83f27ba5e56ea1f67d6a7737fb6bf8e0db76253b99b5e2e5a44acd2cc",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5a5adaff065c3adfea95e9b2dfea4260f942cccb76b542696357a82b7802ace9",
+    "listCostUsd": 0.00139125,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:03:55.366Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Well...",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 286,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 599,
+      "word": "after",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 912,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1037,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1288,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1413,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1664,
+      "word": "curious",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2102,
+      "word": "postscript",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2728,
+      "word": "White",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3041,
+      "word": "Squirrel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3542,
+      "word": "Maritime",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4043,
+      "word": "Co.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4168,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4419,
+      "word": "forwarded",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4983,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5234,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5359,
+      "word": "lighthouse",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5985,
+      "word": "keeper",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6361,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6486,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6674,
+      "word": "Pacific",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7112,
+      "word": "coast.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7425,
+      "word": "After",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7738,
+      "word": "all,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7926,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8114,
+      "word": "fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8302,
+      "word": "never",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8615,
+      "word": "stays",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8928,
+      "word": "gone",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9179,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9367,
+      "word": "long.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9658,
+      "mouthShape": "REST"
+    }
+  ]
+}

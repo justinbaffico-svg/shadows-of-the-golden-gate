@@ -1,0 +1,163 @@
+{
+  "lineId": "phone_nate_049",
+  "speakerId": "partner",
+  "ttsContentHash": "bc8ec4fef5b0b1dc75f586647ecb9aaa4609bbaca9e323123847415ea138d1d6",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "68f272b9472fa0fe10cba4cced8e0c476d7b750f37d6265fd020fe931ebd580d",
+    "listCostUsd": 0.00131075,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:12:53.437Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "First",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 339,
+      "word": "check",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 643,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 825,
+      "word": "main",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1068,
+      "word": "auxiliary",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1615,
+      "word": "fuse",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1858,
+      "word": "block—seat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2405,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2648,
+      "word": "heavy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2952,
+      "word": "400-amp",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3317,
+      "word": "copper-ferrule",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4107,
+      "word": "cartridge",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4654,
+      "word": "fuse",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4897,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5079,
+      "word": "exciter",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5504,
+      "word": "handle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5869,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6051,
+      "word": "picked",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6416,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6538,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6660,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6842,
+      "word": "powerhouse",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7450,
+      "word": "dock",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7693,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8058,
+      "word": "touching",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8544,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8726,
+      "word": "phase",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9030,
+      "word": "switches!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9556,
+      "mouthShape": "REST"
+    }
+  ]
+}

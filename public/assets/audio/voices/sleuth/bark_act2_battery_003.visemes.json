@@ -1,0 +1,168 @@
+{
+  "lineId": "bark_act2_battery_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "0cade52e91c5a5a47bafa5612755e4b4ce8c90820a5f9b65a002f01855dc3ae1",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f2626ff8159f93d9f5e436b91079635ac5dc5478d1985c650399270a948ba37f",
+    "listCostUsd": 0.0015355,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:06:13.783Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Blue-gum",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 482,
+      "word": "eucalyptus",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1121,
+      "word": "dripping",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1632,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1888,
+      "word": "salt",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2144,
+      "word": "fog,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2336,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2528,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2784,
+      "word": "deep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3040,
+      "word": "B-flat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3360,
+      "word": "South",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3680,
+      "word": "Tower",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4000,
+      "word": "horn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4256,
+      "word": "booming",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4703,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5023,
+      "word": "below",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5343,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5535,
+      "word": "bluff—you",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6046,
+      "word": "couldn't",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6557,
+      "word": "mistake",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7004,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7196,
+      "word": "acoustics",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7771,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7899,
+      "word": "here",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8155,
+      "word": "anywhere",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8666,
+      "word": "else",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8922,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9050,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9242,
+      "word": "Bay.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9474,
+      "mouthShape": "REST"
+    }
+  ]
+}

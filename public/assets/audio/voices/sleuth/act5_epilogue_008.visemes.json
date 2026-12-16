@@ -1,0 +1,118 @@
+{
+  "lineId": "act5_epilogue_008",
+  "speakerId": "sleuth",
+  "ttsContentHash": "6ed1ea4a14837bd75d5f2ef7ff7e67f7c00be9970d620d6c7a56e422aad341cc",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d9ca3fe1a2d86c216889c87de9c5629f894bb22901cbdcc14aad280cf429b75f",
+    "listCostUsd": 0.0008435,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:03:48.595Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Thank",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 348,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 536,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 724,
+      "word": "trusting",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1225,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1350,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1601,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1852,
+      "word": "family's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2353,
+      "word": "history,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2791,
+      "word": "Eleanor.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3229,
+      "word": "Time",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3480,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3605,
+      "word": "write",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3918,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4106,
+      "word": "final",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4419,
+      "word": "page",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4670,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4795,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4920,
+      "word": "casebook.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5461,
+      "mouthShape": "REST"
+    }
+  ]
+}

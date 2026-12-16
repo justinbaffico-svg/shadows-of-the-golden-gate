@@ -1,0 +1,153 @@
+{
+  "lineId": "act2_battery_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "0d7ea30fdd2ab03e7a4d1e23cb4984db23053fd42cabd403476b09296798ac2f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "047b302b44374918f832eae820dd6f99b12961278cd0e82e0dfa4bac9e5930e6",
+    "listCostUsd": 0.0013805,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:58:01.874Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "What",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 286,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 411,
+      "word": "view—even",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 912,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1350,
+      "word": "Karl",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1601,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1789,
+      "word": "Fog.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1977,
+      "word": "Directly",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2478,
+      "word": "below",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2791,
+      "word": "these",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3104,
+      "word": "eucalyptus",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3730,
+      "word": "bluffs",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4106,
+      "word": "sits",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4357,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4608,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4921,
+      "word": "tucked",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5297,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5610,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5923,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "southern",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6612,
+      "word": "arch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6863,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6988,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7176,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7552,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7803,
+      "word": "Bridge.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8219,
+      "mouthShape": "REST"
+    }
+  ]
+}

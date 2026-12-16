@@ -1,0 +1,178 @@
+{
+  "lineId": "act1_tessa_030",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "0ca7621903044edb4220b03a40849ee00ce747df7067933f56b424010a5cc032",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "76866c29cbb5775bd71aff3431a937cd674c9d8e2aef87cf2f4332d218a3ac13",
+    "listCostUsd": 0.00149225,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-11-16T06:57:51.403Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 355,
+      "word": "next",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 611,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 739,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 995,
+      "word": "43,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1123,
+      "word": "where",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1443,
+      "word": "Otis",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1699,
+      "word": "'Grip'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2083,
+      "word": "Kowalski",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2594,
+      "word": "tinkers",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3041,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3297,
+      "word": "antique",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3744,
+      "word": "carnival",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4255,
+      "word": "clockwork",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4830,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5022,
+      "word": "Dante",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5342,
+      "word": "Castellano",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5981,
+      "word": "docks",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6301,
+      "word": "his",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6493,
+      "word": "boats.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6813,
+      "word": "Mind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7069,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7261,
+      "word": "fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7453,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7709,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7837,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8029,
+      "word": "waterfront,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8668,
+      "word": "detective—it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9371,
+      "word": "rolls",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9691,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9819,
+      "word": "fast.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10115,
+      "mouthShape": "REST"
+    }
+  ]
+}

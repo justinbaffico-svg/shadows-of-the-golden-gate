@@ -1,0 +1,228 @@
+{
+  "lineId": "phone_client_013",
+  "speakerId": "client",
+  "ttsContentHash": "03d010f31382ee7404c8c68f95c78d00c3becce8a14be704803d76cdfb9436df",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "2ecc13637b3702abe268e6dab7e9a5eac52a8f5c0a1e72fdce5d673547fce4c4",
+    "listCostUsd": 0.00238925,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:08:01.503Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 365,
+      "word": "engineered",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1025,
+      "word": "masonry",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1487,
+      "word": "casemates",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2477,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2675,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3269,
+      "word": "Bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3467,
+      "word": "during",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3863,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4061,
+      "word": "darkest",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4523,
+      "word": "months",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4919,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5051,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5249,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5579,
+      "word": "War,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5777,
+      "word": "when",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6041,
+      "word": "Confederate",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6767,
+      "word": "privateers",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7427,
+      "word": "plotted",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7889,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8021,
+      "word": "raid",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8285,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8483,
+      "word": "Gold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8747,
+      "word": "Rush",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9011,
+      "word": "bullion",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9473,
+      "word": "steamers.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10001,
+      "word": "He",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10133,
+      "word": "believed",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10661,
+      "word": "no",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10793,
+      "word": "single",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11189,
+      "word": "officer—not",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11849,
+      "word": "even",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12113,
+      "word": "himself—should",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12970,
+      "word": "hold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13234,
+      "word": "unchecked",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 13828,
+      "word": "power",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14158,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 14422,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14554,
+      "word": "public",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14950,
+      "word": "treasury.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15518,
+      "mouthShape": "REST"
+    }
+  ]
+}

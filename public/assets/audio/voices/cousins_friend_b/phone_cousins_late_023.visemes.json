@@ -1,0 +1,208 @@
+{
+  "lineId": "phone_cousins_late_023",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "c9f231ba513d658de496610651dc7b9eee7597371f0de0dbca60821351bb1bd4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9ebd19fd9cfc4278a40f9f465530e9fad5e39707dfedb853b377bfa6ea88c771",
+    "listCostUsd": 0.0040485,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-12-14T17:06:42.589Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "With",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 281,
+      "word": "visual",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 649,
+      "word": "tracking",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1140,
+      "word": "blinded,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1570,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1754,
+      "word": "edge",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2000,
+      "word": "board",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2307,
+      "word": "falls",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2614,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2860,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2983,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3106,
+      "word": "historical",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3720,
+      "word": "riddle",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4088,
+      "word": "guardrail—pair",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4886,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5070,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5254,
+      "word": "contradictory",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6052,
+      "word": "archival",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6543,
+      "word": "records",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6973,
+      "word": "claiming",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7464,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7648,
+      "word": "Victorian",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8200,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8507,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8814,
+      "word": "perished",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9305,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9428,
+      "word": "1906",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9674,
+      "word": "versus",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10042,
+      "word": "burning",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10472,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10595,
+      "word": "September",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11147,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11393,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11516,
+      "word": "fault",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 11823,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12069,
+      "word": "Maintenance",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12744,
+      "word": "Bypass!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13152,
+      "mouthShape": "REST"
+    }
+  ]
+}

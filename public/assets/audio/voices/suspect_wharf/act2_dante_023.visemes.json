@@ -1,0 +1,248 @@
+{
+  "lineId": "act2_dante_023",
+  "speakerId": "suspect_wharf",
+  "ttsContentHash": "041c3da5761e4e2712c9fc5d760522574f4a1f83e730a9bb7b280a13d7f54cc9",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "eea029151328af5c19c0070058769dc2e3050994d504950bc8768aa42cfe02c6",
+    "listCostUsd": 0.002302,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T06:58:18.620Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Seventy",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 465,
+      "word": "years",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 772,
+      "word": "ago",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 956,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1079,
+      "word": "grandfather",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1754,
+      "word": "ran",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1938,
+      "word": "untaxed",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2368,
+      "word": "whiskey",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2798,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "these",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3412,
+      "word": "planks—just",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4026,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4272,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4518,
+      "word": "Bellamy's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5070,
+      "word": "great-grandfather",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6052,
+      "word": "ran",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6236,
+      "word": "Gold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6482,
+      "word": "Rush",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6728,
+      "word": "clippers",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7219,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7403,
+      "word": "Barbary",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7833,
+      "word": "Coast",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8140,
+      "word": "kickbacks",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8692,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9060,
+      "word": "moving",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9428,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9551,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9674,
+      "word": "Pacific",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10104,
+      "word": "Heights",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10534,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10718,
+      "word": "rebranding",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11332,
+      "word": "as",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11455,
+      "word": "'venture",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11946,
+      "word": "capital.'",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12437,
+      "word": "Difference",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13051,
+      "word": "is,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13174,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13297,
+      "word": "run",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 13481,
+      "word": "legal",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 13788,
+      "word": "harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14156,
+      "word": "tours",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14463,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14647,
+      "word": "Dungeness",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15199,
+      "word": "crab",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15445,
+      "word": "manifests.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 16037,
+      "mouthShape": "REST"
+    }
+  ]
+}

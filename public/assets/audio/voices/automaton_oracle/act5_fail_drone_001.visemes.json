@@ -1,0 +1,79 @@
+{
+  "lineId": "act5_fail_drone_001",
+  "speakerId": "automaton_oracle",
+  "ttsContentHash": "1a0549f896ff8b580d899be14899b0b368aaa41f4b07afaaf581ac183e519f00",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c1b5c3aafb679937c4d825268f8d2c574f5f3ac00954ab38124503668c607a9e",
+    "listCostUsd": 0.00126,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:29:58.666Z",
+    "masteringTempo": 1.5
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "VIP",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 214,
+      "word": "Pavilion",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 691,
+      "word": "Alert:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 989,
+      "word": "Unauthorized",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1704,
+      "word": "tensor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2062,
+      "word": "move-budget",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2658,
+      "word": "exceeded.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "Deploying",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3672,
+      "word": "stage",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3970,
+      "word": "perimeter",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4507,
+      "word": "strobe.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4905,
+      "mouthShape": "REST"
+    }
+  ]
+}

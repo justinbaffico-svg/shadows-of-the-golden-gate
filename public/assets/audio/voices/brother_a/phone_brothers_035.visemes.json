@@ -1,0 +1,243 @@
+{
+  "lineId": "phone_brothers_035",
+  "speakerId": "brother_a",
+  "ttsContentHash": "ace24e487aadfc07374f6b00b021256a3ca59b2d1ec960a52ca7da52df87e762",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e5898ec16a1f3e5f9baeb87b2d8576f6c7a6c9e80d43c7a9cbe021dce3fd7f9f",
+    "listCostUsd": 0.001925,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:08:00.264Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Listen",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 396,
+      "word": "closely,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 817,
+      "word": "Nancy:",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1118,
+      "word": "'FERRYMAN-SF'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1840,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "locked",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2442,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2562,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2682,
+      "word": "solo",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2923,
+      "word": "courier",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3344,
+      "word": "pickup",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3705,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3886,
+      "word": "1:00",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4067,
+      "word": "AM—with",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4428,
+      "word": "zero",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4669,
+      "word": "escrow",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5030,
+      "word": "wired",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5331,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5451,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5812,
+      "word": "AI!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5932,
+      "word": "Whatever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6414,
+      "word": "pact",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6655,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6775,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7076,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7558,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7739,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7980,
+      "word": "Bellamy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8401,
+      "word": "struck",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8762,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8943,
+      "word": "tonight,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9364,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9665,
+      "word": "wire",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9906,
+      "word": "instructions",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10628,
+      "word": "don't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10929,
+      "word": "split",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11230,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11411,
+      "word": "ways—watch",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11953,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12194,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12435,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 12616,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 12736,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12977,
+      "word": "island!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13378,
+      "mouthShape": "REST"
+    }
+  ]
+}

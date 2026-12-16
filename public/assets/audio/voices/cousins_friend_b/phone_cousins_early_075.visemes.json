@@ -1,0 +1,238 @@
+{
+  "lineId": "phone_cousins_early_075",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "4301afa57adb5811a966cc2b0742c71a28f805a254395affc798cf777b3c22eb",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "82aaef100e52169c4b8dd62415eb819c1d466fdd347c34edcc7af96f3a404faf",
+    "listCostUsd": 0.00179225,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-11-16T07:09:24.195Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Typing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 400,
+      "word": "now...",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 582,
+      "word": "Okay,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 825,
+      "word": "Castellano",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1433,
+      "word": "Bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1615,
+      "word": "Shipping",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2101,
+      "word": "operates",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2587,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2769,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2891,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3134,
+      "word": "43",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3256,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3378,
+      "word": "Fisherman's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4047,
+      "word": "Wharf.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4351,
+      "word": "Coast",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4655,
+      "word": "Guard",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4959,
+      "word": "fined",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5263,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5445,
+      "word": "old",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5627,
+      "word": "guard",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5931,
+      "word": "five",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6174,
+      "word": "years",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6478,
+      "word": "ago",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6660,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6842,
+      "word": "unlogged",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7328,
+      "word": "night",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7632,
+      "word": "runs",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7875,
+      "word": "near",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8118,
+      "word": "Angel",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8422,
+      "word": "Island,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8787,
+      "word": "though",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9152,
+      "word": "Dante",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9456,
+      "word": "Castellano",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10064,
+      "word": "hasn't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10429,
+      "word": "had",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10611,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10733,
+      "word": "single",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11098,
+      "word": "citation",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11584,
+      "word": "since",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11888,
+      "word": "taking",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12253,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 12496,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12678,
+      "word": "helm.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12961,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "lineId": "act3_1907_parlor_004",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "afe26edaa46279440b7749bcefaf1954c87ed1635ba46e4df181da8992c1a517",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ef092a7c2142b626c0f6f3e9c471980ef443a304522acdfa48c1a7050eeb9fec",
+    "listCostUsd": 0.00063125,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T06:59:48.377Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Foreman",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 469,
+      "word": "Grady",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 779,
+      "word": "left",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "copper-plated",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "carbon",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "brushes",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "scaffold",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "trestle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4003,
+      "word": "when",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "squall",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4809,
+      "word": "blew",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "in.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5221,
+      "mouthShape": "REST"
+    }
+  ]
+}

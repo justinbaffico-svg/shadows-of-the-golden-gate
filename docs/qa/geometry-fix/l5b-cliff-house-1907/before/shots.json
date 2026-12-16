@@ -1,0 +1,632 @@
+[
+  {
+    "file": "5b1_1907_ocean_parlor-01-wide-storm_1907.jpg",
+    "zone": "zone_5b1_1907_ocean_parlor",
+    "time": "storm_1907",
+    "tier": "laptop",
+    "eye": [
+      -0.6,
+      18.62,
+      4.85
+    ],
+    "look": [
+      4.54,
+      18.3,
+      3.57
+    ],
+    "triangles": 205221,
+    "drawCalls": 150
+  },
+  {
+    "file": "5b1_1907_ocean_parlor-02-sight-a-storm_1907.jpg",
+    "zone": "zone_5b1_1907_ocean_parlor",
+    "time": "storm_1907",
+    "tier": "laptop",
+    "eye": [
+      30.91,
+      18.62,
+      -6.67
+    ],
+    "look": [
+      -19.36,
+      18.3,
+      2.67
+    ],
+    "triangles": 210365,
+    "drawCalls": 162
+  },
+  {
+    "file": "5b1_1907_ocean_parlor-03-sight-b-storm_1907.jpg",
+    "zone": "zone_5b1_1907_ocean_parlor",
+    "time": "storm_1907",
+    "tier": "laptop",
+    "eye": [
+      -19.36,
+      18.62,
+      2.67
+    ],
+    "look": [
+      30.91,
+      18.3,
+      -6.67
+    ],
+    "triangles": 211885,
+    "drawCalls": 169
+  },
+  {
+    "file": "5b1_1907_ocean_parlor-04-cross-storm_1907.jpg",
+    "zone": "zone_5b1_1907_ocean_parlor",
+    "time": "storm_1907",
+    "tier": "laptop",
+    "eye": [
+      7.68,
+      18.08,
+      19.43
+    ],
+    "look": [
+      4.54,
+      18.3,
+      3.57
+    ],
+    "triangles": 210333,
+    "drawCalls": 161
+  },
+  {
+    "file": "5b1_1907_ocean_parlor-05-junction-storm_1907.jpg",
+    "zone": "zone_5b1_1907_ocean_parlor",
+    "time": "storm_1907",
+    "tier": "laptop",
+    "eye": [
+      7.11,
+      18.62,
+      -1.56
+    ],
+    "look": [
+      8.6,
+      17.15,
+      -2.6
+    ],
+    "triangles": 197980,
+    "drawCalls": 129
+  },
+  {
+    "file": "5b1_1907_ocean_parlor-06-door-storm_1907.jpg",
+    "zone": "zone_5b1_1907_ocean_parlor",
+    "time": "storm_1907",
+    "tier": "laptop",
+    "eye": [
+      16.91,
+      18.62,
+      -5.73
+    ],
+    "look": [
+      19.6,
+      18.1,
+      -7.06
+    ],
+    "triangles": 191484,
+    "drawCalls": 119
+  },
+  {
+    "file": "5b1_1907_ocean_parlor-07-wide-day.jpg",
+    "zone": "zone_5b1_1907_ocean_parlor",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      -0.6,
+      18.62,
+      4.85
+    ],
+    "look": [
+      4.54,
+      18.3,
+      3.57
+    ],
+    "triangles": 204987,
+    "drawCalls": 149
+  },
+  {
+    "file": "5b1_1907_ocean_parlor-08-sight-a-day.jpg",
+    "zone": "zone_5b1_1907_ocean_parlor",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      30.91,
+      18.62,
+      -6.67
+    ],
+    "look": [
+      -19.36,
+      18.3,
+      2.67
+    ],
+    "triangles": 210131,
+    "drawCalls": 161
+  },
+  {
+    "file": "5b2_1907_camera_obscura-01-wide-storm_1907.jpg",
+    "zone": "zone_5b2_1907_camera_obscura",
+    "time": "storm_1907",
+    "tier": "laptop",
+    "eye": [
+      -9.75,
+      27.98,
+      2.49
+    ],
+    "look": [
+      -12.8,
+      23.34,
+      -2.95
+    ],
+    "triangles": 176632,
+    "drawCalls": 128
+  },
+  {
+    "file": "5b2_1907_camera_obscura-02-sight-a-storm_1907.jpg",
+    "zone": "zone_5b2_1907_camera_obscura",
+    "time": "storm_1907",
+    "tier": "laptop",
+    "eye": [
+      -19.79,
+      23.66,
+      -9.49
+    ],
+    "look": [
+      -9.4,
+      18.3,
+      6.3
+    ],
+    "triangles": 148864,
+    "drawCalls": 99
+  },
+  {
+    "file": "5b2_1907_camera_obscura-03-sight-b-storm_1907.jpg",
+    "zone": "zone_5b2_1907_camera_obscura",
+    "time": "storm_1907",
+    "tier": "laptop",
+    "eye": [
+      -9.4,
+      18.62,
+      6.3
+    ],
+    "look": [
+      -19.79,
+      23.34,
+      -9.49
+    ],
+    "triangles": 146848,
+    "drawCalls": 95
+  },
+  {
+    "file": "5b2_1907_camera_obscura-04-cross-storm_1907.jpg",
+    "zone": "zone_5b2_1907_camera_obscura",
+    "time": "storm_1907",
+    "tier": "laptop",
+    "eye": [
+      -5.83,
+      27.98,
+      -4.56
+    ],
+    "look": [
+      -12.8,
+      23.34,
+      -2.95
+    ],
+    "triangles": 176716,
+    "drawCalls": 130
+  },
+  {
+    "file": "5b2_1907_camera_obscura-05-junction-storm_1907.jpg",
+    "zone": "zone_5b2_1907_camera_obscura",
+    "time": "storm_1907",
+    "tier": "laptop",
+    "eye": [
+      -12.88,
+      27.98,
+      -2.99
+    ],
+    "look": [
+      -14.75,
+      26.51,
+      -2.99
+    ],
+    "triangles": 175148,
+    "drawCalls": 118
+  },
+  {
+    "file": "5b2_1907_camera_obscura-06-door-storm_1907.jpg",
+    "zone": "zone_5b2_1907_camera_obscura",
+    "time": "storm_1907",
+    "tier": "laptop",
+    "eye": [
+      -11.64,
+      23.66,
+      -7.96
+    ],
+    "look": [
+      -14.5,
+      23.14,
+      -7.06
+    ],
+    "triangles": 146524,
+    "drawCalls": 92
+  },
+  {
+    "file": "5b2_1907_camera_obscura-07-wide-day.jpg",
+    "zone": "zone_5b2_1907_camera_obscura",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      -9.75,
+      27.98,
+      2.49
+    ],
+    "look": [
+      -12.8,
+      23.34,
+      -2.95
+    ],
+    "triangles": 176414,
+    "drawCalls": 127
+  },
+  {
+    "file": "5b2_1907_camera_obscura-08-sight-a-day.jpg",
+    "zone": "zone_5b2_1907_camera_obscura",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      -19.79,
+      23.66,
+      -9.49
+    ],
+    "look": [
+      -9.4,
+      18.3,
+      6.3
+    ],
+    "triangles": 148646,
+    "drawCalls": 98
+  },
+  {
+    "file": "5b3_1907_edison_dynamo-01-wide-storm_1907.jpg",
+    "zone": "zone_5b3_1907_edison_dynamo",
+    "time": "storm_1907",
+    "tier": "laptop",
+    "eye": [
+      21.25,
+      13.94,
+      -1.02
+    ],
+    "look": [
+      24.59,
+      13.62,
+      0.09
+    ],
+    "triangles": 93750,
+    "drawCalls": 97
+  },
+  {
+    "file": "5b3_1907_edison_dynamo-02-sight-a-storm_1907.jpg",
+    "zone": "zone_5b3_1907_edison_dynamo",
+    "time": "storm_1907",
+    "tier": "laptop",
+    "eye": [
+      9.14,
+      18.62,
+      5.7
+    ],
+    "look": [
+      31.27,
+      13.62,
+      -6.59
+    ],
+    "triangles": 95922,
+    "drawCalls": 107
+  },
+  {
+    "file": "5b3_1907_edison_dynamo-03-sight-b-storm_1907.jpg",
+    "zone": "zone_5b3_1907_edison_dynamo",
+    "time": "storm_1907",
+    "tier": "laptop",
+    "eye": [
+      31.27,
+      13.94,
+      -6.59
+    ],
+    "look": [
+      9.14,
+      18.3,
+      5.7
+    ],
+    "triangles": 97334,
+    "drawCalls": 102
+  },
+  {
+    "file": "5b3_1907_edison_dynamo-04-cross-storm_1907.jpg",
+    "zone": "zone_5b3_1907_edison_dynamo",
+    "time": "storm_1907",
+    "tier": "laptop",
+    "eye": [
+      31.27,
+      13.94,
+      5.66
+    ],
+    "look": [
+      24.59,
+      13.62,
+      0.09
+    ],
+    "triangles": 97438,
+    "drawCalls": 104
+  },
+  {
+    "file": "5b3_1907_edison_dynamo-05-junction-storm_1907.jpg",
+    "zone": "zone_5b3_1907_edison_dynamo",
+    "time": "storm_1907",
+    "tier": "laptop",
+    "eye": [
+      21.25,
+      13.94,
+      3.43
+    ],
+    "look": [
+      19.72,
+      12.47,
+      4.28
+    ],
+    "triangles": 90706,
+    "drawCalls": 87
+  },
+  {
+    "file": "5b3_1907_edison_dynamo-06-door-storm_1907.jpg",
+    "zone": "zone_5b3_1907_edison_dynamo",
+    "time": "storm_1907",
+    "tier": "laptop",
+    "eye": [
+      9.64,
+      18.62,
+      5.2
+    ],
+    "look": [
+      8.66,
+      18.1,
+      5.8
+    ],
+    "triangles": 85594,
+    "drawCalls": 79
+  },
+  {
+    "file": "5b3_1907_edison_dynamo-07-wide-day.jpg",
+    "zone": "zone_5b3_1907_edison_dynamo",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      21.25,
+      13.94,
+      -1.02
+    ],
+    "look": [
+      24.59,
+      13.62,
+      0.09
+    ],
+    "triangles": 93534,
+    "drawCalls": 97
+  },
+  {
+    "file": "5b3_1907_edison_dynamo-08-sight-a-day.jpg",
+    "zone": "zone_5b3_1907_edison_dynamo",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      9.14,
+      18.62,
+      5.7
+    ],
+    "look": [
+      31.27,
+      13.62,
+      -6.59
+    ],
+    "triangles": 95706,
+    "drawCalls": 107
+  },
+  {
+    "file": "x01-table-top-storm_1907.jpg",
+    "zone": "zone_5b2_1907_camera_obscura",
+    "time": "storm_1907",
+    "tier": "laptop",
+    "eye": [
+      -10.05,
+      27.98,
+      1.2
+    ],
+    "look": [
+      -10.05,
+      27.2,
+      -0.94
+    ],
+    "triangles": 176644,
+    "drawCalls": 127
+  },
+  {
+    "file": "x02-turret-door-storm_1907.jpg",
+    "zone": "zone_5b2_1907_camera_obscura",
+    "time": "storm_1907",
+    "tier": "laptop",
+    "eye": [
+      -6.2,
+      27.98,
+      2.6
+    ],
+    "look": [
+      -11.5,
+      27,
+      -1.8
+    ],
+    "triangles": 177368,
+    "drawCalls": 135
+  },
+  {
+    "file": "x03-parlor-floor-wainscot-storm_1907.jpg",
+    "zone": "zone_5b1_1907_ocean_parlor",
+    "time": "storm_1907",
+    "tier": "laptop",
+    "eye": [
+      3,
+      18.62,
+      -3.5
+    ],
+    "look": [
+      8.6,
+      17.3,
+      -1
+    ],
+    "triangles": 205209,
+    "drawCalls": 149
+  },
+  {
+    "file": "x04-land-bay-from-forecourt-storm_1907.jpg",
+    "zone": "zone_5b1_1907_ocean_parlor",
+    "time": "storm_1907",
+    "tier": "laptop",
+    "eye": [
+      -14,
+      18.08,
+      17.5
+    ],
+    "look": [
+      -17.9,
+      19.2,
+      6.9
+    ],
+    "triangles": 202080,
+    "drawCalls": 130
+  },
+  {
+    "file": "x05-vestibule-gable-storm_1907.jpg",
+    "zone": "zone_5b1_1907_ocean_parlor",
+    "time": "storm_1907",
+    "tier": "laptop",
+    "eye": [
+      6.5,
+      18.08,
+      17.5
+    ],
+    "look": [
+      0,
+      21,
+      12.9
+    ],
+    "triangles": 204536,
+    "drawCalls": 138
+  },
+  {
+    "file": "x06-forecourt-hedge-storm_1907.jpg",
+    "zone": "zone_5b1_1907_ocean_parlor",
+    "time": "storm_1907",
+    "tier": "laptop",
+    "eye": [
+      0,
+      18.08,
+      12
+    ],
+    "look": [
+      -8.7,
+      17.2,
+      19
+    ],
+    "triangles": 195340,
+    "drawCalls": 114
+  },
+  {
+    "file": "x07-veranda-sea-facade-storm_1907.jpg",
+    "zone": "zone_5b1_1907_ocean_parlor",
+    "time": "storm_1907",
+    "tier": "laptop",
+    "eye": [
+      -6,
+      18.62,
+      -9.6
+    ],
+    "look": [
+      -12,
+      22.5,
+      -7
+    ],
+    "triangles": 198044,
+    "drawCalls": 119
+  },
+  {
+    "file": "x08-cypress-bluff-storm_1907.jpg",
+    "zone": "zone_5b1_1907_ocean_parlor",
+    "time": "storm_1907",
+    "tier": "laptop",
+    "eye": [
+      10,
+      18.08,
+      17
+    ],
+    "look": [
+      14,
+      19,
+      40
+    ],
+    "triangles": 185316,
+    "drawCalls": 104
+  },
+  {
+    "file": "x09-turret-seaward-storm_1907.jpg",
+    "zone": "zone_5b2_1907_camera_obscura",
+    "time": "storm_1907",
+    "tier": "laptop",
+    "eye": [
+      -10,
+      23.66,
+      -9.2
+    ],
+    "look": [
+      -10.05,
+      28.5,
+      -0.94
+    ],
+    "triangles": 148920,
+    "drawCalls": 95
+  },
+  {
+    "file": "x10-cellar-ceiling-storm_1907.jpg",
+    "zone": "zone_5b3_1907_edison_dynamo",
+    "time": "storm_1907",
+    "tier": "laptop",
+    "eye": [
+      22,
+      13.94,
+      -3
+    ],
+    "look": [
+      28,
+      15,
+      2
+    ],
+    "triangles": 93738,
+    "drawCalls": 96
+  },
+  {
+    "file": "x11-parlor-window-storm-storm_1907.jpg",
+    "zone": "zone_5b1_1907_ocean_parlor",
+    "time": "storm_1907",
+    "tier": "laptop",
+    "eye": [
+      0,
+      18.62,
+      -3.5
+    ],
+    "look": [
+      0,
+      19,
+      -7
+    ],
+    "triangles": 196048,
+    "drawCalls": 118
+  }
+]

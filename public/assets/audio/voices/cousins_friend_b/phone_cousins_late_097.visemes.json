@@ -1,0 +1,208 @@
+{
+  "lineId": "phone_cousins_late_097",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "c23fcb45643f25a256fe3af6fd38fe47331f471b3d1782ce8584dba14f73a438",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "836e7d66adf9d4ff5607d8b562eada770a5b4a8cfac9a69c824bf3e85876699a",
+    "listCostUsd": 0.004232,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-12-14T17:10:37.461Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Pure",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 276,
+      "word": "Archimedes,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 878,
+      "word": "Nancy!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1179,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1299,
+      "word": "clever",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1660,
+      "word": "counterfeiter",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2443,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2624,
+      "word": "match",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2925,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3045,
+      "word": "ingot's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3466,
+      "word": "dry",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3647,
+      "word": "weight",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4008,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4128,
+      "word": "83.5",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4309,
+      "word": "grams",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4610,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4730,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4911,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5212,
+      "word": "balance",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5633,
+      "word": "beam,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5874,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5994,
+      "word": "weighing",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6476,
+      "word": "alone",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6777,
+      "word": "won't",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7078,
+      "word": "expose",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7439,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7559,
+      "word": "lead-antimony",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8281,
+      "word": "core—weigh",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8823,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9004,
+      "word": "immerse",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9425,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9726,
+      "word": "slug",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9967,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10087,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10268,
+      "word": "graduated",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10810,
+      "word": "water",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11111,
+      "word": "cylinder!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11633,
+      "mouthShape": "REST"
+    }
+  ]
+}

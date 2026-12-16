@@ -1,0 +1,123 @@
+{
+  "lineId": "bark_act3_sutro_014",
+  "speakerId": "sleuth",
+  "ttsContentHash": "33031a4da6719542f8cca8f88086f9322437e06184c56ba266d470822595c352",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "aec1e07c1f3de276b37d98df94a07218ee32df69fd752e8171dd5e928299292a",
+    "listCostUsd": 0.00139075,
+    "truePeakDbtp": -3,
+    "synthesizedAtIso": "2026-11-16T07:06:28.495Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 342,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 710,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 894,
+      "word": "fortune-teller's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1815,
+      "word": "painted",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2245,
+      "word": "porcelain",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2797,
+      "word": "iris",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3043,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3166,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3289,
+      "word": "faint",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3596,
+      "word": "ruby",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3842,
+      "word": "glint—an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4272,
+      "word": "850-nanometer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5009,
+      "word": "infrared",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5500,
+      "word": "emitter",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5930,
+      "word": "wired",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6360,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "edge-AI",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6851,
+      "word": "camera.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7259,
+      "mouthShape": "REST"
+    }
+  ]
+}

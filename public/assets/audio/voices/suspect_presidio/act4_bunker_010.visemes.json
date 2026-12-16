@@ -1,0 +1,163 @@
+{
+  "lineId": "act4_bunker_010",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "8c46183a5e0bd492c0828ba2f317dd2d8c878ac58c7a7949d67a275918f22b8f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5780730f5721fca6a561aa2bbe38b1c8df4e06ee7afaaa3ddf70c13f3ae3bbb4",
+    "listCostUsd": 0.001126,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T07:02:38.052Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Nobody",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 367,
+      "word": "touch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 644,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 810,
+      "word": "fuse",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1031,
+      "word": "plug—I'm",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1418,
+      "word": "bringing",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1861,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2027,
+      "word": "ordnance",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2470,
+      "word": "containment",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3079,
+      "word": "case",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3300,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3577,
+      "word": "now!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3743,
+      "word": "Out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3909,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4020,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4186,
+      "word": "reading",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4573,
+      "word": "room,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4794,
+      "word": "Nancy,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5071,
+      "word": "I'm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5237,
+      "word": "locking",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5624,
+      "word": "up...",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5735,
+      "word": "Right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6012,
+      "word": "after",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6289,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6400,
+      "word": "grab",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6621,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6732,
+      "word": "field",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7009,
+      "word": "boots.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7326,
+      "mouthShape": "REST"
+    }
+  ]
+}

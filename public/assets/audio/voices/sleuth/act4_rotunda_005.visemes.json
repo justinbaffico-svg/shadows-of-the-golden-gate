@@ -1,0 +1,158 @@
+{
+  "lineId": "act4_rotunda_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "7a70fc36e1566e73fb12b0a5523f4689bca311d0cb404e15e5f81009ff133871",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "447c0311c3ecb9bd5229fe0a54d8654f0fde306f777fc6054e44f6fc1a8dae90",
+    "listCostUsd": 0.00208075,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:03:30.739Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 283,
+      "word": "pure",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 531,
+      "word": "harmonic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "bounces",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1833,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "dome—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "giant",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "travertine",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "urn",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "pedestal",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4499,
+      "word": "slid",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "aside!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5429,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5677,
+      "word": "1915",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "Panama-Pacific",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6731,
+      "word": "transformer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7413,
+      "word": "vault...",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7723,
+      "word": "'Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7971,
+      "word": "Vance,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8281,
+      "word": "Chief",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8591,
+      "word": "Illumination",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9335,
+      "word": "Drafter.'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9871,
+      "mouthShape": "REST"
+    }
+  ]
+}

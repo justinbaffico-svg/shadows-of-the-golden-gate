@@ -1,0 +1,283 @@
+{
+  "lineId": "act1_opening_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "015607a564f4fa305b34636d5791fae3c7d61f131f83731ec460458c82ed12be",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "2f7f3ee527595f8c6775252b674c28d7ff2bd03c3557e67de8ec526fa285d780",
+    "listCostUsd": 0.004659,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-11-16T06:43:12.706Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "By",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 159,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 345,
+      "word": "time",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 593,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 717,
+      "word": "ride",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 965,
+      "word": "crested",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "Steiner",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1833,
+      "word": "Street",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "twilight",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "mist,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "Prof.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4499,
+      "word": "wasn't",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4871,
+      "word": "here",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5243,
+      "word": "meet",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5491,
+      "word": "me.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "At",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "midnight,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "somebody",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6731,
+      "word": "killed",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7289,
+      "word": "house",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7599,
+      "word": "electricity,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8281,
+      "word": "smashed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8715,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8839,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9149,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9335,
+      "word": "heirloom",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9831,
+      "word": "case,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10079,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10265,
+      "word": "sent",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10513,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10947,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11071,
+      "word": "St.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11195,
+      "word": "Mary's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11567,
+      "word": "Hospital",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12063,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12311,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12435,
+      "word": "sprained",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12931,
+      "word": "wrist",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 13241,
+      "word": "after",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13551,
+      "word": "she",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13737,
+      "word": "chased",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14109,
+      "word": "them",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14357,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14605,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14791,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 15039,
+      "word": "landing.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 15513,
+      "mouthShape": "REST"
+    }
+  ]
+}

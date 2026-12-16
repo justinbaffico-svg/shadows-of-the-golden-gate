@@ -1,0 +1,118 @@
+{
+  "lineId": "phone_cousins_early_074",
+  "speakerId": "sleuth",
+  "ttsContentHash": "931109138f5bcb6f91ce95a0635e187061a02e09c8d9e3b2228719156c091459",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "873874a92e52817ed48b0e9eee21846b88111c08598c746e93b62c8f8ba76764",
+    "listCostUsd": 0.0010525,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:09:23.950Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Frankie,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 465,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 711,
+      "word": "pre-1906",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1141,
+      "word": "knob-and-tube",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1816,
+      "word": "fuse",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2062,
+      "word": "box",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2246,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2369,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2553,
+      "word": "cellar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2921,
+      "word": "keeps",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3228,
+      "word": "popping",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3658,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3965,
+      "word": "fuses",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4272,
+      "word": "whenever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4763,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4886,
+      "word": "throw",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5193,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5377,
+      "word": "dumbwaiter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5991,
+      "word": "switch.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6399,
+      "mouthShape": "REST"
+    }
+  ]
+}

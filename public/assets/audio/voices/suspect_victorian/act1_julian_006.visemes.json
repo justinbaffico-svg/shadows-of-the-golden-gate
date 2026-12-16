@@ -1,0 +1,223 @@
+{
+  "lineId": "act1_julian_006",
+  "speakerId": "suspect_victorian",
+  "ttsContentHash": "8ebcebf32d6e38d08b476fd94c83b83ec45056ba6d9b1cecff0c5dbf2656df75",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "46d6d447c2e7e706504d6647351c392e6da8f81693371d8cb4c835ba336cdaae",
+    "listCostUsd": 0.003919,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:40:11.528Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 278,
+      "word": "you're",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 643,
+      "word": "twelve",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1008,
+      "word": "hours",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1312,
+      "word": "late.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1555,
+      "word": "I'm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1737,
+      "word": "Julian",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2102,
+      "word": "Croft,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2406,
+      "word": "resident",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2892,
+      "word": "preservationist",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3804,
+      "word": "here",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4047,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4169,
+      "word": "#714",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4351,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4898,
+      "word": "House.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5202,
+      "word": "Whoever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5627,
+      "word": "smashed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6052,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6295,
+      "word": "shadowbox",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6842,
+      "word": "knew",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7085,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7267,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7571,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7875,
+      "word": "mortise",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8300,
+      "word": "latch",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8604,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8726,
+      "word": "pry—and",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9091,
+      "word": "didn't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9456,
+      "word": "lay",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9638,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9760,
+      "word": "finger",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10125,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10247,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10369,
+      "word": "single",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10734,
+      "word": "museum-grade",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11403,
+      "word": "Tiffany",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11828,
+      "word": "sconce",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12193,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 12315,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12497,
+      "word": "wall.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12780,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "lineId": "act3_lidar_call_008",
+  "speakerId": "sleuth",
+  "ttsContentHash": "e1b3a7a3989d42446283c0b83a1e79bece5114ed3a9b7e02687f64c0425a7ab2",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "18405ce2eb8ccb9f9cb627051ed2e0e5d4895735878b85099e77380005831c78",
+    "listCostUsd": 0.00085875,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:00:00.269Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "You",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 216,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 517,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 698,
+      "word": "lifesavers.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1300,
+      "word": "Keep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1541,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1782,
+      "word": "phones",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "close—I'm",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2625,
+      "word": "opening",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3046,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3227,
+      "word": "12:04",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3468,
+      "word": "AM",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3588,
+      "word": "Steiner",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4009,
+      "word": "Street",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4370,
+      "word": "point-cloud",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4972,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5273,
+      "word": "now!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5494,
+      "mouthShape": "REST"
+    }
+  ]
+}

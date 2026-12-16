@@ -1,0 +1,148 @@
+{
+  "lineId": "bark_act3_sutro_017",
+  "speakerId": "sleuth",
+  "ttsContentHash": "d4d01caeb0a8cf1ad66083f46fa436267bdb0e8725836ab5a5e80c6dc8c4f27d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f4477e3bc1cb2eeed42781db4f14b8471b176f91a6de8d9456ec8ab4366941c5",
+    "listCostUsd": 0.001336,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:06:28.496Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Looking",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 469,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 717,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 841,
+      "word": "Steiner",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "Street",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "here,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "Autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "EV",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "turning",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4065,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "corner",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "had",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4809,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4933,
+      "word": "unobstructed",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5677,
+      "word": "laser",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5987,
+      "word": "line-of-sight",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6669,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7165,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7413,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7661,
+      "word": "alley",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7971,
+      "word": "mouth.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8321,
+      "mouthShape": "REST"
+    }
+  ]
+}

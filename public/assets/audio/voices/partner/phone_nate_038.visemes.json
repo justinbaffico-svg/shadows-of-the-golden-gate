@@ -1,0 +1,208 @@
+{
+  "lineId": "phone_nate_038",
+  "speakerId": "partner",
+  "ttsContentHash": "dbde42cf5edec27c1ea60939e9fd7b589cf8adce17fb512d044693ae87ed9b22",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c192ec58b0a3b6d2e7aafa3bb7c1d3e98c0cc114dd3b1b37ba7e7ff32d829dd5",
+    "listCostUsd": 0.00355,
+    "truePeakDbtp": -2.6,
+    "synthesizedAtIso": "2026-12-14T17:11:19.688Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Cross",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 345,
+      "word": "projector",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 903,
+      "word": "beams",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "each",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1709,
+      "word": "target",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "column:",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "overlapping",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "Red",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "Cobalt",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "blue",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "light",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "blends",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4809,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "rich",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5429,
+      "word": "twilight",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "Lagoon",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "Violet,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6669,
+      "word": "Red",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "plus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "warm",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7351,
+      "word": "Amber",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7661,
+      "word": "produces",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8157,
+      "word": "Terra",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8467,
+      "word": "Cotta",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8777,
+      "word": "Dawn,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9025,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9211,
+      "word": "Amber",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9521,
+      "word": "plus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9769,
+      "word": "Emerald",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10203,
+      "word": "plus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10451,
+      "word": "Cobalt",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10823,
+      "word": "yields",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11195,
+      "word": "Gilded",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11567,
+      "word": "Ivory!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11917,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "lineId": "phone_client_012",
+  "speakerId": "client",
+  "ttsContentHash": "a29f8a431fdf5604aabeb9f0ddb17807107bbd3085a65d2550746292c5c44f05",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "8f0bab0dbd12260ffef5ba666dcef545eb8192f25a3981f2e8100422397f8f84",
+    "listCostUsd": 0.001902,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:08:01.343Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "What",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 299,
+      "word": "chilled",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 761,
+      "word": "me,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 893,
+      "word": "Nancy,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1223,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1421,
+      "word": "how",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1619,
+      "word": "purposeful",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2279,
+      "word": "they",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2543,
+      "word": "were.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2807,
+      "word": "They",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3071,
+      "word": "didn't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3467,
+      "word": "touch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3797,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3995,
+      "word": "sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4523,
+      "word": "tea",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4721,
+      "word": "service—they",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5447,
+      "word": "went",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5711,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6239,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6437,
+      "word": "Silas's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6899,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7163,
+      "word": "Columbiad",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7757,
+      "word": "quadrant",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8285,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8483,
+      "word": "knew",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8747,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8945,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9275,
+      "word": "index",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9605,
+      "word": "plaque",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10001,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10133,
+      "word": "pry",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10331,
+      "word": "free.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10635,
+      "mouthShape": "REST"
+    }
+  ]
+}

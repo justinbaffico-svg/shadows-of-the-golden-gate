@@ -1,0 +1,233 @@
+{
+  "lineId": "phone_client_011",
+  "speakerId": "client",
+  "ttsContentHash": "8f4c788d30ff0cd5c5dc1b95fde4fbd11a69ebb35aff485c3a0f603a704ddfa0",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "bbe1bb0f2aaf2ec58989bdfccc9cac4fa8064494093513075621adbc01699a42",
+    "listCostUsd": 0.00234925,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:08:01.483Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "At",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 166,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 362,
+      "word": "minutes",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 819,
+      "word": "past",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1080,
+      "word": "midnight,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1602,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1798,
+      "word": "hall",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2059,
+      "word": "sconces",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2516,
+      "word": "died",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2777,
+      "word": "completely.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3430,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3561,
+      "word": "heard",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3887,
+      "word": "beveled",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4344,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4670,
+      "word": "shatter",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5127,
+      "word": "downstairs,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5780,
+      "word": "grabbed",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6368,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6694,
+      "word": "candlestick,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7412,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7608,
+      "word": "hurried",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8065,
+      "word": "toward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8457,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8653,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8914,
+      "word": "landing—just",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9632,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9763,
+      "word": "time",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10024,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10155,
+      "word": "see",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10351,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10482,
+      "word": "figure",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10874,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11005,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11136,
+      "word": "dark",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11397,
+      "word": "rain",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11658,
+      "word": "trench",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12050,
+      "word": "bolt",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12311,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 12507,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12703,
+      "word": "tradesman's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13421,
+      "word": "alley.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13787,
+      "mouthShape": "REST"
+    }
+  ]
+}

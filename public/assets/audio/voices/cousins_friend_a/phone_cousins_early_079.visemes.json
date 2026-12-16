@@ -1,0 +1,193 @@
+{
+  "lineId": "phone_cousins_early_079",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "69fa9ee02da0888e49b5211d62eaad597dcc8e95a21405f97d9c85a6610a8b4d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d278ee356284620a88f2c1a73e241b26605bece92992d3032b392f320f3bf1be",
+    "listCostUsd": 0.002208,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:09:24.806Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 339,
+      "word": "1880s",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 643,
+      "word": "Alamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 947,
+      "word": "Square",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1312,
+      "word": "Painted",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1737,
+      "word": "Ladies",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2102,
+      "word": "survived",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2588,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2770,
+      "word": "1906",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3013,
+      "word": "earthquake",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3621,
+      "word": "because",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4046,
+      "word": "old-growth",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4593,
+      "word": "Mendocino",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5140,
+      "word": "redwood",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5565,
+      "word": "flexes",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5930,
+      "word": "instead",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6355,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6477,
+      "word": "snapping!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6963,
+      "word": "Gilded",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7328,
+      "word": "Age",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7510,
+      "word": "builders",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7996,
+      "word": "went",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8239,
+      "word": "all-out",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8604,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8726,
+      "word": "Sunburst",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9212,
+      "word": "stained-glass",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9941,
+      "word": "transoms,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10427,
+      "word": "Lincrusta",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10974,
+      "word": "dado",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11217,
+      "word": "panels,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11582,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11764,
+      "word": "hand-turned",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12372,
+      "word": "Eastlake",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12858,
+      "word": "spindles.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13384,
+      "mouthShape": "REST"
+    }
+  ]
+}

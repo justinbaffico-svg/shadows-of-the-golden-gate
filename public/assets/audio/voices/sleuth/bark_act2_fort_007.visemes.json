@@ -1,0 +1,133 @@
+{
+  "lineId": "bark_act2_fort_007",
+  "speakerId": "sleuth",
+  "ttsContentHash": "6cd70decde0f6465f2fa282927d26910ce90d89f7caefc0aa9cb09d6535d3494",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "4623993e0082f93c7e5ed3060c9e684bd0924d99f6d54a3ab3683d5978248249",
+    "listCostUsd": 0.001536,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T07:06:14.124Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Fifteen",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 469,
+      "word": "thousand",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 965,
+      "word": "pounds",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "cast-iron",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "ten-inch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "Rodman",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "Columbiad",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "cannon,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "stamped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "'FORT",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "PITT",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4685,
+      "word": "FOUNDRY",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "1861'—still",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "rolling",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "smoothly",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6669,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6793,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "eccentric",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7537,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7785,
+      "word": "traverse",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8281,
+      "word": "wheels.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8693,
+      "mouthShape": "REST"
+    }
+  ]
+}

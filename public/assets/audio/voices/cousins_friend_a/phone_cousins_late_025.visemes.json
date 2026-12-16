@@ -1,0 +1,183 @@
+{
+  "lineId": "phone_cousins_late_025",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "5acfa7e2aa0793feb8ca37ee694cc872fa1964d8ffcd94c53268bc80576264b6",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "383967b5f4ddc124f07a3c035ebd0d1475f3d5185a1773bc424b0242d84ccf5e",
+    "listCostUsd": 0.0037065,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-12-14T17:06:20.929Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 276,
+      "word": "seat",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 517,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 698,
+      "word": "five",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 939,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1180,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1481,
+      "word": "cam-gears",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1963,
+      "word": "left-to-right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2625,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2745,
+      "word": "Ada's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3046,
+      "word": "prime-tooth",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3648,
+      "word": "order—17,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4069,
+      "word": "11,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "23,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4309,
+      "word": "13,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4429,
+      "word": "19—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4730,
+      "word": "turn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4971,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5152,
+      "word": "hand",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5393,
+      "word": "crank",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5694,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5814,
+      "word": "claim",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6115,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6296,
+      "word": "Sea-Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6778,
+      "word": "Ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7019,
+      "word": "plus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7260,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7501,
+      "word": "sneaky",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7862,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8223,
+      "word": "AI",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8343,
+      "word": "circuit",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8764,
+      "word": "board!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9105,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,1727 @@
+{
+ "levelId": "level_5a_lands_end",
+ "counts": {
+  "d2-support": 108,
+  "d4-enclosure": 1,
+  "d5-uv-scale": 16,
+  "d11-foliage": 110,
+  "d12-lamp-parity": 10
+ },
+ "warnings": [
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_wroughtIron_30353a",
+   "message": "bar 8.8 m long at (20.06, 12.00, -6.80) has a 3.5 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_castIron_5f6b66",
+   "message": "bar 9.2 m long at (68.34, 14.97, 7.13) has a 8.9 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "STATIC_coast_mobile_pbr_concrete_a19c8f",
+   "message": "floating island at (13.98, -0.72, -36.83), 0.87 x 0.49 x 0.68 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "STATIC_coast_mobile_pbr_concrete_a19c8f",
+   "message": "floating island at (17.23, -0.71, -37.11), 0.78 x 0.44 x 0.62 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "-",
+   "object": "STATIC_coast_mobile_pbr_rock_585c59",
+   "message": "floating island at (22.32, -6.10, -80.73), 10.09 x 9.47 x 9.31 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "STATIC_coast_mobile_pbr_rock_585c59",
+   "message": "floating island at (-46.44, -5.80, -68.87), 12.29 x 8.03 x 9.36 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "-",
+   "object": "STATIC_coast_mobile_pbr_rock_585c59",
+   "message": "floating island at (40.09, -5.50, -91.66), 7.70 x 6.51 x 7.42 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "STATIC_coast_mobile_pbr_rock_77726a",
+   "message": "floating island at (-6.60, -4.02, -45.34), 4.79 x 2.49 x 3.80 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "STATIC_coast_mobile_pbr_rock_77726a",
+   "message": "floating island at (2.12, -3.90, -46.62), 3.64 x 1.93 x 3.21 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "STATIC_coast_mobile_pbr_rock_77726a",
+   "message": "floating island at (37.97, -3.96, -59.18), 4.28 x 2.36 x 3.40 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "STATIC_coast_mobile_pbr_rock_77726a",
+   "message": "floating island at (22.40, -3.85, -58.89), 3.59 x 2.00 x 2.73 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "STATIC_coast_mobile_pbr_rock_77726a",
+   "message": "floating island at (-17.00, -4.17, -53.00), 9.50 x 0.25 x 5.80 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "STATIC_coast_mobile_pbr_rock_77726a",
+   "message": "floating island at (-1.50, -4.63, -59.00), 3.00 x 0.63 x 3.00 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.1 m long at (57.56, 15.38, -25.33) has a 2.1 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.1 m long at (59.83, 15.38, -25.33) has a 2.1 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.1 m long at (62.09, 15.38, -25.33) has a 2.1 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.1 m long at (64.36, 15.38, -25.33) has a 2.1 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.1 m long at (66.63, 15.38, -25.33) has a 2.1 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.1 m long at (68.89, 15.38, -25.33) has a 2.1 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.2 m long at (71.06, 15.38, -25.24) has a 2.2 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.2 m long at (71.06, 15.38, -22.87) has a 2.2 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.2 m long at (71.06, 15.38, -20.50) has a 1.7 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.2 m long at (71.06, 15.38, -15.76) has a 2.2 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.2 m long at (71.06, 15.38, -13.39) has a 2.2 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.2 m long at (71.06, 15.38, -11.02) has a 2.2 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.2 m long at (71.06, 15.38, -8.65) has a 2.2 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.2 m long at (71.06, 15.38, -6.28) has a 2.2 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.2 m long at (71.06, 15.38, -3.91) has a 2.2 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.2 m long at (71.06, 15.38, -1.54) has a 2.2 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.2 m long at (71.06, 15.38, 0.83) has a 2.2 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.2 m long at (71.06, 15.38, 3.20) has a 2.2 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.3 m long at (71.06, 15.38, 5.57) has a 2.3 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.2 m long at (71.06, 15.38, 7.94) has a 2.2 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.2 m long at (71.06, 15.38, 10.31) has a 2.2 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.2 m long at (71.06, 15.38, 12.68) has a 2.2 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.2 m long at (71.06, 15.38, 15.05) has a 2.2 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.2 m long at (71.06, 15.38, 17.42) has a 2.2 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.2 m long at (71.06, 15.38, 19.79) has a 2.2 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.2 m long at (68.86, 15.38, 22.07) has a 2.2 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.2 m long at (66.56, 15.38, 22.07) has a 2.2 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.2 m long at (64.26, 15.38, 22.07) has a 2.2 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.2 m long at (61.96, 15.38, 22.07) has a 2.2 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.2 m long at (57.36, 15.38, 22.07) has a 2.2 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.2 m long at (55.06, 15.38, 22.07) has a 2.2 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.2 m long at (52.76, 15.38, 22.07) has a 2.2 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.2 m long at (50.46, 15.38, 22.07) has a 2.2 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.2 m long at (48.16, 15.38, 22.07) has a 2.2 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.2 m long at (45.86, 15.38, 22.07) has a 2.2 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.2 m long at (45.86, 15.38, -25.33) has a 2.1 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.2 m long at (48.21, 15.38, -25.33) has a 1.8 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.1 m long at (45.76, 15.38, 19.90) has a 2.1 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.1 m long at (45.76, 15.38, 17.64) has a 2.1 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.1 m long at (45.76, 15.38, 15.37) has a 2.1 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.1 m long at (45.76, 15.38, 13.11) has a 2.1 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.1 m long at (45.76, 15.38, 10.85) has a 2.1 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.1 m long at (45.76, 15.38, 8.59) has a 2.1 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.1 m long at (45.76, 15.38, 6.32) has a 2.1 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.1 m long at (45.76, 15.38, 4.06) has a 2.1 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.1 m long at (45.76, 15.38, -0.76) has a 2.1 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.1 m long at (45.76, 15.38, -2.99) has a 2.1 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.1 m long at (45.76, 15.38, -5.21) has a 2.1 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.1 m long at (45.76, 15.38, -7.44) has a 2.1 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.1 m long at (45.76, 15.38, -9.66) has a 2.1 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.1 m long at (45.76, 15.38, -11.89) has a 2.1 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.1 m long at (45.76, 15.38, -14.11) has a 2.1 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.1 m long at (45.76, 15.38, -16.34) has a 2.1 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.1 m long at (45.76, 15.38, -18.57) has a 2.1 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.1 m long at (45.76, 15.38, -20.79) has a 2.1 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.1 m long at (45.76, 15.38, -23.01) has a 2.1 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_varnishedWood_6e5a44",
+   "message": "bar 2.1 m long at (45.76, 15.38, -25.24) has a 2.1 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "DOOR_cave_flood_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d4-enclosure",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a3_basalt_sea_cave",
+   "object": "zone_5a3_basalt_sea_cave",
+   "message": "6 of 2500 rays leave the level (sky leak), 429 hit a back face, first leak from (53.8, 1.2, -23.0) towards (-0.06, 0.14, -0.99)"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5a_lands_end",
+   "zone": "-",
+   "object": "STATIC_cave_laptop_pbr_rock_4a4e4c",
+   "message": "43% of 358 m2 of pbr:rock:4a4e4c has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5a_lands_end",
+   "zone": "-",
+   "object": "STATIC_cave_mobile_pbr_concrete_a19c8f",
+   "message": "25% of 6 m2 of pbr:concrete:a19c8f has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5a_lands_end",
+   "zone": "-",
+   "object": "STATIC_cave_mobile_pbr_rock_4a4e4c",
+   "message": "22% of 1194 m2 of pbr:rock:4a4e4c has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5a_lands_end",
+   "zone": "-",
+   "object": "STATIC_coast_laptop_pbr_concrete_8a877e",
+   "message": "5% of 31 m2 of pbr:concrete:8a877e has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5a_lands_end",
+   "zone": "-",
+   "object": "STATIC_coast_laptop_pbr_concrete_a19c8f",
+   "message": "13% of 44 m2 of pbr:concrete:a19c8f has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5a_lands_end",
+   "zone": "-",
+   "object": "STATIC_coast_laptop_pbr_rock_8a8173",
+   "message": "42% of 4137 m2 of pbr:rock:8a8173 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5a_lands_end",
+   "zone": "-",
+   "object": "STATIC_coast_laptop_pbr_rock_585c59",
+   "message": "50% of 2616 m2 of pbr:rock:585c59 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5a_lands_end",
+   "zone": "-",
+   "object": "STATIC_coast_laptop_pbr_rock_77726a",
+   "message": "38% of 8633 m2 of pbr:rock:77726a has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5a_lands_end",
+   "zone": "-",
+   "object": "STATIC_coast_laptop_pbr_rustedSteel_6b4a38",
+   "message": "18% of 5 m2 of pbr:rustedSteel:6b4a38 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5a_lands_end",
+   "zone": "-",
+   "object": "STATIC_coast_mobile_pbr_grass_75824f",
+   "message": "5% of 6546 m2 of pbr:grass:75824f has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5a_lands_end",
+   "zone": "-",
+   "object": "STATIC_coast_mobile_pbr_paintedTimber_4e6a5a",
+   "message": "21% of 7 m2 of pbr:paintedTimber:4e6a5a has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5a_lands_end",
+   "zone": "-",
+   "object": "STATIC_coast_mobile_pbr_rock_8a8173",
+   "message": "28% of 2933 m2 of pbr:rock:8a8173 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5a_lands_end",
+   "zone": "-",
+   "object": "STATIC_coast_mobile_pbr_rock_585c59",
+   "message": "50% of 2174 m2 of pbr:rock:585c59 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5a_lands_end",
+   "zone": "-",
+   "object": "STATIC_coast_mobile_pbr_rock_77726a",
+   "message": "32% of 14005 m2 of pbr:rock:77726a has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5a_lands_end",
+   "zone": "-",
+   "object": "STATIC_coast_mobile_pbr_rustedSteel_6b4a38",
+   "message": "17% of 91 m2 of pbr:rustedSteel:6b4a38 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5a_lands_end",
+   "zone": "-",
+   "object": "STATIC_tunnel_mobile_pbr_concrete_6c7566",
+   "message": "17% of 170 m2 of pbr:concrete:6c7566 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 0.96 m wide at (-55.5, 9.4, -13.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 1.07 m wide at (-50.9, 9.4, -13.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 1.17 m wide at (-50.2, 9.4, -13.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 0.91 m wide at (-49.0, 9.4, -13.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 0.98 m wide at (-48.1, 9.4, -13.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 1.02 m wide at (-47.7, 9.4, -13.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 0.95 m wide at (-47.4, 9.4, -13.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 1.13 m wide at (-45.3, 9.4, -13.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 1.46 m wide at (-44.2, 9.4, -12.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 1.07 m wide at (-43.6, 9.4, -13.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 1.13 m wide at (-43.6, 9.4, -13.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 1.13 m wide at (-43.1, 9.4, -12.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 1.06 m wide at (-41.9, 9.4, -13.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 1.12 m wide at (-41.1, 9.4, -13.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 1.10 m wide at (-39.8, 9.4, -13.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 1.12 m wide at (-39.8, 9.4, -13.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 1.00 m wide at (-38.7, 9.4, -13.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 1.27 m wide at (-35.5, 9.4, -13.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 0.96 m wide at (-35.1, 9.4, -13.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 1.03 m wide at (-34.6, 9.4, -13.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 1.10 m wide at (-33.3, 9.4, -13.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 1.05 m wide at (-33.0, 9.4, -13.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 1.02 m wide at (-32.6, 9.4, -13.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 0.94 m wide at (-31.5, 9.4, -13.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 1.28 m wide at (-31.3, 9.4, -13.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 0.93 m wide at (-30.9, 9.4, -13.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 0.99 m wide at (-30.3, 9.4, -13.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 0.99 m wide at (-29.6, 9.4, -13.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 1.20 m wide at (-28.9, 9.4, -13.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 0.93 m wide at (-29.1, 9.4, -13.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 0.99 m wide at (-28.6, 9.4, -13.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 0.93 m wide at (-26.8, 9.4, -13.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 0.97 m wide at (-8.8, -0.9, -22.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 0.99 m wide at (-8.5, -0.9, -22.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 0.93 m wide at (-8.1, -0.9, -22.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 1.05 m wide at (-7.0, -0.9, -22.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 0.91 m wide at (-5.0, -0.9, -22.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 0.97 m wide at (-4.1, -0.9, -22.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 1.23 m wide at (-3.3, -0.9, -23.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 0.90 m wide at (-2.9, -0.9, -23.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 1.09 m wide at (-1.6, -0.9, -22.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 1.16 m wide at (-1.4, -0.9, -22.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_56704a",
+   "message": "leaf card 1.13 m wide at (-0.6, -0.9, -23.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 1.12 m wide at (71.8, 15.5, -8.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 1.08 m wide at (71.5, 15.1, -9.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 1.02 m wide at (70.9, 14.7, -7.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 0.97 m wide at (70.7, 15.2, 9.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 1.03 m wide at (70.8, 14.7, 10.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 0.92 m wide at (72.0, 14.5, 9.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 0.97 m wide at (48.0, 15.5, 21.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 0.93 m wide at (48.0, 15.1, 22.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 0.93 m wide at (49.3, 14.7, 21.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 1.02 m wide at (35.9, 12.8, 20.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 1.05 m wide at (36.7, 12.4, 21.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 1.16 m wide at (36.6, 12.0, 19.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 1.04 m wide at (41.4, 12.8, 8.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 1.05 m wide at (42.6, 12.5, 6.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 1.10 m wide at (41.6, 12.9, -3.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 1.16 m wide at (41.1, 12.4, -4.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 1.17 m wide at (44.4, 15.0, -12.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 1.13 m wide at (46.0, 14.5, -12.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 0.97 m wide at (44.1, 14.4, -19.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 0.96 m wide at (45.2, 14.2, -19.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 1.04 m wide at (44.1, 13.7, -20.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 1.19 m wide at (58.9, 15.3, -26.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 0.95 m wide at (59.7, 15.0, -25.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 1.26 m wide at (59.5, 14.6, -26.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 1.04 m wide at (65.7, 15.1, -25.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 1.02 m wide at (65.9, 14.7, -26.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 0.91 m wide at (4.0, 12.8, 0.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 1.01 m wide at (3.6, 12.3, 1.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 0.97 m wide at (-3.0, 12.9, -2.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 0.92 m wide at (-2.2, 12.7, -1.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 0.92 m wide at (43.5, 0.3, -30.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 1.18 m wide at (41.7, -0.3, -29.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a3_basalt_sea_cave",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 1.12 m wide at (44.4, -0.7, -28.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 1.09 m wide at (58.7, 15.0, 24.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 0.98 m wide at (14.9, 13.3, 21.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 0.95 m wide at (16.8, 12.8, 21.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_laptop_pbr_foliageCard_66755a",
+   "message": "leaf card 1.16 m wide at (15.6, 12.4, 19.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_foliageCard_66755a",
+   "message": "leaf card 1.15 m wide at (41.9, 12.7, 13.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_foliageCard_66755a",
+   "message": "leaf card 0.96 m wide at (40.7, 12.5, 13.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_foliageCard_66755a",
+   "message": "leaf card 0.95 m wide at (59.1, 15.5, 22.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_foliageCard_66755a",
+   "message": "leaf card 1.04 m wide at (59.5, 14.9, 23.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_foliageCard_66755a",
+   "message": "leaf card 1.08 m wide at (60.1, 14.7, 22.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_foliageCard_66755a",
+   "message": "leaf card 0.97 m wide at (28.8, 13.2, 13.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_foliageCard_66755a",
+   "message": "leaf card 1.21 m wide at (29.8, 12.7, 14.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_foliageCard_66755a",
+   "message": "leaf card 1.05 m wide at (29.8, 12.2, 12.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_foliageCard_66755a",
+   "message": "leaf card 1.22 m wide at (41.4, 13.3, -6.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_foliageCard_66755a",
+   "message": "leaf card 1.16 m wide at (42.7, 13.0, -6.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_foliageCard_66755a",
+   "message": "leaf card 1.13 m wide at (41.5, 12.5, -7.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_foliageCard_66755a",
+   "message": "leaf card 0.99 m wide at (48.9, 15.1, -26.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_foliageCard_66755a",
+   "message": "leaf card 1.23 m wide at (48.0, 14.6, -26.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_foliageCard_66755a",
+   "message": "leaf card 0.94 m wide at (70.9, 15.4, -18.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_foliageCard_66755a",
+   "message": "leaf card 1.15 m wide at (71.1, 14.8, -17.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_foliageCard_66755a",
+   "message": "leaf card 1.02 m wide at (72.0, 14.4, -19.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_foliageCard_66755a",
+   "message": "leaf card 0.91 m wide at (3.1, 12.8, 0.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_foliageCard_66755a",
+   "message": "leaf card 0.96 m wide at (3.1, 12.5, 1.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_foliageCard_66755a",
+   "message": "leaf card 0.96 m wide at (4.6, 12.6, 0.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_foliageCard_66755a",
+   "message": "leaf card 0.98 m wide at (-4.7, 12.3, 5.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_foliageCard_66755a",
+   "message": "leaf card 0.97 m wide at (-3.8, 12.6, -2.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_foliageCard_66755a",
+   "message": "leaf card 1.02 m wide at (-3.6, 12.5, -1.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_foliageCard_66755a",
+   "message": "leaf card 0.93 m wide at (-2.2, 12.7, -2.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_foliageCard_66755a",
+   "message": "leaf card 1.00 m wide at (-2.7, 12.4, -2.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a1_lands_end_terrace",
+   "object": "STATIC_coast_mobile_pbr_foliageCard_66755a",
+   "message": "leaf card 1.01 m wide at (-1.9, 12.3, -1.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "STATIC_coast_mobile_pbr_foliageCard_66755a",
+   "message": "leaf card 1.19 m wide at (12.4, 0.2, -21.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "STATIC_coast_mobile_pbr_foliageCard_66755a",
+   "message": "leaf card 0.99 m wide at (12.9, -0.2, -20.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "STATIC_coast_mobile_pbr_foliageCard_66755a",
+   "message": "leaf card 1.00 m wide at (13.5, -0.5, -21.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "-",
+   "object": "STATIC_coast_laptop_pbr_foliage_4a5e3c",
+   "message": "11 crown-shell piece(s) on a laptop node (no crown shells above Mobile)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5a_lands_end",
+   "zone": "-",
+   "object": "STATIC_coast_laptop_pbr_foliage_75823f",
+   "message": "2 crown-shell piece(s) on a laptop node (no crown shells above Mobile)"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "STATIC_coast_mobile_lamp_ffd6a0",
+   "message": "lamp mesh at (-1.90, 10.79, -11.91) has no light marker within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "STATIC_coast_mobile_lamp_ffd6a0",
+   "message": "lamp mesh at (5.50, 7.91, -12.11) has no light marker within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "STATIC_coast_mobile_lamp_ffd6a0",
+   "message": "lamp mesh at (9.80, 6.47, -12.11) has no light marker within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "STATIC_coast_mobile_lamp_ffd6a0",
+   "message": "lamp mesh at (14.80, 5.03, -11.76) has no light marker within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "STATIC_coast_mobile_lamp_ffd6a0",
+   "message": "lamp mesh at (19.30, 3.95, -12.11) has no light marker within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "STATIC_coast_mobile_lamp_ffd6a0",
+   "message": "lamp mesh at (23.00, 2.69, -12.11) has no light marker within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a3_basalt_sea_cave",
+   "object": "cave_blowhole_daylight",
+   "message": "light at (53.90, 2.64, -28.60) has no lamp or emissive mesh within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a3_basalt_sea_cave",
+   "object": "cave_channel_glint",
+   "message": "light at (49.00, 3.89, -24.20) has no lamp or emissive mesh within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a3_basalt_sea_cave",
+   "object": "cave_chest_glow",
+   "message": "light at (57.00, 3.83, -24.20) has no lamp or emissive mesh within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_5a_lands_end",
+   "zone": "zone_5a2_sutro_baths_ruins",
+   "object": "tunnel_daylight",
+   "message": "light at (42.60, 2.75, -24.20) has no lamp or emissive mesh within 0.5 m"
+  }
+ ]
+}

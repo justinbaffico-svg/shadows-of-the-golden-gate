@@ -1,0 +1,138 @@
+{
+  "lineId": "bark_act2_arcade_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "c70a0291d7066e59b6c71caa0abc81d82d69d107aef778fcd6af6955463e5eea",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "7968b79bffbb130321fb6d4e6b37b19332c0381ceac18c06e539fad035d5bdec",
+    "listCostUsd": 0.0014405,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:06:13.128Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Modern",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 407,
+      "word": "matte-black",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "coaxial",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "shielding",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "tucked",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2701,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "1900s",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "cloth",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "lamp",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "cord—someone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "drilled",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5553,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6669,
+      "word": "45",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6793,
+      "word": "planks",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7165,
+      "word": "toward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7537,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7723,
+      "word": "cable-car",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8219,
+      "word": "vault.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8569,
+      "mouthShape": "REST"
+    }
+  ]
+}

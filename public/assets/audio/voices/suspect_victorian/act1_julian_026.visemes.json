@@ -1,0 +1,193 @@
+{
+  "lineId": "act1_julian_026",
+  "speakerId": "suspect_victorian",
+  "ttsContentHash": "9af28d962eeb3a4d8453632ebc766eb7519a095028d5b997c9c3961ef88e7350",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5e765ebb0703997eebf03e43a2aacb7eed00dbfb52dbcb998f34648a7df037f1",
+    "listCostUsd": 0.0029735,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T06:42:06.689Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Tell",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 283,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 469,
+      "word": "what,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 717,
+      "word": "detective:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "piece",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1833,
+      "word": "stained-glass",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "fanlight",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "frame",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "together",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "without",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "letting",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4933,
+      "word": "shards",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5429,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "same",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5863,
+      "word": "color",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "share",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6607,
+      "word": "edge,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7041,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7227,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7475,
+      "word": "full",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7723,
+      "word": "run",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7909,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8033,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8219,
+      "word": "cellar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8591,
+      "word": "workshop",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9087,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9273,
+      "word": "fuse",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9521,
+      "word": "box.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9707,
+      "word": "Deal?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9995,
+      "mouthShape": "REST"
+    }
+  ]
+}

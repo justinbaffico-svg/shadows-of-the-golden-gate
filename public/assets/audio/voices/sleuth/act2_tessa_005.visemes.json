@@ -1,0 +1,163 @@
+{
+  "lineId": "act2_tessa_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "9b447e19891b5a31cc6481f06ed7477c9b4e082f981ab9e87f2b49575d40886d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "7ba82e4e5428e1989bfed3b8905832072d5b0c716e7342d50828f9a6740e050b",
+    "listCostUsd": 0.001327,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T06:59:21.455Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Somebody",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 526,
+      "word": "spliced",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 956,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1079,
+      "word": "encrypted",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1631,
+      "word": "radio",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1938,
+      "word": "uplink",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2306,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2552,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2736,
+      "word": "Wharf",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3043,
+      "word": "cable-car",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3534,
+      "word": "vault",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3841,
+      "word": "aimed",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4148,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4639,
+      "word": "toward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5007,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5191,
+      "word": "Palace",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5559,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5682,
+      "word": "Fine",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5928,
+      "word": "Arts",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6174,
+      "word": "lagoon—where",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6849,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7095,
+      "word": "contractor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7709,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7955,
+      "word": "Bellamy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8385,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8508,
+      "word": "staging",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8938,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9122,
+      "word": "keynote.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9592,
+      "mouthShape": "REST"
+    }
+  ]
+}

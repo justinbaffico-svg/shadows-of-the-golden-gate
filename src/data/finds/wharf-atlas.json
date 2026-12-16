@@ -1,0 +1,198 @@
+{
+  "atlas": "/assets/art/clues/wharf-decals.webp",
+  "atlasWidth": 2048,
+  "atlasHeight": 2048,
+  "gutter": 8,
+  "origin": "top-left",
+  "tiles": {
+    "bell_contest_plaque": {
+      "rect": [
+        1048,
+        1180,
+        540,
+        360
+      ],
+      "aspectRatio": 1.5
+    },
+    "hatch_collar_plate": {
+      "rect": [
+        1448,
+        8,
+        576,
+        192
+      ],
+      "aspectRatio": 3.0
+    },
+    "otis_journal_page": {
+      "rect": [
+        1640,
+        976,
+        336,
+        448
+      ],
+      "aspectRatio": 0.75
+    },
+    "chowder_menu_board": {
+      "rect": [
+        336,
+        8,
+        552,
+        276
+      ],
+      "aspectRatio": 2.0
+    },
+    "chowder_help_wanted": {
+      "rect": [
+        8,
+        8,
+        312,
+        390
+      ],
+      "aspectRatio": 0.8
+    },
+    "chowder_order_ticket": {
+      "rect": [
+        8,
+        992,
+        280,
+        400
+      ],
+      "aspectRatio": 0.7
+    },
+    "fog_bell_delivery_plate": {
+      "rect": [
+        776,
+        680,
+        560,
+        280
+      ],
+      "aspectRatio": 2.0
+    },
+    "crate_white_squirrel_stencil": {
+      "rect": [
+        904,
+        8,
+        528,
+        240
+      ],
+      "aspectRatio": 2.2
+    },
+    "ferry_arch_sign": {
+      "rect": [
+        860,
+        976,
+        752,
+        188
+      ],
+      "aspectRatio": 4.0
+    },
+    "arcade_fascia_sign": {
+      "rect": [
+        1048,
+        1764,
+        752,
+        188
+      ],
+      "aspectRatio": 4.0
+    },
+    "mutoscope_marquee": {
+      "rect": [
+        492,
+        1724,
+        540,
+        300
+      ],
+      "aspectRatio": 1.8
+    },
+    "baseball_pitch_marquee": {
+      "rect": [
+        304,
+        992,
+        540,
+        300
+      ],
+      "aspectRatio": 1.8
+    },
+    "chandlery_fascia_sign": {
+      "rect": [
+        8,
+        532,
+        752,
+        188
+      ],
+      "aspectRatio": 4.0
+    },
+    "oracle_provenance_plate": {
+      "rect": [
+        1048,
+        1556,
+        576,
+        192
+      ],
+      "aspectRatio": 3.0
+    },
+    "calliope_plate": {
+      "rect": [
+        336,
+        300,
+        540,
+        216
+      ],
+      "aspectRatio": 2.5
+    },
+    "oracle_pcb_label": {
+      "rect": [
+        1352,
+        680,
+        504,
+        280
+      ],
+      "aspectRatio": 1.8
+    },
+    "flying_cloud_painting": {
+      "rect": [
+        492,
+        1308,
+        540,
+        400
+      ],
+      "aspectRatio": 1.35
+    },
+    "watch_bell_log_framed": {
+      "rect": [
+        8,
+        1408,
+        468,
+        600
+      ],
+      "aspectRatio": 0.78
+    },
+    "ais_chart_surface": {
+      "rect": [
+        904,
+        264,
+        600,
+        400
+      ],
+      "aspectRatio": 1.5
+    },
+    "safe_dial_face": {
+      "rect": [
+        1520,
+        216,
+        448,
+        448
+      ],
+      "aspectRatio": 1.0
+    },
+    "busbar_danger_sign": {
+      "rect": [
+        8,
+        736,
+        528,
+        240
+      ],
+      "aspectRatio": 2.2
+    }
+  }
+}

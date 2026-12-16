@@ -1,0 +1,118 @@
+{
+  "lineId": "act3_otis_006",
+  "speakerId": "sleuth",
+  "ttsContentHash": "5c12bc73efb3d1078505362eb4151fbe2312f2ffbd07f4950bb7ca5919fd3e53",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9f96cfd6d663cae938e8d24c5f2c1ed4daaf035019a66a9a7a1251a57b3d2306",
+    "listCostUsd": 0.0009935,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:00:17.078Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 278,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 521,
+      "word": "lady",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 764,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 886,
+      "word": "officially",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1494,
+      "word": "microchip-free,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2284,
+      "word": "Otis—and",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2709,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2952,
+      "word": "what",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3195,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3377,
+      "word": "stamped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3802,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3924,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4106,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4349,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4471,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4714,
+      "word": "pinhole",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5139,
+      "word": "neural",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5504,
+      "word": "board.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5848,
+      "mouthShape": "REST"
+    }
+  ]
+}

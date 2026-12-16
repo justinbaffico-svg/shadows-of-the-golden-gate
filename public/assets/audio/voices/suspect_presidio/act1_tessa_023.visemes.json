@@ -1,0 +1,263 @@
+{
+  "lineId": "act1_tessa_023",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "87cfe52df2e4ee9baa8fe0be197278a7245509d4aa9ab1cfef053403e02a4796",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ceb0d2a04d2961d5ae78f163115327ae93e543119266aad40074078081403c10",
+    "listCostUsd": 0.0028365,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T06:57:42.709Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Soot-blackened",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 841,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "Sutro",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "estate",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1771,
+      "word": "electrical",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "receipts—mostly",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "illegible",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4499,
+      "word": "AI's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "optical",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "pass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5429,
+      "word": "finished",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "yesterday",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "afternoon.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7041,
+      "word": "Silicon",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7475,
+      "word": "Valley",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7847,
+      "word": "founders",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8343,
+      "word": "mistake",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8777,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8901,
+      "word": "scanning",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9397,
+      "word": "contract",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9893,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10079,
+      "word": "co-ownership,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10761,
+      "word": "Nancy—whereas",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11505,
+      "word": "federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 11939,
+      "word": "preservation",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12683,
+      "word": "works",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12993,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 13241,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13365,
+      "word": "1860s",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13675,
+      "word": "coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14109,
+      "word": "magazine:",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14605,
+      "word": "outside",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 15039,
+      "word": "contractors",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15721,
+      "word": "calibrate",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 16279,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16465,
+      "word": "lock,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 16713,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16899,
+      "word": "then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 17147,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 17333,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 17581,
+      "word": "door",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 17829,
+      "word": "closes",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 18201,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 18573,
+      "word": "sole",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 18821,
+      "word": "government",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 19441,
+      "word": "custody.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 19915,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "lineId": "act4_rotunda_007",
+  "speakerId": "automaton_oracle",
+  "ttsContentHash": "81c85d2a551c2747ff2e1fd825cfd9a5718192ec24819193a7b0003b2becfca0",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "812236957f1179461d423f786cb2b9dc66f2065e23c75a194206b44dc7a2ab4e",
+    "listCostUsd": 0.001315,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:03:30.484Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Perimeter",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 587,
+      "word": "Drone",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 894,
+      "word": "Override:",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1385,
+      "word": "Thank",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1692,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1876,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2060,
+      "word": "solving",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2490,
+      "word": "Ada's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2797,
+      "word": "acoustics,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3349,
+      "word": "Nancy...",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3656,
+      "word": "Surrender",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4208,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4392,
+      "word": "ring.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4678,
+      "mouthShape": "REST"
+    }
+  ]
+}

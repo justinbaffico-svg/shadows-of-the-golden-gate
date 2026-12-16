@@ -1,0 +1,213 @@
+{
+  "lineId": "act3_seacave_010",
+  "speakerId": "sleuth",
+  "ttsContentHash": "2eb38bd26f0659fe05adaf96fbde5089acc86e9e82294b536c82856a01e1bba9",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "438feb3ef7274693a8c0e589d8ecb11aecd30a0665b7c1ca85d34dcbf53f1ac2",
+    "listCostUsd": 0.00177625,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:02:20.843Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 216,
+      "word": "Vance",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 517,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 698,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 818,
+      "word": "genius.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1179,
+      "word": "She",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1360,
+      "word": "knew",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1601,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1782,
+      "word": "Barbary",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2203,
+      "word": "Ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2444,
+      "word": "would",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2745,
+      "word": "ransack",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3166,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3347,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3648,
+      "word": "House—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4130,
+      "word": "even",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4371,
+      "word": "when",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4612,
+      "word": "fire",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4853,
+      "word": "took",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5094,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5275,
+      "word": "eight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5576,
+      "word": "stories",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5997,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6178,
+      "word": "next",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6419,
+      "word": "morning,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6840,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7021,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7382,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7623,
+      "word": "Oracle",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7984,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8165,
+      "word": "already",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8586,
+      "word": "rolling",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9007,
+      "word": "downtown",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9489,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9609,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9729,
+      "word": "mover's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10150,
+      "word": "dray",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10391,
+      "word": "wagon!",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10732,
+      "mouthShape": "REST"
+    }
+  ]
+}

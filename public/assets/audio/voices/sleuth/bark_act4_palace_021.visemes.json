@@ -1,0 +1,123 @@
+{
+  "lineId": "bark_act4_palace_021",
+  "speakerId": "sleuth",
+  "ttsContentHash": "557bd68ea5d3bd3626d126685dea98b847bb80f81678f7f463bd79fcb6fb27b9",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c078025cd3cf50c42b9833c47e10043d6de9ac8bf833f9fe8570d53540e9b171",
+    "listCostUsd": 0.00097,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:06:34.026Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Dante",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 348,
+      "word": "has",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 536,
+      "word": "been",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 787,
+      "word": "logging",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1225,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1538,
+      "word": "phantom",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1976,
+      "word": "night",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2289,
+      "word": "run",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2477,
+      "word": "pinned",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2853,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2978,
+      "word": "Castellano",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3604,
+      "word": "boats",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3917,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4105,
+      "word": "weeks—trying",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4794,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4919,
+      "word": "clear",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5232,
+      "word": "his",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5420,
+      "word": "sister's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5921,
+      "word": "crew",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6172,
+      "word": "himself.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6650,
+      "mouthShape": "REST"
+    }
+  ]
+}

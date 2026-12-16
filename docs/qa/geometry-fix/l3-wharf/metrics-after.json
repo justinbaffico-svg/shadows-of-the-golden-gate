@@ -1,0 +1,400 @@
+{
+ "summary": {
+  "stills": 40,
+  "dayMedianDark": 0.036462890625,
+  "nightMedianDark": 0.1917763671875,
+  "worstDark": 0.3081162109375
+ },
+ "warnings": [
+  {
+   "check": "d1-dark-fraction",
+   "level": "level_3_wharf",
+   "zone": "3c_penny_arcade",
+   "object": "03-sight-b-day",
+   "message": "dark fraction 0.27 > 0.25"
+  },
+  {
+   "check": "d1-dark-fraction",
+   "level": "level_3_wharf",
+   "zone": "3c_penny_arcade",
+   "object": "05-junction-day",
+   "message": "dark fraction 0.29 > 0.25"
+  },
+  {
+   "check": "d1-dark-fraction",
+   "level": "level_3_wharf",
+   "zone": "3d_chandlery_office",
+   "object": "05-junction-day",
+   "message": "dark fraction 0.31 > 0.25"
+  },
+  {
+   "check": "d1-day-night-parity",
+   "level": "level_3_wharf",
+   "zone": "3e_cable_sheave_vault",
+   "object": "all stills",
+   "message": "day 0.03 vs other time 0.11 differ by 0.08 > 0.05"
+  }
+ ],
+ "rows": [
+  {
+   "level": "level_3_wharf",
+   "zone": "3a_cable_turnaround",
+   "shot": "01-wide",
+   "time": "day",
+   "dark": 0.011529296875,
+   "hot": 0.00012109375,
+   "file": "3a_cable_turnaround-01-wide-day.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3a_cable_turnaround",
+   "shot": "02-sight-a",
+   "time": "day",
+   "dark": 0.0034189453125,
+   "hot": 0.000056640625,
+   "file": "3a_cable_turnaround-02-sight-a-day.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3a_cable_turnaround",
+   "shot": "03-sight-b",
+   "time": "day",
+   "dark": 0.0005849609375,
+   "hot": 0.0001513671875,
+   "file": "3a_cable_turnaround-03-sight-b-day.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3a_cable_turnaround",
+   "shot": "04-cross",
+   "time": "day",
+   "dark": 0.065904296875,
+   "hot": 0.0000732421875,
+   "file": "3a_cable_turnaround-04-cross-day.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3a_cable_turnaround",
+   "shot": "05-junction",
+   "time": "day",
+   "dark": 0.0083349609375,
+   "hot": 0,
+   "file": "3a_cable_turnaround-05-junction-day.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3a_cable_turnaround",
+   "shot": "06-door",
+   "time": "day",
+   "dark": 0.0044580078125,
+   "hot": 0.00006640625,
+   "file": "3a_cable_turnaround-06-door-day.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3a_cable_turnaround",
+   "shot": "07-wide",
+   "time": "night",
+   "dark": 0.2872529296875,
+   "hot": 0.000115234375,
+   "file": "3a_cable_turnaround-07-wide-night.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3a_cable_turnaround",
+   "shot": "08-sight-a",
+   "time": "night",
+   "dark": 0.1343984375,
+   "hot": 0.0000869140625,
+   "file": "3a_cable_turnaround-08-sight-a-night.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3b_pier43_boardwalk",
+   "shot": "01-wide",
+   "time": "day",
+   "dark": 0.0005986328125,
+   "hot": 0.0000205078125,
+   "file": "3b_pier43_boardwalk-01-wide-day.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3b_pier43_boardwalk",
+   "shot": "02-sight-a",
+   "time": "day",
+   "dark": 0.0484765625,
+   "hot": 0.000080078125,
+   "file": "3b_pier43_boardwalk-02-sight-a-day.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3b_pier43_boardwalk",
+   "shot": "03-sight-b",
+   "time": "day",
+   "dark": 0.011099609375,
+   "hot": 0.000279296875,
+   "file": "3b_pier43_boardwalk-03-sight-b-day.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3b_pier43_boardwalk",
+   "shot": "04-cross",
+   "time": "day",
+   "dark": 0.0155576171875,
+   "hot": 0.000138671875,
+   "file": "3b_pier43_boardwalk-04-cross-day.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3b_pier43_boardwalk",
+   "shot": "05-junction",
+   "time": "day",
+   "dark": 0.0136787109375,
+   "hot": 9.765625e-7,
+   "file": "3b_pier43_boardwalk-05-junction-day.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3b_pier43_boardwalk",
+   "shot": "06-door",
+   "time": "day",
+   "dark": 0.0050966796875,
+   "hot": 0.000064453125,
+   "file": "3b_pier43_boardwalk-06-door-day.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3b_pier43_boardwalk",
+   "shot": "07-wide",
+   "time": "night",
+   "dark": 0.2947509765625,
+   "hot": 0.00001171875,
+   "file": "3b_pier43_boardwalk-07-wide-night.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3b_pier43_boardwalk",
+   "shot": "08-sight-a",
+   "time": "night",
+   "dark": 0.2904580078125,
+   "hot": 0.00005859375,
+   "file": "3b_pier43_boardwalk-08-sight-a-night.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3c_penny_arcade",
+   "shot": "01-wide",
+   "time": "day",
+   "dark": 0.193642578125,
+   "hot": 0.0000126953125,
+   "file": "3c_penny_arcade-01-wide-day.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3c_penny_arcade",
+   "shot": "02-sight-a",
+   "time": "day",
+   "dark": 0.2408447265625,
+   "hot": 0.000041015625,
+   "file": "3c_penny_arcade-02-sight-a-day.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3c_penny_arcade",
+   "shot": "03-sight-b",
+   "time": "day",
+   "dark": 0.2727294921875,
+   "hot": 0.0000146484375,
+   "file": "3c_penny_arcade-03-sight-b-day.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3c_penny_arcade",
+   "shot": "04-cross",
+   "time": "day",
+   "dark": 0.2015302734375,
+   "hot": 0.000072265625,
+   "file": "3c_penny_arcade-04-cross-day.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3c_penny_arcade",
+   "shot": "05-junction",
+   "time": "day",
+   "dark": 0.293048828125,
+   "hot": 0,
+   "file": "3c_penny_arcade-05-junction-day.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3c_penny_arcade",
+   "shot": "06-door",
+   "time": "day",
+   "dark": 0.13081640625,
+   "hot": 0,
+   "file": "3c_penny_arcade-06-door-day.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3c_penny_arcade",
+   "shot": "07-wide",
+   "time": "night",
+   "dark": 0.180501953125,
+   "hot": 0.000056640625,
+   "file": "3c_penny_arcade-07-wide-night.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3c_penny_arcade",
+   "shot": "08-sight-a",
+   "time": "night",
+   "dark": 0.1917763671875,
+   "hot": 0.0000439453125,
+   "file": "3c_penny_arcade-08-sight-a-night.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3d_chandlery_office",
+   "shot": "01-wide",
+   "time": "day",
+   "dark": 0.14603125,
+   "hot": 0.000109375,
+   "file": "3d_chandlery_office-01-wide-day.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3d_chandlery_office",
+   "shot": "02-sight-a",
+   "time": "day",
+   "dark": 0.0992080078125,
+   "hot": 0.000056640625,
+   "file": "3d_chandlery_office-02-sight-a-day.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3d_chandlery_office",
+   "shot": "03-sight-b",
+   "time": "day",
+   "dark": 0.1461826171875,
+   "hot": 0.00005078125,
+   "file": "3d_chandlery_office-03-sight-b-day.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3d_chandlery_office",
+   "shot": "04-cross",
+   "time": "day",
+   "dark": 0.068822265625,
+   "hot": 0.000103515625,
+   "file": "3d_chandlery_office-04-cross-day.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3d_chandlery_office",
+   "shot": "05-junction",
+   "time": "day",
+   "dark": 0.3081162109375,
+   "hot": 0,
+   "file": "3d_chandlery_office-05-junction-day.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3d_chandlery_office",
+   "shot": "06-door",
+   "time": "day",
+   "dark": 0.2060283203125,
+   "hot": 0,
+   "file": "3d_chandlery_office-06-door-day.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3d_chandlery_office",
+   "shot": "07-wide",
+   "time": "night",
+   "dark": 0.1975029296875,
+   "hot": 0.00008203125,
+   "file": "3d_chandlery_office-07-wide-night.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3d_chandlery_office",
+   "shot": "08-sight-a",
+   "time": "night",
+   "dark": 0.2041181640625,
+   "hot": 0.0000869140625,
+   "file": "3d_chandlery_office-08-sight-a-night.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3e_cable_sheave_vault",
+   "shot": "01-wide",
+   "time": "day",
+   "dark": 0.0633681640625,
+   "hot": 0.0000595703125,
+   "file": "3e_cable_sheave_vault-01-wide-day.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3e_cable_sheave_vault",
+   "shot": "02-sight-a",
+   "time": "day",
+   "dark": 0.03511328125,
+   "hot": 0.0002431640625,
+   "file": "3e_cable_sheave_vault-02-sight-a-day.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3e_cable_sheave_vault",
+   "shot": "03-sight-b",
+   "time": "day",
+   "dark": 0.0355947265625,
+   "hot": 0.0001103515625,
+   "file": "3e_cable_sheave_vault-03-sight-b-day.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3e_cable_sheave_vault",
+   "shot": "04-cross",
+   "time": "day",
+   "dark": 0.036462890625,
+   "hot": 0.0000703125,
+   "file": "3e_cable_sheave_vault-04-cross-day.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3e_cable_sheave_vault",
+   "shot": "05-junction",
+   "time": "day",
+   "dark": 0,
+   "hot": 0,
+   "file": "3e_cable_sheave_vault-05-junction-day.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3e_cable_sheave_vault",
+   "shot": "06-door",
+   "time": "day",
+   "dark": 0.0313017578125,
+   "hot": 0,
+   "file": "3e_cable_sheave_vault-06-door-day.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3e_cable_sheave_vault",
+   "shot": "07-wide",
+   "time": "night",
+   "dark": 0.161875,
+   "hot": 0.0000419921875,
+   "file": "3e_cable_sheave_vault-07-wide-night.jpg"
+  },
+  {
+   "level": "level_3_wharf",
+   "zone": "3e_cable_sheave_vault",
+   "shot": "08-sight-a",
+   "time": "night",
+   "dark": 0.063267578125,
+   "hot": 0.0001494140625,
+   "file": "3e_cable_sheave_vault-08-sight-a-night.jpg"
+  }
+ ]
+}

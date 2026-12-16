@@ -1,0 +1,123 @@
+{
+  "lineId": "act4_terminal_007",
+  "speakerId": "automaton_oracle",
+  "ttsContentHash": "03326d2a5939008cac2219616f7c0e3e0a5d0eeef74e5f503af6cd188967dc75",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c1ff2f009da4e7ef77f8087ec602a32b8df7899f59830a6350e4d9ae3d581bff",
+    "listCostUsd": 0.001789,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:03:35.522Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Synthetic",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 622,
+      "word": "Render",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1014,
+      "word": "Test",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "04:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1406,
+      "word": "Stay",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1667,
+      "word": "away",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1928,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2189,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2385,
+      "word": "Citadel,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2842,
+      "word": "Nancy...",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3168,
+      "word": "Every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3494,
+      "word": "foghorn",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3951,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4082,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4278,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4670,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4931,
+      "word": "answers",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5388,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5519,
+      "word": "us",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5650,
+      "word": "now.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5886,
+      "mouthShape": "REST"
+    }
+  ]
+}

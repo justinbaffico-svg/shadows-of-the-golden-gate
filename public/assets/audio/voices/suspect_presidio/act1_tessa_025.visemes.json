@@ -1,0 +1,218 @@
+{
+  "lineId": "act1_tessa_025",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "d0bd193e76364f0e7f0530863b5449330badaae8a31953ff9d72215e75dead69",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "aa414a987010a0885d634b236160e49f765d88c65e0eed54c6c3195319cb8ab5",
+    "listCostUsd": 0.001828,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T06:57:43.503Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Ahem.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 283,
+      "word": "Remarkable",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 903,
+      "word": "draftsmanship,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1709,
+      "word": "naturally,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "though",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "purely",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "theoretical",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "harbor-mine",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "geometry.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4809,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4995,
+      "word": "eastern",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5429,
+      "word": "half",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5677,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6049,
+      "word": "sheet",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6359,
+      "word": "vanished",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "when",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7289,
+      "word": "old",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7475,
+      "word": "downtown",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7971,
+      "word": "Army",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8219,
+      "word": "headquarters",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8963,
+      "word": "burned",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9335,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9459,
+      "word": "April",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9769,
+      "word": "1906.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10017,
+      "word": "Keep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10265,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10389,
+      "word": "flat",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10637,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10761,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10885,
+      "word": "Mylar",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11195,
+      "word": "sleeve",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11567,
+      "word": "if",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11691,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11877,
+      "word": "value",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 12187,
+      "word": "Eleanor's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12745,
+      "word": "blood",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13055,
+      "word": "pressure.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13591,
+      "mouthShape": "REST"
+    }
+  ]
+}

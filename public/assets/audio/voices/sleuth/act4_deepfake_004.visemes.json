@@ -1,0 +1,93 @@
+{
+  "lineId": "act4_deepfake_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "238fb23fe0c42827c9081828dd96ac5361bc4bb6657ca32d1acef70adfa058ab",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "534f22f402edd00dbf0e9b556373c15cd8ed415b64522214855cfb1d93393eb1",
+    "listCostUsd": 0.000716,
+    "truePeakDbtp": -5.2,
+    "synthesizedAtIso": "2026-11-16T07:02:46.717Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Footsteps",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 572,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 691,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 870,
+      "word": "pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1108,
+      "word": "planks—better",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1823,
+      "word": "duck",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2061,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2299,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2537,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2716,
+      "word": "trapdoor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3193,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3551,
+      "word": "Dante",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3849,
+      "word": "turns",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4147,
+      "word": "around.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4545,
+      "mouthShape": "REST"
+    }
+  ]
+}

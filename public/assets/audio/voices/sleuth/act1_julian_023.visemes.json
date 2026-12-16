@@ -1,0 +1,53 @@
+{
+  "lineId": "act1_julian_023",
+  "speakerId": "sleuth",
+  "ttsContentHash": "0b43b12615b2921c8f499353a33f41d20f1250ea556fff04d1c08157bd75f392",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "212c28045ed370bc74c13546c02e652c7055349d3414f290057a3e83db78e43f",
+    "listCostUsd": 0.000679,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T06:42:01.408Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "You",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 217,
+      "word": "recognize",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 764,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 946,
+      "word": "crest",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1250,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1493,
+      "word": "fast?",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1776,
+      "mouthShape": "REST"
+    }
+  ]
+}

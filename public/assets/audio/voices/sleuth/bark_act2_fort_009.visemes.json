@@ -1,0 +1,128 @@
+{
+  "lineId": "bark_act2_fort_009",
+  "speakerId": "sleuth",
+  "ttsContentHash": "ad3f73b352f014732fdc7394d92aa85345dfd1cea95ca043310044835c177fb5",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "171d306b5c253057cbbbf0ffe4bca8540ec125abf8d2e37771e7b5244e69da58",
+    "listCostUsd": 0.0016825,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T07:06:14.813Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Gutta-percha",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 717,
+      "word": "insulated",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "copper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "cable",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "brackets",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2701,
+      "word": "1864!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "tested",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "his",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4809,
+      "word": "experimental",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5553,
+      "word": "electromagnetic",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "mines",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7165,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7475,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7909,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8157,
+      "word": "sea-wall",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8591,
+      "word": "gallery.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9065,
+      "mouthShape": "REST"
+    }
+  ]
+}

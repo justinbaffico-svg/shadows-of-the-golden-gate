@@ -1,0 +1,248 @@
+{
+  "lineId": "act1_julian_005",
+  "speakerId": "suspect_victorian",
+  "ttsContentHash": "b743a1fe6b845ca5d62e1a075fbfcaf61c87df2d7ba19ca28fba9a18795f35be",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "3f0e7f5db57851d04e13a4ad81044a29e5b784baa3493cc34557240d3f6d2d41",
+    "listCostUsd": 0.004684,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T06:41:06.664Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Keep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 271,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 507,
+      "word": "voice",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 802,
+      "word": "down!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1038,
+      "word": "If",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1156,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1333,
+      "word": "Alamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1628,
+      "word": "Square",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1982,
+      "word": "preservation",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2691,
+      "word": "board",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2986,
+      "word": "hears",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3281,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3458,
+      "word": "word",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3694,
+      "word": "'break-in,'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4225,
+      "word": "they'll",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4638,
+      "word": "freeze",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4992,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5110,
+      "word": "seismic",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5523,
+      "word": "permit",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5877,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6172,
+      "word": "next",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6408,
+      "word": "decade.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6762,
+      "word": "I'm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6939,
+      "word": "Julian",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7293,
+      "word": "Croft,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7588,
+      "word": "lead",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7824,
+      "word": "restoration",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8474,
+      "word": "contractor—and",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9242,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9419,
+      "word": "police",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9773,
+      "word": "already",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10186,
+      "word": "dusted",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10540,
+      "word": "everything,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11130,
+      "word": "tracked",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11543,
+      "word": "wet",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11720,
+      "word": "fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 11897,
+      "word": "grit",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12133,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12487,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12605,
+      "word": "freshly",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 13018,
+      "word": "oiled",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 13313,
+      "word": "dado",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13549,
+      "word": "rail,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 13785,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13962,
+      "word": "left.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 14238,
+      "mouthShape": "REST"
+    }
+  ]
+}

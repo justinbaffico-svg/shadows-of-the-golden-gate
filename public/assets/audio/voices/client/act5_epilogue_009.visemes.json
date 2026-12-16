@@ -1,0 +1,223 @@
+{
+  "lineId": "act5_epilogue_009",
+  "speakerId": "client",
+  "ttsContentHash": "daa269917f7984423d0fbf15692c0b2f1c446f010bbb579340ca2d80283e88f5",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "fbc0f8d62cd403171c53172fd60b9f585050f1328c75b32ffcc9b3fe7f86e756",
+    "listCostUsd": 0.00239475,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:03:49.350Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 473,
+      "word": "marshals",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 974,
+      "word": "arraigned",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1538,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1663,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1976,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2477,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2728,
+      "word": "morning",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3166,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3291,
+      "word": "endowment",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3855,
+      "word": "embezzlement,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4607,
+      "word": "burglary,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5108,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5296,
+      "word": "unlawful",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5797,
+      "word": "entry",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6110,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6423,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6924,
+      "word": "Citadel.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7362,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7550,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7926,
+      "word": "AI's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8177,
+      "word": "board",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8490,
+      "word": "froze",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8803,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9116,
+      "word": "account",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9554,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9742,
+      "word": "hour",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9993,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10244,
+      "word": "Bellamy's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10808,
+      "word": "faked",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 11121,
+      "word": "Series",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11497,
+      "word": "B",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11622,
+      "word": "benchmarks",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12248,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12436,
+      "word": "voice-cloning",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 13188,
+      "word": "logs",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 13439,
+      "word": "hit",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13627,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13815,
+      "word": "docket.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14231,
+      "mouthShape": "REST"
+    }
+  ]
+}

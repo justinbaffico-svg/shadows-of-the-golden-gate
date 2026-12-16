@@ -1,0 +1,413 @@
+/* Examine overlay (docs/12 section 1). CSS 3D only: no canvas, no WebGL. */
+
+.nd-scrim.nd-examine {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 10px;
+  z-index: 30;
+  overflow: hidden;
+  outline: none;
+  background: var(--hud-scrim, radial-gradient(ellipse at center, rgba(4, 7, 10, 0.72), rgba(4, 7, 10, 0.94)));
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.nd-scrim.nd-examine > * {
+  animation: none;
+}
+
+.nd-examine__header {
+  align-self: center;
+  max-width: min(100%, 52rem);
+  padding: 8px 18px;
+  text-align: center;
+}
+
+.nd-examine__title {
+  margin: 0;
+  font-size: 1.15rem;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.nd-examine__hint {
+  margin: 4px 0 0;
+  font-size: 0.78rem;
+  opacity: 0.8;
+}
+
+.nd-examine__stage {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+  perspective: 1600px;
+  /* A zoomed object stays inside the stage, so the title, caption and controls stay readable. */
+  overflow: hidden;
+  cursor: grab;
+  touch-action: none;
+}
+
+.nd-examine__stage:active {
+  cursor: grabbing;
+}
+
+.nd-examine__pan {
+  position: relative;
+  display: grid;
+  place-items: center;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.nd-examine__shadow {
+  position: absolute;
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.55);
+  filter: blur(18px);
+  pointer-events: none;
+}
+
+[data-shape="cutout"] .nd-examine__shadow {
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(0, 0, 0, 0.55), transparent);
+  filter: blur(10px);
+}
+
+.nd-examine__object {
+  position: relative;
+  transform-style: preserve-3d;
+  transition: opacity 75ms linear;
+}
+
+.nd-examine__face {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+[data-shape="sheet"] .nd-examine__face {
+  border-radius: 2px;
+  background: var(--nd-examine-edge);
+}
+
+.nd-examine__edge {
+  position: absolute;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.18), transparent 40%, rgba(0, 0, 0, 0.12)), var(--nd-examine-edge);
+  filter: brightness(0.82);
+  pointer-events: none;
+}
+
+.nd-examine__img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+[data-shape="sheet"] .nd-examine__img {
+  object-fit: cover;
+}
+
+.nd-examine__img--silhouette {
+  transform: scaleX(-1);
+  filter: brightness(0.28) saturate(0.5);
+}
+
+.nd-examine__blank {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 30% 25%, rgba(255, 255, 255, 0.16), transparent 60%),
+    radial-gradient(ellipse at 50% 50%, transparent 60%, rgba(70, 50, 25, 0.22) 100%),
+    var(--nd-examine-edge);
+}
+
+.nd-examine__sheen {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  mix-blend-mode: screen;
+}
+
+/* Art fallback: the tray sigil on a category-coloured card. */
+.nd-examine__card {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6%;
+  padding: 8%;
+  box-sizing: border-box;
+  color: #f6ead0;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at 30% 22%, rgba(255, 240, 210, 0.22), transparent 62%),
+    linear-gradient(160deg, var(--nd-examine-card), color-mix(in srgb, var(--nd-examine-card) 55%, #000));
+  border: 3px solid rgba(232, 200, 130, 0.75);
+  box-shadow: inset 0 0 0 6px rgba(0, 0, 0, 0.22), inset 0 0 0 7px rgba(232, 200, 130, 0.35);
+}
+
+[data-shape="cutout"] .nd-examine__card {
+  inset: 10%;
+  border-radius: 14%;
+}
+
+[data-shape="sheet"] .nd-examine__card {
+  border-radius: 2px;
+}
+
+.nd-examine__card-sigil {
+  font-family: var(--hud-font-display, serif);
+  font-weight: 700;
+  font-size: clamp(2rem, calc(9vmin / var(--nd-ui-scale, 1)), 6rem);
+  letter-spacing: 0.06em;
+  line-height: 1;
+  text-shadow: 0 2px 0 rgba(0, 0, 0, 0.35);
+}
+
+.nd-examine__card-label {
+  font-size: clamp(0.7rem, calc(2.2vmin / var(--nd-ui-scale, 1)), 1.05rem);
+  line-height: 1.25;
+  opacity: 0.9;
+  overflow-wrap: anywhere;
+}
+
+[data-shape="sheet"] .nd-examine__card-sigil {
+  font-size: clamp(1.4rem, calc(6vmin / var(--nd-ui-scale, 1)), 4rem);
+}
+
+.nd-examine__silhouette {
+  position: absolute;
+  inset: 0;
+  transform: scaleX(-1);
+  filter: brightness(0.3) saturate(0.4);
+}
+
+/* Hidden details: invisible hit regions. Amateur adds a slow brass glint until read. */
+.nd-examine__detail {
+  position: absolute;
+  appearance: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  cursor: zoom-in;
+}
+
+.nd-examine__detail:focus-visible {
+  outline: 3px solid var(--hud-accent-primary, #e6c17a);
+  outline-offset: 2px;
+}
+
+.nd-examine__detail[data-glint="true"]::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: 12px;
+  border: 2px solid rgba(232, 196, 120, 0.85);
+  box-shadow: 0 0 12px rgba(232, 196, 120, 0.6);
+  animation: nd-examine-glint 2.6s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes nd-examine-glint {
+  0%,
+  100% {
+    opacity: 0.15;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+.nd-examine__caption {
+  align-self: center;
+  width: min(100%, 46rem);
+  min-height: 2.6em;
+  margin: 0;
+  padding: 8px 16px;
+  box-sizing: border-box;
+  text-align: center;
+  line-height: 1.35;
+}
+
+.nd-examine__caption[data-empty="true"] {
+  opacity: 0.7;
+  font-style: italic;
+}
+
+.nd-examine__controls {
+  align-self: center;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  padding: 6px 8px;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.nd-examine__btn {
+  min-width: 48px;
+  min-height: 48px;
+  justify-content: center;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 480px) {
+  .nd-scrim.nd-examine {
+    gap: 6px;
+  }
+  .nd-examine__header {
+    padding: 6px 12px;
+  }
+  .nd-examine__title {
+    font-size: 1rem;
+  }
+  .nd-examine__hint {
+    font-size: 0.7rem;
+  }
+  .nd-examine__controls {
+    gap: 6px;
+  }
+  .nd-examine__btn {
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0 10px;
+  }
+}
+
+@media (max-height: 460px) {
+  .nd-examine__hint {
+    display: none;
+  }
+  .nd-examine__caption {
+    min-height: 0;
+    padding: 4px 12px;
+  }
+}
+
+[data-ui-short="true"] .nd-examine__hint {
+  display: none;
+}
+
+[data-ui-short="true"] .nd-examine__caption {
+  min-height: 0;
+  padding: 4px 12px;
+}
+
+.nd-examine[data-reduce-motion="true"] .nd-examine__detail[data-glint="true"]::after {
+  animation: none;
+  opacity: 0.7;
+}
+
+.nd-examine[data-reduce-motion="true"] .nd-examine__object {
+  transition-duration: 75ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nd-examine__detail[data-glint="true"]::after {
+    animation: none;
+    opacity: 0.7;
+  }
+}
+
+/* Entry points (InventoryTray, DetectiveNotebook). */
+.nd-slot__icon {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.nd-examine-plate {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+  font: inherit;
+  color: inherit;
+}
+
+.nd-examine-plate:focus-visible {
+  outline: 3px solid var(--hud-accent-primary, #e6c17a);
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+
+.nd-examine-plate__label {
+  position: absolute;
+  right: 10px;
+  bottom: 12px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  color: #f6ead0;
+  background: rgba(10, 6, 4, 0.72);
+  pointer-events: none;
+}
+
+.nd-scrim.nd-evidence {
+  z-index: 90;
+  display: grid;
+  place-items: center;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  padding: calc(1rem / var(--nd-ui-scale, 1));
+}
+/* The panel hugs the painting and caption (no fixed height) up to the screen, so a wide plate keeps
+   its slim frame. Past that cap the row shrinks to fit and the caption scrolls, keeping Close in
+   view at large text sizes. Minimum gutters shrink with the text scale; at 100% they match the
+   original close-up. */
+.nd-evidence__plate {
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1.35fr) minmax(0, 1fr);
+  align-items: center;
+  width: min(100%, 58rem);
+  max-height: min(100%, calc(90dvh / var(--nd-ui-scale, 1)));
+  box-sizing: border-box;
+  gap: clamp(calc(1rem / var(--nd-ui-scale, 1)), calc(3vw / var(--nd-ui-scale, 1)), 2.5rem);
+  margin: 0;
+  padding: clamp(calc(.8rem / var(--nd-ui-scale, 1)), calc(2vw / var(--nd-ui-scale, 1)), 1.6rem);
+  background: #211e1b;
+  color: #f0e4d2;
+  border: 1px solid #9b8053;
+}
+/* A plain length (no percentage) so the painting's own size sets the row; it always fits inside the
+   panel's cap. */
+.nd-evidence__plate img { width: 100%; max-height: calc(75dvh / var(--nd-ui-scale, 1)); object-fit: contain; }
+.nd-evidence__plate figcaption {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-self: stretch;
+  min-width: 0;
+  min-height: 0;
+}
+/* Same spacing as the original caption (a flex column, so margins add rather than collapse); the
+   title and text scroll together above Close. */
+.nd-evidence__text { display: flex; flex-direction: column; overflow: auto; overflow-wrap: anywhere; }
+.nd-evidence__text > * { flex: none; }
+.nd-evidence__text p { line-height: 1.5; min-height: 3lh; margin-block: .4rem .8rem; }
+.nd-evidence__plate button { min-height: 44px; flex: none; align-self: flex-start; }
+.nd-evidence-thumb { float: right; margin: 0 0 .4rem .6rem; padding: 0; border: 1px solid #927953; cursor: pointer; }
+.nd-evidence-thumb img { display: block; width: 4.5rem; height: 4.5rem; object-fit: cover; }
+@media (max-width: 600px) and (orientation: portrait) {
+  .nd-evidence__plate { grid-template: auto minmax(0, 1fr) / minmax(0, 1fr); }
+  .nd-evidence__plate img { max-height: calc(40dvh / var(--nd-ui-scale, 1)); }
+}
+/* Short landscape screens: the caption and Close need the room more than the painting does. */
+@media (max-height: 520px) {
+  .nd-evidence__plate img { max-height: calc(60dvh / var(--nd-ui-scale, 1)); }
+}

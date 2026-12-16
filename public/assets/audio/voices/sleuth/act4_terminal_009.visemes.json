@@ -1,0 +1,253 @@
+{
+  "lineId": "act4_terminal_009",
+  "speakerId": "sleuth",
+  "ttsContentHash": "92e09783d386608db9797ebd9828a00733a718e9c2cf3d990f4fa5bf6260a691",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "62314f26227414997210da91878bb85d962490943aa22aef0c9d09a0e0dffb6f",
+    "listCostUsd": 0.002451,
+    "truePeakDbtp": -2.6,
+    "synthesizedAtIso": "2026-11-16T07:03:36.206Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 396,
+      "word": "AI",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 516,
+      "word": "faked",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 817,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 998,
+      "word": "sixty-million-dollar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "Series",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2442,
+      "word": "B",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2562,
+      "word": "manuscript",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3164,
+      "word": "demos,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3465,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3766,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4067,
+      "word": "owes",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4308,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4549,
+      "word": "four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4790,
+      "word": "hundred",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5211,
+      "word": "twelve",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5572,
+      "word": "thousand",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6054,
+      "word": "dollars",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6475,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6595,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6715,
+      "word": "federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7136,
+      "word": "endowment",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7678,
+      "word": "audit!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7979,
+      "word": "They",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8220,
+      "word": "struck",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8581,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8701,
+      "word": "deal:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8942,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9183,
+      "word": "gets",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9424,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9605,
+      "word": "headline",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10087,
+      "word": "'AI-discovered",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10870,
+      "word": "Citadel'",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11352,
+      "word": "PR",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11472,
+      "word": "miracle",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11893,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12194,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12495,
+      "word": "quietly",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 12916,
+      "word": "fences",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 13277,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13458,
+      "word": "unrecorded",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 14060,
+      "word": "1854",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14301,
+      "word": "Gold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14542,
+      "word": "Rush",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 14783,
+      "word": "assay",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15084,
+      "word": "slugs!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15425,
+      "mouthShape": "REST"
+    }
+  ]
+}

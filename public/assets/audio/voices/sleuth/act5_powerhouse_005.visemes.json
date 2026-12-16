@@ -1,0 +1,103 @@
+{
+  "lineId": "act5_powerhouse_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "c1141800e7049163316fc3f27392443adcb74d4e957ba4b40c7c40e389fd0db1",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "38cf14afa7ccc8c0117ea7201e21fae0167e2955479524f8c3cbebd077c25da4",
+    "listCostUsd": 0.00093275,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:04:00.233Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Sixty",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 348,
+      "word": "years",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 661,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 786,
+      "word": "salt",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1037,
+      "word": "air",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1225,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1350,
+      "word": "three-phase",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1976,
+      "word": "copper—better",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2728,
+      "word": "trace",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3041,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3229,
+      "word": "manifold",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3730,
+      "word": "valves",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4106,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4482,
+      "word": "closing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4920,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5171,
+      "word": "breaker.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5649,
+      "mouthShape": "REST"
+    }
+  ]
+}

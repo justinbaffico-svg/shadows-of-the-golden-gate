@@ -1,0 +1,128 @@
+{
+  "lineId": "phone_cousins_early_066",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "86c57ac6d1dca7cc13f99a79c80fe664f501e01195cb59ba48bccafc85edf359",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5c46350bfcf22b01ac3801cba50c012f96e1f79a4c83b55f0a68558c2054814e",
+    "listCostUsd": 0.003067,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-12-14T17:05:08.669Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Now",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 221,
+      "word": "draw",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 469,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 655,
+      "word": "counterweight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "cord",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1709,
+      "word": "steadily",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "six",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "detents—gentle,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "even",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "pulls",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "lift",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4561,
+      "word": "wedged",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4933,
+      "word": "outer",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5243,
+      "word": "drop-bar",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5677,
+      "word": "silently",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "without",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6607,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6731,
+      "word": "single",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "clang!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7453,
+      "mouthShape": "REST"
+    }
+  ]
+}

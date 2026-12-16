@@ -1,0 +1,103 @@
+{
+  "lineId": "act5_broadway_007",
+  "speakerId": "sleuth",
+  "ttsContentHash": "da21aa9849c87bff015810cb210eac3d67ac297a1c9c019cd5d43bc46b8095a4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a3ef56028534884a17612efa5be513d8756344be1a0b13db2e63bae645043f9b",
+    "listCostUsd": 0.001135,
+    "truePeakDbtp": -5.8,
+    "synthesizedAtIso": "2026-11-16T08:29:27.021Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Keep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 288,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 541,
+      "word": "voice",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 857,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1110,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1237,
+      "word": "second—let",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1806,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1933,
+      "word": "see",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2123,
+      "word": "what",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2376,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2692,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2819,
+      "word": "doing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3262,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3515,
+      "word": "floor",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3831,
+      "word": "grating.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4314,
+      "mouthShape": "REST"
+    }
+  ]
+}

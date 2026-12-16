@@ -1,0 +1,198 @@
+{
+  "lineId": "phone_nate_045",
+  "speakerId": "partner",
+  "ttsContentHash": "a17f0875408bd6135b616bdb4c83b9ae8955b433bb2c1ec062ac7d8b51fba07c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5e689e5f21430f14ce8705ad877c003f789d366a125f1fae3f89e8274c5d3c5d",
+    "listCostUsd": 0.0020985,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-12-14T17:16:06.509Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Mount",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 345,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 531,
+      "word": "four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 779,
+      "word": "1915",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "chimes",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1709,
+      "word": "clockwise",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "around",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2825,
+      "word": "inward-facing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "cardinal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4065,
+      "word": "plinths—C4",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "North,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "E4",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "East,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5553,
+      "word": "G4",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5677,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "South,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "C5",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6545,
+      "word": "West—then",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7041,
+      "word": "strike",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7413,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7599,
+      "word": "master",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7971,
+      "word": "chime",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8281,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8405,
+      "word": "resonate",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8901,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9087,
+      "word": "travertine",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9707,
+      "word": "sub-plinth",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10265,
+      "word": "latch",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10575,
+      "word": "open!",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10863,
+      "mouthShape": "REST"
+    }
+  ]
+}

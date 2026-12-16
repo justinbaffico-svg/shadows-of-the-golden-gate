@@ -1,0 +1,208 @@
+{
+  "lineId": "act3_terrace_009",
+  "speakerId": "sleuth",
+  "ttsContentHash": "1417a41ff151338b581f13458acfb5e6bbed4cab6be50a74337ad78b05572511",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "306de8e3c0de669e09dec2d05cb01769f698038bdd25872df7848a6f61fcf9e9",
+    "listCostUsd": 0.00205575,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-11-16T07:02:33.093Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 214,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 452,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 571,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 750,
+      "word": "historic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1227,
+      "word": "photo",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1525,
+      "word": "beside",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1883,
+      "word": "it:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2002,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2181,
+      "word": "towering",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2658,
+      "word": "eight-story",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3254,
+      "word": "Victorian",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3791,
+      "word": "Gingerbread",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4447,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4745,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5043,
+      "word": "perched",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5460,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5758,
+      "word": "above",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6056,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6294,
+      "word": "ledge",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6592,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6890,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7009,
+      "word": "burned",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7367,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7486,
+      "word": "September",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8023,
+      "word": "7th,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8202,
+      "word": "1907—the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8619,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8917,
+      "word": "morning",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9334,
+      "word": "after",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9632,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9811,
+      "word": "Vance",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10109,
+      "word": "wired",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10407,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10586,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10944,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11182,
+      "word": "Oracle!",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11580,
+      "mouthShape": "REST"
+    }
+  ]
+}

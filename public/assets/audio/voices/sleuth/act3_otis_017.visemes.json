@@ -1,0 +1,178 @@
+{
+  "lineId": "act3_otis_017",
+  "speakerId": "sleuth",
+  "ttsContentHash": "b0d77eb955f3cc740b8d44bcdf3f958f97ff2a14cb9cc33894cd2cea4b10cc5e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "47e808fd5ead32651b3a9b9ca2743a481c6f8076db5cd49af89bcf3508838e62",
+    "listCostUsd": 0.0017305,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:02:10.783Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 278,
+      "word": "Bellamy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 703,
+      "word": "turned",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1068,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1190,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1433,
+      "word": "heirloom",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1919,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2162,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2284,
+      "word": "encrypted",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2831,
+      "word": "dead-drop—using",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3621,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3743,
+      "word": "live",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3986,
+      "word": "clone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4290,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4412,
+      "word": "Prof.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4655,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5080,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5749,
+      "word": "voice",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6053,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6175,
+      "word": "scare",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6479,
+      "word": "anyone",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6844,
+      "word": "else",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7087,
+      "word": "away",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7330,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7695,
+      "word": "she",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7877,
+      "word": "could",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8181,
+      "word": "crack",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8485,
+      "word": "Ada's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8789,
+      "word": "mechanical",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9397,
+      "word": "cam",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9579,
+      "word": "lock.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9862,
+      "mouthShape": "REST"
+    }
+  ]
+}

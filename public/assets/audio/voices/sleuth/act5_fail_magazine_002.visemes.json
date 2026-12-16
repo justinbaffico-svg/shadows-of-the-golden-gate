@@ -1,0 +1,118 @@
+{
+  "lineId": "act5_fail_magazine_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "4f0a081c3a5a79ec32fcf744594f99cd31d2111feb06eec50f15f13eac5a6416",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "1c0f738d90d2f9df435817b224f76d3749dc9abe6ef8776c1094de0b4140af1b",
+    "listCostUsd": 0.00105575,
+    "truePeakDbtp": -2.6,
+    "synthesizedAtIso": "2026-11-16T07:03:56.076Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Uh-oh...",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 271,
+      "word": "heavy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 566,
+      "word": "footsteps",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1097,
+      "word": "coming",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1451,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1746,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1982,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2218,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2395,
+      "word": "casemate",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2867,
+      "word": "stairs!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3221,
+      "word": "Let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3516,
+      "word": "try",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "rigging",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4106,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4342,
+      "word": "counterweight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5110,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5228,
+      "word": "whole",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5523,
+      "word": "lot",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5700,
+      "word": "quieter.",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6153,
+      "mouthShape": "REST"
+    }
+  ]
+}

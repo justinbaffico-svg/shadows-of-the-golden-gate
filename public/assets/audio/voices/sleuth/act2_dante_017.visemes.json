@@ -1,0 +1,103 @@
+{
+  "lineId": "act2_dante_017",
+  "speakerId": "sleuth",
+  "ttsContentHash": "1d92757185e66bf8bacac4962fb099cd4f9b679f07938043889e5d848e2d8502",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "cd706fc3f0e3ba00aab947190981e5082b5faa12e4112685cd65ef5c0aae47f6",
+    "listCostUsd": 0.00066675,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T06:58:15.581Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Unless",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 407,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 593,
+      "word": "dropped",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1151,
+      "word": "scrambling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1771,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "tradesman's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2825,
+      "word": "alley",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "when",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "woke",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4065,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4499,
+      "word": "blackout.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5035,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "lineId": "act4_bunker_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "8d2995d79c76fa7ebc5c1e030699a7b6f666fdfebe46c4c331a4fef65bdbd896",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f84fb3db8a4bdcf98cb888e8dd321e97d90cf14a7546554457a6b27f9aac57d3",
+    "listCostUsd": 0.00123525,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:02:35.609Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Quick",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 345,
+      "word": "procedural",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 965,
+      "word": "question,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "Sterling—do",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "curatorial",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2825,
+      "word": "staff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "ever",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "sign",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "Trust",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "SUVs",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4871,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "ordnance",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "roof",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5863,
+      "word": "racks",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "after",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "midnight?",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7019,
+      "mouthShape": "REST"
+    }
+  ]
+}

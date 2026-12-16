@@ -1,0 +1,138 @@
+{
+  "lineId": "bark_act1_staircase_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "43ebef00863615d3e6590dcc94142accaaaf016eb66fc2ee01a2d4e9f5f822be",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "bb10af244bf06e58fd0795f4637d1fccd1378f78e927efa5e98605c060f30501",
+    "listCostUsd": 0.001268,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:06:07.744Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "This",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 291,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 419,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 611,
+      "word": "brick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 931,
+      "word": "wall",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1187,
+      "word": "cavity",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1571,
+      "word": "Prof.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1827,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2274,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2849,
+      "word": "uncovered",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3424,
+      "word": "during",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3808,
+      "word": "seismic",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4255,
+      "word": "retrofitting—lined",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5342,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5598,
+      "word": "cedar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5918,
+      "word": "tinware",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6365,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6621,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7068,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7388,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8091,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8411,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8603,
+      "word": "papers.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9027,
+      "mouthShape": "REST"
+    }
+  ]
+}

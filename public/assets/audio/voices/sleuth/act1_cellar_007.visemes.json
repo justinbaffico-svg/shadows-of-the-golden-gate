@@ -1,0 +1,253 @@
+{
+  "lineId": "act1_cellar_007",
+  "speakerId": "sleuth",
+  "ttsContentHash": "c4065f2faf1ee3923b59b6585d5d5bad057883168a3e87153d8a4465f3ef62b3",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "adeef329e4bbe09998b2222fe54433982f1757dc003a8cefe19e5b1b35f8cbe5",
+    "listCostUsd": 0.004975,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T06:40:06.397Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 348,
+      "word": "grab",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 599,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 850,
+      "word": "box",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1038,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1163,
+      "word": "10-to-30-amp",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1727,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2040,
+      "word": "fuses",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2353,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2541,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2729,
+      "word": "cast-iron",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3230,
+      "word": "dumbwaiter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3856,
+      "word": "sash",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4107,
+      "word": "weights.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4545,
+      "word": "According",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5109,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5234,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5422,
+      "word": "1890s",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5735,
+      "word": "cloth",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6048,
+      "word": "tags,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6299,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6487,
+      "word": "house",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6800,
+      "word": "line",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7051,
+      "word": "runs",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7302,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7427,
+      "word": "110",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7615,
+      "word": "volts,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7928,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8116,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8304,
+      "word": "servant",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8742,
+      "word": "dumbwaiter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9368,
+      "word": "motor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9681,
+      "word": "draws",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9994,
+      "word": "1,650",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10245,
+      "word": "watts",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10558,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10746,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10871,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11059,
+      "word": "own—that's",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11623,
+      "word": "fifteen",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 12061,
+      "word": "amps",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12312,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12688,
+      "word": "adding",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13064,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13189,
+      "word": "single",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13565,
+      "word": "sconce.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13981,
+      "mouthShape": "REST"
+    }
+  ]
+}

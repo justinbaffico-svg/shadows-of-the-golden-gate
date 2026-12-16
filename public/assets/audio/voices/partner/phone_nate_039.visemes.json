@@ -1,0 +1,263 @@
+{
+  "lineId": "phone_nate_039",
+  "speakerId": "partner",
+  "ttsContentHash": "741fe90c6a3ec4a48eeedbef6d4bb3af8466048f089693ecff580b76389e5ded",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "47c422818531342c30b551af7bdfc81aebb13329b03cee6220166fd6d6794627",
+    "listCostUsd": 0.005021,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-12-14T17:11:28.091Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Set",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 219,
+      "word": "Columns",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 649,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 772,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 956,
+      "word": "VI",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1079,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1202,
+      "word": "Red",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1386,
+      "word": "plus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1632,
+      "word": "Amber",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1939,
+      "word": "(Terra",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2246,
+      "word": "Cotta",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2553,
+      "word": "Dawn),",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2799,
+      "word": "Columns",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3229,
+      "word": "II",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3352,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3536,
+      "word": "IV",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3659,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3782,
+      "word": "Amber",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4089,
+      "word": "plus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4335,
+      "word": "Emerald",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4765,
+      "word": "plus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5011,
+      "word": "Cobalt",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5379,
+      "word": "(Gilded",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5747,
+      "word": "Ivory),",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6054,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6238,
+      "word": "Columns",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6668,
+      "word": "III",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6852,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7036,
+      "word": "V",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7159,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7282,
+      "word": "Red",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7466,
+      "word": "plus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7712,
+      "word": "Cobalt",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8080,
+      "word": "(Lagoon",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8448,
+      "word": "Violet)—detents",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9246,
+      "word": "Red",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9430,
+      "word": "4,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9553,
+      "word": "Amber",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9860,
+      "word": "1,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9983,
+      "word": "Emerald",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10413,
+      "word": "3,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10536,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10720,
+      "word": "Cobalt",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11088,
+      "word": "5—to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11272,
+      "word": "kick",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11518,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11702,
+      "word": "stage",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12009,
+      "word": "rehearsal!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12601,
+      "mouthShape": "REST"
+    }
+  ]
+}

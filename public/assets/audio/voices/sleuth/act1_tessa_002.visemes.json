@@ -1,0 +1,128 @@
+{
+  "lineId": "act1_tessa_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "7e1ed0a0c2e36ba4339f513a035001efc65f4378606a4b2d4b062140333df795",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ff4e56a03f34638005a55d7d375dba4ee58e3bc334123d2b491095281cdc4b85",
+    "listCostUsd": 0.00112375,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T06:57:25.085Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I'm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 221,
+      "word": "Nancy",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 531,
+      "word": "Drew.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 779,
+      "word": "Prof.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "asked",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "investigate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4003,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "quadrant",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4685,
+      "word": "stolen",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5491,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5863,
+      "word": "last",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "night.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6461,
+      "mouthShape": "REST"
+    }
+  ]
+}

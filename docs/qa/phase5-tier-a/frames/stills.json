@@ -1,0 +1,242 @@
+[
+  {
+    "frame": "plain",
+    "viewport": "laptop",
+    "puzzleId": "puzzle_14_pier43_chowder_matcha_rush",
+    "file": "plain-laptop.jpg",
+    "overflow": {
+      "stage": false,
+      "stageV": 0,
+      "stageH": 0,
+      "chrome": false,
+      "panel": {
+        "width": 1016,
+        "height": 696
+      },
+      "stageBox": {
+        "width": 1012,
+        "height": 567
+      }
+    }
+  },
+  {
+    "frame": "brass_panel",
+    "viewport": "laptop",
+    "puzzleId": "puzzle_01_victorian_fuse_box",
+    "file": "brass_panel-laptop.jpg",
+    "overflow": {
+      "stage": false,
+      "stageV": 0,
+      "stageH": 0,
+      "chrome": false,
+      "panel": {
+        "width": 1016,
+        "height": 696
+      },
+      "stageBox": {
+        "width": 1012,
+        "height": 567
+      }
+    }
+  },
+  {
+    "frame": "marble_switchboard",
+    "viewport": "laptop",
+    "puzzleId": "puzzle_04_1907_edison_dynamo_balancer",
+    "file": "marble_switchboard-laptop.jpg",
+    "overflow": {
+      "stage": false,
+      "stageV": 0,
+      "stageH": 0,
+      "chrome": false,
+      "panel": {
+        "width": 1016,
+        "height": 696
+      },
+      "stageBox": {
+        "width": 1012,
+        "height": 567
+      }
+    }
+  },
+  {
+    "frame": "iron_plate",
+    "viewport": "laptop",
+    "puzzleId": "puzzle_09_columbiad_cannon_sight",
+    "file": "iron_plate-laptop.jpg",
+    "overflow": {
+      "stage": true,
+      "stageV": 247,
+      "stageH": 0,
+      "chrome": false,
+      "panel": {
+        "width": 1016,
+        "height": 696
+      },
+      "stageBox": {
+        "width": 1012,
+        "height": 567
+      }
+    }
+  },
+  {
+    "frame": "paper_table",
+    "viewport": "laptop",
+    "puzzleId": "puzzle_07_presidio_wigwag_cipher",
+    "file": "paper_table-laptop.jpg",
+    "overflow": {
+      "stage": true,
+      "stageV": 543,
+      "stageH": 0,
+      "chrome": false,
+      "panel": {
+        "width": 1016,
+        "height": 696
+      },
+      "stageBox": {
+        "width": 1012,
+        "height": 567
+      }
+    }
+  },
+  {
+    "frame": "crt_glass",
+    "viewport": "laptop",
+    "puzzleId": "puzzle_24_midnight_bay_radar_navigation",
+    "file": "crt_glass-laptop.jpg",
+    "overflow": {
+      "stage": true,
+      "stageV": 686,
+      "stageH": 0,
+      "chrome": false,
+      "panel": {
+        "width": 1016,
+        "height": 696
+      },
+      "stageBox": {
+        "width": 1012,
+        "height": 567
+      }
+    }
+  },
+  {
+    "frame": "plain",
+    "viewport": "mobile",
+    "puzzleId": "puzzle_14_pier43_chowder_matcha_rush",
+    "file": "plain-mobile.jpg",
+    "overflow": {
+      "stage": true,
+      "stageV": 0,
+      "stageH": 266,
+      "chrome": false,
+      "panel": {
+        "width": 366,
+        "height": 768
+      },
+      "stageBox": {
+        "width": 362,
+        "height": 536
+      }
+    }
+  },
+  {
+    "frame": "brass_panel",
+    "viewport": "mobile",
+    "puzzleId": "puzzle_01_victorian_fuse_box",
+    "file": "brass_panel-mobile.jpg",
+    "overflow": {
+      "stage": true,
+      "stageV": 0,
+      "stageH": 266,
+      "chrome": false,
+      "panel": {
+        "width": 366,
+        "height": 768
+      },
+      "stageBox": {
+        "width": 362,
+        "height": 555
+      }
+    }
+  },
+  {
+    "frame": "marble_switchboard",
+    "viewport": "mobile",
+    "puzzleId": "puzzle_04_1907_edison_dynamo_balancer",
+    "file": "marble_switchboard-mobile.jpg",
+    "overflow": {
+      "stage": true,
+      "stageV": 0,
+      "stageH": 266,
+      "chrome": false,
+      "panel": {
+        "width": 366,
+        "height": 768
+      },
+      "stageBox": {
+        "width": 362,
+        "height": 555
+      }
+    }
+  },
+  {
+    "frame": "iron_plate",
+    "viewport": "mobile",
+    "puzzleId": "puzzle_09_columbiad_cannon_sight",
+    "file": "iron_plate-mobile.jpg",
+    "overflow": {
+      "stage": true,
+      "stageV": 387,
+      "stageH": 0,
+      "chrome": false,
+      "panel": {
+        "width": 366,
+        "height": 768
+      },
+      "stageBox": {
+        "width": 362,
+        "height": 536
+      }
+    }
+  },
+  {
+    "frame": "paper_table",
+    "viewport": "mobile",
+    "puzzleId": "puzzle_07_presidio_wigwag_cipher",
+    "file": "paper_table-mobile.jpg",
+    "overflow": {
+      "stage": true,
+      "stageV": 928,
+      "stageH": 0,
+      "chrome": false,
+      "panel": {
+        "width": 366,
+        "height": 768
+      },
+      "stageBox": {
+        "width": 362,
+        "height": 536
+      }
+    }
+  },
+  {
+    "frame": "crt_glass",
+    "viewport": "mobile",
+    "puzzleId": "puzzle_24_midnight_bay_radar_navigation",
+    "file": "crt_glass-mobile.jpg",
+    "overflow": {
+      "stage": true,
+      "stageV": 650,
+      "stageH": 0,
+      "chrome": false,
+      "panel": {
+        "width": 366,
+        "height": 768
+      },
+      "stageBox": {
+        "width": 362,
+        "height": 555
+      }
+    }
+  }
+]

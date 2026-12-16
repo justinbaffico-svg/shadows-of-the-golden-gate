@@ -1,0 +1,148 @@
+{
+  "lineId": "act5_broadway_001",
+  "speakerId": "suspect_palace",
+  "ttsContentHash": "ef2f125ff78e9089ef94380e6c9482af170f238e96fced896b57df7295e97081",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0ed3d65e7755119abb5437e8c8ea67bdee8d85503575b780ca2cefa5da5c95ca",
+    "listCostUsd": 0.0037155,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T06:44:46.916Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hello?!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 319,
+      "word": "Somebody—wait...",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1002,
+      "word": "Nancy?!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1286,
+      "word": "Over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1514,
+      "word": "here,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1742,
+      "word": "Cell",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1970,
+      "word": "Fourteen-D",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2482,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2596,
+      "word": "Broadway!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3051,
+      "word": "Don't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3335,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3563,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3677,
+      "word": "smug—your",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4132,
+      "word": "prim,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4360,
+      "word": "tweed-jacketed",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5099,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5554,
+      "word": "curator",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5952,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6180,
+      "word": "slammed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6578,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6692,
+      "word": "1934",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6920,
+      "word": "steel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7204,
+      "word": "bar-lock",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7602,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7716,
+      "word": "me!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7870,
+      "mouthShape": "REST"
+    }
+  ]
+}

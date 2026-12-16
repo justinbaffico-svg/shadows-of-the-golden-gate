@@ -1,0 +1,148 @@
+{
+  "lineId": "bark_act2_turnaround_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "ea9aaa1e0269a0d5fbab34165cc5f727ae3c625722448277475f0f8153d5f613",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "97029d841de5ac45d343a608f380a3466aa5fe75aee2ca1bc2e6b98dafc2fe3f",
+    "listCostUsd": 0.00163075,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:06:19.540Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Three-time",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 593,
+      "word": "Union",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 903,
+      "word": "Square",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "Bell",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1523,
+      "word": "Ringing",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "Champion:",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "Otis",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2701,
+      "word": "'Grip'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "Kowalski.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "prize",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "case—a",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "gleaming",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5243,
+      "word": "Brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5553,
+      "word": "Cable",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5863,
+      "word": "Car",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6049,
+      "word": "Bell",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "Charm",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6607,
+      "word": "stamped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7041,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7289,
+      "word": "ship's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7661,
+      "word": "watch-bell",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8219,
+      "word": "tallies.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8693,
+      "mouthShape": "REST"
+    }
+  ]
+}

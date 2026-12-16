@@ -1,0 +1,173 @@
+{
+  "lineId": "phone_cousins_late_119",
+  "speakerId": "sleuth",
+  "ttsContentHash": "e4078acc26e2190c38315b49b1fcb9cc7317ddc095152bac0fb38854d6a361a6",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "386a55bdab6a80d869f6197527f344c101e3bbce90ea32b3b112428480bc27cd",
+    "listCostUsd": 0.001293,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T07:12:22.918Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 154,
+      "word": "strobe-drone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 810,
+      "word": "ambush",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1168,
+      "word": "let",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1347,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1466,
+      "word": "hooded",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1824,
+      "word": "prowler",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2241,
+      "word": "snatch",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2599,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2778,
+      "word": "Sentinel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3255,
+      "word": "Ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3493,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3791,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3970,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4089,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4268,
+      "word": "sub-plinth",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4805,
+      "word": "cradle—Dr.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5282,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5580,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6057,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6236,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6474,
+      "word": "Bellamy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6891,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7070,
+      "word": "heading",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7487,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7964,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8322,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8501,
+      "word": "bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8680,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8859,
+      "word": "Alcatraz!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9376,
+      "mouthShape": "REST"
+    }
+  ]
+}

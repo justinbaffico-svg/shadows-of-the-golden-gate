@@ -1,0 +1,168 @@
+{
+  "lineId": "act5_alliance_005",
+  "speakerId": "suspect_wharf",
+  "ttsContentHash": "d8bb7122f69b931a7d19d7476adae353d89c5bea9075f87628a677208def740a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "2ed18ecb364c66f4de5d51410915e79814a6b73ca1ac9eb7b6a3f9216e1d7da6",
+    "listCostUsd": 0.00112125,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-12-14T17:16:04.848Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Heard",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 339,
+      "word": "'em",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 521,
+      "word": "AND",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 703,
+      "word": "clocked",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1128,
+      "word": "'em",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1310,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1432,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1554,
+      "word": "handheld",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2040,
+      "word": "radar.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2344,
+      "word": "Running",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2769,
+      "word": "dark",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3012,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3194,
+      "word": "Alcatraz's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3802,
+      "word": "old",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3984,
+      "word": "powerhouse",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4592,
+      "word": "cove",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4835,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5078,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5200,
+      "word": "east",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5443,
+      "word": "set",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5625,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5868,
+      "word": "could",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6172,
+      "word": "put",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6354,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6476,
+      "word": "tourist",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6901,
+      "word": "boat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7144,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7266,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7448,
+      "word": "shoals.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7853,
+      "mouthShape": "REST"
+    }
+  ]
+}

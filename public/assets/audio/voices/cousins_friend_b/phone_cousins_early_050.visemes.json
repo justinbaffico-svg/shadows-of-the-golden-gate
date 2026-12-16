@@ -1,0 +1,213 @@
+{
+  "lineId": "phone_cousins_early_050",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "57fc77245b8305f9ed41142a98f540db91a4847a03c0dc54d2b659b78f3fd846",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "3a40dfcd050e30b3bead3011b4d30c56dc87f8e76851c63a86801305d0854df2",
+    "listCostUsd": 0.004031,
+    "truePeakDbtp": -3.3,
+    "synthesizedAtIso": "2026-12-14T17:04:27.246Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Slide",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 345,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 531,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 841,
+      "word": "Helmholtz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "cylinder",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "isolate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "fundamental",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "pitch",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "time—South",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "Tower",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "booms",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "lowest",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5429,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5553,
+      "word": "B-flat,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5863,
+      "word": "Mid-Span",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "blasts",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6669,
+      "word": "twice",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "E-flat,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7413,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7599,
+      "word": "Lime",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7847,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8157,
+      "word": "answers",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8591,
+      "word": "highest",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9025,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9149,
+      "word": "G",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9273,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9521,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9707,
+      "word": "Marin",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10017,
+      "word": "cliff—then",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10575,
+      "word": "mark",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10823,
+      "word": "each",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11071,
+      "word": "echo",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11319,
+      "word": "delay.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11669,
+      "mouthShape": "REST"
+    }
+  ]
+}

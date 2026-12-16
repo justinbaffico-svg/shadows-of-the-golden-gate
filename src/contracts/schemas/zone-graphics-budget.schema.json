@@ -1,0 +1,593 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "zoneId": {
+      "type": "string",
+      "enum": [
+        "zone_1a_parlor",
+        "zone_1b_turret_library",
+        "zone_1c_guest_bedroom",
+        "zone_1d_cellar_workshop",
+        "zone_1e_hidden_staircase",
+        "zone_2a_military_archive",
+        "zone_2b_battery_overlook",
+        "zone_2c_plotting_bunker",
+        "zone_3a_cable_turnaround",
+        "zone_3b_pier43_boardwalk",
+        "zone_3c_penny_arcade",
+        "zone_3d_chandlery_office",
+        "zone_3e_cable_sheave_vault",
+        "zone_4a_fort_courtyard",
+        "zone_4b_powder_magazine",
+        "zone_4c_barbette_roof",
+        "zone_4d_counterscarp_gallery",
+        "zone_5a1_lands_end_terrace",
+        "zone_5a2_sutro_baths_ruins",
+        "zone_5a3_basalt_sea_cave",
+        "zone_5b1_1907_ocean_parlor",
+        "zone_5b2_1907_camera_obscura",
+        "zone_5b3_1907_edison_dynamo",
+        "zone_6a_lagoon_pavilion",
+        "zone_6b_whispering_rotunda",
+        "zone_6c_sub_plinth_chamber",
+        "zone_7a_alcatraz_powerhouse",
+        "zone_7b_cellhouse_broadway",
+        "zone_7c_brick_citadel_vault"
+      ]
+    },
+    "usesBakedLightmaps": {
+      "type": "boolean",
+      "const": true
+    },
+    "usesInstancedArchitectureMeshes": {
+      "type": "boolean",
+      "const": true
+    },
+    "instancedPropExamples": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "pointLightPool": {
+      "maxItems": 12,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "lightId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "type": {
+            "type": "string",
+            "const": "PointLight"
+          },
+          "castShadow": {
+            "type": "boolean",
+            "const": false
+          },
+          "maxDistanceMeters": {
+            "type": "number",
+            "exclusiveMinimum": 0,
+            "maximum": 6
+          },
+          "decay": {
+            "type": "number",
+            "const": 2
+          },
+          "usesEmissiveHaloSprite": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "lightId",
+          "type",
+          "castShadow",
+          "maxDistanceMeters",
+          "decay",
+          "usesEmissiveHaloSprite"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "shadowCasterLights": {
+      "maxItems": 2,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "lightId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "SpotLight",
+              "DirectionalLight"
+            ]
+          },
+          "castShadow": {
+            "type": "boolean",
+            "const": true
+          },
+          "enabledOnTiers": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "laptop",
+                "ultra"
+              ]
+            }
+          },
+          "shadowFilter": {
+            "type": "string",
+            "enum": [
+              "PCF",
+              "PCFSoft"
+            ]
+          },
+          "estimatedShadowFrustumTriangles": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 200000
+          }
+        },
+        "required": [
+          "lightId",
+          "type",
+          "castShadow",
+          "enabledOnTiers",
+          "shadowFilter",
+          "estimatedShadowFrustumTriangles"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "closeUpInspectionRig": {
+      "type": "object",
+      "properties": {
+        "maxCloseUpTriangles": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 40000
+        },
+        "freezeBackgroundShadowUpdates": {
+          "type": "boolean",
+          "const": true
+        },
+        "maxCloseUpSpotLights": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "required": [
+        "maxCloseUpTriangles",
+        "freezeBackgroundShadowUpdates",
+        "maxCloseUpSpotLights"
+      ],
+      "additionalProperties": false
+    },
+    "tiers": {
+      "type": "object",
+      "properties": {
+        "mobile": {
+          "type": "object",
+          "properties": {
+            "tier": {
+              "type": "string",
+              "enum": [
+                "mobile",
+                "laptop",
+                "ultra"
+              ]
+            },
+            "targetFps": {
+              "type": "integer",
+              "minimum": 30,
+              "maximum": 120
+            },
+            "maxDpr": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 2
+            },
+            "maxVisibleTriangles": {
+              "type": "integer",
+              "minimum": 1000,
+              "maximum": 400000
+            },
+            "maxShadowPassTrianglesPerLight": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 200000
+            },
+            "maxTrianglesPerSecond": {
+              "type": "integer",
+              "minimum": 100000,
+              "maximum": 45000000
+            },
+            "maxDrawCalls": {
+              "type": "integer",
+              "minimum": 5,
+              "maximum": 240
+            },
+            "maxActivePointLights": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 6
+            },
+            "activeShadowSpotOrDirLights": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 2
+            },
+            "shadowMapResolutionPx": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "const": 0
+                },
+                {
+                  "type": "number",
+                  "const": 512
+                },
+                {
+                  "type": "number",
+                  "const": 1024
+                },
+                {
+                  "type": "number",
+                  "const": 2048
+                }
+              ]
+            },
+            "fogMode": {
+              "type": "string",
+              "enum": [
+                "fog_exp2_2d_planes",
+                "fog_exp2_simplex_drift",
+                "multi_layer_depth_godrays"
+              ]
+            },
+            "postProcessingMode": {
+              "type": "string",
+              "enum": [
+                "tonemap_only",
+                "merged_bloom_vignette",
+                "bloom_grain_ssr"
+              ]
+            },
+            "textureCompressionFormat": {
+              "type": "string",
+              "enum": [
+                "basis_ktx2_1k",
+                "ktx2_webp_2k",
+                "ktx2_hero_4k"
+              ]
+            },
+            "maxTextureAtlasPx": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "const": 1024
+                },
+                {
+                  "type": "number",
+                  "const": 2048
+                },
+                {
+                  "type": "number",
+                  "const": 4096
+                }
+              ]
+            }
+          },
+          "required": [
+            "tier",
+            "targetFps",
+            "maxDpr",
+            "maxVisibleTriangles",
+            "maxShadowPassTrianglesPerLight",
+            "maxTrianglesPerSecond",
+            "maxDrawCalls",
+            "maxActivePointLights",
+            "activeShadowSpotOrDirLights",
+            "shadowMapResolutionPx",
+            "fogMode",
+            "postProcessingMode",
+            "textureCompressionFormat",
+            "maxTextureAtlasPx"
+          ],
+          "additionalProperties": false
+        },
+        "laptop": {
+          "type": "object",
+          "properties": {
+            "tier": {
+              "type": "string",
+              "enum": [
+                "mobile",
+                "laptop",
+                "ultra"
+              ]
+            },
+            "targetFps": {
+              "type": "integer",
+              "minimum": 30,
+              "maximum": 120
+            },
+            "maxDpr": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 2
+            },
+            "maxVisibleTriangles": {
+              "type": "integer",
+              "minimum": 1000,
+              "maximum": 400000
+            },
+            "maxShadowPassTrianglesPerLight": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 200000
+            },
+            "maxTrianglesPerSecond": {
+              "type": "integer",
+              "minimum": 100000,
+              "maximum": 45000000
+            },
+            "maxDrawCalls": {
+              "type": "integer",
+              "minimum": 5,
+              "maximum": 240
+            },
+            "maxActivePointLights": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 6
+            },
+            "activeShadowSpotOrDirLights": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 2
+            },
+            "shadowMapResolutionPx": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "const": 0
+                },
+                {
+                  "type": "number",
+                  "const": 512
+                },
+                {
+                  "type": "number",
+                  "const": 1024
+                },
+                {
+                  "type": "number",
+                  "const": 2048
+                }
+              ]
+            },
+            "fogMode": {
+              "type": "string",
+              "enum": [
+                "fog_exp2_2d_planes",
+                "fog_exp2_simplex_drift",
+                "multi_layer_depth_godrays"
+              ]
+            },
+            "postProcessingMode": {
+              "type": "string",
+              "enum": [
+                "tonemap_only",
+                "merged_bloom_vignette",
+                "bloom_grain_ssr"
+              ]
+            },
+            "textureCompressionFormat": {
+              "type": "string",
+              "enum": [
+                "basis_ktx2_1k",
+                "ktx2_webp_2k",
+                "ktx2_hero_4k"
+              ]
+            },
+            "maxTextureAtlasPx": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "const": 1024
+                },
+                {
+                  "type": "number",
+                  "const": 2048
+                },
+                {
+                  "type": "number",
+                  "const": 4096
+                }
+              ]
+            }
+          },
+          "required": [
+            "tier",
+            "targetFps",
+            "maxDpr",
+            "maxVisibleTriangles",
+            "maxShadowPassTrianglesPerLight",
+            "maxTrianglesPerSecond",
+            "maxDrawCalls",
+            "maxActivePointLights",
+            "activeShadowSpotOrDirLights",
+            "shadowMapResolutionPx",
+            "fogMode",
+            "postProcessingMode",
+            "textureCompressionFormat",
+            "maxTextureAtlasPx"
+          ],
+          "additionalProperties": false
+        },
+        "ultra": {
+          "type": "object",
+          "properties": {
+            "tier": {
+              "type": "string",
+              "enum": [
+                "mobile",
+                "laptop",
+                "ultra"
+              ]
+            },
+            "targetFps": {
+              "type": "integer",
+              "minimum": 30,
+              "maximum": 120
+            },
+            "maxDpr": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 2
+            },
+            "maxVisibleTriangles": {
+              "type": "integer",
+              "minimum": 1000,
+              "maximum": 400000
+            },
+            "maxShadowPassTrianglesPerLight": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 200000
+            },
+            "maxTrianglesPerSecond": {
+              "type": "integer",
+              "minimum": 100000,
+              "maximum": 45000000
+            },
+            "maxDrawCalls": {
+              "type": "integer",
+              "minimum": 5,
+              "maximum": 240
+            },
+            "maxActivePointLights": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 6
+            },
+            "activeShadowSpotOrDirLights": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 2
+            },
+            "shadowMapResolutionPx": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "const": 0
+                },
+                {
+                  "type": "number",
+                  "const": 512
+                },
+                {
+                  "type": "number",
+                  "const": 1024
+                },
+                {
+                  "type": "number",
+                  "const": 2048
+                }
+              ]
+            },
+            "fogMode": {
+              "type": "string",
+              "enum": [
+                "fog_exp2_2d_planes",
+                "fog_exp2_simplex_drift",
+                "multi_layer_depth_godrays"
+              ]
+            },
+            "postProcessingMode": {
+              "type": "string",
+              "enum": [
+                "tonemap_only",
+                "merged_bloom_vignette",
+                "bloom_grain_ssr"
+              ]
+            },
+            "textureCompressionFormat": {
+              "type": "string",
+              "enum": [
+                "basis_ktx2_1k",
+                "ktx2_webp_2k",
+                "ktx2_hero_4k"
+              ]
+            },
+            "maxTextureAtlasPx": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "const": 1024
+                },
+                {
+                  "type": "number",
+                  "const": 2048
+                },
+                {
+                  "type": "number",
+                  "const": 4096
+                }
+              ]
+            }
+          },
+          "required": [
+            "tier",
+            "targetFps",
+            "maxDpr",
+            "maxVisibleTriangles",
+            "maxShadowPassTrianglesPerLight",
+            "maxTrianglesPerSecond",
+            "maxDrawCalls",
+            "maxActivePointLights",
+            "activeShadowSpotOrDirLights",
+            "shadowMapResolutionPx",
+            "fogMode",
+            "postProcessingMode",
+            "textureCompressionFormat",
+            "maxTextureAtlasPx"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "mobile",
+        "laptop",
+        "ultra"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "zoneId",
+    "usesBakedLightmaps",
+    "usesInstancedArchitectureMeshes",
+    "instancedPropExamples",
+    "pointLightPool",
+    "shadowCasterLights",
+    "closeUpInspectionRig",
+    "tiers"
+  ],
+  "additionalProperties": false,
+  "$id": "https://shadows-golden-gate.local/schemas/zone-graphics-budget.schema.json",
+  "title": "ZoneGraphicsBudget"
+}

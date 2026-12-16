@@ -1,0 +1,173 @@
+{
+  "lineId": "doc_2026_oracle_pcb_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "bc10699b39468a4e473adf0e0a4f9266e70bc0894642b54f323be63f4a578c0d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "82a6bc3ffe9e248a520e07b246e9b00ffa80acbe21200aee9cc73d6312534d93",
+    "listCostUsd": 0.00177625,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:06:51.285Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Gotcha—this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 637,
+      "word": "neural",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 998,
+      "word": "circuit",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1419,
+      "word": "board",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1720,
+      "word": "pulled",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2322,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2503,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2744,
+      "word": "automaton",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3286,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3406,
+      "word": "stamped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3827,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4128,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4309,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4429,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4790,
+      "word": "AI's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5031,
+      "word": "Marina",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5392,
+      "word": "lab,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5573,
+      "word": "loaded",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5934,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6175,
+      "word": "Prof.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6416,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6837,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7499,
+      "word": "cloned",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7860,
+      "word": "voice",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8161,
+      "word": "model",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8462,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8643,
+      "word": "orders",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9004,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9245,
+      "word": "'Ferryman'!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9887,
+      "mouthShape": "REST"
+    }
+  ]
+}

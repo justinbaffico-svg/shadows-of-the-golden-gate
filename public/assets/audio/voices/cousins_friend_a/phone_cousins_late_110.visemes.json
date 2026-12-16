@@ -1,0 +1,133 @@
+{
+  "lineId": "phone_cousins_late_110",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "52f4cfa9451d1c06a30176b1c5cfa1d13bc663e853687d0032102ea3872ffed2",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e533f07e17926d969ae8e9eaca92db7bd8c5c7a4542923716a96b677be279a6f",
+    "listCostUsd": 0.0009845,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:12:21.405Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Nancy,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 333,
+      "word": "half",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 571,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 690,
+      "word": "Pacific",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1107,
+      "word": "Heights",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1524,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1643,
+      "word": "livestreaming",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2418,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2656,
+      "word": "Bellamy's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3193,
+      "word": "VIP",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3372,
+      "word": "keynote",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3789,
+      "word": "setup",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4087,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4206,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4385,
+      "word": "Palace",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4743,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4862,
+      "word": "Fine",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5100,
+      "word": "Arts",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5338,
+      "word": "lagoon—what's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6053,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6232,
+      "word": "next",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6470,
+      "word": "move?",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6748,
+      "mouthShape": "REST"
+    }
+  ]
+}

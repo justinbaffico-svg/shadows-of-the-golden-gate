@@ -1,0 +1,113 @@
+{
+  "lineId": "bark_act3_sutro_011",
+  "speakerId": "sleuth",
+  "ttsContentHash": "4372232e5d3a577a5e99dd110ed0c59af15e964b3310bc7005a44a79c9c088ef",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "37965f893dda13d3d546e6ef31bc0334099e55e95ba222d7dbcce747252f708c",
+    "listCostUsd": 0.001272,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T07:06:24.752Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "It's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 286,
+      "word": "locked.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 662,
+      "word": "Green",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 975,
+      "word": "verdigris",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1539,
+      "word": "outside,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1977,
+      "word": "fresh",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2290,
+      "word": "cable-car",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2791,
+      "word": "axle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3042,
+      "word": "grease",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3418,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3543,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3731,
+      "word": "hinges—someone",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4545,
+      "word": "checked",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4983,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5108,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5359,
+      "word": "dispatch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5860,
+      "word": "chest",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "recently.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6714,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+number,landmark_id,name,x,y,radius
+1,loc_1_victorian,"Alamo Square / Painted Ladies",1065,677,210
+2,loc_4_fort_point,"Fort Point",375,235,90
+3,loc_2_presidio,"The Presidio",620,378,160
+4,loc_6_palace_fine_arts,"Palace of Fine Arts",950,350,165
+5,loc_3_wharf,"Fisherman's Wharf / Pier 43",1335,365,255
+6,loc_7_alcatraz,"Alcatraz",1310,145,180
+7,loc_5a_cliff_ruins,"Lands End / Sutro Baths ruins",130,550,85
+8,loc_5b_1907_cliff_house,"Cliff House, 1907",210,575,115

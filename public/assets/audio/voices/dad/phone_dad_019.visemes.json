@@ -1,0 +1,148 @@
+{
+  "lineId": "phone_dad_019",
+  "speakerId": "dad",
+  "ttsContentHash": "247b24950fb20e74f5f0d63cab1416916d1c759d69ce602e18da04340005cdb6",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "3257c8bf62e6d6a073e50f7e6c1e236f766e08393716df32540dfe9aeee870a8",
+    "listCostUsd": 0.00178375,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:12:33.186Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "President",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 610,
+      "word": "Millard",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1057,
+      "word": "Fillmore's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1696,
+      "word": "Executive",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2271,
+      "word": "Order",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2591,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2719,
+      "word": "November",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3230,
+      "word": "6,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3358,
+      "word": "1850!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3614,
+      "word": "Right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3934,
+      "word": "after",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4254,
+      "word": "California",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4893,
+      "word": "statehood,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5468,
+      "word": "speculators",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6171,
+      "word": "tried",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6491,
+      "word": "claiming",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7002,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7513,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7705,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8025,
+      "word": "Lobos",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8345,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8665,
+      "word": "Mexican",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9112,
+      "word": "Alcalde",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9559,
+      "word": "land",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9815,
+      "word": "grants.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10239,
+      "mouthShape": "REST"
+    }
+  ]
+}

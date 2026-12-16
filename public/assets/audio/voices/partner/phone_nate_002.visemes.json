@@ -1,0 +1,208 @@
+{
+  "lineId": "phone_nate_002",
+  "speakerId": "partner",
+  "ttsContentHash": "20f4ffa6187357adf01112f5a1f95a53b9573f78521e36298d84a964f1961163",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "65cbea69e890a208acff76129b8ebdf563a4be5de7d008e510b97901b20fcf6a",
+    "listCostUsd": 0.0015685,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:12:38.709Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Once",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 283,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 469,
+      "word": "transcribe",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "letters",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1709,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "tape,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "need",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "index",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "offset",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4003,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "concentric",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4809,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "rings.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5429,
+      "word": "Check",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5987,
+      "word": "notes",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6545,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "House's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7537,
+      "word": "smashed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7971,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8343,
+      "word": "case—the",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8777,
+      "word": "empty",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9087,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9397,
+      "word": "plaque",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9769,
+      "word": "stamped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10203,
+      "word": "Signal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10575,
+      "word": "Corps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10885,
+      "word": "Index",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11195,
+      "word": "Key",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11381,
+      "word": "'G'!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11607,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "lineId": "bark_act3_1907_cliff_003",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "2ec0f7d907e9328210a5adf888d2b3045adb91d355c082a4ee89f5d524375344",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f799280fe4bb5389bc10207e2639d3abcbcc02ab086542d93d8200aaa124b541",
+    "listCostUsd": 0.00121925,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:05:38.890Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "My",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 159,
+      "word": "linen",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 469,
+      "word": "feeder",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 841,
+      "word": "schematics",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1833,
+      "word": "Sutro",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "estate—every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2825,
+      "word": "conduit",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "neatly",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "sleeved",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4065,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "porcelain",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "tubes,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "though",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5429,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "chimney",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6049,
+      "word": "masons",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "left",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6669,
+      "word": "tar",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "buckets",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7289,
+      "word": "far",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7475,
+      "word": "too",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7661,
+      "word": "close",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7971,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8095,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8281,
+      "word": "flue.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8569,
+      "mouthShape": "REST"
+    }
+  ]
+}

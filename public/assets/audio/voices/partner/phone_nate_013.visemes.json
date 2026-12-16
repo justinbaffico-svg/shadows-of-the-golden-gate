@@ -1,0 +1,188 @@
+{
+  "lineId": "phone_nate_013",
+  "speakerId": "partner",
+  "ttsContentHash": "47abcd3a7cdbf8bd2ae2e17309484c933059c7c088fcaaea2c65c13cc7051fe2",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a3c7f3ae6038e005f2853b9d403d9b23a0ab0fa830da49bdd43d052e315e987c",
+    "listCostUsd": 0.002968,
+    "truePeakDbtp": -2.8,
+    "synthesizedAtIso": "2026-11-16T06:16:28.273Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Whoa—hang",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 507,
+      "word": "on,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 625,
+      "word": "Nancy,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 920,
+      "word": "breathe!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1333,
+      "word": "Don't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1628,
+      "word": "rattle",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1982,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2159,
+      "word": "main",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2395,
+      "word": "grate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2690,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2808,
+      "word": "whoever's",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3339,
+      "word": "outside",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3752,
+      "word": "will",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3988,
+      "word": "hear.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4224,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4460,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4578,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4696,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4873,
+      "word": "brick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5168,
+      "word": "ventilation",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5818,
+      "word": "embrasure",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6349,
+      "word": "above",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6644,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6821,
+      "word": "door—Civil",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7352,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7529,
+      "word": "magazines",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8060,
+      "word": "always",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8414,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8650,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8768,
+      "word": "exterior",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9240,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9476,
+      "word": "ringbolt",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9948,
+      "word": "overhead!",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10460,
+      "mouthShape": "REST"
+    }
+  ]
+}

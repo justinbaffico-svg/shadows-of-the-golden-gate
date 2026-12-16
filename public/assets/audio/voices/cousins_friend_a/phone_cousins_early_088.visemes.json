@@ -1,0 +1,228 @@
+{
+  "lineId": "phone_cousins_early_088",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "dd7cfcddc4886e3c0d75ebc029a57389b7faa9663818a450501237a93c491b3c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "106e5314de4677c48ab9e6bd1934db4f41ef0f3a234108bf13b3dbe4b6f4da44",
+    "listCostUsd": 0.00195325,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:09:29.982Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 336,
+      "word": "summer",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 697,
+      "word": "since",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 998,
+      "word": "1949,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1239,
+      "word": "Muni",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1480,
+      "word": "gripmen",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1901,
+      "word": "face",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2142,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2323,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2443,
+      "word": "Union",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2744,
+      "word": "Square",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3286,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3467,
+      "word": "Cable",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3768,
+      "word": "Car",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3949,
+      "word": "Bell",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4190,
+      "word": "Ringing",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4611,
+      "word": "Championships—those",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5694,
+      "word": "veteran",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6115,
+      "word": "mechanics",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6657,
+      "word": "treat",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6958,
+      "word": "their",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7259,
+      "word": "bronze",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7620,
+      "word": "bells",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7921,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8162,
+      "word": "jazz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8403,
+      "word": "instruments,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9065,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9246,
+      "word": "they",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9487,
+      "word": "practically",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10149,
+      "word": "live",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10390,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10510,
+      "word": "Coco",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10751,
+      "word": "Fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10932,
+      "word": "Sourdough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11474,
+      "word": "Crisp",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11775,
+      "word": "Bars",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12016,
+      "word": "during",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12377,
+      "word": "chilly",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12738,
+      "word": "morning",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13159,
+      "word": "shifts!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13560,
+      "mouthShape": "REST"
+    }
+  ]
+}

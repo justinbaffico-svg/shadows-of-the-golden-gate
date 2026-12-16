@@ -1,0 +1,208 @@
+{
+  "lineId": "act2_fort_023",
+  "speakerId": "sleuth",
+  "ttsContentHash": "150442cb166f0094fa8fac09e0522726de147ee165538e8ad0b7a0dd74a8c7d0",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "018914389fb5d6b855d6a8da494f0d4053b073598060a51389ad7ba2d1f5c596",
+    "listCostUsd": 0.00198925,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T06:58:46.173Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 158,
+      "word": "wooden",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 526,
+      "word": "sponge-ramrod,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1386,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1632,
+      "word": "block-and-tackle",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2491,
+      "word": "hook,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2737,
+      "word": "copper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "percussion-cap",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3903,
+      "word": "wire,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4149,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4333,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4456,
+      "word": "heavy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4763,
+      "word": "canister",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5254,
+      "word": "shot",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5500,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5623,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5807,
+      "word": "cartridge",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6359,
+      "word": "bench...",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6666,
+      "word": "If",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6789,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6912,
+      "word": "thread",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7280,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7403,
+      "word": "counterweight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8201,
+      "word": "rig",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8385,
+      "word": "cleanly",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8815,
+      "word": "without",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9245,
+      "word": "dropping",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9736,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9920,
+      "word": "canister,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10411,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10534,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10718,
+      "word": "lift",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10964,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11210,
+      "word": "outer",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11517,
+      "word": "bar",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11701,
+      "word": "myself!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12109,
+      "mouthShape": "REST"
+    }
+  ]
+}

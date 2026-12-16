@@ -1,0 +1,223 @@
+{
+  "lineId": "phone_brothers_004",
+  "speakerId": "brother_a",
+  "ttsContentHash": "65229a5daf6527b5d360941f33ee1c71d8dd28cc5461f2578242727dd54487c2",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "8264952454f09d4a9a006772b785fb4e88b12dff8c102697d70cfecaa18f3ec3",
+    "listCostUsd": 0.00160225,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:06:56.487Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Once",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 281,
+      "word": "it's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 527,
+      "word": "night,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 834,
+      "word": "strike",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1202,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1386,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1632,
+      "word": "43",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1755,
+      "word": "bronze",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2123,
+      "word": "fog-bell",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2553,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2676,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2860,
+      "word": "boardwalk",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3412,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3535,
+      "word": "draw",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3781,
+      "word": "Dante",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4088,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4272,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4518,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4702,
+      "word": "outer",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5009,
+      "word": "slip—then",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5500,
+      "word": "duck",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5746,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5992,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6238,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6422,
+      "word": "underground",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7097,
+      "word": "sheave",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7465,
+      "word": "vault",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7772,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7956,
+      "word": "climb",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8263,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8754,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8877,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9061,
+      "word": "old",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9245,
+      "word": "Gold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9491,
+      "word": "Rush",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9737,
+      "word": "tidal-slip",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10289,
+      "word": "trapdoor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10780,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11026,
+      "word": "his",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11210,
+      "word": "office!",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11618,
+      "mouthShape": "REST"
+    }
+  ]
+}

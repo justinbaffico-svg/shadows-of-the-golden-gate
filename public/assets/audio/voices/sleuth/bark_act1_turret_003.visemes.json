@@ -1,0 +1,178 @@
+{
+  "lineId": "bark_act1_turret_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "56889dfadc5c69d104a978b6bbfabad17f2bc1898464b75c4c35c26121ffba97",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "6d7a43ba2571a3722b6c9353d9bc0fb68a1974e0209ec352c2c974356c195a0b",
+    "listCostUsd": 0.0015055,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:06:08.730Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "It's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 281,
+      "word": "locked.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 649,
+      "word": "Prof.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 895,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1325,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2000,
+      "word": "Eastlake",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2491,
+      "word": "rolltop",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2921,
+      "word": "desk",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3167,
+      "word": "takes",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3474,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3597,
+      "word": "small,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3904,
+      "word": "ornate",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4272,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4579,
+      "word": "key,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4763,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4947,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5070,
+      "word": "isn't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5377,
+      "word": "anywhere",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5868,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5991,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "desk.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6913,
+      "word": "must",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7159,
+      "word": "keep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7405,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7528,
+      "word": "hidden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7896,
+      "word": "somewhere",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8448,
+      "word": "else",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8694,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8817,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9001,
+      "word": "house.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9348,
+      "mouthShape": "REST"
+    }
+  ]
+}

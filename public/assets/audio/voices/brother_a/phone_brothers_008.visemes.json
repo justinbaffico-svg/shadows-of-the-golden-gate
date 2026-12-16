@@ -1,0 +1,173 @@
+{
+  "lineId": "phone_brothers_008",
+  "speakerId": "brother_a",
+  "ttsContentHash": "5cf5044965d24703402820271282f0fe7acd69f4f2a9e18902460323239d2fdd",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "feb87fcf5f51e67eb386d27ff979643e6cb9824befdfdc6f91a119244f1a6b8b",
+    "listCostUsd": 0.00111675,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:06:56.342Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Check",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 342,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 526,
+      "word": "framed",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 894,
+      "word": "1851",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1140,
+      "word": "Flying",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1508,
+      "word": "Cloud",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1815,
+      "word": "harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2183,
+      "word": "log",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2367,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2674,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3042,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3288,
+      "word": "painting,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3779,
+      "word": "Nancy—and",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4270,
+      "word": "compare",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4700,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4823,
+      "word": "against",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5253,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5437,
+      "word": "engraved",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5928,
+      "word": "rim",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6112,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6419,
+      "word": "Brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6726,
+      "word": "Cable",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7033,
+      "word": "Car",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7217,
+      "word": "Bell",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7463,
+      "word": "Charm",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7770,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7954,
+      "word": "won",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8138,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8384,
+      "word": "Otis!",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8670,
+      "mouthShape": "REST"
+    }
+  ]
+}

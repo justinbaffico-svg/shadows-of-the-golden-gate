@@ -1,0 +1,138 @@
+{
+  "lineId": "bark_act5_alcatraz_017",
+  "speakerId": "sleuth",
+  "ttsContentHash": "bb5f56d7ba8afafc1328b3f724c18d2ded620740325d57ac894f76db704d278a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "52176fc87cf82eb3a295c20d9a9de957a6c438dc49cb98503cef05fa1187db40",
+    "listCostUsd": 0.002824,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T17:51:52.885Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Blue",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 283,
+      "word": "sky",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 469,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 717,
+      "word": "Alamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "Square,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "Painted",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1833,
+      "word": "Ladies",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "shining",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "jewel",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "boxes,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "Autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4933,
+      "word": "cruiser",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5367,
+      "word": "politely",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5863,
+      "word": "yielding",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6359,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6607,
+      "word": "Powell-Hyde",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7227,
+      "word": "cable",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7537,
+      "word": "car.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7763,
+      "mouthShape": "REST"
+    }
+  ]
+}

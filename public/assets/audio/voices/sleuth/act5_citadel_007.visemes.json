@@ -1,0 +1,88 @@
+{
+  "lineId": "act5_citadel_007",
+  "speakerId": "sleuth",
+  "ttsContentHash": "fe5e802fc192443860ae4fd26f104b5b67185dc6722faa9e408d5ec9fe055a50",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a08676d200bcb1fe63b73747d888ac8faf374b213890f0aea91dfa268d734b83",
+    "listCostUsd": 0.00088775,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:03:42.100Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "One",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 221,
+      "word": "wrong",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 531,
+      "word": "ingot",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 841,
+      "word": "drops",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1151,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "flood-gate—let",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "verify",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "displacement",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "markings",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "first.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4601,
+      "mouthShape": "REST"
+    }
+  ]
+}

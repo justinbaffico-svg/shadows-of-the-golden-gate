@@ -1,0 +1,198 @@
+{
+  "lineId": "act2_fort_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "e274b0bb2b27445426f9ce9722fad9a63798f3a26035ffd298ea03cb293ab284",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "14336cca9a0c309c4dd49d16068dbde01a8272aee0f0a0f8b61320fd24093625",
+    "listCostUsd": 0.001781,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T06:58:33.886Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Here",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 283,
+      "word": "we",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 407,
+      "word": "go—a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 593,
+      "word": "full",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 841,
+      "word": "set",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1151,
+      "word": "1861",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "ordnance",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "oak",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "elevation",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "quoins,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "stamped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "half-degree",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "increments",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4809,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5243,
+      "word": "degree",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5863,
+      "word": "five.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "Just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6359,
+      "word": "what",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6607,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6731,
+      "word": "need",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "set",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7289,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7475,
+      "word": "Columbiad",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8033,
+      "word": "breech",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8405,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8529,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8653,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8839,
+      "word": "barbette",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9335,
+      "word": "tier.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9623,
+      "mouthShape": "REST"
+    }
+  ]
+}

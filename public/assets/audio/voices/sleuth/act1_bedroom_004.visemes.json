@@ -1,0 +1,88 @@
+{
+  "lineId": "act1_bedroom_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "4ebdfea125771aaffe0e7d00ab2249b9761c16de1a94e0b314ac2a79044fc3d2",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ede69d71a84ea9ad7e1eb118d03ff5e0c3307f91e6edd8a097a30e31a0844e9f",
+    "listCostUsd": 0.00118,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T06:38:41.803Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 345,
+      "word": "check",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 655,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 841,
+      "word": "angle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1151,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "side",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "window",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2825,
+      "word": "tradesman's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "gate.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3795,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,3927 @@
+{
+  "version": 1,
+  "levelId": "level_5a_lands_end",
+  "glb": "assets/levels/level_5a_lands_end.glb",
+  "zones": [
+    {
+      "zoneId": "zone_5a1_lands_end_terrace",
+      "origin": {
+        "position": [0, 12, 0],
+        "yawQuarterTurns": 0
+      },
+      "volumes": [
+        {
+          "min": [-60, 10.6, -7.725],
+          "max": [40, 40, 40]
+        },
+        {
+          "min": [-60, 7, -25],
+          "max": [-9, 40, -7.725]
+        },
+        {
+          "min": [40, 10.6, -7.725],
+          "max": [44, 40, 40]
+        },
+        {
+          "min": [44, 10.6, -5],
+          "max": [80, 40, 40]
+        },
+        {
+          "min": [44, 9, -34.4],
+          "max": [80, 40, -5]
+        }
+      ],
+      "spawn": {
+        "position": [0, 12, 4.2],
+        "yawRad": 0
+      }
+    },
+    {
+      "zoneId": "zone_5a2_sutro_baths_ruins",
+      "origin": {
+        "position": [32, 0, -26],
+        "yawQuarterTurns": 3
+      },
+      "volumes": [
+        {
+          "min": [-9, -10, -70],
+          "max": [44, 40, -7.725]
+        },
+        {
+          "min": [-60, -10, -70],
+          "max": [-9, 7, -7.725]
+        },
+        {
+          "min": [-60, 7, -70],
+          "max": [-9, 10.6, -25]
+        }
+      ],
+      "spawn": {
+        "position": [26.2, 0, -31.2],
+        "yawRad": -1.5708
+      }
+    },
+    {
+      "zoneId": "zone_5a3_basalt_sea_cave",
+      "origin": {
+        "position": [52, -0.36, -24.2],
+        "yawQuarterTurns": 3
+      },
+      "volumes": [
+        {
+          "min": [44, -10, -34.4],
+          "max": [80, 9, -5]
+        }
+      ],
+      "spawn": {
+        "position": [44.8, -0.36, -24.2],
+        "yawRad": -1.5708
+      }
+    }
+  ],
+  "nav": {
+    "supports": [
+      {
+        "id": "apron_steps_tread_01",
+        "y": -1.44,
+        "minXZ": [8.6, -38.3],
+        "maxXZ": [9.0667, -36.3]
+      },
+      {
+        "id": "apron_steps_tread_02",
+        "y": -1.26,
+        "minXZ": [9.0667, -38.3],
+        "maxXZ": [9.5333, -36.3]
+      },
+      {
+        "id": "apron_steps_tread_03",
+        "y": -1.08,
+        "minXZ": [9.5333, -38.3],
+        "maxXZ": [10, -36.3]
+      },
+      {
+        "id": "apron_steps_tread_04",
+        "y": -0.9,
+        "minXZ": [10, -38.3],
+        "maxXZ": [10.35, -36.3]
+      },
+      {
+        "id": "bastion",
+        "y": 12,
+        "minXZ": [-21, -12],
+        "maxXZ": [-15, -7.35]
+      },
+      {
+        "id": "breach_steps_tread_01",
+        "y": -0.72,
+        "minXZ": [15.05, -36.15],
+        "maxXZ": [16.95, -35.7125]
+      },
+      {
+        "id": "breach_steps_tread_02",
+        "y": -0.54,
+        "minXZ": [15.05, -35.7125],
+        "maxXZ": [16.95, -35.275]
+      },
+      {
+        "id": "breach_steps_tread_03",
+        "y": -0.36,
+        "minXZ": [15.05, -35.275],
+        "maxXZ": [16.95, -34.8375]
+      },
+      {
+        "id": "breach_steps_tread_04",
+        "y": -0.18,
+        "minXZ": [15.05, -34.8375],
+        "maxXZ": [16.95, -34.4]
+      },
+      {
+        "id": "breach_steps_tread_05",
+        "y": 0,
+        "minXZ": [15.05, -34.4],
+        "maxXZ": [16.95, -34.05]
+      },
+      {
+        "id": "cave_floor_00",
+        "y": -0.36,
+        "minXZ": [46.5, -24.7],
+        "maxXZ": [61, -21.4]
+      },
+      {
+        "id": "cave_floor_01",
+        "y": -0.36,
+        "minXZ": [46.5, -27],
+        "maxXZ": [46.6, -24.7]
+      },
+      {
+        "id": "cave_floor_02",
+        "y": -0.36,
+        "minXZ": [52.8, -27],
+        "maxXZ": [61, -24.7]
+      },
+      {
+        "id": "cave_floor_03",
+        "y": -0.36,
+        "minXZ": [46.6, -27],
+        "maxXZ": [51.8, -25.7]
+      },
+      {
+        "id": "coast_overlook_mid",
+        "y": 9.48,
+        "minXZ": [-40, -20.4],
+        "maxXZ": [-34, -15.4]
+      },
+      {
+        "id": "coast_overlook_w",
+        "y": 9.48,
+        "minXZ": [-56, -20.4],
+        "maxXZ": [-50, -15.4]
+      },
+      {
+        "id": "coast_sill_e",
+        "y": 12,
+        "minXZ": [-24, -8.1],
+        "maxXZ": [-22, -7.35]
+      },
+      {
+        "id": "coast_sill_w",
+        "y": 12,
+        "minXZ": [-54.2, -8.1],
+        "maxXZ": [-51.8, -7.35]
+      },
+      {
+        "id": "coast_steps_e_tread_01",
+        "y": 9.66,
+        "minXZ": [-23.78, -13],
+        "maxXZ": [-22.22, -12.65]
+      },
+      {
+        "id": "coast_steps_e_tread_02",
+        "y": 9.84,
+        "minXZ": [-23.78, -12.65],
+        "maxXZ": [-22.22, -12.3]
+      },
+      {
+        "id": "coast_steps_e_tread_03",
+        "y": 10.02,
+        "minXZ": [-23.78, -12.3],
+        "maxXZ": [-22.22, -11.95]
+      },
+      {
+        "id": "coast_steps_e_tread_04",
+        "y": 10.2,
+        "minXZ": [-23.78, -11.95],
+        "maxXZ": [-22.22, -11.6]
+      },
+      {
+        "id": "coast_steps_e_tread_05",
+        "y": 10.38,
+        "minXZ": [-23.78, -11.6],
+        "maxXZ": [-22.22, -11.25]
+      },
+      {
+        "id": "coast_steps_e_tread_06",
+        "y": 10.56,
+        "minXZ": [-23.78, -11.25],
+        "maxXZ": [-22.22, -10.9]
+      },
+      {
+        "id": "coast_steps_e_tread_07",
+        "y": 10.74,
+        "minXZ": [-23.78, -10.9],
+        "maxXZ": [-22.22, -10.55]
+      },
+      {
+        "id": "coast_steps_e_tread_08",
+        "y": 10.92,
+        "minXZ": [-23.78, -10.55],
+        "maxXZ": [-22.22, -10.2]
+      },
+      {
+        "id": "coast_steps_e_tread_09",
+        "y": 11.1,
+        "minXZ": [-23.78, -10.2],
+        "maxXZ": [-22.22, -9.85]
+      },
+      {
+        "id": "coast_steps_e_tread_10",
+        "y": 11.28,
+        "minXZ": [-23.78, -9.85],
+        "maxXZ": [-22.22, -9.5]
+      },
+      {
+        "id": "coast_steps_e_tread_11",
+        "y": 11.46,
+        "minXZ": [-23.78, -9.5],
+        "maxXZ": [-22.22, -9.15]
+      },
+      {
+        "id": "coast_steps_e_tread_12",
+        "y": 11.64,
+        "minXZ": [-23.78, -9.15],
+        "maxXZ": [-22.22, -8.8]
+      },
+      {
+        "id": "coast_steps_e_tread_13",
+        "y": 11.82,
+        "minXZ": [-23.78, -8.8],
+        "maxXZ": [-22.22, -8.45]
+      },
+      {
+        "id": "coast_steps_e_tread_14",
+        "y": 12,
+        "minXZ": [-23.78, -8.45],
+        "maxXZ": [-22.22, -8.1]
+      },
+      {
+        "id": "coast_steps_w_tread_01",
+        "y": 9.66,
+        "minXZ": [-53.98, -13],
+        "maxXZ": [-52.02, -12.65]
+      },
+      {
+        "id": "coast_steps_w_tread_02",
+        "y": 9.84,
+        "minXZ": [-53.98, -12.65],
+        "maxXZ": [-52.02, -12.3]
+      },
+      {
+        "id": "coast_steps_w_tread_03",
+        "y": 10.02,
+        "minXZ": [-53.98, -12.3],
+        "maxXZ": [-52.02, -11.95]
+      },
+      {
+        "id": "coast_steps_w_tread_04",
+        "y": 10.2,
+        "minXZ": [-53.98, -11.95],
+        "maxXZ": [-52.02, -11.6]
+      },
+      {
+        "id": "coast_steps_w_tread_05",
+        "y": 10.38,
+        "minXZ": [-53.98, -11.6],
+        "maxXZ": [-52.02, -11.25]
+      },
+      {
+        "id": "coast_steps_w_tread_06",
+        "y": 10.56,
+        "minXZ": [-53.98, -11.25],
+        "maxXZ": [-52.02, -10.9]
+      },
+      {
+        "id": "coast_steps_w_tread_07",
+        "y": 10.74,
+        "minXZ": [-53.98, -10.9],
+        "maxXZ": [-52.02, -10.55]
+      },
+      {
+        "id": "coast_steps_w_tread_08",
+        "y": 10.92,
+        "minXZ": [-53.98, -10.55],
+        "maxXZ": [-52.02, -10.2]
+      },
+      {
+        "id": "coast_steps_w_tread_09",
+        "y": 11.1,
+        "minXZ": [-53.98, -10.2],
+        "maxXZ": [-52.02, -9.85]
+      },
+      {
+        "id": "coast_steps_w_tread_10",
+        "y": 11.28,
+        "minXZ": [-53.98, -9.85],
+        "maxXZ": [-52.02, -9.5]
+      },
+      {
+        "id": "coast_steps_w_tread_11",
+        "y": 11.46,
+        "minXZ": [-53.98, -9.5],
+        "maxXZ": [-52.02, -9.15]
+      },
+      {
+        "id": "coast_steps_w_tread_12",
+        "y": 11.64,
+        "minXZ": [-53.98, -9.15],
+        "maxXZ": [-52.02, -8.8]
+      },
+      {
+        "id": "coast_steps_w_tread_13",
+        "y": 11.82,
+        "minXZ": [-53.98, -8.8],
+        "maxXZ": [-52.02, -8.45]
+      },
+      {
+        "id": "coast_steps_w_tread_14",
+        "y": 12,
+        "minXZ": [-53.98, -8.45],
+        "maxXZ": [-52.02, -8.1]
+      },
+      {
+        "id": "coast_trail",
+        "y": 9.48,
+        "minXZ": [-56, -15.4],
+        "maxXZ": [-22, -13]
+      },
+      {
+        "id": "cove_shelf",
+        "y": -0.9,
+        "minXZ": [3, -33.5],
+        "maxXZ": [11.75, -22.5]
+      },
+      {
+        "id": "cove_sill",
+        "y": 0,
+        "minXZ": [13.85, -29.6],
+        "maxXZ": [14, -27.8]
+      },
+      {
+        "id": "cove_steps_tread_01",
+        "y": -0.72,
+        "minXZ": [11.75, -29.6],
+        "maxXZ": [12.1875, -27.8]
+      },
+      {
+        "id": "cove_steps_tread_02",
+        "y": -0.54,
+        "minXZ": [12.1875, -29.6],
+        "maxXZ": [12.625, -27.8]
+      },
+      {
+        "id": "cove_steps_tread_03",
+        "y": -0.36,
+        "minXZ": [12.625, -29.6],
+        "maxXZ": [13.0625, -27.8]
+      },
+      {
+        "id": "cove_steps_tread_04",
+        "y": -0.18,
+        "minXZ": [13.0625, -29.6],
+        "maxXZ": [13.5, -27.8]
+      },
+      {
+        "id": "cove_steps_tread_05",
+        "y": 0,
+        "minXZ": [13.5, -29.6],
+        "maxXZ": [13.85, -27.8]
+      },
+      {
+        "id": "deck_00",
+        "y": 0,
+        "minXZ": [14, -20.6],
+        "maxXZ": [25.5, -18.4]
+      },
+      {
+        "id": "deck_01",
+        "y": 0,
+        "minXZ": [14, -34.05],
+        "maxXZ": [16.5, -20.6]
+      },
+      {
+        "id": "deck_01_breach_steps_1",
+        "y": 0,
+        "minXZ": [14, -34.4],
+        "maxXZ": [15.05, -34.05]
+      },
+      {
+        "id": "deck_02",
+        "y": 0,
+        "minXZ": [16.5, -34.05],
+        "maxXZ": [25.5, -29.6]
+      },
+      {
+        "id": "deck_02_breach_steps_1",
+        "y": 0,
+        "minXZ": [16.95, -34.4],
+        "maxXZ": [25.5, -34.05]
+      },
+      {
+        "id": "deck_03",
+        "y": 0,
+        "minXZ": [25.5, -18.4],
+        "maxXZ": [29.2, -15.1]
+      },
+      {
+        "id": "deck_04",
+        "y": 0,
+        "minXZ": [31.4, -18.4],
+        "maxXZ": [41, -15.1]
+      },
+      {
+        "id": "deck_05",
+        "y": 0,
+        "minXZ": [29.2, -18.4],
+        "maxXZ": [31.4, -17.2]
+      },
+      {
+        "id": "deck_06",
+        "y": 0,
+        "minXZ": [25.5, -20.6],
+        "maxXZ": [28.8, -18.4]
+      },
+      {
+        "id": "deck_07",
+        "y": 0,
+        "minXZ": [32.6, -18.6],
+        "maxXZ": [41, -18.4]
+      },
+      {
+        "id": "deck_08",
+        "y": 0,
+        "minXZ": [32.6, -29.2],
+        "maxXZ": [37.6, -18.6]
+      },
+      {
+        "id": "deck_09",
+        "y": 0,
+        "minXZ": [39.8, -34.4],
+        "maxXZ": [41, -18.6]
+      },
+      {
+        "id": "deck_10",
+        "y": 0,
+        "minXZ": [26.4, -34.4],
+        "maxXZ": [28.8, -20.6]
+      },
+      {
+        "id": "deck_11",
+        "y": 0,
+        "minXZ": [37.6, -25.2],
+        "maxXZ": [39.8, -23.2]
+      },
+      {
+        "id": "deck_12",
+        "y": 0,
+        "minXZ": [39.6, -29.2],
+        "maxXZ": [39.8, -25.2]
+      },
+      {
+        "id": "deck_13",
+        "y": 0,
+        "minXZ": [37.6, -29.2],
+        "maxXZ": [39.6, -28.4]
+      },
+      {
+        "id": "deck_14",
+        "y": 0,
+        "minXZ": [32.6, -34.4],
+        "maxXZ": [35.8, -29.2]
+      },
+      {
+        "id": "deck_15",
+        "y": 0,
+        "minXZ": [25.5, -34.4],
+        "maxXZ": [26.4, -29.6]
+      },
+      {
+        "id": "deck_16",
+        "y": 0,
+        "minXZ": [28.8, -34.4],
+        "maxXZ": [32.6, -29.6]
+      },
+      {
+        "id": "deck_17",
+        "y": 0,
+        "minXZ": [35.8, -34.4],
+        "maxXZ": [39.8, -33.2]
+      },
+      {
+        "id": "f1_tread_01",
+        "y": 10.38,
+        "minXZ": [-6.68, -11.6],
+        "maxXZ": [-4.32, -11.25]
+      },
+      {
+        "id": "f1_tread_02",
+        "y": 10.56,
+        "minXZ": [-6.68, -11.25],
+        "maxXZ": [-4.32, -10.9]
+      },
+      {
+        "id": "f1_tread_03",
+        "y": 10.74,
+        "minXZ": [-6.68, -10.9],
+        "maxXZ": [-4.32, -10.55]
+      },
+      {
+        "id": "f1_tread_04",
+        "y": 10.92,
+        "minXZ": [-6.68, -10.55],
+        "maxXZ": [-4.32, -10.2]
+      },
+      {
+        "id": "f1_tread_05",
+        "y": 11.1,
+        "minXZ": [-6.68, -10.2],
+        "maxXZ": [-4.32, -9.85]
+      },
+      {
+        "id": "f1_tread_06",
+        "y": 11.28,
+        "minXZ": [-6.68, -9.85],
+        "maxXZ": [-4.32, -9.5]
+      },
+      {
+        "id": "f1_tread_07",
+        "y": 11.46,
+        "minXZ": [-6.68, -9.5],
+        "maxXZ": [-4.32, -9.15]
+      },
+      {
+        "id": "f1_tread_08",
+        "y": 11.64,
+        "minXZ": [-6.68, -9.15],
+        "maxXZ": [-4.32, -8.8]
+      },
+      {
+        "id": "f1_tread_09",
+        "y": 11.82,
+        "minXZ": [-6.68, -8.8],
+        "maxXZ": [-4.32, -8.45]
+      },
+      {
+        "id": "f1_tread_10",
+        "y": 12,
+        "minXZ": [-6.68, -8.45],
+        "maxXZ": [-4.32, -8.1]
+      },
+      {
+        "id": "f2_tread_01",
+        "y": 7.5,
+        "minXZ": [3.65, -14.2],
+        "maxXZ": [4, -11.8]
+      },
+      {
+        "id": "f2_tread_02",
+        "y": 7.68,
+        "minXZ": [3.3, -14.2],
+        "maxXZ": [3.65, -11.8]
+      },
+      {
+        "id": "f2_tread_03",
+        "y": 7.86,
+        "minXZ": [2.95, -14.2],
+        "maxXZ": [3.3, -11.8]
+      },
+      {
+        "id": "f2_tread_04",
+        "y": 8.04,
+        "minXZ": [2.6, -14.2],
+        "maxXZ": [2.95, -11.8]
+      },
+      {
+        "id": "f2_tread_05",
+        "y": 8.22,
+        "minXZ": [2.25, -14.2],
+        "maxXZ": [2.6, -11.8]
+      },
+      {
+        "id": "f2_tread_06",
+        "y": 8.4,
+        "minXZ": [1.9, -14.2],
+        "maxXZ": [2.25, -11.8]
+      },
+      {
+        "id": "f2_tread_07",
+        "y": 8.58,
+        "minXZ": [1.55, -14.2],
+        "maxXZ": [1.9, -11.8]
+      },
+      {
+        "id": "f2_tread_08",
+        "y": 8.76,
+        "minXZ": [1.2, -14.2],
+        "maxXZ": [1.55, -11.8]
+      },
+      {
+        "id": "f2_tread_09",
+        "y": 8.94,
+        "minXZ": [0.85, -14.2],
+        "maxXZ": [1.2, -11.8]
+      },
+      {
+        "id": "f2_tread_10",
+        "y": 9.12,
+        "minXZ": [0.5, -14.2],
+        "maxXZ": [0.85, -11.8]
+      },
+      {
+        "id": "f2_tread_11",
+        "y": 9.3,
+        "minXZ": [0.15, -14.2],
+        "maxXZ": [0.5, -11.8]
+      },
+      {
+        "id": "f2_tread_12",
+        "y": 9.48,
+        "minXZ": [-0.2, -14.2],
+        "maxXZ": [0.15, -11.8]
+      },
+      {
+        "id": "f2_tread_13",
+        "y": 9.66,
+        "minXZ": [-0.55, -14.2],
+        "maxXZ": [-0.2, -11.8]
+      },
+      {
+        "id": "f2_tread_14",
+        "y": 9.84,
+        "minXZ": [-0.9, -14.2],
+        "maxXZ": [-0.55, -11.8]
+      },
+      {
+        "id": "f2_tread_15",
+        "y": 10.02,
+        "minXZ": [-1.25, -14.2],
+        "maxXZ": [-0.9, -11.8]
+      },
+      {
+        "id": "f2_tread_16",
+        "y": 10.2,
+        "minXZ": [-1.6, -14.2],
+        "maxXZ": [-1.25, -11.8]
+      },
+      {
+        "id": "f3_tread_01",
+        "y": 4.62,
+        "minXZ": [12.25, -14.2],
+        "maxXZ": [12.6, -11.8]
+      },
+      {
+        "id": "f3_tread_02",
+        "y": 4.8,
+        "minXZ": [11.9, -14.2],
+        "maxXZ": [12.25, -11.8]
+      },
+      {
+        "id": "f3_tread_03",
+        "y": 4.98,
+        "minXZ": [11.55, -14.2],
+        "maxXZ": [11.9, -11.8]
+      },
+      {
+        "id": "f3_tread_04",
+        "y": 5.16,
+        "minXZ": [11.2, -14.2],
+        "maxXZ": [11.55, -11.8]
+      },
+      {
+        "id": "f3_tread_05",
+        "y": 5.34,
+        "minXZ": [10.85, -14.2],
+        "maxXZ": [11.2, -11.8]
+      },
+      {
+        "id": "f3_tread_06",
+        "y": 5.52,
+        "minXZ": [10.5, -14.2],
+        "maxXZ": [10.85, -11.8]
+      },
+      {
+        "id": "f3_tread_07",
+        "y": 5.7,
+        "minXZ": [10.15, -14.2],
+        "maxXZ": [10.5, -11.8]
+      },
+      {
+        "id": "f3_tread_08",
+        "y": 5.88,
+        "minXZ": [9.8, -14.2],
+        "maxXZ": [10.15, -11.8]
+      },
+      {
+        "id": "f3_tread_09",
+        "y": 6.06,
+        "minXZ": [9.45, -14.2],
+        "maxXZ": [9.8, -11.8]
+      },
+      {
+        "id": "f3_tread_10",
+        "y": 6.24,
+        "minXZ": [9.1, -14.2],
+        "maxXZ": [9.45, -11.8]
+      },
+      {
+        "id": "f3_tread_11",
+        "y": 6.42,
+        "minXZ": [8.75, -14.2],
+        "maxXZ": [9.1, -11.8]
+      },
+      {
+        "id": "f3_tread_12",
+        "y": 6.6,
+        "minXZ": [8.4, -14.2],
+        "maxXZ": [8.75, -11.8]
+      },
+      {
+        "id": "f3_tread_13",
+        "y": 6.78,
+        "minXZ": [8.05, -14.2],
+        "maxXZ": [8.4, -11.8]
+      },
+      {
+        "id": "f3_tread_14",
+        "y": 6.96,
+        "minXZ": [7.7, -14.2],
+        "maxXZ": [8.05, -11.8]
+      },
+      {
+        "id": "f3_tread_15",
+        "y": 7.14,
+        "minXZ": [7.35, -14.2],
+        "maxXZ": [7.7, -11.8]
+      },
+      {
+        "id": "f3_tread_16",
+        "y": 7.32,
+        "minXZ": [7, -14.2],
+        "maxXZ": [7.35, -11.8]
+      },
+      {
+        "id": "f4_tread_01",
+        "y": 2.28,
+        "minXZ": [21.2, -14.2],
+        "maxXZ": [21.55, -11.8]
+      },
+      {
+        "id": "f4_tread_02",
+        "y": 2.46,
+        "minXZ": [20.85, -14.2],
+        "maxXZ": [21.2, -11.8]
+      },
+      {
+        "id": "f4_tread_03",
+        "y": 2.64,
+        "minXZ": [20.5, -14.2],
+        "maxXZ": [20.85, -11.8]
+      },
+      {
+        "id": "f4_tread_04",
+        "y": 2.82,
+        "minXZ": [20.15, -14.2],
+        "maxXZ": [20.5, -11.8]
+      },
+      {
+        "id": "f4_tread_05",
+        "y": 3,
+        "minXZ": [19.8, -14.2],
+        "maxXZ": [20.15, -11.8]
+      },
+      {
+        "id": "f4_tread_06",
+        "y": 3.18,
+        "minXZ": [19.45, -14.2],
+        "maxXZ": [19.8, -11.8]
+      },
+      {
+        "id": "f4_tread_07",
+        "y": 3.36,
+        "minXZ": [19.1, -14.2],
+        "maxXZ": [19.45, -11.8]
+      },
+      {
+        "id": "f4_tread_08",
+        "y": 3.54,
+        "minXZ": [18.75, -14.2],
+        "maxXZ": [19.1, -11.8]
+      },
+      {
+        "id": "f4_tread_09",
+        "y": 3.72,
+        "minXZ": [18.4, -14.2],
+        "maxXZ": [18.75, -11.8]
+      },
+      {
+        "id": "f4_tread_10",
+        "y": 3.9,
+        "minXZ": [18.05, -14.2],
+        "maxXZ": [18.4, -11.8]
+      },
+      {
+        "id": "f4_tread_11",
+        "y": 4.08,
+        "minXZ": [17.7, -14.2],
+        "maxXZ": [18.05, -11.8]
+      },
+      {
+        "id": "f4_tread_12",
+        "y": 4.26,
+        "minXZ": [17.35, -14.2],
+        "maxXZ": [17.7, -11.8]
+      },
+      {
+        "id": "f4_tread_13",
+        "y": 4.44,
+        "minXZ": [17, -14.2],
+        "maxXZ": [17.35, -11.8]
+      },
+      {
+        "id": "f5_tread_01",
+        "y": 0.175,
+        "minXZ": [21.89, -18.4],
+        "maxXZ": [24.05, -18.05]
+      },
+      {
+        "id": "f5_tread_02",
+        "y": 0.35,
+        "minXZ": [21.89, -18.05],
+        "maxXZ": [24.05, -17.7]
+      },
+      {
+        "id": "f5_tread_03",
+        "y": 0.525,
+        "minXZ": [21.89, -17.7],
+        "maxXZ": [24.05, -17.35]
+      },
+      {
+        "id": "f5_tread_04",
+        "y": 0.7,
+        "minXZ": [21.89, -17.35],
+        "maxXZ": [24.05, -17]
+      },
+      {
+        "id": "f5_tread_05",
+        "y": 0.875,
+        "minXZ": [21.89, -17],
+        "maxXZ": [24.05, -16.65]
+      },
+      {
+        "id": "f5_tread_06",
+        "y": 1.05,
+        "minXZ": [21.89, -16.65],
+        "maxXZ": [24.05, -16.3]
+      },
+      {
+        "id": "f5_tread_07",
+        "y": 1.225,
+        "minXZ": [21.89, -16.3],
+        "maxXZ": [24.05, -15.95]
+      },
+      {
+        "id": "f5_tread_08",
+        "y": 1.4,
+        "minXZ": [21.89, -15.95],
+        "maxXZ": [24.05, -15.6]
+      },
+      {
+        "id": "f5_tread_09",
+        "y": 1.575,
+        "minXZ": [21.89, -15.6],
+        "maxXZ": [24.05, -15.25]
+      },
+      {
+        "id": "f5_tread_10",
+        "y": 1.75,
+        "minXZ": [21.89, -15.25],
+        "maxXZ": [24.05, -14.9]
+      },
+      {
+        "id": "f5_tread_11",
+        "y": 1.925,
+        "minXZ": [21.89, -14.9],
+        "maxXZ": [24.05, -14.55]
+      },
+      {
+        "id": "f5_tread_12",
+        "y": 2.1,
+        "minXZ": [21.89, -14.55],
+        "maxXZ": [24.05, -14.2]
+      },
+      {
+        "id": "forecourt",
+        "y": 12,
+        "minXZ": [6.3, 2.95],
+        "maxXZ": [24, 8]
+      },
+      {
+        "id": "gallery",
+        "y": 1.08,
+        "minXZ": [25.5, -15.1],
+        "maxXZ": [40.5, -12.6]
+      },
+      {
+        "id": "gallery_stair_tread_01",
+        "y": 0.18,
+        "minXZ": [29.42, -17.2],
+        "maxXZ": [31.18, -16.85]
+      },
+      {
+        "id": "gallery_stair_tread_02",
+        "y": 0.36,
+        "minXZ": [29.42, -16.85],
+        "maxXZ": [31.18, -16.5]
+      },
+      {
+        "id": "gallery_stair_tread_03",
+        "y": 0.54,
+        "minXZ": [29.42, -16.5],
+        "maxXZ": [31.18, -16.15]
+      },
+      {
+        "id": "gallery_stair_tread_04",
+        "y": 0.72,
+        "minXZ": [29.42, -16.15],
+        "maxXZ": [31.18, -15.8]
+      },
+      {
+        "id": "gallery_stair_tread_05",
+        "y": 0.9,
+        "minXZ": [29.42, -15.8],
+        "maxXZ": [31.18, -15.45]
+      },
+      {
+        "id": "gallery_stair_tread_06",
+        "y": 1.08,
+        "minXZ": [29.42, -15.45],
+        "maxXZ": [31.18, -15.1]
+      },
+      {
+        "id": "gate_sill_5a1",
+        "y": 12,
+        "minXZ": [-6.5, -7.725],
+        "maxXZ": [-4.5, -7.35]
+      },
+      {
+        "id": "gate_sill_5a2",
+        "y": 12,
+        "minXZ": [-6.5, -8.1],
+        "maxXZ": [-4.5, -7.725]
+      },
+      {
+        "id": "grove_lawn",
+        "y": 12,
+        "minXZ": [-24, -7.35],
+        "maxXZ": [-9.2, 8]
+      },
+      {
+        "id": "head_steps_tread_01",
+        "y": 12.18,
+        "minXZ": [41, 1.62],
+        "maxXZ": [41.35, 3.78]
+      },
+      {
+        "id": "head_steps_tread_02",
+        "y": 12.36,
+        "minXZ": [41.35, 1.62],
+        "maxXZ": [41.7, 3.78]
+      },
+      {
+        "id": "head_steps_tread_03",
+        "y": 12.54,
+        "minXZ": [41.7, 1.62],
+        "maxXZ": [42.05, 3.78]
+      },
+      {
+        "id": "head_steps_tread_04",
+        "y": 12.72,
+        "minXZ": [42.05, 1.62],
+        "maxXZ": [42.4, 3.78]
+      },
+      {
+        "id": "head_steps_tread_05",
+        "y": 12.9,
+        "minXZ": [42.4, 1.62],
+        "maxXZ": [42.75, 3.78]
+      },
+      {
+        "id": "head_steps_tread_06",
+        "y": 13.08,
+        "minXZ": [42.75, 1.62],
+        "maxXZ": [43.1, 3.78]
+      },
+      {
+        "id": "head_steps_tread_07",
+        "y": 13.26,
+        "minXZ": [43.1, 1.62],
+        "maxXZ": [43.45, 3.78]
+      },
+      {
+        "id": "head_steps_tread_08",
+        "y": 13.44,
+        "minXZ": [43.45, 1.62],
+        "maxXZ": [43.8, 3.78]
+      },
+      {
+        "id": "head_steps_tread_09",
+        "y": 13.62,
+        "minXZ": [43.8, 1.62],
+        "maxXZ": [44.15, 3.78]
+      },
+      {
+        "id": "head_steps_tread_10",
+        "y": 13.8,
+        "minXZ": [44.15, 1.62],
+        "maxXZ": [44.5, 3.78]
+      },
+      {
+        "id": "head_steps_tread_11",
+        "y": 13.98,
+        "minXZ": [44.5, 1.62],
+        "maxXZ": [44.85, 3.78]
+      },
+      {
+        "id": "head_steps_tread_12",
+        "y": 14.16,
+        "minXZ": [44.85, 1.62],
+        "maxXZ": [45.2, 3.78]
+      },
+      {
+        "id": "head_steps_tread_13",
+        "y": 14.34,
+        "minXZ": [45.2, 1.62],
+        "maxXZ": [45.55, 3.78]
+      },
+      {
+        "id": "head_steps_tread_14",
+        "y": 14.52,
+        "minXZ": [45.55, 1.62],
+        "maxXZ": [45.9, 3.78]
+      },
+      {
+        "id": "headland_b",
+        "y": 12,
+        "minXZ": [32.75, -7.2],
+        "maxXZ": [41, 20]
+      },
+      {
+        "id": "headland_bay",
+        "y": 14.52,
+        "minXZ": [51, -27.4],
+        "maxXZ": [57, -25.2]
+      },
+      {
+        "id": "headland_c",
+        "y": 14.52,
+        "minXZ": [45.9, -25.2],
+        "maxXZ": [71, 22]
+      },
+      {
+        "id": "landing_1",
+        "y": 10.2,
+        "minXZ": [-6.9, -14.4],
+        "maxXZ": [-1.6, -11.6]
+      },
+      {
+        "id": "landing_2",
+        "y": 7.32,
+        "minXZ": [4, -14.8],
+        "maxXZ": [7, -11.8]
+      },
+      {
+        "id": "landing_3",
+        "y": 4.44,
+        "minXZ": [12.6, -15.6],
+        "maxXZ": [17, -11.4]
+      },
+      {
+        "id": "landing_4",
+        "y": 2.1,
+        "minXZ": [21.55, -14.2],
+        "maxXZ": [24.4, -11.8]
+      },
+      {
+        "id": "meadow",
+        "y": 12,
+        "minXZ": [-58, -7.35],
+        "maxXZ": [-24, 10]
+      },
+      {
+        "id": "overlook_n",
+        "y": 12,
+        "minXZ": [24, -6],
+        "maxXZ": [32, 8]
+      },
+      {
+        "id": "overlook_n_strip",
+        "y": 12,
+        "minXZ": [20.1, -6],
+        "maxXZ": [24, 2.95]
+      },
+      {
+        "id": "portal_apron",
+        "y": 0,
+        "minXZ": [37.6, -25.2],
+        "maxXZ": [41, -23.2]
+      },
+      {
+        "id": "portal_threshold",
+        "y": 0.18,
+        "minXZ": [41, -25.4],
+        "maxXZ": [41.4, -23]
+      },
+      {
+        "id": "road",
+        "y": 11.85,
+        "minXZ": [-24, 10],
+        "maxXZ": [24, 19]
+      },
+      {
+        "id": "ruin_apron",
+        "y": -1.62,
+        "minXZ": [-8.8, -38.3],
+        "maxXZ": [8.6, -34.9]
+      },
+      {
+        "id": "ruin_terrace_00",
+        "y": -0.9,
+        "minXZ": [-8.8, -26.8],
+        "maxXZ": [3, -22.5]
+      },
+      {
+        "id": "ruin_terrace_01",
+        "y": -0.9,
+        "minXZ": [-8.8, -33.5],
+        "maxXZ": [-6, -26.8]
+      },
+      {
+        "id": "ruin_terrace_02",
+        "y": -0.9,
+        "minXZ": [-4, -30.4],
+        "maxXZ": [3, -26.8]
+      },
+      {
+        "id": "ruin_terrace_03",
+        "y": -0.9,
+        "minXZ": [-6, -33.5],
+        "maxXZ": [-4, -28.4]
+      },
+      {
+        "id": "ruin_terrace_04",
+        "y": -0.9,
+        "minXZ": [-4, -33.5],
+        "maxXZ": [-2, -30.4]
+      },
+      {
+        "id": "ruin_terrace_05",
+        "y": -0.9,
+        "minXZ": [0, -33.5],
+        "maxXZ": [3, -30.4]
+      },
+      {
+        "id": "ruin_terrace_06",
+        "y": -0.9,
+        "minXZ": [-2, -33.5],
+        "maxXZ": [0, -32]
+      },
+      {
+        "id": "shelf_a",
+        "y": -0.9,
+        "minXZ": [10, -36.3],
+        "maxXZ": [24, -36.15]
+      },
+      {
+        "id": "shelf_a_apron_steps_1",
+        "y": -0.9,
+        "minXZ": [10.35, -39.65],
+        "maxXZ": [24, -36.3]
+      },
+      {
+        "id": "shelf_a_apron_steps_2",
+        "y": -0.9,
+        "minXZ": [10, -39.65],
+        "maxXZ": [10.35, -38.3]
+      },
+      {
+        "id": "shelf_a_shelf_steps_1",
+        "y": -0.9,
+        "minXZ": [10, -40],
+        "maxXZ": [16, -39.65]
+      },
+      {
+        "id": "shelf_a_shelf_steps_2",
+        "y": -0.9,
+        "minXZ": [19.4, -40],
+        "maxXZ": [24, -39.65]
+      },
+      {
+        "id": "shelf_b_00",
+        "y": -1.62,
+        "minXZ": [12, -42.3],
+        "maxXZ": [34, -41.4]
+      },
+      {
+        "id": "shelf_b_01",
+        "y": -1.62,
+        "minXZ": [12, -42.6],
+        "maxXZ": [20.5, -42.3]
+      },
+      {
+        "id": "shelf_b_02",
+        "y": -1.62,
+        "minXZ": [23, -45.5],
+        "maxXZ": [34, -42.3]
+      },
+      {
+        "id": "shelf_b_03",
+        "y": -1.62,
+        "minXZ": [12, -45.5],
+        "maxXZ": [14, -42.6]
+      },
+      {
+        "id": "shelf_b_04",
+        "y": -1.62,
+        "minXZ": [15.9, -45.5],
+        "maxXZ": [20.5, -42.6]
+      },
+      {
+        "id": "shelf_b_05",
+        "y": -1.62,
+        "minXZ": [20.5, -45.5],
+        "maxXZ": [23, -44.4]
+      },
+      {
+        "id": "shelf_b_06",
+        "y": -1.62,
+        "minXZ": [14, -45.5],
+        "maxXZ": [15.9, -44.6]
+      },
+      {
+        "id": "shelf_b_07",
+        "y": -1.62,
+        "minXZ": [24, -38],
+        "maxXZ": [34, -37]
+      },
+      {
+        "id": "shelf_b_08",
+        "y": -1.62,
+        "minXZ": [24, -41.4],
+        "maxXZ": [27, -38]
+      },
+      {
+        "id": "shelf_b_09",
+        "y": -1.62,
+        "minXZ": [29.8, -41.4],
+        "maxXZ": [34, -38]
+      },
+      {
+        "id": "shelf_b_10",
+        "y": -1.62,
+        "minXZ": [27, -41.4],
+        "maxXZ": [29.8, -40.4]
+      },
+      {
+        "id": "shelf_c_00",
+        "y": -1.62,
+        "minXZ": [10, -47.5],
+        "maxXZ": [34, -45.5]
+      },
+      {
+        "id": "shelf_c_01",
+        "y": -1.62,
+        "minXZ": [10, -53],
+        "maxXZ": [16, -47.5]
+      },
+      {
+        "id": "shelf_c_02",
+        "y": -1.62,
+        "minXZ": [18.6, -48],
+        "maxXZ": [34, -47.5]
+      },
+      {
+        "id": "shelf_c_03",
+        "y": -1.62,
+        "minXZ": [18.6, -53],
+        "maxXZ": [27, -48]
+      },
+      {
+        "id": "shelf_c_04",
+        "y": -1.62,
+        "minXZ": [30, -53],
+        "maxXZ": [34, -48]
+      },
+      {
+        "id": "shelf_c_05",
+        "y": -1.62,
+        "minXZ": [16, -53],
+        "maxXZ": [18.6, -50]
+      },
+      {
+        "id": "shelf_c_06",
+        "y": -1.62,
+        "minXZ": [27, -53],
+        "maxXZ": [30, -50.4]
+      },
+      {
+        "id": "shelf_c_link_07",
+        "y": -1.62,
+        "minXZ": [34, -53],
+        "maxXZ": [36, -50.9]
+      },
+      {
+        "id": "shelf_d_08",
+        "y": -1.62,
+        "minXZ": [36, -44],
+        "maxXZ": [43, -40]
+      },
+      {
+        "id": "shelf_d_09",
+        "y": -1.62,
+        "minXZ": [36, -53],
+        "maxXZ": [38.5, -44]
+      },
+      {
+        "id": "shelf_d_10",
+        "y": -1.62,
+        "minXZ": [41, -53],
+        "maxXZ": [43, -44]
+      },
+      {
+        "id": "shelf_d_11",
+        "y": -1.62,
+        "minXZ": [38.5, -53],
+        "maxXZ": [41, -46.5]
+      },
+      {
+        "id": "shelf_steps_tread_01",
+        "y": -1.44,
+        "minXZ": [16, -41.4],
+        "maxXZ": [19.4, -40.9333]
+      },
+      {
+        "id": "shelf_steps_tread_02",
+        "y": -1.26,
+        "minXZ": [16, -40.9333],
+        "maxXZ": [19.4, -40.4667]
+      },
+      {
+        "id": "shelf_steps_tread_03",
+        "y": -1.08,
+        "minXZ": [16, -40.4667],
+        "maxXZ": [19.4, -40]
+      },
+      {
+        "id": "shelf_steps_tread_04",
+        "y": -0.9,
+        "minXZ": [16, -40],
+        "maxXZ": [19.4, -39.65]
+      },
+      {
+        "id": "sidewalk",
+        "y": 12,
+        "minXZ": [-24, 8],
+        "maxXZ": [24, 10]
+      },
+      {
+        "id": "terrace_culvert_n",
+        "y": 12,
+        "minXZ": [-9.2, -7.35],
+        "maxXZ": [-6.8, -4.5]
+      },
+      {
+        "id": "terrace_culvert_s",
+        "y": 12,
+        "minXZ": [-9.2, 4.5],
+        "maxXZ": [-6.8, 8]
+      },
+      {
+        "id": "terrace_main",
+        "y": 12,
+        "minXZ": [-6.8, -7.35],
+        "maxXZ": [6.3, 8]
+      },
+      {
+        "id": "terrace_steps_tread_01",
+        "y": -1.44,
+        "minXZ": [0, -34.9],
+        "maxXZ": [3, -34.55]
+      },
+      {
+        "id": "terrace_steps_tread_02",
+        "y": -1.26,
+        "minXZ": [0, -34.55],
+        "maxXZ": [3, -34.2]
+      },
+      {
+        "id": "terrace_steps_tread_03",
+        "y": -1.08,
+        "minXZ": [0, -34.2],
+        "maxXZ": [3, -33.85]
+      },
+      {
+        "id": "terrace_steps_tread_04",
+        "y": -0.9,
+        "minXZ": [0, -33.85],
+        "maxXZ": [3, -33.5]
+      },
+      {
+        "id": "trail_a",
+        "y": 12,
+        "minXZ": [24.6, 8.75],
+        "maxXZ": [32.75, 13]
+      },
+      {
+        "id": "trail_neck",
+        "y": 12,
+        "minXZ": [24, 8.75],
+        "maxXZ": [24.6, 10]
+      },
+      {
+        "id": "tunnel_floor",
+        "y": -0.36,
+        "minXZ": [42.45, -25.4],
+        "maxXZ": [44, -23]
+      },
+      {
+        "id": "tunnel_floor_cave",
+        "y": -0.36,
+        "minXZ": [44, -25.4],
+        "maxXZ": [46.5, -23]
+      },
+      {
+        "id": "tunnel_steps_tread_01",
+        "y": -0.18,
+        "minXZ": [42.1, -25.4],
+        "maxXZ": [42.45, -23]
+      },
+      {
+        "id": "tunnel_steps_tread_02",
+        "y": 0,
+        "minXZ": [41.75, -25.4],
+        "maxXZ": [42.1, -23]
+      },
+      {
+        "id": "tunnel_steps_tread_03",
+        "y": 0.18,
+        "minXZ": [41.4, -25.4],
+        "maxXZ": [41.75, -23]
+      }
+    ],
+    "stepLinks": [
+      ["apron_steps_tread_01", "apron_steps_tread_02"],
+      ["apron_steps_tread_01", "ruin_apron"],
+      ["apron_steps_tread_02", "apron_steps_tread_03"],
+      ["apron_steps_tread_03", "apron_steps_tread_04"],
+      ["breach_steps_tread_01", "breach_steps_tread_02"],
+      ["breach_steps_tread_01", "shelf_a"],
+      ["breach_steps_tread_02", "breach_steps_tread_03"],
+      ["breach_steps_tread_03", "breach_steps_tread_04"],
+      ["breach_steps_tread_04", "breach_steps_tread_05"],
+      ["coast_steps_e_tread_01", "coast_steps_e_tread_02"],
+      ["coast_steps_e_tread_01", "coast_trail"],
+      ["coast_steps_e_tread_02", "coast_steps_e_tread_03"],
+      ["coast_steps_e_tread_03", "coast_steps_e_tread_04"],
+      ["coast_steps_e_tread_04", "coast_steps_e_tread_05"],
+      ["coast_steps_e_tread_05", "coast_steps_e_tread_06"],
+      ["coast_steps_e_tread_06", "coast_steps_e_tread_07"],
+      ["coast_steps_e_tread_07", "coast_steps_e_tread_08"],
+      ["coast_steps_e_tread_08", "coast_steps_e_tread_09"],
+      ["coast_steps_e_tread_09", "coast_steps_e_tread_10"],
+      ["coast_steps_e_tread_10", "coast_steps_e_tread_11"],
+      ["coast_steps_e_tread_11", "coast_steps_e_tread_12"],
+      ["coast_steps_e_tread_12", "coast_steps_e_tread_13"],
+      ["coast_steps_e_tread_13", "coast_steps_e_tread_14"],
+      ["coast_steps_w_tread_01", "coast_steps_w_tread_02"],
+      ["coast_steps_w_tread_01", "coast_trail"],
+      ["coast_steps_w_tread_02", "coast_steps_w_tread_03"],
+      ["coast_steps_w_tread_03", "coast_steps_w_tread_04"],
+      ["coast_steps_w_tread_04", "coast_steps_w_tread_05"],
+      ["coast_steps_w_tread_05", "coast_steps_w_tread_06"],
+      ["coast_steps_w_tread_06", "coast_steps_w_tread_07"],
+      ["coast_steps_w_tread_07", "coast_steps_w_tread_08"],
+      ["coast_steps_w_tread_08", "coast_steps_w_tread_09"],
+      ["coast_steps_w_tread_09", "coast_steps_w_tread_10"],
+      ["coast_steps_w_tread_10", "coast_steps_w_tread_11"],
+      ["coast_steps_w_tread_11", "coast_steps_w_tread_12"],
+      ["coast_steps_w_tread_12", "coast_steps_w_tread_13"],
+      ["coast_steps_w_tread_13", "coast_steps_w_tread_14"],
+      ["cove_shelf", "cove_steps_tread_01"],
+      ["cove_steps_tread_01", "cove_steps_tread_02"],
+      ["cove_steps_tread_02", "cove_steps_tread_03"],
+      ["cove_steps_tread_03", "cove_steps_tread_04"],
+      ["cove_steps_tread_04", "cove_steps_tread_05"],
+      ["deck_00", "f5_tread_01"],
+      ["deck_05", "gallery_stair_tread_01"],
+      ["deck_09", "portal_threshold"],
+      ["f1_tread_01", "f1_tread_02"],
+      ["f1_tread_01", "landing_1"],
+      ["f1_tread_02", "f1_tread_03"],
+      ["f1_tread_03", "f1_tread_04"],
+      ["f1_tread_04", "f1_tread_05"],
+      ["f1_tread_05", "f1_tread_06"],
+      ["f1_tread_06", "f1_tread_07"],
+      ["f1_tread_07", "f1_tread_08"],
+      ["f1_tread_08", "f1_tread_09"],
+      ["f1_tread_09", "f1_tread_10"],
+      ["f2_tread_01", "f2_tread_02"],
+      ["f2_tread_01", "landing_2"],
+      ["f2_tread_02", "f2_tread_03"],
+      ["f2_tread_03", "f2_tread_04"],
+      ["f2_tread_04", "f2_tread_05"],
+      ["f2_tread_05", "f2_tread_06"],
+      ["f2_tread_06", "f2_tread_07"],
+      ["f2_tread_07", "f2_tread_08"],
+      ["f2_tread_08", "f2_tread_09"],
+      ["f2_tread_09", "f2_tread_10"],
+      ["f2_tread_10", "f2_tread_11"],
+      ["f2_tread_11", "f2_tread_12"],
+      ["f2_tread_12", "f2_tread_13"],
+      ["f2_tread_13", "f2_tread_14"],
+      ["f2_tread_14", "f2_tread_15"],
+      ["f2_tread_15", "f2_tread_16"],
+      ["f3_tread_01", "f3_tread_02"],
+      ["f3_tread_01", "landing_3"],
+      ["f3_tread_02", "f3_tread_03"],
+      ["f3_tread_03", "f3_tread_04"],
+      ["f3_tread_04", "f3_tread_05"],
+      ["f3_tread_05", "f3_tread_06"],
+      ["f3_tread_06", "f3_tread_07"],
+      ["f3_tread_07", "f3_tread_08"],
+      ["f3_tread_08", "f3_tread_09"],
+      ["f3_tread_09", "f3_tread_10"],
+      ["f3_tread_10", "f3_tread_11"],
+      ["f3_tread_11", "f3_tread_12"],
+      ["f3_tread_12", "f3_tread_13"],
+      ["f3_tread_13", "f3_tread_14"],
+      ["f3_tread_14", "f3_tread_15"],
+      ["f3_tread_15", "f3_tread_16"],
+      ["f4_tread_01", "f4_tread_02"],
+      ["f4_tread_01", "landing_4"],
+      ["f4_tread_02", "f4_tread_03"],
+      ["f4_tread_03", "f4_tread_04"],
+      ["f4_tread_04", "f4_tread_05"],
+      ["f4_tread_05", "f4_tread_06"],
+      ["f4_tread_06", "f4_tread_07"],
+      ["f4_tread_07", "f4_tread_08"],
+      ["f4_tread_08", "f4_tread_09"],
+      ["f4_tread_09", "f4_tread_10"],
+      ["f4_tread_10", "f4_tread_11"],
+      ["f4_tread_11", "f4_tread_12"],
+      ["f4_tread_12", "f4_tread_13"],
+      ["f5_tread_01", "f5_tread_02"],
+      ["f5_tread_02", "f5_tread_03"],
+      ["f5_tread_03", "f5_tread_04"],
+      ["f5_tread_04", "f5_tread_05"],
+      ["f5_tread_05", "f5_tread_06"],
+      ["f5_tread_06", "f5_tread_07"],
+      ["f5_tread_07", "f5_tread_08"],
+      ["f5_tread_08", "f5_tread_09"],
+      ["f5_tread_09", "f5_tread_10"],
+      ["f5_tread_10", "f5_tread_11"],
+      ["f5_tread_11", "f5_tread_12"],
+      ["gallery_stair_tread_01", "gallery_stair_tread_02"],
+      ["gallery_stair_tread_02", "gallery_stair_tread_03"],
+      ["gallery_stair_tread_03", "gallery_stair_tread_04"],
+      ["gallery_stair_tread_04", "gallery_stair_tread_05"],
+      ["gallery_stair_tread_05", "gallery_stair_tread_06"],
+      ["head_steps_tread_01", "head_steps_tread_02"],
+      ["head_steps_tread_01", "headland_b"],
+      ["head_steps_tread_02", "head_steps_tread_03"],
+      ["head_steps_tread_03", "head_steps_tread_04"],
+      ["head_steps_tread_04", "head_steps_tread_05"],
+      ["head_steps_tread_05", "head_steps_tread_06"],
+      ["head_steps_tread_06", "head_steps_tread_07"],
+      ["head_steps_tread_07", "head_steps_tread_08"],
+      ["head_steps_tread_08", "head_steps_tread_09"],
+      ["head_steps_tread_09", "head_steps_tread_10"],
+      ["head_steps_tread_10", "head_steps_tread_11"],
+      ["head_steps_tread_11", "head_steps_tread_12"],
+      ["head_steps_tread_12", "head_steps_tread_13"],
+      ["head_steps_tread_13", "head_steps_tread_14"],
+      ["portal_apron", "portal_threshold"],
+      ["road", "sidewalk"],
+      ["ruin_apron", "terrace_steps_tread_01"],
+      ["shelf_b_00", "shelf_steps_tread_01"],
+      ["shelf_steps_tread_01", "shelf_steps_tread_02"],
+      ["shelf_steps_tread_02", "shelf_steps_tread_03"],
+      ["shelf_steps_tread_03", "shelf_steps_tread_04"],
+      ["terrace_steps_tread_01", "terrace_steps_tread_02"],
+      ["terrace_steps_tread_02", "terrace_steps_tread_03"],
+      ["terrace_steps_tread_03", "terrace_steps_tread_04"],
+      ["tunnel_floor", "tunnel_steps_tread_01"],
+      ["tunnel_steps_tread_01", "tunnel_steps_tread_02"],
+      ["tunnel_steps_tread_02", "tunnel_steps_tread_03"]
+    ],
+    "solids": [
+      {
+        "id": "apron_e",
+        "min": [8.6, -1.62, -36.3],
+        "max": [9.2, -0.42, -34.1]
+      },
+      {
+        "id": "apron_n",
+        "min": [-9.4, -1.62, -38.9],
+        "max": [8.6, -0.42, -38.3]
+      },
+      {
+        "id": "bastion_binoculars",
+        "min": [-18.27, 12, -11.62],
+        "max": [-17.73, 13.5, -11.08]
+      },
+      {
+        "id": "bastion_parapet_e",
+        "min": [-15, 12, -12.75],
+        "max": [-14.25, 13.12, -8.1]
+      },
+      {
+        "id": "bastion_parapet_n",
+        "min": [-21.75, 12, -12.75],
+        "max": [-14.25, 13.12, -12]
+      },
+      {
+        "id": "bastion_parapet_w",
+        "min": [-21.75, 12, -12.75],
+        "max": [-21, 13.12, -8.1]
+      },
+      {
+        "id": "bench_0",
+        "min": [0.5, 12, -3.6],
+        "max": [2.3, 12.9, -3.04]
+      },
+      {
+        "id": "bench_1",
+        "min": [-14.4, 12, -6.2],
+        "max": [-12.6, 12.9, -5.64]
+      },
+      {
+        "id": "bench_10",
+        "min": [-18.9, 12, -8.6],
+        "max": [-17.1, 12.9, -8.04]
+      },
+      {
+        "id": "bench_2",
+        "min": [-19.1483, 12, -1.7897],
+        "max": [-17.2654, 12.9, -0.6479]
+      },
+      {
+        "id": "bench_3",
+        "min": [-12.9, 12, 5.34],
+        "max": [-11.1, 12.9, 5.9]
+      },
+      {
+        "id": "bench_4",
+        "min": [-4.5, 12, -5.2],
+        "max": [-2.7, 12.9, -4.64]
+      },
+      {
+        "id": "bench_5",
+        "min": [-31.4, 12, -6.3],
+        "max": [-29.6, 12.9, -5.74]
+      },
+      {
+        "id": "bench_6",
+        "min": [-40.9, 12, -6.3],
+        "max": [-39.1, 12.9, -5.74]
+      },
+      {
+        "id": "bench_7",
+        "min": [-36.9, 12, 8.3],
+        "max": [-35.1, 12.9, 8.86]
+      },
+      {
+        "id": "bench_8",
+        "min": [26.1, 12, -4.9],
+        "max": [27.9, 12.9, -4.34]
+      },
+      {
+        "id": "bench_9",
+        "min": [29.5, 12, -4.9],
+        "max": [31.3, 12.9, -4.34]
+      },
+      {
+        "id": "bench_boulder_0",
+        "min": [11.4, -1.62, -51.98],
+        "max": [12.6, -0.685, -51.02]
+      },
+      {
+        "id": "bench_boulder_1",
+        "min": [30.98, -1.62, -52.4],
+        "max": [32.02, -0.855, -51.6]
+      },
+      {
+        "id": "bench_boulder_2",
+        "min": [41.44, -1.62, -41.94],
+        "max": [42.56, -0.77, -41.06]
+      },
+      {
+        "id": "bench_boulder_3",
+        "min": [36.52, -1.62, -52.2],
+        "max": [37.48, -0.855, -51.4]
+      },
+      {
+        "id": "bench_l3",
+        "min": [14.7, 4.44, -12.5],
+        "max": [16.5, 5.34, -11.94]
+      },
+      {
+        "id": "cave_blowhole_sill",
+        "min": [52, -0.36, -28.2],
+        "max": [55.8, 0.24, -27]
+      },
+      {
+        "id": "cave_channel_outlet",
+        "min": [51.8, -0.36, -27.4],
+        "max": [52.8, 0.04, -26.95]
+      },
+      {
+        "id": "cave_cobble_0",
+        "min": [47.16, -0.36, -26.61],
+        "max": [47.64, -0.21, -26.19]
+      },
+      {
+        "id": "cave_cobble_1",
+        "min": [49.6, -0.36, -22.075],
+        "max": [50, -0.235, -21.725]
+      },
+      {
+        "id": "cave_cobble_2",
+        "min": [55.72, -0.36, -26.545],
+        "max": [56.28, -0.185, -26.055]
+      },
+      {
+        "id": "cave_cobble_3",
+        "min": [59.88, -0.36, -22.48],
+        "max": [60.52, -0.16, -21.92]
+      },
+      {
+        "id": "cave_cobble_4",
+        "min": [60.12, -0.36, -26.445],
+        "max": [60.68, -0.185, -25.955]
+      },
+      {
+        "id": "cave_cobble_5",
+        "min": [53.024, -0.36, -22.154],
+        "max": [53.376, -0.25, -21.846]
+      },
+      {
+        "id": "cave_drain_sluice_0",
+        "min": [49.21, -0.36, -24.55],
+        "max": [50.02, 1.17, -23.95]
+      },
+      {
+        "id": "cave_drain_sluice_1",
+        "min": [49.48, -0.36, -25.83],
+        "max": [49.82, 1.5, -24.56]
+      },
+      {
+        "id": "cave_wall_e",
+        "min": [46.5, -0.36, -21.4],
+        "max": [62.2, 3.64, -20.2]
+      },
+      {
+        "id": "cave_wall_n",
+        "min": [61, -0.36, -28.2],
+        "max": [62.2, 3.64, -20.2]
+      },
+      {
+        "id": "cave_wall_s_e",
+        "min": [46.3, -0.36, -23],
+        "max": [47.1, 3.64, -20.2]
+      },
+      {
+        "id": "cave_wall_s_w",
+        "min": [46.3, -0.36, -28.2],
+        "max": [47.1, 3.64, -25.4]
+      },
+      {
+        "id": "cave_wall_w_a",
+        "min": [46.5, -0.36, -28.2],
+        "max": [52, 3.64, -27]
+      },
+      {
+        "id": "cave_wall_w_b",
+        "min": [55.8, -0.36, -28.2],
+        "max": [62.2, 3.64, -27]
+      },
+      {
+        "id": "chest_ledge",
+        "min": [57.5, -0.36, -25.6],
+        "max": [59, 0.62, -22.8]
+      },
+      {
+        "id": "cliff_house",
+        "min": [6.3, 12, -7.1],
+        "max": [20.1, 20.2, 2.9]
+      },
+      {
+        "id": "cliff_house_canopy_posts",
+        "min": [11.45, 12, 4.15],
+        "max": [15.65, 15.3, 4.35]
+      },
+      {
+        "id": "coast_bank_m",
+        "min": [-51.8, 9.48, -13],
+        "max": [-24, 10.88, -12.4]
+      },
+      {
+        "id": "coast_bank_w",
+        "min": [-56, 9.48, -13],
+        "max": [-54.2, 10.88, -12.4]
+      },
+      {
+        "id": "coast_bench_mid",
+        "min": [-37.9, 9.48, -18.9],
+        "max": [-36.1, 10.38, -18.34]
+      },
+      {
+        "id": "coast_bench_w",
+        "min": [-53.9, 9.48, -18.9],
+        "max": [-52.1, 10.38, -18.34]
+      },
+      {
+        "id": "coast_fence_0",
+        "min": [-56.08, 9.53, -14.93],
+        "max": [-55.92, 10.48, -12.92]
+      },
+      {
+        "id": "coast_fence_1",
+        "min": [-56.08, 9.53, -16.78],
+        "max": [-55.92, 10.48, -14.77]
+      },
+      {
+        "id": "coast_fence_10",
+        "min": [-50.08, 9.53, -15.48],
+        "max": [-47.92, 10.48, -15.32]
+      },
+      {
+        "id": "coast_fence_11",
+        "min": [-48.08, 9.53, -15.48],
+        "max": [-45.92, 10.48, -15.32]
+      },
+      {
+        "id": "coast_fence_12",
+        "min": [-46.08, 9.53, -15.48],
+        "max": [-43.92, 10.48, -15.32]
+      },
+      {
+        "id": "coast_fence_13",
+        "min": [-44.08, 9.53, -15.48],
+        "max": [-41.92, 10.48, -15.32]
+      },
+      {
+        "id": "coast_fence_14",
+        "min": [-42.08, 9.53, -15.48],
+        "max": [-39.92, 10.48, -15.32]
+      },
+      {
+        "id": "coast_fence_15",
+        "min": [-40.08, 9.53, -17.1467],
+        "max": [-39.92, 10.48, -15.32]
+      },
+      {
+        "id": "coast_fence_16",
+        "min": [-40.08, 9.53, -18.8133],
+        "max": [-39.92, 10.48, -16.9867]
+      },
+      {
+        "id": "coast_fence_17",
+        "min": [-40.08, 9.53, -20.48],
+        "max": [-39.92, 10.48, -18.6533]
+      },
+      {
+        "id": "coast_fence_18",
+        "min": [-40.08, 9.53, -20.48],
+        "max": [-37.92, 10.48, -20.32]
+      },
+      {
+        "id": "coast_fence_19",
+        "min": [-38.08, 9.53, -20.48],
+        "max": [-35.92, 10.48, -20.32]
+      },
+      {
+        "id": "coast_fence_2",
+        "min": [-56.08, 9.53, -18.63],
+        "max": [-55.92, 10.48, -16.62]
+      },
+      {
+        "id": "coast_fence_20",
+        "min": [-36.08, 9.53, -20.48],
+        "max": [-33.92, 10.48, -20.32]
+      },
+      {
+        "id": "coast_fence_21",
+        "min": [-34.08, 9.53, -20.48],
+        "max": [-33.92, 10.48, -18.6533]
+      },
+      {
+        "id": "coast_fence_22",
+        "min": [-34.08, 9.53, -18.8133],
+        "max": [-33.92, 10.48, -16.9867]
+      },
+      {
+        "id": "coast_fence_23",
+        "min": [-34.08, 9.53, -17.1467],
+        "max": [-33.92, 10.48, -15.32]
+      },
+      {
+        "id": "coast_fence_24",
+        "min": [-34.08, 9.53, -15.48],
+        "max": [-31.52, 10.48, -15.32]
+      },
+      {
+        "id": "coast_fence_25",
+        "min": [-31.68, 9.53, -15.48],
+        "max": [-29.12, 10.48, -15.32]
+      },
+      {
+        "id": "coast_fence_26",
+        "min": [-29.28, 9.53, -15.48],
+        "max": [-26.72, 10.48, -15.32]
+      },
+      {
+        "id": "coast_fence_27",
+        "min": [-26.88, 9.53, -15.48],
+        "max": [-24.32, 10.48, -15.32]
+      },
+      {
+        "id": "coast_fence_28",
+        "min": [-24.48, 9.53, -15.48],
+        "max": [-21.92, 10.48, -15.32]
+      },
+      {
+        "id": "coast_fence_29",
+        "min": [-22.08, 9.53, -15.48],
+        "max": [-21.92, 10.48, -12.92]
+      },
+      {
+        "id": "coast_fence_3",
+        "min": [-56.08, 9.53, -20.48],
+        "max": [-55.92, 10.48, -18.47]
+      },
+      {
+        "id": "coast_fence_4",
+        "min": [-56.08, 9.53, -20.48],
+        "max": [-53.92, 10.48, -20.32]
+      },
+      {
+        "id": "coast_fence_5",
+        "min": [-54.08, 9.53, -20.48],
+        "max": [-51.92, 10.48, -20.32]
+      },
+      {
+        "id": "coast_fence_6",
+        "min": [-52.08, 9.53, -20.48],
+        "max": [-49.92, 10.48, -20.32]
+      },
+      {
+        "id": "coast_fence_7",
+        "min": [-50.08, 9.53, -20.48],
+        "max": [-49.92, 10.48, -18.6533]
+      },
+      {
+        "id": "coast_fence_8",
+        "min": [-50.08, 9.53, -18.8133],
+        "max": [-49.92, 10.48, -16.9867]
+      },
+      {
+        "id": "coast_fence_9",
+        "min": [-50.08, 9.53, -17.1467],
+        "max": [-49.92, 10.48, -15.32]
+      },
+      {
+        "id": "coast_lamp_e",
+        "min": [-28.18, 9.48, -13.48],
+        "max": [-27.82, 13.08, -13.12]
+      },
+      {
+        "id": "coast_lamp_w",
+        "min": [-45.18, 9.48, -13.48],
+        "max": [-44.82, 13.08, -13.12]
+      },
+      {
+        "id": "coast_rail_e0_0",
+        "min": [-24.01, 10.46, -13.06],
+        "max": [-23.89, 13.58, -8.04]
+      },
+      {
+        "id": "coast_rail_e1_0",
+        "min": [-22.11, 10.46, -13.06],
+        "max": [-21.99, 13.58, -8.04]
+      },
+      {
+        "id": "coast_rail_w0_0",
+        "min": [-54.21, 10.46, -13.06],
+        "max": [-54.09, 13.58, -8.04]
+      },
+      {
+        "id": "coast_rail_w1_0",
+        "min": [-51.91, 10.46, -13.06],
+        "max": [-51.79, 13.58, -8.04]
+      },
+      {
+        "id": "coast_steps_e_cheek_l",
+        "min": [-22.22, 9.71, -13.05],
+        "max": [-22, 12.93, -8.1]
+      },
+      {
+        "id": "coast_steps_e_cheek_r",
+        "min": [-24, 9.71, -13.05],
+        "max": [-23.78, 12.93, -8.1]
+      },
+      {
+        "id": "coast_steps_w_cheek_l",
+        "min": [-52.02, 9.71, -13.05],
+        "max": [-51.8, 12.93, -8.1]
+      },
+      {
+        "id": "coast_steps_w_cheek_r",
+        "min": [-54.2, 9.71, -13.05],
+        "max": [-53.98, 12.93, -8.1]
+      },
+      {
+        "id": "coin_binoculars",
+        "min": [0.83, 12, -7.07],
+        "max": [1.37, 13.5, -6.53]
+      },
+      {
+        "id": "collapsed_stair_rubble",
+        "min": [55.8, -0.36, -21.4],
+        "max": [57.8, 0.54, -19.4]
+      },
+      {
+        "id": "copper_chest_body",
+        "min": [58.05, 0.6, -24.6],
+        "max": [58.62, 0.98, -23.8]
+      },
+      {
+        "id": "cove_boulder_0",
+        "min": [3.54, -0.9, -25.52],
+        "max": [4.26, -0.305, -24.88]
+      },
+      {
+        "id": "cove_boulder_1",
+        "min": [10.56, -0.9, -32.98],
+        "max": [11.24, -0.39, -32.42]
+      },
+      {
+        "id": "cove_edge_n",
+        "min": [3, -0.9, -34.1],
+        "max": [13.5, 0.3, -33.5]
+      },
+      {
+        "id": "cove_edge_s",
+        "min": [3, -0.9, -22.5],
+        "max": [13.5, 0.3, -21.9]
+      },
+      {
+        "id": "cove_wall_foot",
+        "min": [11.75, -0.9, -27.7],
+        "max": [13.45, 0.3, -22.5]
+      },
+      {
+        "id": "cove_wall_foot_n",
+        "min": [11.75, -0.9, -33.5],
+        "max": [13.45, 0.3, -29.7]
+      },
+      {
+        "id": "culvert",
+        "min": [-9.2, 11.1, -4.5],
+        "max": [-6.8, 12.6, 4.5]
+      },
+      {
+        "id": "cypress_00",
+        "min": [-20.34, 12, 4.86],
+        "max": [-19.66, 14.6, 5.54]
+      },
+      {
+        "id": "cypress_01",
+        "min": [-15.74, 12, 6.26],
+        "max": [-15.06, 14.6, 6.94]
+      },
+      {
+        "id": "cypress_02",
+        "min": [-11.94, 12, 2.26],
+        "max": [-11.26, 14.6, 2.94]
+      },
+      {
+        "id": "cypress_03",
+        "min": [-19.34, 12, -1.94],
+        "max": [-18.66, 14.6, -1.26]
+      },
+      {
+        "id": "cypress_04",
+        "min": [-13.74, 12, -3.54],
+        "max": [-13.06, 14.6, -2.86]
+      },
+      {
+        "id": "cypress_05",
+        "min": [-22.94, 12, -5.54],
+        "max": [-22.26, 14.6, -4.86]
+      },
+      {
+        "id": "cypress_06",
+        "min": [-28.34, 12, 2.66],
+        "max": [-27.66, 14.6, 3.34]
+      },
+      {
+        "id": "cypress_07",
+        "min": [-29.34, 12, -5.34],
+        "max": [-28.66, 14.6, -4.66]
+      },
+      {
+        "id": "cypress_08",
+        "min": [-34.84, 12, 6.16],
+        "max": [-34.16, 14.6, 6.84]
+      },
+      {
+        "id": "cypress_09",
+        "min": [-38.34, 12, -1.84],
+        "max": [-37.66, 14.6, -1.16]
+      },
+      {
+        "id": "cypress_10",
+        "min": [-42.84, 12, 3.66],
+        "max": [-42.16, 14.6, 4.34]
+      },
+      {
+        "id": "cypress_11",
+        "min": [-43.34, 12, -4.84],
+        "max": [-42.66, 14.6, -4.16]
+      },
+      {
+        "id": "cypress_12",
+        "min": [-32.84, 12, -1.34],
+        "max": [-32.16, 14.6, -0.66]
+      },
+      {
+        "id": "cypress_13",
+        "min": [-49.84, 12, 5.16],
+        "max": [-49.16, 14.6, 5.84]
+      },
+      {
+        "id": "cypress_14",
+        "min": [-53.84, 12, -3.34],
+        "max": [-53.16, 14.6, -2.66]
+      },
+      {
+        "id": "cypress_15",
+        "min": [-47.34, 12, -1.34],
+        "max": [-46.66, 14.6, -0.66]
+      },
+      {
+        "id": "cypress_16",
+        "min": [-56.34, 12, 5.66],
+        "max": [-55.66, 14.6, 6.34]
+      },
+      {
+        "id": "cypress_24",
+        "min": [33.66, 12, 5.66],
+        "max": [34.34, 14.6, 6.34]
+      },
+      {
+        "id": "cypress_25",
+        "min": [34.16, 12, -2.34],
+        "max": [34.84, 14.6, -1.66]
+      },
+      {
+        "id": "cypress_27",
+        "min": [47.66, 14.52, -12.34],
+        "max": [48.34, 17.12, -11.66]
+      },
+      {
+        "id": "cypress_28",
+        "min": [53.66, 14.52, -18.34],
+        "max": [54.34, 17.12, -17.66]
+      },
+      {
+        "id": "cypress_29",
+        "min": [59.66, 14.52, -13.34],
+        "max": [60.34, 17.12, -12.66]
+      },
+      {
+        "id": "door_cave_flood_door",
+        "min": [43.92, -0.36, -25.4],
+        "max": [44.08, 1.94, -23]
+      },
+      {
+        "id": "door_stairhead_gate",
+        "min": [-6.5, 12, -7.805],
+        "max": [-4.5, 13.6, -7.645]
+      },
+      {
+        "id": "f1_cheek_l",
+        "min": [-4.32, 10.43, -11.65],
+        "max": [-4.1, 12.93, -8.1]
+      },
+      {
+        "id": "f1_cheek_r",
+        "min": [-6.9, 10.43, -11.65],
+        "max": [-6.68, 12.93, -8.1]
+      },
+      {
+        "id": "f5_cheek_l",
+        "min": [24.05, 0.225, -18.45],
+        "max": [24.27, 2.455, -14.2]
+      },
+      {
+        "id": "f5_cheek_r",
+        "min": [21.67, 0.225, -18.45],
+        "max": [21.89, 2.455, -14.2]
+      },
+      {
+        "id": "gallery_back_wall",
+        "min": [25.2, 1.08, -12.6],
+        "max": [40.8, 4.08, -12.1]
+      },
+      {
+        "id": "gallery_end_e",
+        "min": [40.5, 0, -15.1],
+        "max": [40.9, 2.08, -12.1]
+      },
+      {
+        "id": "gallery_end_w",
+        "min": [25.1, 0, -15.1],
+        "max": [25.5, 2.08, -12.1]
+      },
+      {
+        "id": "gallery_front_e",
+        "min": [31.62, 0, -15.1],
+        "max": [40.5, 1.06, -14.85]
+      },
+      {
+        "id": "gallery_front_w",
+        "min": [25.5, 0, -15.1],
+        "max": [28.98, 1.06, -14.85]
+      },
+      {
+        "id": "gallery_pier_0",
+        "min": [25.96, 1.08, -15.14],
+        "max": [26.24, 1.53, -14.86]
+      },
+      {
+        "id": "gallery_pier_1",
+        "min": [27.56, 1.08, -15.14],
+        "max": [27.84, 2.03, -14.86]
+      },
+      {
+        "id": "gallery_pier_4",
+        "min": [32.36, 1.08, -15.14],
+        "max": [32.64, 2.03, -14.86]
+      },
+      {
+        "id": "gallery_pier_5",
+        "min": [33.96, 1.08, -15.14],
+        "max": [34.24, 2.03, -14.86]
+      },
+      {
+        "id": "gallery_pier_6",
+        "min": [35.56, 1.08, -15.14],
+        "max": [35.84, 1.53, -14.86]
+      },
+      {
+        "id": "gallery_pier_7",
+        "min": [37.16, 1.08, -15.14],
+        "max": [37.44, 2.03, -14.86]
+      },
+      {
+        "id": "gallery_pier_8",
+        "min": [38.76, 1.08, -15.14],
+        "max": [39.04, 2.03, -14.86]
+      },
+      {
+        "id": "gallery_pier_9",
+        "min": [40.36, 1.08, -15.14],
+        "max": [40.64, 1.53, -14.86]
+      },
+      {
+        "id": "gallery_stair_cheek_l",
+        "min": [31.18, 0.23, -17.25],
+        "max": [31.4, 1.76, -15.1]
+      },
+      {
+        "id": "gallery_stair_cheek_r",
+        "min": [29.2, 0.23, -17.25],
+        "max": [29.42, 1.76, -15.1]
+      },
+      {
+        "id": "gate_pier_0",
+        "min": [-6.9, 12, -8.12],
+        "max": [-6.5, 13.7, -7.33]
+      },
+      {
+        "id": "gate_pier_1",
+        "min": [-4.5, 12, -8.12],
+        "max": [-4.1, 13.7, -7.33]
+      },
+      {
+        "id": "head_b_bank_n",
+        "min": [41, 12, -7.4],
+        "max": [41.4, 13.4, 1.4]
+      },
+      {
+        "id": "head_b_bank_s",
+        "min": [41, 12, 4],
+        "max": [41.4, 13.4, 20.2]
+      },
+      {
+        "id": "head_b_corner_nw",
+        "min": [32, 12, -7.4],
+        "max": [32.75, 13.1, -6.75]
+      },
+      {
+        "id": "head_b_fence_n_0",
+        "min": [31.92, 12.05, -7.38],
+        "max": [34.355, 13, -7.22]
+      },
+      {
+        "id": "head_b_fence_n_1",
+        "min": [34.195, 12.05, -7.38],
+        "max": [36.63, 13, -7.22]
+      },
+      {
+        "id": "head_b_fence_n_2",
+        "min": [36.47, 12.05, -7.38],
+        "max": [38.905, 13, -7.22]
+      },
+      {
+        "id": "head_b_fence_n_3",
+        "min": [38.745, 12.05, -7.38],
+        "max": [41.18, 13, -7.22]
+      },
+      {
+        "id": "head_b_fence_s_0",
+        "min": [32.57, 12.05, 20.02],
+        "max": [34.8425, 13, 20.18]
+      },
+      {
+        "id": "head_b_fence_s_1",
+        "min": [34.6825, 12.05, 20.02],
+        "max": [36.955, 13, 20.18]
+      },
+      {
+        "id": "head_b_fence_s_2",
+        "min": [36.795, 12.05, 20.02],
+        "max": [39.0675, 13, 20.18]
+      },
+      {
+        "id": "head_b_fence_s_3",
+        "min": [38.9075, 12.05, 20.02],
+        "max": [41.18, 13, 20.18]
+      },
+      {
+        "id": "head_bench_b",
+        "min": [36.1, 12, -6.75],
+        "max": [37.9, 12.9, -6.19]
+      },
+      {
+        "id": "head_bench_bay",
+        "min": [55.7, 14.52, -24.2],
+        "max": [57.5, 15.42, -23.64]
+      },
+      {
+        "id": "head_bench_north",
+        "min": [69.94, 14.52, -3.9],
+        "max": [70.5, 15.42, -2.1]
+      },
+      {
+        "id": "head_boulder_0",
+        "min": [39.26, 12, 18.04],
+        "max": [40.14, 12.595, 18.76]
+      },
+      {
+        "id": "head_boulder_1",
+        "min": [46.84, 14.52, -9.72],
+        "max": [47.56, 15.03, -9.08]
+      },
+      {
+        "id": "head_boulder_2",
+        "min": [69.12, 14.52, -15.88],
+        "max": [70.08, 15.2, -15.12]
+      },
+      {
+        "id": "head_boulder_3",
+        "min": [58.88, 14.52, -24.58],
+        "max": [59.52, 14.9875, -24.02]
+      },
+      {
+        "id": "head_boulder_4",
+        "min": [46.76, 14.52, 20.3],
+        "max": [47.44, 15.03, 20.9]
+      },
+      {
+        "id": "head_c_fence_sea_0",
+        "min": [57.42, 14.57, -25.38],
+        "max": [59.8467, 15.52, -25.22]
+      },
+      {
+        "id": "head_c_fence_sea_1",
+        "min": [59.6867, 14.57, -25.38],
+        "max": [62.1133, 15.52, -25.22]
+      },
+      {
+        "id": "head_c_fence_sea_10",
+        "min": [71.02, 14.57, -15.9],
+        "max": [71.18, 15.52, -13.37]
+      },
+      {
+        "id": "head_c_fence_sea_11",
+        "min": [71.02, 14.57, -13.53],
+        "max": [71.18, 15.52, -11]
+      },
+      {
+        "id": "head_c_fence_sea_12",
+        "min": [71.02, 14.57, -11.16],
+        "max": [71.18, 15.52, -8.63]
+      },
+      {
+        "id": "head_c_fence_sea_13",
+        "min": [71.02, 14.57, -8.79],
+        "max": [71.18, 15.52, -6.26]
+      },
+      {
+        "id": "head_c_fence_sea_14",
+        "min": [71.02, 14.57, -6.42],
+        "max": [71.18, 15.52, -3.89]
+      },
+      {
+        "id": "head_c_fence_sea_15",
+        "min": [71.02, 14.57, -4.05],
+        "max": [71.18, 15.52, -1.52]
+      },
+      {
+        "id": "head_c_fence_sea_16",
+        "min": [71.02, 14.57, -1.68],
+        "max": [71.18, 15.52, 0.85]
+      },
+      {
+        "id": "head_c_fence_sea_17",
+        "min": [71.02, 14.57, 0.69],
+        "max": [71.18, 15.52, 3.22]
+      },
+      {
+        "id": "head_c_fence_sea_18",
+        "min": [71.02, 14.57, 3.06],
+        "max": [71.18, 15.52, 5.59]
+      },
+      {
+        "id": "head_c_fence_sea_19",
+        "min": [71.02, 14.57, 5.43],
+        "max": [71.18, 15.52, 7.96]
+      },
+      {
+        "id": "head_c_fence_sea_2",
+        "min": [61.9533, 14.57, -25.38],
+        "max": [64.38, 15.52, -25.22]
+      },
+      {
+        "id": "head_c_fence_sea_20",
+        "min": [71.02, 14.57, 7.8],
+        "max": [71.18, 15.52, 10.33]
+      },
+      {
+        "id": "head_c_fence_sea_21",
+        "min": [71.02, 14.57, 10.17],
+        "max": [71.18, 15.52, 12.7]
+      },
+      {
+        "id": "head_c_fence_sea_22",
+        "min": [71.02, 14.57, 12.54],
+        "max": [71.18, 15.52, 15.07]
+      },
+      {
+        "id": "head_c_fence_sea_23",
+        "min": [71.02, 14.57, 14.91],
+        "max": [71.18, 15.52, 17.44]
+      },
+      {
+        "id": "head_c_fence_sea_24",
+        "min": [71.02, 14.57, 17.28],
+        "max": [71.18, 15.52, 19.81]
+      },
+      {
+        "id": "head_c_fence_sea_25",
+        "min": [71.02, 14.57, 19.65],
+        "max": [71.18, 15.52, 22.18]
+      },
+      {
+        "id": "head_c_fence_sea_26",
+        "min": [68.72, 14.57, 22.02],
+        "max": [71.18, 15.52, 22.18]
+      },
+      {
+        "id": "head_c_fence_sea_27",
+        "min": [66.42, 14.57, 22.02],
+        "max": [68.88, 15.52, 22.18]
+      },
+      {
+        "id": "head_c_fence_sea_28",
+        "min": [64.12, 14.57, 22.02],
+        "max": [66.58, 15.52, 22.18]
+      },
+      {
+        "id": "head_c_fence_sea_29",
+        "min": [61.82, 14.57, 22.02],
+        "max": [64.28, 15.52, 22.18]
+      },
+      {
+        "id": "head_c_fence_sea_3",
+        "min": [64.22, 14.57, -25.38],
+        "max": [66.6467, 15.52, -25.22]
+      },
+      {
+        "id": "head_c_fence_sea_30",
+        "min": [59.52, 14.57, 22.02],
+        "max": [61.98, 15.52, 22.18]
+      },
+      {
+        "id": "head_c_fence_sea_31",
+        "min": [57.22, 14.57, 22.02],
+        "max": [59.68, 15.52, 22.18]
+      },
+      {
+        "id": "head_c_fence_sea_32",
+        "min": [54.92, 14.57, 22.02],
+        "max": [57.38, 15.52, 22.18]
+      },
+      {
+        "id": "head_c_fence_sea_33",
+        "min": [52.62, 14.57, 22.02],
+        "max": [55.08, 15.52, 22.18]
+      },
+      {
+        "id": "head_c_fence_sea_34",
+        "min": [50.32, 14.57, 22.02],
+        "max": [52.78, 15.52, 22.18]
+      },
+      {
+        "id": "head_c_fence_sea_35",
+        "min": [48.02, 14.57, 22.02],
+        "max": [50.48, 15.52, 22.18]
+      },
+      {
+        "id": "head_c_fence_sea_36",
+        "min": [45.72, 14.57, 22.02],
+        "max": [48.18, 15.52, 22.18]
+      },
+      {
+        "id": "head_c_fence_sea_4",
+        "min": [66.4867, 14.57, -25.38],
+        "max": [68.9133, 15.52, -25.22]
+      },
+      {
+        "id": "head_c_fence_sea_5",
+        "min": [68.7533, 14.57, -25.38],
+        "max": [71.18, 15.52, -25.22]
+      },
+      {
+        "id": "head_c_fence_sea_6",
+        "min": [71.02, 14.57, -25.38],
+        "max": [71.18, 15.52, -22.85]
+      },
+      {
+        "id": "head_c_fence_sea_7",
+        "min": [71.02, 14.57, -23.01],
+        "max": [71.18, 15.52, -20.48]
+      },
+      {
+        "id": "head_c_fence_sea_8",
+        "min": [71.02, 14.57, -20.64],
+        "max": [71.18, 15.52, -18.11]
+      },
+      {
+        "id": "head_c_fence_sea_9",
+        "min": [71.02, 14.57, -18.27],
+        "max": [71.18, 15.52, -15.74]
+      },
+      {
+        "id": "head_c_fence_sea_w_0",
+        "min": [45.72, 14.57, -25.38],
+        "max": [48.23, 15.52, -25.22]
+      },
+      {
+        "id": "head_c_fence_sea_w_1",
+        "min": [48.07, 14.57, -25.38],
+        "max": [50.58, 15.52, -25.22]
+      },
+      {
+        "id": "head_c_fence_w_0",
+        "min": [45.72, 14.57, 19.7575],
+        "max": [45.88, 15.52, 22.18]
+      },
+      {
+        "id": "head_c_fence_w_1",
+        "min": [45.72, 14.57, 17.495],
+        "max": [45.88, 15.52, 19.9175]
+      },
+      {
+        "id": "head_c_fence_w_2",
+        "min": [45.72, 14.57, 15.2325],
+        "max": [45.88, 15.52, 17.655]
+      },
+      {
+        "id": "head_c_fence_w_3",
+        "min": [45.72, 14.57, 12.97],
+        "max": [45.88, 15.52, 15.3925]
+      },
+      {
+        "id": "head_c_fence_w_4",
+        "min": [45.72, 14.57, 10.7075],
+        "max": [45.88, 15.52, 13.13]
+      },
+      {
+        "id": "head_c_fence_w_5",
+        "min": [45.72, 14.57, 8.445],
+        "max": [45.88, 15.52, 10.8675]
+      },
+      {
+        "id": "head_c_fence_w_6",
+        "min": [45.72, 14.57, 6.1825],
+        "max": [45.88, 15.52, 8.605]
+      },
+      {
+        "id": "head_c_fence_w_7",
+        "min": [45.72, 14.57, 3.92],
+        "max": [45.88, 15.52, 6.3425]
+      },
+      {
+        "id": "head_c_fence_wn_0",
+        "min": [45.72, 14.57, -0.905],
+        "max": [45.88, 15.52, 1.48]
+      },
+      {
+        "id": "head_c_fence_wn_1",
+        "min": [45.72, 14.57, -3.13],
+        "max": [45.88, 15.52, -0.745]
+      },
+      {
+        "id": "head_c_fence_wn_10",
+        "min": [45.72, 14.57, -23.155],
+        "max": [45.88, 15.52, -20.77]
+      },
+      {
+        "id": "head_c_fence_wn_11",
+        "min": [45.72, 14.57, -25.38],
+        "max": [45.88, 15.52, -22.995]
+      },
+      {
+        "id": "head_c_fence_wn_2",
+        "min": [45.72, 14.57, -5.355],
+        "max": [45.88, 15.52, -2.97]
+      },
+      {
+        "id": "head_c_fence_wn_3",
+        "min": [45.72, 14.57, -7.58],
+        "max": [45.88, 15.52, -5.195]
+      },
+      {
+        "id": "head_c_fence_wn_4",
+        "min": [45.72, 14.57, -9.805],
+        "max": [45.88, 15.52, -7.42]
+      },
+      {
+        "id": "head_c_fence_wn_5",
+        "min": [45.72, 14.57, -12.03],
+        "max": [45.88, 15.52, -9.645]
+      },
+      {
+        "id": "head_c_fence_wn_6",
+        "min": [45.72, 14.57, -14.255],
+        "max": [45.88, 15.52, -11.87]
+      },
+      {
+        "id": "head_c_fence_wn_7",
+        "min": [45.72, 14.57, -16.48],
+        "max": [45.88, 15.52, -14.095]
+      },
+      {
+        "id": "head_c_fence_wn_8",
+        "min": [45.72, 14.57, -18.705],
+        "max": [45.88, 15.52, -16.32]
+      },
+      {
+        "id": "head_c_fence_wn_9",
+        "min": [45.72, 14.57, -20.93],
+        "max": [45.88, 15.52, -18.545]
+      },
+      {
+        "id": "head_cypress_0",
+        "min": [50.66, 14.52, 14.66],
+        "max": [51.34, 17.12, 15.34]
+      },
+      {
+        "id": "head_cypress_1",
+        "min": [65.66, 14.52, 15.16],
+        "max": [66.34, 17.12, 15.84]
+      },
+      {
+        "id": "head_cypress_2",
+        "min": [64.16, 14.52, -19.84],
+        "max": [64.84, 17.12, -19.16]
+      },
+      {
+        "id": "head_cypress_3",
+        "min": [36.16, 12, 16.16],
+        "max": [36.84, 14.6, 16.84]
+      },
+      {
+        "id": "head_lamp_b",
+        "min": [40.02, 12, 4.57],
+        "max": [40.38, 15.6, 4.93]
+      },
+      {
+        "id": "head_lamp_bay",
+        "min": [50.17, 14.52, -24.68],
+        "max": [50.53, 18.12, -24.32]
+      },
+      {
+        "id": "head_lamp_c",
+        "min": [46.42, 14.52, 4.57],
+        "max": [46.78, 18.12, 4.93]
+      },
+      {
+        "id": "head_lamp_trail",
+        "min": [28.22, 12, 12.37],
+        "max": [28.58, 15.6, 12.73]
+      },
+      {
+        "id": "head_steps_cheek_l",
+        "min": [40.95, 12.23, 1.4],
+        "max": [45.9, 15, 1.62]
+      },
+      {
+        "id": "head_steps_cheek_r",
+        "min": [40.95, 12.23, 3.78],
+        "max": [45.9, 15, 4]
+      },
+      {
+        "id": "headland_bay_e",
+        "min": [57, 14.52, -27.9],
+        "max": [57.5, 15.57, -25.3]
+      },
+      {
+        "id": "headland_bay_n",
+        "min": [50.5, 14.52, -27.9],
+        "max": [57.5, 15.57, -27.4]
+      },
+      {
+        "id": "headland_bay_w",
+        "min": [50.5, 14.52, -27.9],
+        "max": [51, 15.57, -25.3]
+      },
+      {
+        "id": "headland_flagpole",
+        "min": [67.9, 14.52, 6.7],
+        "max": [68.9, 15.72, 7.7]
+      },
+      {
+        "id": "headland_sign_cliff",
+        "min": [46.15, 14.52, 0.55],
+        "max": [46.65, 15.82, 1.15]
+      },
+      {
+        "id": "headland_sign_trail",
+        "min": [24.95, 12, 12],
+        "max": [25.45, 13.7, 13]
+      },
+      {
+        "id": "litter_bin_0",
+        "min": [-3.2, 12, 7.1],
+        "max": [-2.6, 13, 7.7]
+      },
+      {
+        "id": "litter_bin_1",
+        "min": [8.7, 12, 7.1],
+        "max": [9.3, 13, 7.7]
+      },
+      {
+        "id": "litter_bin_2",
+        "min": [-16.3, 12, 7.1],
+        "max": [-15.7, 13, 7.7]
+      },
+      {
+        "id": "meadow_wall_n0",
+        "min": [-58.2, 12, -8.1],
+        "max": [-54.2, 13.1, -7.35]
+      },
+      {
+        "id": "meadow_wall_n1",
+        "min": [-51.8, 12, -8.1],
+        "max": [-24.2, 13.1, -7.35]
+      },
+      {
+        "id": "meadow_wall_s",
+        "min": [-58.75, 12, 10],
+        "max": [-24, 13.1, 10.75]
+      },
+      {
+        "id": "meadow_wall_w",
+        "min": [-58.75, 12, -8.1],
+        "max": [-58, 13.1, 10.75]
+      },
+      {
+        "id": "overlook_binoculars",
+        "min": [28.3539, 12, -5.6961],
+        "max": [29.0461, 13.5, -5.0039]
+      },
+      {
+        "id": "overlook_wall_e",
+        "min": [32, 12, -6.75],
+        "max": [32.75, 13.1, 8.75]
+      },
+      {
+        "id": "overlook_wall_n",
+        "min": [20.1, 12, -6.75],
+        "max": [32.75, 13.1, -6]
+      },
+      {
+        "id": "overlook_wall_s",
+        "min": [24, 12, 8],
+        "max": [32.75, 13.1, 8.75]
+      },
+      {
+        "id": "parapet_e",
+        "min": [-4.1, 12, -8.1],
+        "max": [6.4, 13.12, -7.35]
+      },
+      {
+        "id": "parapet_m",
+        "min": [-15, 12, -8.1],
+        "max": [-6.9, 13.12, -7.35]
+      },
+      {
+        "id": "parapet_w0",
+        "min": [-24.2, 12, -8.1],
+        "max": [-24, 13.12, -7.35]
+      },
+      {
+        "id": "parapet_w1",
+        "min": [-22, 12, -8.1],
+        "max": [-21, 13.12, -7.35]
+      },
+      {
+        "id": "planter_0",
+        "min": [3.2, 12, 0.4],
+        "max": [5.6, 12.8, 1.8]
+      },
+      {
+        "id": "planter_1",
+        "min": [-5.2, 12, 5.2],
+        "max": [-2.8, 12.8, 6.6]
+      },
+      {
+        "id": "planter_2",
+        "min": [-3.6, 12, -2.2],
+        "max": [-1.2, 12.8, -1]
+      },
+      {
+        "id": "portal_face_n",
+        "min": [40.55, 0, -26.8],
+        "max": [41, 3.7, -25.4]
+      },
+      {
+        "id": "portal_face_s",
+        "min": [40.55, 0, -23],
+        "max": [41, 3.7, -21.6]
+      },
+      {
+        "id": "rail_f2_0",
+        "min": [-1.66, 7.37, -14.21],
+        "max": [4.06, 11.3, -14.09]
+      },
+      {
+        "id": "rail_f3_0",
+        "min": [6.94, 4.49, -14.21],
+        "max": [12.66, 8.42, -14.09]
+      },
+      {
+        "id": "rail_f4_0",
+        "min": [16.94, 2.33, -14.21],
+        "max": [21.61, 5.54, -14.09]
+      },
+      {
+        "id": "rail_f5_0_0",
+        "min": [21.66, 0.225, -18.41],
+        "max": [21.78, 3.2, -14.19]
+      },
+      {
+        "id": "rail_f5_1_0",
+        "min": [24.16, 0.225, -18.41],
+        "max": [24.28, 3.2, -14.19]
+      },
+      {
+        "id": "rail_l1_0",
+        "min": [-6.91, 10.25, -14.41],
+        "max": [-6.79, 11.3, -11.59]
+      },
+      {
+        "id": "rail_l1_1",
+        "min": [-6.91, 10.25, -14.41],
+        "max": [-1.54, 11.3, -14.29]
+      },
+      {
+        "id": "rail_l2_0",
+        "min": [3.94, 7.37, -14.81],
+        "max": [7.01, 8.42, -14.69]
+      },
+      {
+        "id": "rail_l2_1",
+        "min": [6.89, 7.37, -14.81],
+        "max": [7.01, 8.42, -14.14]
+      },
+      {
+        "id": "rail_l3_0",
+        "min": [12.59, 4.49, -15.61],
+        "max": [12.71, 5.54, -14.14]
+      },
+      {
+        "id": "rail_l3_1",
+        "min": [12.59, 4.49, -15.61],
+        "max": [17.01, 5.54, -15.49]
+      },
+      {
+        "id": "rail_l3_2",
+        "min": [16.89, 4.49, -15.61],
+        "max": [17.01, 5.54, -14.14]
+      },
+      {
+        "id": "rail_l4_0",
+        "min": [24.29, 2.15, -14.26],
+        "max": [24.41, 3.2, -11.79]
+      },
+      {
+        "id": "road_back",
+        "min": [-24.6, 11.85, 19],
+        "max": [24.6, 14.25, 19.6]
+      },
+      {
+        "id": "rubble_0",
+        "min": [14.24, 0, -19.415],
+        "max": [14.96, 0.225, -18.785]
+      },
+      {
+        "id": "rubble_1",
+        "min": [24.62, 0, -33.845],
+        "max": [25.18, 0.175, -33.355]
+      },
+      {
+        "id": "rubble_2",
+        "min": [39.92, 0, -16.42],
+        "max": [40.88, 0.3, -15.58]
+      },
+      {
+        "id": "rubble_3",
+        "min": [40.18, 0, -33.88],
+        "max": [40.82, 0.2, -33.32]
+      },
+      {
+        "id": "rubble_4",
+        "min": [25.5, 0, -16.05],
+        "max": [26.3, 0.25, -15.35]
+      },
+      {
+        "id": "rubble_5",
+        "min": [35.78, 0, -15.88],
+        "max": [36.42, 0.2, -15.32]
+      },
+      {
+        "id": "rubble_6",
+        "min": [19.16, 0, -33.91],
+        "max": [19.64, 0.15, -33.49]
+      },
+      {
+        "id": "ruin_drum",
+        "min": [14.2, 0, -28.1],
+        "max": [14.95, 0.66, -27.1]
+      },
+      {
+        "id": "ruin_fragment_0",
+        "min": [14.255, 0, -23.196],
+        "max": [15.245, 0.36, -22.404]
+      },
+      {
+        "id": "ruin_fragment_1",
+        "min": [20.685, 0, -34.422],
+        "max": [22.115, 0.48, -33.278]
+      },
+      {
+        "id": "ruin_fragment_2",
+        "min": [29.85, 0, -34.34],
+        "max": [30.95, 0.4, -33.46]
+      },
+      {
+        "id": "ruin_n",
+        "min": [-8.8, -0.9, -34.1],
+        "max": [0, 0.3, -33.5]
+      },
+      {
+        "id": "ruin_pit_0",
+        "min": [-6.15, -2.02, -28.55],
+        "max": [-3.85, -0.4, -26.65]
+      },
+      {
+        "id": "ruin_pit_1",
+        "min": [-2.15, -2.02, -32.15],
+        "max": [0.15, -0.4, -30.25]
+      },
+      {
+        "id": "ruin_s",
+        "min": [-9.4, -0.9, -22.5],
+        "max": [3, 0.3, -21.9]
+      },
+      {
+        "id": "ruin_terrace_drum_0",
+        "min": [-2.95, -0.9, -25.95],
+        "max": [-1.85, -0.24, -24.85]
+      },
+      {
+        "id": "ruin_terrace_drum_1",
+        "min": [0.65, -0.9, -27.55],
+        "max": [1.75, -0.24, -26.45]
+      },
+      {
+        "id": "ruin_terrace_drum_2",
+        "min": [-5.05, -0.9, -32.55],
+        "max": [-3.95, -0.24, -31.45]
+      },
+      {
+        "id": "ruin_w",
+        "min": [-9.4, -1.62, -38.9],
+        "max": [-8.8, 0.3, -21.9]
+      },
+      {
+        "id": "ruin_wall_s",
+        "min": [-8.8, -0.9, -23.1],
+        "max": [0.6, 1, -22.5]
+      },
+      {
+        "id": "ruin_wall_w",
+        "min": [-8.8, -0.9, -31],
+        "max": [-8.2, 0.7, -24]
+      },
+      {
+        "id": "seawall_137",
+        "min": [13.75, 0, -35.5],
+        "max": [15, 1.6, -34.4]
+      },
+      {
+        "id": "seawall_170",
+        "min": [17, 0, -35.5],
+        "max": [35.2, 1.6, -34.4]
+      },
+      {
+        "id": "seawall_352",
+        "min": [35.2, 0, -35.5],
+        "max": [37.6, 1.1, -34.4]
+      },
+      {
+        "id": "seawall_376",
+        "min": [37.6, 0, -35.5],
+        "max": [41.2, 1.6, -34.4]
+      },
+      {
+        "id": "shelf_boulder_0",
+        "min": [32.84, -1.62, -45],
+        "max": [33.56, -1.0675, -44.4]
+      },
+      {
+        "id": "shelf_edge_d_e",
+        "min": [43, -1.62, -54],
+        "max": [44, -0.42, -39.4]
+      },
+      {
+        "id": "shelf_edge_d_s",
+        "min": [36, -1.62, -40],
+        "max": [43, -0.42, -39]
+      },
+      {
+        "id": "shelf_edge_e",
+        "min": [34, -1.62, -50.9],
+        "max": [36, -0.42, -37]
+      },
+      {
+        "id": "shelf_edge_n",
+        "min": [9, -1.62, -54],
+        "max": [44, -0.42, -53]
+      },
+      {
+        "id": "shelf_edge_s",
+        "min": [24, -1.62, -37],
+        "max": [34, -0.62, -35.5]
+      },
+      {
+        "id": "shelf_edge_w",
+        "min": [8.6, -1.62, -54],
+        "max": [10, 0.3, -38.3]
+      },
+      {
+        "id": "shelf_edge_w_s",
+        "min": [8.6, -1.62, -36.3],
+        "max": [10, 0.3, -36]
+      },
+      {
+        "id": "shelf_edge_wb",
+        "min": [10.6, -1.62, -45.5],
+        "max": [12, -0.42, -40]
+      },
+      {
+        "id": "shelf_rock_0",
+        "min": [12.8, -0.9, -37.55],
+        "max": [13.6, -0.65, -36.85]
+      },
+      {
+        "id": "shelf_rock_1",
+        "min": [21.48, -0.9, -38.88],
+        "max": [22.12, -0.7, -38.32]
+      },
+      {
+        "id": "shelf_rock_2",
+        "min": [30.06, -1.62, -43.985],
+        "max": [30.94, -1.345, -43.215]
+      },
+      {
+        "id": "shelf_rock_3",
+        "min": [25.32, -1.62, -44.745],
+        "max": [25.88, -1.445, -44.255]
+      },
+      {
+        "id": "shelf_rock_4",
+        "min": [18.64, -1.62, -45.115],
+        "max": [19.36, -1.395, -44.485]
+      },
+      {
+        "id": "sign_l2",
+        "min": [5.15, 7.32, -12.45],
+        "max": [6.17, 8.62, -12]
+      },
+      {
+        "id": "sluice_gate_1",
+        "min": [33.6, 0, -31.65],
+        "max": [34.5, 1.3, -31.15]
+      },
+      {
+        "id": "sluice_gate_2",
+        "min": [36.4, 0, -28.05],
+        "max": [37.3, 1.3, -27.55]
+      },
+      {
+        "id": "sluice_gate_3",
+        "min": [34.3, 0, -24.45],
+        "max": [35.2, 1.3, -23.95]
+      },
+      {
+        "id": "sluice_gate_4",
+        "min": [36.4, 0, -20.85],
+        "max": [37.3, 1.3, -20.35]
+      },
+      {
+        "id": "south_end_wall_a",
+        "min": [13.4, 0, -27.7],
+        "max": [14, 1.5, -18.2]
+      },
+      {
+        "id": "south_end_wall_b",
+        "min": [13.4, 0, -35.5],
+        "max": [14, 1.5, -29.7]
+      },
+      {
+        "id": "south_inland_e",
+        "min": [24.32, 0, -18.4],
+        "max": [25.5, 0.9, -17.6]
+      },
+      {
+        "id": "south_inland_w",
+        "min": [14, 0, -18.4],
+        "max": [21.62, 0.9, -17.9]
+      },
+      {
+        "id": "street_lamp_0",
+        "min": [-15.18, 12, 9.27],
+        "max": [-14.82, 16.6, 9.63]
+      },
+      {
+        "id": "street_lamp_1",
+        "min": [-0.18, 12, 9.27],
+        "max": [0.18, 16.6, 9.63]
+      },
+      {
+        "id": "street_lamp_2",
+        "min": [14.82, 12, 9.27],
+        "max": [15.18, 16.6, 9.63]
+      },
+      {
+        "id": "terrace_end_e",
+        "min": [24, 11.85, 10],
+        "max": [24.6, 13.2, 19]
+      },
+      {
+        "id": "terrace_end_w",
+        "min": [-24.6, 11.85, 10],
+        "max": [-24, 13.2, 19]
+      },
+      {
+        "id": "terrace_lamp_0",
+        "min": [-12.78, 12, -6.88],
+        "max": [-12.42, 15.6, -6.52]
+      },
+      {
+        "id": "terrace_lamp_1",
+        "min": [-3.38, 12, -6.88],
+        "max": [-3.02, 15.6, -6.52]
+      },
+      {
+        "id": "terrace_lamp_2",
+        "min": [3.52, 12, -6.88],
+        "max": [3.88, 15.6, -6.52]
+      },
+      {
+        "id": "terrace_lamp_3",
+        "min": [-17.68, 12, 2.32],
+        "max": [-17.32, 15.6, 2.68]
+      },
+      {
+        "id": "terrace_lamp_4",
+        "min": [-35.18, 12, -6.78],
+        "max": [-34.82, 15.6, -6.42]
+      },
+      {
+        "id": "terrace_lamp_5",
+        "min": [24.82, 12, -5.38],
+        "max": [25.18, 15.6, -5.02]
+      },
+      {
+        "id": "tide_gauge",
+        "min": [37.8, -1.8, -26.5],
+        "max": [38.4, 1.9, -25.9]
+      },
+      {
+        "id": "timeline_plinth",
+        "min": [-2.3, 12, -6.3],
+        "max": [-1, 13.1, -5.3]
+      },
+      {
+        "id": "trail_fence_s_0",
+        "min": [24.57, 12.05, 13.02],
+        "max": [26.73, 13, 13.18]
+      },
+      {
+        "id": "trail_fence_s_1",
+        "min": [26.57, 12.05, 13.02],
+        "max": [28.73, 13, 13.18]
+      },
+      {
+        "id": "trail_fence_s_2",
+        "min": [28.57, 12.05, 13.02],
+        "max": [30.73, 13, 13.18]
+      },
+      {
+        "id": "trail_fence_s_3",
+        "min": [30.57, 12.05, 13.02],
+        "max": [32.73, 13, 13.18]
+      },
+      {
+        "id": "trail_fence_s_4",
+        "min": [32.57, 12.05, 13.02],
+        "max": [32.73, 13, 15.5133]
+      },
+      {
+        "id": "trail_fence_s_5",
+        "min": [32.57, 12.05, 15.3533],
+        "max": [32.73, 13, 17.8467]
+      },
+      {
+        "id": "trail_fence_s_6",
+        "min": [32.57, 12.05, 17.6867],
+        "max": [32.73, 13, 20.18]
+      },
+      {
+        "id": "trail_lectern",
+        "min": [-11.1, 12, 6.25],
+        "max": [-9.9, 13.7, 6.75]
+      },
+      {
+        "id": "truss_stump_0_0",
+        "min": [26.48, 0, -19.73],
+        "max": [26.76, 1.9, -19.47]
+      },
+      {
+        "id": "truss_stump_0_1",
+        "min": [28.44, 0, -19.73],
+        "max": [28.72, 1.1, -19.47]
+      },
+      {
+        "id": "truss_stump_1_0",
+        "min": [26.48, 0, -22.73],
+        "max": [26.76, 2.6, -22.47]
+      },
+      {
+        "id": "truss_stump_1_1",
+        "min": [28.44, 0, -22.73],
+        "max": [28.72, 0.7, -22.47]
+      },
+      {
+        "id": "truss_stump_2_0",
+        "min": [26.48, 0, -26.33],
+        "max": [26.76, 1.5, -26.07]
+      },
+      {
+        "id": "truss_stump_2_1",
+        "min": [28.44, 0, -26.33],
+        "max": [28.72, 2.2, -26.07]
+      },
+      {
+        "id": "truss_stump_3_0",
+        "min": [26.48, 0, -29.13],
+        "max": [26.76, 0.9, -28.87]
+      },
+      {
+        "id": "truss_stump_3_1",
+        "min": [28.44, 0, -29.13],
+        "max": [28.72, 1.7, -28.87]
+      },
+      {
+        "id": "tunnel_wall_e",
+        "min": [40.7, -0.36, -25.7],
+        "max": [46.5, 3, -25.4]
+      },
+      {
+        "id": "tunnel_wall_w",
+        "min": [40.7, -0.36, -23],
+        "max": [46.5, 3, -22.7]
+      },
+      {
+        "id": "wayfarer_curb_kiosk",
+        "min": [5.3, 12, 6.55],
+        "max": [6.1, 13.9, 7.05]
+      },
+      {
+        "id": "wayfarer_lands_end",
+        "min": [4.18, 11.85, 10.22],
+        "max": [8.89, 13.71, 12.14]
+      }
+    ]
+  },
+  "doors": [
+    {
+      "doorId": "cave_flood_door",
+      "nodeName": "DOOR_cave_flood_door",
+      "solidId": "door_cave_flood_door",
+      "motion": {
+        "kind": "hinge",
+        "openYawRad": -1.5237
+      },
+      "fromZoneId": "zone_5a2_sutro_baths_ruins",
+      "toZoneId": "zone_5a3_basalt_sea_cave",
+      "transitionHotspotId": "hotspot_5a2_to_basalt_sea_cave"
+    },
+    {
+      "doorId": "stairhead_gate",
+      "nodeName": "DOOR_stairhead_gate",
+      "solidId": "door_stairhead_gate",
+      "motion": {
+        "kind": "hinge",
+        "openYawRad": -1.5237
+      },
+      "fromZoneId": "zone_5a1_lands_end_terrace",
+      "toZoneId": "zone_5a2_sutro_baths_ruins",
+      "transitionHotspotId": "hotspot_5a1_to_sutro_baths_stairs"
+    }
+  ],
+  "hotspots": [
+    {
+      "hotspotId": "hotspot_5a1_to_sutro_baths_stairs",
+      "zoneId": "zone_5a1_lands_end_terrace",
+      "position": [-5.5, 13.35, -7]
+    },
+    {
+      "hotspotId": "hotspot_5a2_to_basalt_sea_cave",
+      "zoneId": "zone_5a2_sutro_baths_ruins",
+      "position": [43.4, 0.99, -24.2]
+    },
+    {
+      "hotspotId": "hotspot_5a2_to_lands_end_terrace",
+      "zoneId": "zone_5a2_sutro_baths_ruins",
+      "position": [25.4, 1.35, -31.2]
+    }
+  ],
+  "cameraNodes": [
+    {
+      "zoneId": "zone_5a2_sutro_baths_ruins",
+      "nodeId": "node_5a2_stair_landing",
+      "position": [26.2, 1.65, -31.2],
+      "quaternion": [-0.1262, 0.6958, 0.1262, 0.6958]
+    }
+  ],
+  "lights": [
+    {
+      "id": "cave_blowhole_daylight",
+      "kind": "point",
+      "position": [53.9, 2.64, -28.6],
+      "color": "#bcd6ee",
+      "intensity": 4,
+      "distance": 8,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_5a3_basalt_sea_cave"]
+    },
+    {
+      "id": "cave_blowhole_hero_spot",
+      "kind": "spot",
+      "position": [53.9, 2.19, -30.6],
+      "target": [55.2, -0.36, -23.8],
+      "color": "#d6ebff",
+      "intensity": 75,
+      "distance": 15,
+      "angleRad": 0.68,
+      "castShadow": true,
+      "minTier": "ultra",
+      "zoneIds": ["zone_5a3_basalt_sea_cave"]
+    },
+    {
+      "id": "cave_blowhole_shaft",
+      "kind": "spot",
+      "position": [53.9, 2.84, -31.5],
+      "target": [53.9, -0.36, -24],
+      "color": "#cfe2f2",
+      "intensity": 18,
+      "distance": 12,
+      "angleRad": 0.55,
+      "castShadow": false,
+      "minTier": "laptop",
+      "zoneIds": ["zone_5a3_basalt_sea_cave"]
+    },
+    {
+      "id": "cave_channel_glint",
+      "kind": "point",
+      "position": [49, 3.8877, -24.2],
+      "color": "#8fd8f0",
+      "intensity": 2.2,
+      "distance": 6,
+      "castShadow": false,
+      "minTier": "laptop",
+      "zoneIds": ["zone_5a3_basalt_sea_cave"]
+    },
+    {
+      "id": "cave_chest_glow",
+      "kind": "point",
+      "position": [57, 3.83, -24.2],
+      "color": "#ffbd6b",
+      "intensity": 2.6,
+      "distance": 6,
+      "castShadow": false,
+      "minTier": "laptop",
+      "zoneIds": ["zone_5a3_basalt_sea_cave"]
+    },
+    {
+      "id": "cave_lamp_n",
+      "kind": "point",
+      "position": [60.1, 1.69, -21.61],
+      "color": "#ffc58a",
+      "intensity": 4.5,
+      "distance": 9,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_5a3_basalt_sea_cave"]
+    },
+    {
+      "id": "cave_lamp_s",
+      "kind": "point",
+      "position": [48.7, 1.69, -21.61],
+      "color": "#ffc58a",
+      "intensity": 4.5,
+      "distance": 9,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_5a3_basalt_sea_cave"]
+    },
+    {
+      "id": "coast_lamp_e",
+      "kind": "point",
+      "position": [-28, 13.03, -13.3],
+      "color": "#ffc58a",
+      "intensity": 5,
+      "distance": 9,
+      "castShadow": false,
+      "minTier": "laptop",
+      "zoneIds": ["zone_5a1_lands_end_terrace"],
+      "pool": {
+        "y": 9.48,
+        "radius": 8.52
+      },
+      "nightOnly": true
+    },
+    {
+      "id": "coast_lamp_w",
+      "kind": "point",
+      "position": [-45, 13.03, -13.3],
+      "color": "#ffc58a",
+      "intensity": 5,
+      "distance": 9,
+      "castShadow": false,
+      "minTier": "laptop",
+      "zoneIds": ["zone_5a1_lands_end_terrace"],
+      "pool": {
+        "y": 9.48,
+        "radius": 8.52
+      },
+      "nightOnly": true
+    },
+    {
+      "id": "descent_l1",
+      "kind": "point",
+      "position": [-3.9, 12.1, -11.95],
+      "color": "#ffc58a",
+      "intensity": 4,
+      "distance": 8,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_5a2_sutro_baths_ruins"],
+      "pool": {
+        "y": 10.38,
+        "radius": 4.128
+      },
+      "nightOnly": true
+    },
+    {
+      "id": "descent_l2",
+      "kind": "point",
+      "position": [5.5, 9.22, -12.15],
+      "color": "#ffc58a",
+      "intensity": 3.5,
+      "distance": 7,
+      "castShadow": false,
+      "minTier": "laptop",
+      "zoneIds": ["zone_5a2_sutro_baths_ruins"],
+      "pool": {
+        "y": 7.32,
+        "radius": 4.56
+      },
+      "nightOnly": true
+    },
+    {
+      "id": "descent_l3",
+      "kind": "point",
+      "position": [14.8, 6.34, -11.75],
+      "color": "#ffc58a",
+      "intensity": 4,
+      "distance": 8,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_5a2_sutro_baths_ruins"],
+      "pool": {
+        "y": 4.44,
+        "radius": 4.56
+      },
+      "nightOnly": true
+    },
+    {
+      "id": "descent_l4",
+      "kind": "point",
+      "position": [23, 4, -12.15],
+      "color": "#ffc58a",
+      "intensity": 3.5,
+      "distance": 7,
+      "castShadow": false,
+      "minTier": "laptop",
+      "zoneIds": ["zone_5a2_sutro_baths_ruins"],
+      "pool": {
+        "y": 2.1,
+        "radius": 4.56
+      },
+      "nightOnly": true
+    },
+    {
+      "id": "head_lamp_b",
+      "kind": "point",
+      "position": [40.2, 15.55, 4.75],
+      "color": "#ffc58a",
+      "intensity": 5,
+      "distance": 9,
+      "castShadow": false,
+      "minTier": "laptop",
+      "zoneIds": ["zone_5a1_lands_end_terrace"],
+      "pool": {
+        "y": 12,
+        "radius": 8.52
+      },
+      "nightOnly": true
+    },
+    {
+      "id": "head_lamp_bay",
+      "kind": "point",
+      "position": [50.35, 18.07, -24.5],
+      "color": "#ffc58a",
+      "intensity": 5,
+      "distance": 9,
+      "castShadow": false,
+      "minTier": "laptop",
+      "zoneIds": ["zone_5a1_lands_end_terrace"],
+      "pool": {
+        "y": 14.52,
+        "radius": 8.52
+      },
+      "nightOnly": true
+    },
+    {
+      "id": "head_lamp_c",
+      "kind": "point",
+      "position": [46.6, 18.07, 4.75],
+      "color": "#ffc58a",
+      "intensity": 5,
+      "distance": 9,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_5a1_lands_end_terrace"],
+      "pool": {
+        "y": 14.52,
+        "radius": 8.52
+      },
+      "nightOnly": true
+    },
+    {
+      "id": "head_lamp_trail",
+      "kind": "point",
+      "position": [28.4, 15.55, 12.55],
+      "color": "#ffc58a",
+      "intensity": 5,
+      "distance": 9,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_5a1_lands_end_terrace"],
+      "pool": {
+        "y": 12,
+        "radius": 8.52
+      },
+      "nightOnly": true
+    },
+    {
+      "id": "street_lamp_0",
+      "kind": "point",
+      "position": [-15, 16.55, 9.45],
+      "color": "#ffc58a",
+      "intensity": 5.5,
+      "distance": 10,
+      "castShadow": false,
+      "minTier": "laptop",
+      "zoneIds": ["zone_5a1_lands_end_terrace"],
+      "pool": {
+        "y": 12,
+        "radius": 9
+      },
+      "nightOnly": true
+    },
+    {
+      "id": "street_lamp_1",
+      "kind": "point",
+      "position": [0, 16.55, 9.45],
+      "color": "#ffc58a",
+      "intensity": 5.5,
+      "distance": 10,
+      "castShadow": false,
+      "minTier": "laptop",
+      "zoneIds": ["zone_5a1_lands_end_terrace"],
+      "pool": {
+        "y": 12,
+        "radius": 9
+      },
+      "nightOnly": true
+    },
+    {
+      "id": "street_lamp_2",
+      "kind": "point",
+      "position": [15, 16.55, 9.45],
+      "color": "#ffc58a",
+      "intensity": 5.5,
+      "distance": 10,
+      "castShadow": false,
+      "minTier": "laptop",
+      "zoneIds": ["zone_5a1_lands_end_terrace"],
+      "pool": {
+        "y": 12,
+        "radius": 9
+      },
+      "nightOnly": true
+    },
+    {
+      "id": "terrace_lamp_0",
+      "kind": "point",
+      "position": [-12.6, 15.55, -6.7],
+      "color": "#ffc58a",
+      "intensity": 5,
+      "distance": 9,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_5a1_lands_end_terrace"],
+      "pool": {
+        "y": 12,
+        "radius": 8.52
+      },
+      "nightOnly": true
+    },
+    {
+      "id": "terrace_lamp_1",
+      "kind": "point",
+      "position": [-3.2, 15.55, -6.7],
+      "color": "#ffc58a",
+      "intensity": 5,
+      "distance": 9,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_5a1_lands_end_terrace", "zone_5a2_sutro_baths_ruins"],
+      "pool": {
+        "y": 12,
+        "radius": 8.52
+      },
+      "nightOnly": true
+    },
+    {
+      "id": "terrace_lamp_2",
+      "kind": "point",
+      "position": [3.7, 15.55, -6.7],
+      "color": "#ffc58a",
+      "intensity": 5,
+      "distance": 9,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_5a1_lands_end_terrace", "zone_5a2_sutro_baths_ruins"],
+      "pool": {
+        "y": 12,
+        "radius": 8.52
+      },
+      "nightOnly": true
+    },
+    {
+      "id": "terrace_lamp_3",
+      "kind": "point",
+      "position": [-17.5, 15.55, 2.5],
+      "color": "#ffc58a",
+      "intensity": 5,
+      "distance": 9,
+      "castShadow": false,
+      "minTier": "laptop",
+      "zoneIds": ["zone_5a1_lands_end_terrace"],
+      "pool": {
+        "y": 12,
+        "radius": 8.52
+      },
+      "nightOnly": true
+    },
+    {
+      "id": "terrace_lamp_4",
+      "kind": "point",
+      "position": [-35, 15.55, -6.6],
+      "color": "#ffc58a",
+      "intensity": 5,
+      "distance": 9,
+      "castShadow": false,
+      "minTier": "laptop",
+      "zoneIds": ["zone_5a1_lands_end_terrace"],
+      "pool": {
+        "y": 12,
+        "radius": 8.52
+      },
+      "nightOnly": true
+    },
+    {
+      "id": "terrace_lamp_5",
+      "kind": "point",
+      "position": [25, 15.55, -5.2],
+      "color": "#ffc58a",
+      "intensity": 5,
+      "distance": 9,
+      "castShadow": false,
+      "minTier": "laptop",
+      "zoneIds": ["zone_5a1_lands_end_terrace"],
+      "pool": {
+        "y": 12,
+        "radius": 8.52
+      },
+      "nightOnly": true
+    },
+    {
+      "id": "tunnel_daylight",
+      "kind": "point",
+      "position": [42.6, 2.75, -24.2],
+      "color": "#bcd6ee",
+      "intensity": 2.5,
+      "distance": 7,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_5a2_sutro_baths_ruins", "zone_5a3_basalt_sea_cave"]
+    }
+  ],
+  "tierNodes": {
+    "laptopOnly": ["STATIC_cave_laptop_pbr_rock_4a4e4c", "STATIC_cave_laptop_pbr_rustedSteel_6b4a38", "STATIC_cave_laptop_pbr_wroughtIron_30353a", "STATIC_cave_sluice_laptop_pbr_brass_8f7446", "STATIC_cave_sluice_laptop_pbr_castIron_4a3a30", "STATIC_cave_sluice_laptop_pbr_rustedSteel_6b4a38", "STATIC_coast_laptop_emissive_3ad8e8", "STATIC_coast_laptop_emissive_d8262a", "STATIC_coast_laptop_emissive_fff0d8", "STATIC_coast_laptop_pbr_bark_5a4a3c", "STATIC_coast_laptop_pbr_bark_b3a892", "STATIC_coast_laptop_pbr_carPaint_ece9e2", "STATIC_coast_laptop_pbr_castIron_5f6b66", "STATIC_coast_laptop_pbr_concrete_6c7566", "STATIC_coast_laptop_pbr_concrete_8a877e", "STATIC_coast_laptop_pbr_concrete_a19c8f", "STATIC_coast_laptop_pbr_foliageCard_3c5131", "STATIC_coast_laptop_pbr_foliageCard_55662f", "STATIC_coast_laptop_pbr_foliageCard_56704a", "STATIC_coast_laptop_pbr_foliageCard_66755a", "STATIC_coast_laptop_pbr_foliage_4a5e3c", "STATIC_coast_laptop_pbr_foliage_75823f", "STATIC_coast_laptop_pbr_grass", "STATIC_coast_laptop_pbr_paintedTimber_c8bfa8", "STATIC_coast_laptop_pbr_rock_585c59", "STATIC_coast_laptop_pbr_rock_77726a", "STATIC_coast_laptop_pbr_rock_8a8173", "STATIC_coast_laptop_pbr_rustedSteel_6b4a38", "STATIC_coast_laptop_pbr_varnishedWood_6e5a44", "STATIC_coast_laptop_pbr_wroughtIron", "STATIC_coast_laptop_pbr_wroughtIron_2e3236", "STATIC_coast_laptop_pbr_wroughtIron_30353a"],
+    "ultraOnly": []
+  },
+  "chunks": [
+    {
+      "chunkId": "coast",
+      "nodes": ["DOOR_stairhead_gate", "PZLSTAND_puzzle_17_sutro_tide_sluice_wheel", "STATIC_coast_laptop_emissive_3ad8e8", "STATIC_coast_laptop_emissive_d8262a", "STATIC_coast_laptop_emissive_fff0d8", "STATIC_coast_laptop_pbr_bark_5a4a3c", "STATIC_coast_laptop_pbr_bark_b3a892", "STATIC_coast_laptop_pbr_carPaint_ece9e2", "STATIC_coast_laptop_pbr_castIron_5f6b66", "STATIC_coast_laptop_pbr_concrete_6c7566", "STATIC_coast_laptop_pbr_concrete_8a877e", "STATIC_coast_laptop_pbr_concrete_a19c8f", "STATIC_coast_laptop_pbr_foliageCard_3c5131", "STATIC_coast_laptop_pbr_foliageCard_55662f", "STATIC_coast_laptop_pbr_foliageCard_56704a", "STATIC_coast_laptop_pbr_foliageCard_66755a", "STATIC_coast_laptop_pbr_foliage_4a5e3c", "STATIC_coast_laptop_pbr_foliage_75823f", "STATIC_coast_laptop_pbr_grass", "STATIC_coast_laptop_pbr_paintedTimber_c8bfa8", "STATIC_coast_laptop_pbr_rock_585c59", "STATIC_coast_laptop_pbr_rock_77726a", "STATIC_coast_laptop_pbr_rock_8a8173", "STATIC_coast_laptop_pbr_rustedSteel_6b4a38", "STATIC_coast_laptop_pbr_varnishedWood_6e5a44", "STATIC_coast_laptop_pbr_wroughtIron", "STATIC_coast_laptop_pbr_wroughtIron_2e3236", "STATIC_coast_laptop_pbr_wroughtIron_30353a", "STATIC_coast_mobile_lamp_ffd6a0", "STATIC_coast_mobile_pbr_asphalt_4a4947", "STATIC_coast_mobile_pbr_bark_5a4a3c", "STATIC_coast_mobile_pbr_brass_8f7446", "STATIC_coast_mobile_pbr_castIron_2a2d2c", "STATIC_coast_mobile_pbr_castIron_4a3a30", "STATIC_coast_mobile_pbr_castIron_5f6b66", "STATIC_coast_mobile_pbr_concrete_6c7566", "STATIC_coast_mobile_pbr_concrete_8a877e", "STATIC_coast_mobile_pbr_concrete_8e8a80", "STATIC_coast_mobile_pbr_concrete_a19c8f", "STATIC_coast_mobile_pbr_foliageCard_3c5131", "STATIC_coast_mobile_pbr_foliageCard_66755a", "STATIC_coast_mobile_pbr_foliage_4a5e3c", "STATIC_coast_mobile_pbr_grass_75824f", "STATIC_coast_mobile_pbr_paintedTimber_2f3a40", "STATIC_coast_mobile_pbr_paintedTimber_4e6a5a", "STATIC_coast_mobile_pbr_paintedTimber_c8bfa8", "STATIC_coast_mobile_pbr_rock_4a4e4c", "STATIC_coast_mobile_pbr_rock_585c59", "STATIC_coast_mobile_pbr_rock_5d5e59", "STATIC_coast_mobile_pbr_rock_77726a", "STATIC_coast_mobile_pbr_rock_8a8173", "STATIC_coast_mobile_pbr_rustedSteel_6b4a38", "STATIC_coast_mobile_pbr_sand_6e5e46", "STATIC_coast_mobile_pbr_sand_a89c84", "STATIC_coast_mobile_pbr_stucco_d9d2c0", "STATIC_coast_mobile_pbr_varnishedWood_6e5a44", "STATIC_coast_mobile_pbr_wroughtIron", "STATIC_coast_mobile_pbr_wroughtIron_2e3236", "STATIC_coast_mobile_pbr_wroughtIron_30353a", "STATIC_coast_mobile_window_frost_f2d6a6"],
+      "visibleFromZones": ["zone_5a1_lands_end_terrace", "zone_5a2_sutro_baths_ruins"],
+      "stats": {
+        "mobile": {
+          "triangles": 61906,
+          "meshes": 34
+        },
+        "laptop": {
+          "triangles": 150042,
+          "meshes": 60
+        },
+        "ultra": {
+          "triangles": 150042,
+          "meshes": 60
+        }
+      }
+    },
+    {
+      "chunkId": "tunnel",
+      "nodes": ["DOOR_cave_flood_door", "STATIC_tunnel_mobile_pbr_castIron_4a3a30", "STATIC_tunnel_mobile_pbr_concrete_6c7566", "STATIC_tunnel_mobile_pbr_concrete_8e8a80", "STATIC_tunnel_mobile_pbr_concrete_a19c8f"],
+      "visibleFromZones": ["zone_5a1_lands_end_terrace", "zone_5a2_sutro_baths_ruins", "zone_5a3_basalt_sea_cave"],
+      "stats": {
+        "mobile": {
+          "triangles": 1746,
+          "meshes": 6
+        },
+        "laptop": {
+          "triangles": 1746,
+          "meshes": 6
+        },
+        "ultra": {
+          "triangles": 1746,
+          "meshes": 6
+        }
+      }
+    },
+    {
+      "chunkId": "cave",
+      "nodes": ["STATIC_cave_laptop_pbr_rock_4a4e4c", "STATIC_cave_laptop_pbr_rustedSteel_6b4a38", "STATIC_cave_laptop_pbr_wroughtIron_30353a", "STATIC_cave_mobile_emissive_3fa9a8", "STATIC_cave_mobile_emissive_ffd6a0", "STATIC_cave_mobile_pbr_concrete_6c7566", "STATIC_cave_mobile_pbr_concrete_a19c8f", "STATIC_cave_mobile_pbr_rock_4a4e4c", "STATIC_cave_mobile_pbr_rock_5d5e59", "STATIC_cave_mobile_pbr_rustedSteel_6b4a38", "STATIC_cave_mobile_pbr_varnishedWood_6e5a44"],
+      "visibleFromZones": ["zone_5a2_sutro_baths_ruins", "zone_5a3_basalt_sea_cave"],
+      "stats": {
+        "mobile": {
+          "triangles": 4718,
+          "meshes": 8
+        },
+        "laptop": {
+          "triangles": 7748,
+          "meshes": 11
+        },
+        "ultra": {
+          "triangles": 7748,
+          "meshes": 11
+        }
+      }
+    },
+    {
+      "chunkId": "cave_sluice",
+      "nodes": ["STATIC_cave_sluice_laptop_pbr_brass_8f7446", "STATIC_cave_sluice_laptop_pbr_castIron_4a3a30", "STATIC_cave_sluice_laptop_pbr_rustedSteel_6b4a38", "STATIC_cave_sluice_mobile_pbr_castIron_4a3a30", "STATIC_cave_sluice_mobile_pbr_rustedSteel_6b4a38"],
+      "visibleFromZones": ["zone_5a3_basalt_sea_cave"],
+      "stats": {
+        "mobile": {
+          "triangles": 1132,
+          "meshes": 2
+        },
+        "laptop": {
+          "triangles": 2536,
+          "meshes": 5
+        },
+        "ultra": {
+          "triangles": 2536,
+          "meshes": 5
+        }
+      }
+    }
+  ],
+  "stats": {
+    "mobile": {
+      "triangles": 69502,
+      "meshes": 50
+    },
+    "laptop": {
+      "triangles": 162072,
+      "meshes": 82
+    },
+    "ultra": {
+      "triangles": 162072,
+      "meshes": 82
+    }
+  }
+}

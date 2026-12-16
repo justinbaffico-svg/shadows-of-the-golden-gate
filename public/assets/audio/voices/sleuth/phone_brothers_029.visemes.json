@@ -1,0 +1,113 @@
+{
+  "lineId": "phone_brothers_029",
+  "speakerId": "sleuth",
+  "ttsContentHash": "563c367abca2020a772a86a6723e9940b898665c5f7cfa0fac8cce38f0769dcd",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e13f99b6469410af65f2894385c568c40db83f202e5c836a77b868fc89efbac2",
+    "listCostUsd": 0.00105625,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:07:02.546Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "How",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 219,
+      "word": "do",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 342,
+      "word": "Dante",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 649,
+      "word": "Castellano's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1386,
+      "word": "family",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1754,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1877,
+      "word": "Fisherman's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2552,
+      "word": "Wharf",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2859,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3043,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3289,
+      "word": "Bellamy's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3841,
+      "word": "Pacific",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4271,
+      "word": "Heights",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4701,
+      "word": "dynasty",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5131,
+      "word": "connect",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5561,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5807,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5930,
+      "word": "1907?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6216,
+      "mouthShape": "REST"
+    }
+  ]
+}

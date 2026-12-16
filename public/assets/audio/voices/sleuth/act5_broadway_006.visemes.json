@@ -1,0 +1,153 @@
+{
+  "lineId": "act5_broadway_006",
+  "speakerId": "sleuth",
+  "ttsContentHash": "f20b79872b05a97baf9cda9149de8e79ccb4e449bdc557d47299d2101d52ac6e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "fd97038a1233c1dc46e74d998911cb4639ccf4d90778e07903f77799290fc0bd",
+    "listCostUsd": 0.0013425,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:03:37.101Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Powerhouse",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 631,
+      "word": "bus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 810,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 929,
+      "word": "live—I'll",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1406,
+      "word": "pop",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1823,
+      "word": "cell's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2181,
+      "word": "fire-egress",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2777,
+      "word": "latch",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3075,
+      "word": "once",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3313,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3432,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3730,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4207,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4326,
+      "word": "away",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4564,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4802,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5040,
+      "word": "Citadel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5457,
+      "word": "grate.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5755,
+      "word": "Step",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5993,
+      "word": "away",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6231,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6469,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6648,
+      "word": "hatch,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6946,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7065,
+      "word": "Sterling!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7582,
+      "mouthShape": "REST"
+    }
+  ]
+}

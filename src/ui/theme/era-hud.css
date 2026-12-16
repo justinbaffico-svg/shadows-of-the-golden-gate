@@ -1,0 +1,400 @@
+/**
+ * Shadows of the Golden Gate — Era-Reactive Detective HUD Stylesheet (`src/ui/theme/era-hud.css`).
+ *
+ * Scoped cleanly to `.nd-hud-root` and `[data-era-theme]` so it never leaks or collides
+ * with 3D scene canvases or puzzle sub-trees.
+ *
+ * `EraThemeProvider` writes the colour / type / bevel tokens (`--hud-bg-*`, `--hud-accent-*`,
+ * `--hud-font-*` …) inline. This file layers the *materials* on top of them: brushed brass and
+ * hammered copper rims, french-polished mahogany grain, foxed parchment, and the gaslight
+ * vignette. Every texture is a CSS gradient or a tiny inline SVG tile, so the HUD costs zero
+ * triangles, zero draw calls and no texture downloads.
+ */
+
+/* ---------- Shared, era-independent tokens ---------- */
+
+[data-era-theme] {
+  --nd-safe-top: env(safe-area-inset-top, 0px);
+  --nd-safe-right: env(safe-area-inset-right, 0px);
+  --nd-safe-bottom: env(safe-area-inset-bottom, 0px);
+  --nd-safe-left: env(safe-area-inset-left, 0px);
+
+  --hud-ease-out: cubic-bezier(0.22, 0.9, 0.28, 1);
+  --hud-ease-settle: cubic-bezier(0.3, 1.35, 0.5, 1);
+  --hud-label-tracking: 0.14em;
+}
+
+/* ---------- 2026: Eastlake mahogany, brushed brass, crown glass & bay fog ---------- */
+
+[data-era-theme="2026"] {
+  --hud-metal: linear-gradient(
+    135deg,
+    #6a4c1c 0%,
+    #c89d54 16%,
+    #f6e2ab 31%,
+    #c2954b 47%,
+    #8b6428 61%,
+    #e8cb8a 79%,
+    #70511f 100%
+  );
+  --hud-metal-face: linear-gradient(180deg, #f3dc9c 0%, #dab466 36%, #bb8d42 64%, #a0752f 100%);
+  --hud-metal-ink: #2a1a0c;
+  --hud-metal-ink-highlight: rgba(255, 244, 210, 0.5);
+  --hud-accent-ink: var(--hud-accent-primary);
+  --hud-gilt-text: linear-gradient(180deg, #fbeec4 0%, #e6c17a 42%, #b98a3e 78%, #d9b56c 100%);
+
+  /* Horizontal mahogany figure: long, soft, dark streaks. */
+  --hud-surface-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='180'%3E%3Cfilter id='w' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.005 0.28' numOctaves='3' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.05 0 0 0 0 0.02 0 0 0 0 0.01 -1.25 0 0 0 0.7'/%3E%3C/filter%3E%3Crect width='360' height='180' filter='url(%23w)'/%3E%3C/svg%3E");
+  --hud-surface-sheen: linear-gradient(
+    168deg,
+    rgba(255, 226, 170, 0.1) 0%,
+    rgba(255, 226, 170, 0) 30%,
+    rgba(0, 0, 0, 0) 62%,
+    rgba(0, 0, 0, 0.22) 100%
+  );
+  --hud-surface-edge: radial-gradient(ellipse at 50% 50%, transparent 56%, rgba(8, 4, 2, 0.3) 100%);
+  --hud-frame-ornament: none, none, none, none;
+  --hud-frame-keyline: 0 0 0 1px rgba(8, 5, 3, 0.7), inset 0 0 0 1px rgba(255, 233, 184, 0.14);
+
+  --hud-btn-sheen: linear-gradient(180deg, rgba(255, 236, 196, 0.09) 0%, rgba(255, 236, 196, 0) 48%);
+  --hud-card-bg: rgba(10, 6, 4, 0.4);
+  --hud-card-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.55), 0 1px 0 rgba(255, 233, 184, 0.07);
+  --hud-well-bg: rgba(8, 5, 3, 0.55);
+
+  --hud-vignette: radial-gradient(ellipse 120% 100% at 50% 45%, transparent 58%, rgba(6, 10, 14, 0.42) 100%);
+  --hud-scrim: radial-gradient(ellipse at center, rgba(4, 7, 10, 0.55), rgba(4, 7, 10, 0.88));
+  --hud-transition-bg: radial-gradient(ellipse at 50% 60%, #0f171d 0%, #05080b 72%);
+}
+
+/* ---------- 1907: Amber gasolier, hammered copper rivets & ivory parchment ---------- */
+
+[data-era-theme="1907"] {
+  --hud-metal: linear-gradient(
+    135deg,
+    #5a2c16 0%,
+    #b86b43 17%,
+    #f2b88c 32%,
+    #a85a34 49%,
+    #7a3d20 63%,
+    #dc9a6e 80%,
+    #522712 100%
+  );
+  --hud-metal-face: linear-gradient(180deg, #f3c096 0%, #d58a58 38%, #b0653a 66%, #8f4c29 100%);
+  --hud-metal-ink: #2b1408;
+  --hud-metal-ink-highlight: rgba(255, 228, 196, 0.5);
+  /* Burnt-sienna ink: the amber accent is too pale to read as text on ivory. */
+  --hud-accent-ink: #8a4410;
+  --hud-gilt-text: linear-gradient(180deg, #a8571a 0%, #7a3a0c 100%);
+
+  /* Foxed drafting parchment: broad tea-stain mottling plus a fine paper tooth. */
+  --hud-surface-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='p' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.022' numOctaves='4' seed='5' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.27 0 0 0 0 0.1 -1 0 0 0 0.6'/%3E%3C/filter%3E%3Cfilter id='f' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' seed='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.3 0 0 0 0 0.18 0 0 0 0 0.08 -0.9 0 0 0 0.55'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23p)'/%3E%3Crect width='240' height='240' filter='url(%23f)'/%3E%3C/svg%3E");
+  --hud-surface-sheen: radial-gradient(ellipse 90% 70% at 50% 0%, rgba(255, 191, 92, 0.3), transparent 72%);
+  --hud-surface-edge: radial-gradient(ellipse at 50% 50%, transparent 58%, rgba(132, 82, 34, 0.22) 100%);
+  --hud-frame-ornament:
+    radial-gradient(circle at 9px 9px, #f3c59f 0.7px, var(--hud-rivet-color) 1.1px 2.3px, rgba(60, 28, 10, 0.5) 2.4px 3px, transparent 3.2px),
+    radial-gradient(circle at calc(100% - 9px) 9px, #f3c59f 0.7px, var(--hud-rivet-color) 1.1px 2.3px, rgba(60, 28, 10, 0.5) 2.4px 3px, transparent 3.2px),
+    radial-gradient(circle at 9px calc(100% - 9px), #f3c59f 0.7px, var(--hud-rivet-color) 1.1px 2.3px, rgba(60, 28, 10, 0.5) 2.4px 3px, transparent 3.2px),
+    radial-gradient(circle at calc(100% - 9px) calc(100% - 9px), #f3c59f 0.7px, var(--hud-rivet-color) 1.1px 2.3px, rgba(60, 28, 10, 0.5) 2.4px 3px, transparent 3.2px);
+  --hud-frame-keyline: 0 0 0 1px rgba(40, 18, 6, 0.75), inset 0 0 0 1px rgba(255, 250, 235, 0.5);
+
+  --hud-btn-sheen: linear-gradient(180deg, rgba(255, 255, 255, 0.4) 0%, rgba(255, 255, 255, 0) 52%);
+  --hud-card-bg: rgba(255, 251, 238, 0.5);
+  --hud-card-shadow: inset 0 1px 2px rgba(110, 68, 28, 0.28), 0 1px 0 rgba(255, 255, 255, 0.5);
+  --hud-well-bg: rgba(96, 58, 26, 0.16);
+
+  --hud-vignette: radial-gradient(
+    ellipse 115% 100% at 50% 40%,
+    rgba(255, 190, 102, 0.06) 0%,
+    transparent 46%,
+    rgba(64, 30, 8, 0.36) 82%,
+    rgba(24, 10, 2, 0.62) 100%
+  );
+  --hud-scrim: radial-gradient(ellipse at center, rgba(38, 20, 8, 0.55), rgba(12, 6, 2, 0.9));
+  --hud-transition-bg: radial-gradient(ellipse at 50% 45%, #3a200c 0%, #120803 76%);
+}
+
+/* ---------- lidar_forensics: 905nm cyan telemetry grid ---------- */
+
+[data-era-theme="lidar_forensics"] {
+  --hud-metal: linear-gradient(135deg, #00e5ff 0%, #0b8ea0 50%, #62f4ff 100%);
+  --hud-metal-face: linear-gradient(180deg, #62f4ff 0%, #00c4dc 100%);
+  --hud-metal-ink: #031820;
+  --hud-metal-ink-highlight: rgba(210, 252, 255, 0.4);
+  --hud-accent-ink: var(--hud-accent-primary);
+  --hud-gilt-text: linear-gradient(180deg, #c9fbff 0%, #00e5ff 100%);
+
+  --hud-surface-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Cpath d='M24 .5H.5V24' fill='none' stroke='rgb(0,229,255)' stroke-opacity='.07'/%3E%3C/svg%3E");
+  --hud-surface-sheen: linear-gradient(180deg, rgba(0, 229, 255, 0.07) 0%, rgba(0, 229, 255, 0) 40%);
+  --hud-surface-edge: none;
+  --hud-frame-ornament: none, none, none, none;
+  --hud-frame-keyline: 0 0 0 1px rgba(0, 10, 16, 0.8);
+
+  --hud-btn-sheen: linear-gradient(180deg, rgba(0, 229, 255, 0.08) 0%, rgba(0, 229, 255, 0) 60%);
+  --hud-card-bg: rgba(0, 229, 255, 0.05);
+  --hud-card-shadow: inset 0 0 0 1px rgba(0, 229, 255, 0.06);
+  --hud-well-bg: rgba(0, 10, 16, 0.6);
+
+  --hud-vignette: repeating-linear-gradient(180deg, rgba(0, 229, 255, 0.035) 0 1px, transparent 1px 4px);
+  --hud-scrim: radial-gradient(ellipse at center, rgba(2, 8, 12, 0.6), rgba(2, 8, 12, 0.92));
+  --hud-transition-bg: #02070b;
+}
+
+/* ---------- Root ---------- */
+
+.nd-hud-root {
+  color: var(--hud-text-primary);
+  font-family: var(--hud-font-body);
+  line-height: 1.45;
+  font-kerning: normal;
+  font-optical-sizing: auto;
+  font-variant-ligatures: common-ligatures;
+  font-variant-numeric: oldstyle-nums proportional-nums;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+  cursor: var(--hud-active-cursor, auto);
+  transition:
+    background-color var(--hud-transition-ms, 280ms) ease,
+    color var(--hud-transition-ms, 280ms) ease,
+    border-color var(--hud-transition-ms, 280ms) ease;
+}
+
+/* Dark ink on ivory wants the heavier default rasteriser; thin antialiasing washes it out. */
+.nd-hud-root[data-era-theme="1907"] {
+  -webkit-font-smoothing: auto;
+  -moz-osx-font-smoothing: auto;
+}
+
+.nd-hud-root[data-era-theme="lidar_forensics"] {
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+/* ---------- Frames: a metal rim around a textured panel ---------- */
+
+.nd-hud-frame {
+  position: relative;
+  border: 2px solid transparent;
+  border-radius: var(--hud-corner-radius, 8px);
+  color: var(--hud-text-primary);
+  /* Layers, top to bottom: 4 corner ornaments, polish sheen, edge shading, grain, panel
+     colour, then the metal — which only shows through the transparent border. */
+  background-color: var(--hud-bg-panel-primary);
+  background-image:
+    var(--hud-frame-ornament, none, none, none, none),
+    var(--hud-surface-sheen, none),
+    var(--hud-surface-edge, none),
+    var(--hud-surface-grain, none),
+    linear-gradient(165deg, var(--hud-bg-panel-primary) 0%, var(--hud-bg-panel-secondary) 100%),
+    var(--hud-metal, linear-gradient(var(--hud-border-outer-metal), var(--hud-border-outer-metal)));
+  background-origin: border-box;
+  background-clip:
+    padding-box, padding-box, padding-box, padding-box, padding-box, padding-box, padding-box,
+    padding-box, border-box;
+  background-repeat:
+    no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, repeat, no-repeat, no-repeat;
+  box-shadow: var(--hud-panel-shadow), var(--hud-bevel-inset-shadow), var(--hud-frame-keyline, 0 0 transparent);
+}
+
+/* 2026: beveled crown glass. Translucent, so the brass rim is drawn as a masked ring instead
+   of sitting underneath (where it would tint the glass). The solid border is the fallback. */
+.nd-hud-root[data-era-theme="2026"] .nd-hud-beveled-glass {
+  background:
+    linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.09) 0%,
+      rgba(159, 182, 198, 0.04) 46%,
+      rgba(12, 18, 24, 0.26) 100%
+    ),
+    var(--hud-bg-glass-surface);
+  -webkit-backdrop-filter: var(--hud-backdrop-filter);
+  backdrop-filter: var(--hud-backdrop-filter);
+  border: 1.5px solid var(--hud-border-outer-metal);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 244, 214, 0.38),
+    inset 1px 0 0 rgba(190, 212, 226, 0.2),
+    inset 0 -2px 6px rgba(8, 12, 16, 0.65),
+    0 0 0 1px rgba(6, 9, 12, 0.6),
+    var(--hud-panel-shadow);
+}
+
+.nd-hud-root[data-era-theme="2026"] .nd-hud-beveled-glass::before {
+  content: "";
+  position: absolute;
+  inset: -1.5px;
+  padding: 1.5px;
+  border-radius: inherit;
+  background: var(--hud-metal);
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#000 0 0) content-box exclude,
+    linear-gradient(#000 0 0);
+  pointer-events: none;
+}
+
+/* ---------- Type ---------- */
+
+.nd-hud-heading {
+  font-family: var(--hud-font-display);
+  font-weight: 700;
+  letter-spacing: var(--hud-letter-spacing-display);
+  font-variant-numeric: lining-nums;
+  text-wrap: balance;
+}
+
+.nd-hud-root[data-era-theme="1907"] .nd-hud-heading {
+  font-variant-ligatures: common-ligatures discretionary-ligatures;
+}
+
+/* ---------- Interaction ---------- */
+
+/* Accessible >= 44px hit target guarantee across Mouse, Mobile Touch & PS5 DualSense focus */
+.nd-hud-interactive {
+  min-width: var(--hud-hit-target-min, 44px);
+  min-height: var(--hud-hit-target-min, 44px);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  touch-action: manipulation;
+}
+
+.nd-hud-interactive:focus-visible {
+  outline: 2px solid var(--hud-accent-primary);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px var(--hud-accent-glow);
+}
+
+/* Chromium's :focus-visible follows native keyboard events. Gamepad focus is scripted. */
+html[data-input-modality="gamepad"]:not(:has(.nd-sleuth-cursor)) .nd-game-root
+  :is(button, input, select, textarea, summary, a[href], [tabindex]:not([tabindex="-1"])):focus {
+  outline: 3px solid var(--hud-accent-primary, #ffd889);
+  outline-offset: var(--nd-pad-focus-offset, 2px);
+  box-shadow: 0 0 0 2px #171419, 0 0 0 6px #171419;
+}
+
+/* ---------- Era arrival: the HUD re-dresses itself when the era changes ---------- */
+
+/* Each era uses a different animation name, so flipping `data-era-theme` restarts it. Fill is
+   `backwards` only: once settled, the plaques hold no filter, transform or stacking context. */
+.nd-hud-root[data-era-theme="2026"] .nd-hud-layer > :is(.nd-hud-frame, .nd-toolbar):not(.nd-focus-prompt) {
+  animation: nd-plaque-in 520ms var(--hud-ease-out) backwards;
+}
+
+.nd-hud-root[data-era-theme="1907"] .nd-hud-layer > :is(.nd-hud-frame, .nd-toolbar):not(.nd-focus-prompt) {
+  animation: nd-sepia-develop 1100ms ease-out backwards;
+}
+
+.nd-hud-root[data-era-theme="lidar_forensics"] .nd-hud-layer > :is(.nd-hud-frame, .nd-toolbar):not(.nd-focus-prompt) {
+  animation: nd-lidar-boot 360ms steps(9, end) backwards;
+}
+
+@keyframes nd-plaque-in {
+  from {
+    opacity: 0;
+    transform: translateY(var(--nd-plaque-shift, 6px));
+  }
+}
+
+/* A photographic plate coming up in the developer tray: blown-out sepia, then full tone. */
+@keyframes nd-sepia-develop {
+  0% {
+    opacity: 0;
+    filter: sepia(1) brightness(1.7) contrast(0.7) blur(2px);
+  }
+  45% {
+    opacity: 1;
+    filter: sepia(0.9) brightness(1.25) contrast(0.9) blur(0.4px);
+  }
+  100% {
+    opacity: 1;
+    filter: sepia(0) brightness(1) contrast(1) blur(0);
+  }
+}
+
+@keyframes nd-lidar-boot {
+  from {
+    opacity: 0;
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    opacity: 1;
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+/* The gas mantle never burns perfectly evenly. Opacity only, so it stays on the compositor. */
+@keyframes nd-gaslight-flicker {
+  0%,
+  100% {
+    opacity: 0.94;
+  }
+  7% {
+    opacity: 0.87;
+  }
+  9% {
+    opacity: 0.97;
+  }
+  23% {
+    opacity: 0.91;
+  }
+  41% {
+    opacity: 1;
+  }
+  43% {
+    opacity: 0.88;
+  }
+  46% {
+    opacity: 0.98;
+  }
+  68% {
+    opacity: 0.92;
+  }
+  84% {
+    opacity: 1;
+  }
+  87% {
+    opacity: 0.9;
+  }
+}
+
+@keyframes nd-vignette-in {
+  from {
+    opacity: 0;
+  }
+}
+
+.nd-hud-root[data-era-theme="1907"] .nd-hud-layer::before {
+  animation:
+    nd-vignette-in 1400ms ease-out backwards,
+    nd-gaslight-flicker 8s ease-in-out 1400ms infinite;
+}
+
+/* ---------- Transit map ---------- */
+
+@keyframes nd-route-dash-flow {
+  from {
+    stroke-dashoffset: 36;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.nd-transit-route-animated {
+  animation: nd-route-dash-flow 1.8s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nd-hud-root,
+  .nd-transit-route-animated,
+  .nd-hud-root .nd-hud-layer::before,
+  .nd-hud-root .nd-hud-layer > :is(.nd-hud-frame, .nd-toolbar) {
+    transition: none !important;
+    animation: none !important;
+  }
+}

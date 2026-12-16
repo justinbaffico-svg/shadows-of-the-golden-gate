@@ -1,0 +1,68 @@
+{
+  "lineId": "act2_vault_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "2189b74188a125c37cc0b264d6dfb4d1015298bbcd425ebcad49f7efd4905b95",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a449172cc7a736685149efabdeb075891b983db254a646f61f45c3556f7a116c",
+    "listCostUsd": 0.000399,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:59:32.225Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Better",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 407,
+      "word": "keep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 655,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 779,
+      "word": "sleeves",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "clear",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1523,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "idler",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "pulleys.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2741,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "lineId": "phone_cousins_late_011",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "ee61cce317f7b8e40c612d16e245a2995a3db1fa2c319dc8b807333878f4a681",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ebb4158cca5b7fc0ac1637c929b26fc47ca7d5b803ebe352559fb3e575e297c0",
+    "listCostUsd": 0.003392,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-12-14T17:05:45.214Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 281,
+      "word": "set",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 465,
+      "word": "both",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 711,
+      "word": "steam",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1018,
+      "word": "governors",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1570,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1693,
+      "word": "11",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1816,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2000,
+      "word": "raise",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2307,
+      "word": "both",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2553,
+      "word": "shunt",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2860,
+      "word": "field",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3167,
+      "word": "rheostats",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3719,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3842,
+      "word": "29",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3965,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4088,
+      "word": "Dynamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4456,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4579,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4763,
+      "word": "Dynamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5131,
+      "word": "B",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5254,
+      "word": "hold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5500,
+      "word": "steady",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5868,
+      "word": "side-by-side",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6482,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6605,
+      "word": "115V,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6851,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7035,
+      "word": "throw",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7342,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7526,
+      "word": "center",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7894,
+      "word": "copper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8262,
+      "word": "paralleling",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8937,
+      "word": "knife",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9244,
+      "word": "switch!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9652,
+      "mouthShape": "REST"
+    }
+  ]
+}

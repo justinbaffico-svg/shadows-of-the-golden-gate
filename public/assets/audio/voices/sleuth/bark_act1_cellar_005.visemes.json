@@ -1,0 +1,158 @@
+{
+  "lineId": "bark_act1_cellar_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "a3d5586efbf27738a164c46286398990c8b8773809d13f63642d7c4dedc2f484",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "020ca619249711c3195cde771ad05d442ee1b3ade4314ab14b525a567cb00024",
+    "listCostUsd": 0.00151625,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:04:06.702Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hmm...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 219,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 465,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 588,
+      "word": "that.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 834,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1080,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1203,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1387,
+      "word": "magnetic",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1878,
+      "word": "alarm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2185,
+      "word": "contact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2615,
+      "word": "above",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2922,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3106,
+      "word": "cellar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3474,
+      "word": "tradesman",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4026,
+      "word": "door—someone",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4701,
+      "word": "unclipped",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5253,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5437,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5744,
+      "word": "reed",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5990,
+      "word": "bracket",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6420,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6666,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6850,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7218,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7464,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7587,
+      "word": "pocket",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7955,
+      "word": "screwdriver!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8670,
+      "mouthShape": "REST"
+    }
+  ]
+}

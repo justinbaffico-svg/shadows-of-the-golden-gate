@@ -1,0 +1,173 @@
+{
+  "lineId": "phone_client_028",
+  "speakerId": "client",
+  "ttsContentHash": "517db8885982c41a34b0b52986308e69162a6f809e4199612a0380b823cc0ec4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b04b39c7faf715f00c8ba5259482ae8defcd480ae908175534a72e6f96599b2e",
+    "listCostUsd": 0.001743,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:09:02.192Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Take",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 291,
+      "word": "Dante's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 738,
+      "word": "helm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 994,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1378,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1570,
+      "word": "bay,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1762,
+      "word": "Nancy,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2082,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2274,
+      "word": "bring",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2594,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2914,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3617,
+      "word": "Triad",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3937,
+      "word": "home—not",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4384,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4512,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4640,
+      "word": "private",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5087,
+      "word": "Geneva",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5471,
+      "word": "vault",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5791,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5919,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6047,
+      "word": "fraudulent",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6686,
+      "word": "startup",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7133,
+      "word": "stage,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7453,
+      "word": "but",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7645,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7773,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7965,
+      "word": "people",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8349,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8477,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8669,
+      "word": "Francisco!",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9284,
+      "mouthShape": "REST"
+    }
+  ]
+}

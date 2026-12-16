@@ -1,0 +1,168 @@
+{
+  "lineId": "act5_broadway_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "eca1ea9ec65e9066eaa3e449e3cfe6b21525e20aa2e2ac4b4aaa8e3cad3874e9",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "4392c73c4812c799d2ae0a07ac0a846869486a941a8648a5402e50ee82d47d8a",
+    "listCostUsd": 0.0017055,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:03:36.938Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "For",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 219,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 403,
+      "word": "record,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 771,
+      "word": "Mira:",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1017,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1201,
+      "word": "wired",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1508,
+      "word": "edge-AI",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1876,
+      "word": "cameras",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2306,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2490,
+      "word": "Prof.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2736,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3166,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3841,
+      "word": "cloned",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4209,
+      "word": "voice",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4516,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4762,
+      "word": "Otis's",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5130,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5376,
+      "word": "Penny",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5683,
+      "word": "Arcade",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6051,
+      "word": "machine,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6481,
+      "word": "tapped",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6849,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7033,
+      "word": "600-volt",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7463,
+      "word": "cable",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7770,
+      "word": "vault,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8077,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8261,
+      "word": "spoofed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8691,
+      "word": "Dante's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9121,
+      "word": "boats.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9468,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+[
+  {
+    "host": "campaign",
+    "device": "controller",
+    "mode": "amateur",
+    "n": 1,
+    "solved": true,
+    "view": "panel"
+  },
+  {
+    "host": "isolated preview",
+    "device": "mouse",
+    "mode": "amateur",
+    "n": 1,
+    "solved": true,
+    "view": "panel"
+  },
+  {
+    "host": "isolated preview",
+    "device": "touch",
+    "mode": "amateur",
+    "n": 1,
+    "solved": true,
+    "view": "panel"
+  },
+  {
+    "host": "campaign",
+    "device": "controller",
+    "mode": "master",
+    "n": 1,
+    "solved": true,
+    "view": "panel"
+  },
+  {
+    "host": "isolated preview",
+    "device": "mouse",
+    "mode": "master",
+    "n": 1,
+    "solved": true,
+    "view": "panel"
+  },
+  {
+    "host": "isolated preview",
+    "device": "touch",
+    "mode": "master",
+    "n": 1,
+    "solved": true,
+    "view": "panel"
+  },
+  {
+    "host": "campaign",
+    "device": "controller",
+    "mode": "amateur",
+    "n": 2,
+    "solved": true,
+    "view": "panel"
+  },
+  {
+    "host": "isolated preview",
+    "device": "mouse",
+    "mode": "amateur",
+    "n": 2,
+    "solved": true,
+    "view": "panel"
+  },
+  {
+    "host": "isolated preview",
+    "device": "touch",
+    "mode": "amateur",
+    "n": 2,
+    "solved": true,
+    "view": "panel"
+  },
+  {
+    "host": "campaign",
+    "device": "controller",
+    "mode": "master",
+    "n": 2,
+    "solved": true,
+    "view": "panel"
+  },
+  {
+    "host": "isolated preview",
+    "device": "mouse",
+    "mode": "master",
+    "n": 2,
+    "solved": true,
+    "view": "panel"
+  },
+  {
+    "host": "isolated preview",
+    "device": "touch",
+    "mode": "master",
+    "n": 2,
+    "solved": true,
+    "view": "panel"
+  },
+  {
+    "host": "campaign",
+    "device": "controller",
+    "mode": "amateur",
+    "n": 11,
+    "solved": true,
+    "view": "panel"
+  },
+  {
+    "host": "isolated preview",
+    "device": "mouse",
+    "mode": "amateur",
+    "n": 11,
+    "solved": true,
+    "view": "panel"
+  },
+  {
+    "host": "isolated preview",
+    "device": "touch",
+    "mode": "amateur",
+    "n": 11,
+    "solved": true,
+    "view": "panel"
+  },
+  {
+    "host": "campaign",
+    "device": "controller",
+    "mode": "master",
+    "n": 11,
+    "solved": true,
+    "view": "panel"
+  },
+  {
+    "host": "isolated preview",
+    "device": "mouse",
+    "mode": "master",
+    "n": 11,
+    "solved": true,
+    "view": "panel"
+  },
+  {
+    "host": "isolated preview",
+    "device": "touch",
+    "mode": "master",
+    "n": 11,
+    "solved": true,
+    "view": "panel"
+  },
+  {
+    "host": "campaign",
+    "device": "controller",
+    "mode": "amateur",
+    "n": 15,
+    "solved": true,
+    "view": "panel"
+  },
+  {
+    "host": "isolated preview",
+    "device": "mouse",
+    "mode": "amateur",
+    "n": 15,
+    "solved": true,
+    "view": "panel"
+  },
+  {
+    "host": "isolated preview",
+    "device": "touch",
+    "mode": "amateur",
+    "n": 15,
+    "solved": true,
+    "view": "panel"
+  },
+  {
+    "host": "campaign",
+    "device": "controller",
+    "mode": "master",
+    "n": 15,
+    "solved": true,
+    "view": "panel"
+  },
+  {
+    "host": "isolated preview",
+    "device": "mouse",
+    "mode": "master",
+    "n": 15,
+    "solved": true,
+    "view": "panel"
+  },
+  {
+    "host": "isolated preview",
+    "device": "touch",
+    "mode": "master",
+    "n": 15,
+    "solved": true,
+    "view": "panel"
+  },
+  {
+    "host": "campaign",
+    "device": "controller",
+    "mode": "amateur",
+    "n": 21,
+    "solved": true,
+    "view": "panel"
+  },
+  {
+    "host": "isolated preview",
+    "device": "mouse",
+    "mode": "amateur",
+    "n": 21,
+    "solved": true,
+    "view": "panel"
+  },
+  {
+    "host": "isolated preview",
+    "device": "touch",
+    "mode": "amateur",
+    "n": 21,
+    "solved": true,
+    "view": "panel"
+  },
+  {
+    "host": "campaign",
+    "device": "controller",
+    "mode": "master",
+    "n": 21,
+    "solved": true,
+    "view": "panel"
+  },
+  {
+    "host": "isolated preview",
+    "device": "mouse",
+    "mode": "master",
+    "n": 21,
+    "solved": true,
+    "view": "panel"
+  },
+  {
+    "host": "isolated preview",
+    "device": "touch",
+    "mode": "master",
+    "n": 21,
+    "solved": true,
+    "view": "panel"
+  },
+  {
+    "host": "campaign",
+    "device": "controller",
+    "mode": "amateur",
+    "n": 1,
+    "solved": true,
+    "view": "world"
+  },
+  {
+    "host": "campaign",
+    "device": "mouse",
+    "mode": "amateur",
+    "n": 1,
+    "solved": true,
+    "view": "world"
+  },
+  {
+    "host": "campaign",
+    "device": "touch",
+    "mode": "amateur",
+    "n": 1,
+    "solved": true,
+    "view": "world"
+  },
+  {
+    "host": "campaign",
+    "device": "controller",
+    "mode": "master",
+    "n": 1,
+    "solved": true,
+    "view": "world"
+  },
+  {
+    "host": "campaign",
+    "device": "mouse",
+    "mode": "master",
+    "n": 1,
+    "solved": true,
+    "view": "world"
+  },
+  {
+    "host": "campaign",
+    "device": "touch",
+    "mode": "master",
+    "n": 1,
+    "solved": true,
+    "view": "world"
+  },
+  {
+    "host": "campaign",
+    "device": "controller",
+    "mode": "amateur",
+    "n": 2,
+    "solved": true,
+    "view": "world"
+  },
+  {
+    "host": "campaign",
+    "device": "mouse",
+    "mode": "amateur",
+    "n": 2,
+    "solved": true,
+    "view": "world"
+  },
+  {
+    "host": "campaign",
+    "device": "touch",
+    "mode": "amateur",
+    "n": 2,
+    "solved": true,
+    "view": "world"
+  },
+  {
+    "host": "campaign",
+    "device": "controller",
+    "mode": "master",
+    "n": 2,
+    "solved": true,
+    "view": "world"
+  },
+  {
+    "host": "campaign",
+    "device": "mouse",
+    "mode": "master",
+    "n": 2,
+    "solved": true,
+    "view": "world"
+  },
+  {
+    "host": "campaign",
+    "device": "touch",
+    "mode": "master",
+    "n": 2,
+    "solved": true,
+    "view": "world"
+  },
+  {
+    "host": "campaign",
+    "device": "controller",
+    "mode": "amateur",
+    "n": 21,
+    "solved": true,
+    "view": "world"
+  },
+  {
+    "host": "campaign",
+    "device": "mouse",
+    "mode": "amateur",
+    "n": 21,
+    "solved": true,
+    "view": "world"
+  },
+  {
+    "host": "campaign",
+    "device": "touch",
+    "mode": "amateur",
+    "n": 21,
+    "solved": true,
+    "view": "world"
+  },
+  {
+    "host": "campaign",
+    "device": "controller",
+    "mode": "master",
+    "n": 21,
+    "solved": true,
+    "view": "world"
+  },
+  {
+    "host": "campaign",
+    "device": "mouse",
+    "mode": "master",
+    "n": 21,
+    "solved": true,
+    "view": "world"
+  },
+  {
+    "host": "campaign",
+    "device": "touch",
+    "mode": "master",
+    "n": 21,
+    "solved": true,
+    "view": "world"
+  }
+]

@@ -1,0 +1,138 @@
+{
+  "lineId": "act4_terminal_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "1a143e9355602a091c164ce3d2839087fc1cb2934cc413b8ccea7309dae2e85d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "cd8f48183e7552926aa762a032549b5489aa68bbf2eea73fdf31c09ca1c124b0",
+    "listCostUsd": 0.0015945,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:03:30.584Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Terra",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 345,
+      "word": "Cotta",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 655,
+      "word": "Dawn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 903,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "north",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1523,
+      "word": "frieze,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "Lagoon",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "Violet",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "center",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "arch,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "Gilded",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "Ivory",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4499,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4809,
+      "word": "urns—Bernard",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5491,
+      "word": "Maybeck's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6049,
+      "word": "1915",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "Scintillator",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7041,
+      "word": "lives",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7351,
+      "word": "again!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7701,
+      "mouthShape": "REST"
+    }
+  ]
+}

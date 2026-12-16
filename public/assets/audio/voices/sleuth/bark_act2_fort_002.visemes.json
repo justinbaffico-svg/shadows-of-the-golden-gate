@@ -1,0 +1,128 @@
+{
+  "lineId": "bark_act2_fort_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "3312219562a0b483abd20a63c5faeab9a3bd894e82ceeb67ef3dc8e471daa83a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d8f7792c095883762562d15f851d8161dc32e32e189422b4c4488214179d2089",
+    "listCostUsd": 0.00134175,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:06:13.421Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hundred-and-twenty-eight-pound",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "solid",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "cast-iron",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "Columbiad",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "shot",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "stacked",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "monkey",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "ring—Nate",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "could",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5429,
+      "word": "talk",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5677,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5863,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5987,
+      "word": "hour",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "about",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6545,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7041,
+      "word": "smoothbore",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7661,
+      "word": "ballistics.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8321,
+      "mouthShape": "REST"
+    }
+  ]
+}

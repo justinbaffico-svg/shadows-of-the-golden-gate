@@ -1,0 +1,108 @@
+{
+  "lineId": "act3_oracle_001",
+  "speakerId": "automaton_oracle",
+  "ttsContentHash": "6fc98c80c1758779d7c210ae4ef1ea666fb2dbe0ddd8875042c0b6f261aba86e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "57ce508c68eac8187277187ec243638fd0eaf2952512612ce99a77aac75a16cd",
+    "listCostUsd": 0.001496,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:00:06.872Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Unidentified",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 835,
+      "word": "visitor",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1302,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1435,
+      "word": "cabinet",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1902,
+      "word": "apron.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2235,
+      "word": "Turn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2502,
+      "word": "back,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2769,
+      "word": "Nancy—Colonel",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3902,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4635,
+      "word": "tide",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4902,
+      "word": "has",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5102,
+      "word": "already",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5569,
+      "word": "risen",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5902,
+      "word": "past",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6169,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6436,
+      "word": "ankles.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6876,
+      "mouthShape": "REST"
+    }
+  ]
+}

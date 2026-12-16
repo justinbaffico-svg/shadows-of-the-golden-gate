@@ -1,0 +1,223 @@
+{
+  "lineId": "phone_cousins_late_015",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "4df1254e43b1ed4b4dd365c9e3eec06e665b57df92e5dcb16ce26a842d76a27e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a0ebc5ac0dc08307ed325ff4715624dddba993121341438f81cf68636730ec48",
+    "listCostUsd": 0.00161825,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:09:35.710Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Ooh,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 217,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 399,
+      "word": "historic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 885,
+      "word": "Giant",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1189,
+      "word": "Camera",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1554,
+      "word": "above",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1858,
+      "word": "Seal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2101,
+      "word": "Rocks!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2405,
+      "word": "First",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2709,
+      "word": "make",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2952,
+      "word": "sure",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3195,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3377,
+      "word": "ground",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3742,
+      "word": "meniscus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4228,
+      "word": "lens",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4471,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4714,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4896,
+      "word": "dynamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5261,
+      "word": "hoist",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5565,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5687,
+      "word": "seated",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6052,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6174,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6356,
+      "word": "upper",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6660,
+      "word": "carriage,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7146,
+      "word": "then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7389,
+      "word": "swing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7693,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7875,
+      "word": "turret",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8240,
+      "word": "periscope",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8787,
+      "word": "mirror",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9152,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9334,
+      "word": "past",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9577,
+      "word": "Seal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9820,
+      "word": "Rocks",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10124,
+      "word": "toward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10489,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10671,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11036,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11279,
+      "word": "channel.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11744,
+      "mouthShape": "REST"
+    }
+  ]
+}

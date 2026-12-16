@@ -1,0 +1,118 @@
+{
+  "lineId": "bark_act3_1907_cliff_010",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "a0c6df3631206b519ea73ffa084b8d9c206dd770244503f2eb326de53c4fd8fd",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "2fda499596ca6f7bcdf02ff10916da75c2607be0e9b41a81f7acc6474ac42ac2",
+    "listCostUsd": 0.0011745,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:05:40.147Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Young",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 351,
+      "word": "Magda",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 667,
+      "word": "Kowalski's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1300,
+      "word": "neat",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1553,
+      "word": "chalk",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1869,
+      "word": "log:",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2059,
+      "word": "'Blower",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2502,
+      "word": "packed",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2882,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "whale-oil",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3641,
+      "word": "tallow,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4021,
+      "word": "5:30",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4211,
+      "word": "PM.'",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4401,
+      "word": "Best",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4654,
+      "word": "apprentice",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5287,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5414,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5604,
+      "word": "Pacific",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6047,
+      "word": "coast.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6403,
+      "mouthShape": "REST"
+    }
+  ]
+}

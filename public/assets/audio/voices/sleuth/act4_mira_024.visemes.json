@@ -1,0 +1,108 @@
+{
+  "lineId": "act4_mira_024",
+  "speakerId": "sleuth",
+  "ttsContentHash": "dfc91bd25ea10bfc9a30bf05de3e39648e3d223953864bb7c758011ef876c35b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c073cd17bebf4425318d8d9952a358bd7d3f4b929980201c519702da53085f31",
+    "listCostUsd": 0.00086975,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:03:29.478Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "You're",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 415,
+      "word": "awfully",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 858,
+      "word": "quick",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1174,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1301,
+      "word": "point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1617,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1744,
+      "word": "Tessa—considering",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2756,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3009,
+      "word": "backstage",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3578,
+      "word": "compute",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4021,
+      "word": "rack",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4274,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4401,
+      "word": "ten",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4591,
+      "word": "yards",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4907,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5287,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5540,
+      "word": "curtain.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6023,
+      "mouthShape": "REST"
+    }
+  ]
+}

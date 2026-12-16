@@ -1,0 +1,138 @@
+{
+  "lineId": "bark_act4_palace_009",
+  "speakerId": "sleuth",
+  "ttsContentHash": "b9f1131ced6f779f1e9063685cc673c83bb08ea7712bac4298a0dbc437f075fa",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9b1a12131234f39f8444de1ae86a91b201709f85d441e46400f800394cc2cc1c",
+    "listCostUsd": 0.001407,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T07:06:29.441Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "What",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 291,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 419,
+      "word": "extraordinary",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1250,
+      "word": "ceiling—snap",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1953,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2209,
+      "word": "fingers",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2656,
+      "word": "beside",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3040,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3232,
+      "word": "Corinthian",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3871,
+      "word": "pilaster",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4382,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4574,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4766,
+      "word": "coffered",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5277,
+      "word": "dome",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5533,
+      "word": "focuses",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5980,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6172,
+      "word": "sound",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6492,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7003,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7259,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7451,
+      "word": "diagonal",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7962,
+      "word": "corner",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8346,
+      "word": "opposite.",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8897,
+      "mouthShape": "REST"
+    }
+  ]
+}

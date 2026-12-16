@@ -1,0 +1,168 @@
+{
+  "lineId": "bark_act5_alcatraz_010",
+  "speakerId": "sleuth",
+  "ttsContentHash": "2910e3958250e9f18aa562f6f64936bfa1ac5d48b2760e79cb62cfb34747a178",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e80828e29c00f7ee954a8ce44daa779c950ef600413a50f3a3ca9ee4ae25ef8f",
+    "listCostUsd": 0.0015955,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T07:06:38.208Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hand-laid",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 536,
+      "word": "1859",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 787,
+      "word": "Army",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1038,
+      "word": "brick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1351,
+      "word": "arches",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1727,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1915,
+      "word": "curved",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2291,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2542,
+      "word": "cannon-truck",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3231,
+      "word": "tracks—when",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3857,
+      "word": "they",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4108,
+      "word": "built",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4421,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4609,
+      "word": "prison",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4985,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5110,
+      "word": "1909,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5361,
+      "word": "they",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5612,
+      "word": "shaved",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5988,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6176,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6364,
+      "word": "top",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6552,
+      "word": "stories",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6990,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7178,
+      "word": "used",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7429,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7617,
+      "word": "Citadel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8055,
+      "word": "as",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8180,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8368,
+      "word": "basement!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8909,
+      "mouthShape": "REST"
+    }
+  ]
+}

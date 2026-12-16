@@ -1,0 +1,168 @@
+{
+  "lineId": "act3_sluice_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "869ada80fd984af62069f44c9bed39b6cc62eaf856b3dd3233d42bb2e434198c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c5f5a8bec4d0565046a8e7d6cdad82415a229d46f241b53ac30b6c6743710bf7",
+    "listCostUsd": 0.00117125,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:02:22.327Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "If",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 158,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 281,
+      "word": "dump",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 527,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 711,
+      "word": "upper",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1018,
+      "word": "basin",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1325,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1816,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2062,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2246,
+      "word": "west",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2492,
+      "word": "pool",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2738,
+      "word": "first,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3045,
+      "word": "it'll",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3352,
+      "word": "overtop",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3782,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4028,
+      "word": "crumbling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4580,
+      "word": "seawall.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5010,
+      "word": "Let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5317,
+      "word": "seat",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5563,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5809,
+      "word": "Four's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6177,
+      "word": "wheel",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6484,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6668,
+      "word": "work",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6914,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7098,
+      "word": "ebb",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7282,
+      "word": "tide",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7528,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7651,
+      "word": "order.",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7998,
+      "mouthShape": "REST"
+    }
+  ]
+}

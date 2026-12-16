@@ -1,0 +1,188 @@
+{
+  "lineId": "phone_cousins_early_039",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "f06d2645babae781e737c966d979b734904f70784669e427723c41b6d62b6133",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "cb51134acbc401621c016ccd1c0850fb5e8d547ec0791d1b7ed9a4a38c79c82a",
+    "listCostUsd": 0.003102,
+    "truePeakDbtp": -2.6,
+    "synthesizedAtIso": "2026-12-14T17:04:09.067Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 216,
+      "word": "Round",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 517,
+      "word": "4",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 637,
+      "word": "(Harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 998,
+      "word": "Signal,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1359,
+      "word": "classic",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1780,
+      "word": "Shave",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2262,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2382,
+      "word": "Haircut)",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2803,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2923,
+      "word": "Tap,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3104,
+      "word": "Hold-release,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3766,
+      "word": "Tap,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3947,
+      "word": "Tap!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4128,
+      "word": "Nail",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4369,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4610,
+      "word": "final",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4911,
+      "word": "cadence",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5332,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5513,
+      "word": "Otis",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5754,
+      "word": "will",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5995,
+      "word": "hand",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6236,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6477,
+      "word": "his",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6658,
+      "word": "wrench",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7019,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7200,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7320,
+      "word": "Brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7621,
+      "word": "Cable",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7922,
+      "word": "Car",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8103,
+      "word": "Bell",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8344,
+      "word": "Charm!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8685,
+      "mouthShape": "REST"
+    }
+  ]
+}

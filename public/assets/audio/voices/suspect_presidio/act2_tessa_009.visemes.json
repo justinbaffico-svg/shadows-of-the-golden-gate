@@ -1,0 +1,233 @@
+{
+  "lineId": "act2_tessa_009",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "120a8dd4ded176cbbae958547da0d7dfb2a6caa1ef9e7118a307ec475102aae4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "10f409f7dcfac49e00c6f3d24629fa694727fbf95e57ed782329da0559a9761b",
+    "listCostUsd": 0.0017995,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T06:59:27.628Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Nobody",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 400,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 522,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 644,
+      "word": "ledger—though",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1373,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1616,
+      "word": "43",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1738,
+      "word": "charter",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2163,
+      "word": "crews",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2467,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2710,
+      "word": "been",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2953,
+      "word": "caught",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3318,
+      "word": "hopping",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3743,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3925,
+      "word": "seawall",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4350,
+      "word": "chain",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4654,
+      "word": "twice",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4958,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5201,
+      "word": "month.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5505,
+      "word": "If",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5627,
+      "word": "Dante",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5931,
+      "word": "Castellano",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6539,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6661,
+      "word": "shadowing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7208,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7390,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7815,
+      "word": "federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8240,
+      "word": "monuments,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8787,
+      "word": "take",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9030,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9152,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9274,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9456,
+      "word": "Park",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9699,
+      "word": "Police",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10064,
+      "word": "instead",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10489,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10611,
+      "word": "tracking",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11097,
+      "word": "brick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11401,
+      "word": "dust",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11644,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12009,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12131,
+      "word": "reading",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12556,
+      "word": "room.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12839,
+      "mouthShape": "REST"
+    }
+  ]
+}

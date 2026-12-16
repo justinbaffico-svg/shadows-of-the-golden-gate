@@ -1,0 +1,233 @@
+{
+  "lineId": "phone_brothers_014",
+  "speakerId": "brother_b",
+  "ttsContentHash": "df855efba77ae748acd7f6f1a6ab466037d7c6ba88a1965d75c58e851d06cb77",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0f6f4d4c128fff3bc671dc1c279a3d3159e11714a283e126ecabeac902b57e60",
+    "listCostUsd": 0.0033935,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-12-14T17:01:44.104Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Don't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 333,
+      "word": "point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 631,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 869,
+      "word": "bow",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1048,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1525,
+      "word": "north",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1823,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1942,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2121,
+      "word": "green",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2419,
+      "word": "bell-buoy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2896,
+      "word": "blips,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3194,
+      "word": "Nancy!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3492,
+      "word": "Check",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3790,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3969,
+      "word": "EAST",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4207,
+      "word": "SET",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4386,
+      "word": "readout",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4803,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4922,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5160,
+      "word": "radar—that",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5697,
+      "word": "eastward",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6174,
+      "word": "tidal",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6472,
+      "word": "drift",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6770,
+      "word": "will",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7008,
+      "word": "push",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7246,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7484,
+      "word": "hull",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7722,
+      "word": "sideways",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8199,
+      "word": "toward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8557,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8736,
+      "word": "eastern",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9153,
+      "word": "patrol",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9511,
+      "word": "sweep",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9809,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9988,
+      "word": "shoals",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10346,
+      "word": "unless",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10704,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10883,
+      "word": "crab",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11121,
+      "word": "west",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11359,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11597,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11776,
+      "word": "set!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11995,
+      "mouthShape": "REST"
+    }
+  ]
+}

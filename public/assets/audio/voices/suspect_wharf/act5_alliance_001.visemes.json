@@ -1,0 +1,128 @@
+{
+  "lineId": "act5_alliance_001",
+  "speakerId": "suspect_wharf",
+  "ttsContentHash": "7f37b539ee46fc77b171da6f3fcd048c0e3f6035608a9e36eec0af2e37e56435",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9e07daf57b6b79e9d433f290a6560034ab58f09e11110940ce4e13f44ce2f357",
+    "listCostUsd": 0.0018355,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T06:44:40.657Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Whoa—easy",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 512,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 631,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 810,
+      "word": "wet",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 989,
+      "word": "planks,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1347,
+      "word": "detective!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1884,
+      "word": "You",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2063,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2301,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2539,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2718,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2956,
+      "word": "outran",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3314,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3433,
+      "word": "Marina",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3791,
+      "word": "yacht-club",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4328,
+      "word": "regatta—and",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4924,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5043,
+      "word": "swarm",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5341,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5460,
+      "word": "angry",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5758,
+      "word": "floodlights.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6454,
+      "mouthShape": "REST"
+    }
+  ]
+}

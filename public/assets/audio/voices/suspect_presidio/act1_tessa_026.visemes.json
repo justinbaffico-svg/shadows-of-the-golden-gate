@@ -1,0 +1,253 @@
+{
+  "lineId": "act1_tessa_026",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "1eb272dcb50903b55fca6f359db821b02754b3b11dc9b2f3b0d8d5ad61586db1",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "453db2bd60f09be4d80d74a2b42eec455ee21a1f44f37c33bbca20430bb61272",
+    "listCostUsd": 0.00227275,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T06:57:44.312Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 157,
+      "word": "Castellano",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 765,
+      "word": "cufflink",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1251,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1616,
+      "word": "Eleanor's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2163,
+      "word": "parlor?",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2528,
+      "word": "Well,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2771,
+      "word": "there's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3196,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3439,
+      "word": "culprit",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3864,
+      "word": "gift-wrapped.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4533,
+      "word": "Three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4837,
+      "word": "generations",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5506,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5628,
+      "word": "Castellano",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6236,
+      "word": "charter",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6661,
+      "word": "boats",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6965,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7208,
+      "word": "treated",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7633,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7998,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8241,
+      "word": "shipwrecks",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8849,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9031,
+      "word": "coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9456,
+      "word": "batteries",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10003,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10246,
+      "word": "their",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10550,
+      "word": "personal",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11036,
+      "word": "salvage",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11461,
+      "word": "locker.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11826,
+      "word": "I'd",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12008,
+      "word": "head",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12251,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12737,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12980,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13102,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13345,
+      "word": "43",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13467,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13832,
+      "word": "Dante",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14136,
+      "word": "Castellano",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14744,
+      "word": "melts",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 15048,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15291,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15534,
+      "word": "sight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15838,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 16020,
+      "word": "scrap.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 16364,
+      "mouthShape": "REST"
+    }
+  ]
+}

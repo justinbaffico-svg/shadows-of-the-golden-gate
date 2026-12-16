@@ -1,0 +1,123 @@
+{
+  "lineId": "bark_act3_1907_cliff_001",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "abe9fe00258991f7fc1038401a5a91bf5336cabc79d8f38a6e54e11b9c862c96",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "6ab32eb9c2e3aeb2fba762ee94d5b004a812df3d9ed96da88bc7903cc58686c5",
+    "listCostUsd": 0.001034,
+    "truePeakDbtp": -4.8,
+    "synthesizedAtIso": "2026-11-16T07:05:38.851Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 286,
+      "word": "jimmy-bars",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 850,
+      "word": "scraping",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1351,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1476,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1664,
+      "word": "redwood",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2102,
+      "word": "casement—the",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2791,
+      "word": "Barbary",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3229,
+      "word": "Ring's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3605,
+      "word": "men",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3793,
+      "word": "think",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4106,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4231,
+      "word": "empty",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4544,
+      "word": "resort",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4920,
+      "word": "after",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5233,
+      "word": "midnight",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5734,
+      "word": "means",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6047,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6172,
+      "word": "unguarded",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6736,
+      "word": "prize.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7089,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "lineId": "bark_act2_wharf_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "7cf05e9ba058f041c76b9540f50acd99a36882a15a327ac1b5d64c26ebeebbc4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "635c49690b1a2a56edb1400314a8a66cbe518d07a29a5e4a4050b4ae273579a1",
+    "listCostUsd": 0.00224275,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:06:20.430Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Ticket",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 400,
+      "word": "#14:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 522,
+      "word": "'Double-ladle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1251,
+      "word": "clam",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1494,
+      "word": "chowder",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1919,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2041,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2163,
+      "word": "extra-dark",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2710,
+      "word": "sourdough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3257,
+      "word": "boule,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3561,
+      "word": "splash",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3926,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4048,
+      "word": "hot",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4230,
+      "word": "sauce.'",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4595,
+      "word": "Ticket",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4960,
+      "word": "#15:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5082,
+      "word": "'Ceremonial",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5751,
+      "word": "Uji",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5933,
+      "word": "oat-matcha",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6480,
+      "word": "nitro",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6784,
+      "word": "cold-brew,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7270,
+      "word": "thirty-seven",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7939,
+      "word": "degrees,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8364,
+      "word": "zero",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8607,
+      "word": "chives.'",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9032,
+      "word": "Only",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9275,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9397,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9579,
+      "word": "Francisco.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10166,
+      "mouthShape": "REST"
+    }
+  ]
+}

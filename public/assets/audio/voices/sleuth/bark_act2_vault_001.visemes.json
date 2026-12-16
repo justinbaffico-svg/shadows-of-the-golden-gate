@@ -1,0 +1,123 @@
+{
+  "lineId": "bark_act2_vault_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "0172f5ddfe28da2b85b0b0af209d331fb1d75f6042406dbcf5ada8eafc964d34",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f9e0e7c25799978c277a47400f5009ceecdbb2b80105881c6119d00ea4927a69",
+    "listCostUsd": 0.001534,
+    "truePeakDbtp": -4.2,
+    "synthesizedAtIso": "2026-11-16T07:06:19.536Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 217,
+      "word": "twelve-foot",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 825,
+      "word": "cast-iron",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1311,
+      "word": "sheaves",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1736,
+      "word": "redirecting",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2405,
+      "word": "miles",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2709,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2831,
+      "word": "braided",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3256,
+      "word": "steel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3560,
+      "word": "cable",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3864,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4107,
+      "word": "uphill",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4472,
+      "word": "toward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4837,
+      "word": "Nob",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5019,
+      "word": "Hill—14,500",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5566,
+      "word": "pounds",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5931,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6053,
+      "word": "pure",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6296,
+      "word": "mechanical",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6904,
+      "word": "tension!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7369,
+      "mouthShape": "REST"
+    }
+  ]
+}

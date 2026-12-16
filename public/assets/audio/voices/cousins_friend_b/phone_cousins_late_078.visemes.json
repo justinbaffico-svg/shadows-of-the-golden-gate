@@ -1,0 +1,163 @@
+{
+  "lineId": "phone_cousins_late_078",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "8a81eb0176718ffb19bc6540cfd06544de6ec5dc9f0fcf54f4806918fead4268",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c292bb00fe671d58866f182e2cfe78b6c51b23d4d7a9cf989f63fe2c6d5fb341",
+    "listCostUsd": 0.003281,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-12-14T17:09:03.654Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Mount",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 348,
+      "word": "C4",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 473,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 598,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 786,
+      "word": "North",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1099,
+      "word": "plinth,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1475,
+      "word": "E4",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1600,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1725,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1913,
+      "word": "East",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2164,
+      "word": "plinth,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2540,
+      "word": "G4",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2665,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2790,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2978,
+      "word": "South",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3291,
+      "word": "plinth,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3667,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3855,
+      "word": "C5",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3980,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4105,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4293,
+      "word": "West",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4544,
+      "word": "plinth—leaving",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5358,
+      "word": "NE,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5483,
+      "word": "SE,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5608,
+      "word": "SW,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5733,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5921,
+      "word": "NW",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6046,
+      "word": "empty.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6399,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "lineId": "act2_tessa_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "392b18b6cd7ea7b54b57e7b1607a27085e2830c429044c9d0205d89ae39d7611",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "24787c3e387b3b1d52ea86fbc12f1cd98e9d53eae58808004b018fdfe0b4efff",
+    "listCostUsd": 0.0011055,
+    "truePeakDbtp": -2.6,
+    "synthesizedAtIso": "2026-11-16T06:59:19.128Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Funny",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 348,
+      "word": "thing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 661,
+      "word": "happened",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1162,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1287,
+      "word": "Casemate",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1788,
+      "word": "Tier",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2039,
+      "word": "II,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2164,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2289,
+      "word": "Sterling.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2790,
+      "word": "Someone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3228,
+      "word": "followed",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3729,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3854,
+      "word": "past",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4105,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4356,
+      "word": "curatorial",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4982,
+      "word": "barrier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5420,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5608,
+      "word": "locked",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5984,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6109,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6485,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6673,
+      "word": "powder",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7049,
+      "word": "magazine.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7590,
+      "mouthShape": "REST"
+    }
+  ]
+}

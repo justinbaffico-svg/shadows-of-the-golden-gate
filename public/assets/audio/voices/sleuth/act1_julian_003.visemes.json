@@ -1,0 +1,118 @@
+{
+  "lineId": "act1_julian_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "3e5d86d3a28a9b5bd94a8d879abc3fdfd56f35677c97205c8273b0942330cefb",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d10cc2d4d8d4e793e093a8bcf52f29673a28d40d5e227728802173a0f5e62e05",
+    "listCostUsd": 0.0018945,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T06:40:07.969Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Actually,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 521,
+      "word": "I'm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 703,
+      "word": "investigating",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1493,
+      "word": "what",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1736,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1918,
+      "word": "pried",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2222,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2404,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2526,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2769,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3255,
+      "word": "display",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3680,
+      "word": "case—and",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4105,
+      "word": "how",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4287,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4469,
+      "word": "thief",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4773,
+      "word": "bypassed",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5259,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5441,
+      "word": "alarm.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5785,
+      "mouthShape": "REST"
+    }
+  ]
+}

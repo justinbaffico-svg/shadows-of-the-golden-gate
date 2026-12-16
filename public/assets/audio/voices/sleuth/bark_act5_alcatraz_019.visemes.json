@@ -1,0 +1,148 @@
+{
+  "lineId": "bark_act5_alcatraz_019",
+  "speakerId": "sleuth",
+  "ttsContentHash": "1ffdc6614f3dc2b2a15533fd97a4b5c6ab0d236558c3a034c838eadb5ef324c0",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "8c757b402d93ec959a40afb2989630a067d01095f9ed9c76140ee09995c306d9",
+    "listCostUsd": 0.00146725,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:06:38.896Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 229,
+      "word": "Vance's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 681,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 939,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1262,
+      "word": "stereoscope",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1972,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2166,
+      "word": "leather",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2618,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2941,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3264,
+      "word": "diary—across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3974,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4103,
+      "word": "hundred",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4555,
+      "word": "nineteen",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5072,
+      "word": "years,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5395,
+      "word": "she",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5589,
+      "word": "really",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5977,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6171,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6365,
+      "word": "best",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6623,
+      "word": "partner",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7075,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7204,
+      "word": "detective",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7785,
+      "word": "could",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8108,
+      "word": "ask",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8302,
+      "word": "for.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8536,
+      "mouthShape": "REST"
+    }
+  ]
+}

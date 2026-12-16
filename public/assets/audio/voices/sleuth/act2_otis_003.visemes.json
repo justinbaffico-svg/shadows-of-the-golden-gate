@@ -1,0 +1,128 @@
+{
+  "lineId": "act2_otis_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "92c362a15afa351c99c0012e112f42073a2a918a8a95c17217bd07ac0f41b567",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e35d4896bd07c57831417f91ecf99d35c6d2b902815b683c881ef790ae98c14f",
+    "listCostUsd": 0.000898,
+    "truePeakDbtp": -2.6,
+    "synthesizedAtIso": "2026-11-16T06:59:03.332Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "You",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 219,
+      "word": "mentioned",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 771,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 894,
+      "word": "phantom",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1324,
+      "word": "load",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1570,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1693,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1877,
+      "word": "Powell-Hyde",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2491,
+      "word": "line.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2737,
+      "word": "Is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2860,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2983,
+      "word": "coming",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3351,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3597,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3843,
+      "word": "locked",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4211,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4457,
+      "word": "manhole",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4887,
+      "word": "hatch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5194,
+      "word": "beside",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5562,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5746,
+      "word": "turntable?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6338,
+      "mouthShape": "REST"
+    }
+  ]
+}

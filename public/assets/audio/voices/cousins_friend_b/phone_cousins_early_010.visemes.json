@@ -1,0 +1,188 @@
+{
+  "lineId": "phone_cousins_early_010",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "c09b9127453e960e568edba30bc93007cdeec25d796fa88319de0c3ba607f4b9",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ce28bd38baf595eeafe9267433ad9b1a17aba087fe46c8600b2737fec9346738",
+    "listCostUsd": 0.0039475,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-12-14T17:02:49.686Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Screw",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 348,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 536,
+      "word": "20A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 724,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1037,
+      "word": "fuse",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1288,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1539,
+      "word": "Riser",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1852,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1977,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2165,
+      "word": "throw",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2478,
+      "word": "both",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2729,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "switches",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3606,
+      "word": "upward",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3982,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4233,
+      "word": "Riser",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4546,
+      "word": "A:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4671,
+      "word": "Parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5047,
+      "word": "Sconces",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5485,
+      "word": "(1,100W",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5798,
+      "word": "=",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5923,
+      "word": "10A)",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "plus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6362,
+      "word": "Parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6738,
+      "word": "Chandelier",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7364,
+      "word": "(880W",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7615,
+      "word": "=",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7740,
+      "word": "8A)",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7865,
+      "word": "totals",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8241,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8366,
+      "word": "safe",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8617,
+      "word": "18",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8742,
+      "word": "amps.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9033,
+      "mouthShape": "REST"
+    }
+  ]
+}

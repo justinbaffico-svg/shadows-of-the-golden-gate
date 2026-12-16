@@ -1,0 +1,177 @@
+{
+  "tier": "mobile",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "shots": [
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2b_battery_overlook",
+      "shot": "01-wide",
+      "time": "day",
+      "eye": [
+        -0.02,
+        16.32,
+        4.48
+      ],
+      "look": [
+        5.3,
+        13.3,
+        19.3
+      ],
+      "subject": null,
+      "file": "level_2_presidio/2b_battery_overlook-01-wide-day.jpg",
+      "triangles": 67048,
+      "drawCalls": 54,
+      "errors": []
+    },
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2b_battery_overlook",
+      "shot": "02-sight-a",
+      "time": "day",
+      "eye": [
+        14.1,
+        13.62,
+        49.18
+      ],
+      "look": [
+        -3.76,
+        16,
+        -3.01
+      ],
+      "subject": null,
+      "file": "level_2_presidio/2b_battery_overlook-02-sight-a-day.jpg",
+      "triangles": 68536,
+      "drawCalls": 50,
+      "errors": []
+    },
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2b_battery_overlook",
+      "shot": "03-sight-b",
+      "time": "day",
+      "eye": [
+        -3.76,
+        16.32,
+        -3.01
+      ],
+      "look": [
+        14.1,
+        13.3,
+        49.18
+      ],
+      "subject": null,
+      "file": "level_2_presidio/2b_battery_overlook-03-sight-b-day.jpg",
+      "triangles": 67864,
+      "drawCalls": 55,
+      "errors": []
+    },
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2b_battery_overlook",
+      "shot": "04-cross",
+      "time": "day",
+      "eye": [
+        22.89,
+        16.32,
+        -2.94
+      ],
+      "look": [
+        5.3,
+        13.3,
+        19.3
+      ],
+      "subject": null,
+      "file": "level_2_presidio/2b_battery_overlook-04-cross-day.jpg",
+      "triangles": 69092,
+      "drawCalls": 59,
+      "errors": []
+    },
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2b_battery_overlook",
+      "shot": "05-junction",
+      "time": "day",
+      "eye": [
+        5.3,
+        13.62,
+        10.3
+      ],
+      "look": [
+        5.3,
+        12.15,
+        8.5
+      ],
+      "subject": null,
+      "file": "level_2_presidio/2b_battery_overlook-05-junction-day.jpg",
+      "triangles": 22192,
+      "drawCalls": 24,
+      "errors": []
+    },
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2b_battery_overlook",
+      "shot": "06-door",
+      "time": "day",
+      "eye": [
+        0.8,
+        13.62,
+        43.3
+      ],
+      "look": [
+        3.35,
+        13.64,
+        44.94
+      ],
+      "subject": "archive_rear_door",
+      "file": "level_2_presidio/2b_battery_overlook-06-door-day.jpg",
+      "triangles": 56874,
+      "drawCalls": 37,
+      "errors": []
+    },
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2b_battery_overlook",
+      "shot": "07-wide",
+      "time": "night",
+      "eye": [
+        -0.02,
+        16.32,
+        4.48
+      ],
+      "look": [
+        5.3,
+        13.3,
+        19.3
+      ],
+      "subject": null,
+      "file": "level_2_presidio/2b_battery_overlook-07-wide-night.jpg",
+      "triangles": 67326,
+      "drawCalls": 55,
+      "errors": []
+    },
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2b_battery_overlook",
+      "shot": "08-sight-a",
+      "time": "night",
+      "eye": [
+        14.1,
+        13.62,
+        49.18
+      ],
+      "look": [
+        -3.76,
+        16,
+        -3.01
+      ],
+      "subject": null,
+      "file": "level_2_presidio/2b_battery_overlook-08-sight-a-night.jpg",
+      "triangles": 68814,
+      "drawCalls": 51,
+      "errors": []
+    }
+  ]
+}

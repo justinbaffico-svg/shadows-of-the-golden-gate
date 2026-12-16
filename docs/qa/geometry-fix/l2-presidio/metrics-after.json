@@ -1,0 +1,227 @@
+{
+ "summary": {
+  "stills": 24,
+  "dayMedianDark": 0.001755859375,
+  "nightMedianDark": 0.0325419921875,
+  "worstDark": 0.3027431640625
+ },
+ "warnings": [],
+ "rows": [
+  {
+   "level": "level_2_presidio",
+   "zone": "2a_military_archive",
+   "shot": "01-wide",
+   "time": "day",
+   "dark": 0.0052275390625,
+   "hot": 0.00000390625,
+   "file": "2a_military_archive-01-wide-day.jpg"
+  },
+  {
+   "level": "level_2_presidio",
+   "zone": "2a_military_archive",
+   "shot": "02-sight-a",
+   "time": "day",
+   "dark": 0.0005302734375,
+   "hot": 0.000181640625,
+   "file": "2a_military_archive-02-sight-a-day.jpg"
+  },
+  {
+   "level": "level_2_presidio",
+   "zone": "2a_military_archive",
+   "shot": "03-sight-b",
+   "time": "day",
+   "dark": 0.0004111328125,
+   "hot": 0.000029296875,
+   "file": "2a_military_archive-03-sight-b-day.jpg"
+  },
+  {
+   "level": "level_2_presidio",
+   "zone": "2a_military_archive",
+   "shot": "04-cross",
+   "time": "day",
+   "dark": 0.1606435546875,
+   "hot": 0,
+   "file": "2a_military_archive-04-cross-day.jpg"
+  },
+  {
+   "level": "level_2_presidio",
+   "zone": "2a_military_archive",
+   "shot": "05-junction",
+   "time": "day",
+   "dark": 0.0343916015625,
+   "hot": 0,
+   "file": "2a_military_archive-05-junction-day.jpg"
+  },
+  {
+   "level": "level_2_presidio",
+   "zone": "2a_military_archive",
+   "shot": "06-door",
+   "time": "day",
+   "dark": 0.001755859375,
+   "hot": 0.0000322265625,
+   "file": "2a_military_archive-06-door-day.jpg"
+  },
+  {
+   "level": "level_2_presidio",
+   "zone": "2a_military_archive",
+   "shot": "07-wide",
+   "time": "night",
+   "dark": 0.0325419921875,
+   "hot": 0,
+   "file": "2a_military_archive-07-wide-night.jpg"
+  },
+  {
+   "level": "level_2_presidio",
+   "zone": "2a_military_archive",
+   "shot": "08-sight-a",
+   "time": "night",
+   "dark": 0.3027431640625,
+   "hot": 0.0000322265625,
+   "file": "2a_military_archive-08-sight-a-night.jpg"
+  },
+  {
+   "level": "level_2_presidio",
+   "zone": "2b_battery_overlook",
+   "shot": "01-wide",
+   "time": "day",
+   "dark": 0.0054072265625,
+   "hot": 0.0001953125,
+   "file": "2b_battery_overlook-01-wide-day.jpg"
+  },
+  {
+   "level": "level_2_presidio",
+   "zone": "2b_battery_overlook",
+   "shot": "02-sight-a",
+   "time": "day",
+   "dark": 0.001896484375,
+   "hot": 0.00054296875,
+   "file": "2b_battery_overlook-02-sight-a-day.jpg"
+  },
+  {
+   "level": "level_2_presidio",
+   "zone": "2b_battery_overlook",
+   "shot": "03-sight-b",
+   "time": "day",
+   "dark": 0.001140625,
+   "hot": 0.000330078125,
+   "file": "2b_battery_overlook-03-sight-b-day.jpg"
+  },
+  {
+   "level": "level_2_presidio",
+   "zone": "2b_battery_overlook",
+   "shot": "04-cross",
+   "time": "day",
+   "dark": 0.003658203125,
+   "hot": 0.0001171875,
+   "file": "2b_battery_overlook-04-cross-day.jpg"
+  },
+  {
+   "level": "level_2_presidio",
+   "zone": "2b_battery_overlook",
+   "shot": "05-junction",
+   "time": "day",
+   "dark": 0.0153095703125,
+   "hot": 0.000005859375,
+   "file": "2b_battery_overlook-05-junction-day.jpg"
+  },
+  {
+   "level": "level_2_presidio",
+   "zone": "2b_battery_overlook",
+   "shot": "06-door",
+   "time": "day",
+   "dark": 0.0101513671875,
+   "hot": 0.0002001953125,
+   "file": "2b_battery_overlook-06-door-day.jpg"
+  },
+  {
+   "level": "level_2_presidio",
+   "zone": "2b_battery_overlook",
+   "shot": "07-wide",
+   "time": "night",
+   "dark": 0.1549384765625,
+   "hot": 0.0000498046875,
+   "file": "2b_battery_overlook-07-wide-night.jpg"
+  },
+  {
+   "level": "level_2_presidio",
+   "zone": "2b_battery_overlook",
+   "shot": "08-sight-a",
+   "time": "night",
+   "dark": 0.1826318359375,
+   "hot": 0,
+   "file": "2b_battery_overlook-08-sight-a-night.jpg"
+  },
+  {
+   "level": "level_2_presidio",
+   "zone": "2c_plotting_bunker",
+   "shot": "01-wide",
+   "time": "day",
+   "dark": 0.000205078125,
+   "hot": 0.00058203125,
+   "file": "2c_plotting_bunker-01-wide-day.jpg"
+  },
+  {
+   "level": "level_2_presidio",
+   "zone": "2c_plotting_bunker",
+   "shot": "02-sight-a",
+   "time": "day",
+   "dark": 0.0000185546875,
+   "hot": 0.00074609375,
+   "file": "2c_plotting_bunker-02-sight-a-day.jpg"
+  },
+  {
+   "level": "level_2_presidio",
+   "zone": "2c_plotting_bunker",
+   "shot": "03-sight-b",
+   "time": "day",
+   "dark": 0.0004453125,
+   "hot": 0.003203125,
+   "file": "2c_plotting_bunker-03-sight-b-day.jpg"
+  },
+  {
+   "level": "level_2_presidio",
+   "zone": "2c_plotting_bunker",
+   "shot": "04-cross",
+   "time": "day",
+   "dark": 0.00042578125,
+   "hot": 0.00119140625,
+   "file": "2c_plotting_bunker-04-cross-day.jpg"
+  },
+  {
+   "level": "level_2_presidio",
+   "zone": "2c_plotting_bunker",
+   "shot": "05-junction",
+   "time": "day",
+   "dark": 0.0008388671875,
+   "hot": 0,
+   "file": "2c_plotting_bunker-05-junction-day.jpg"
+  },
+  {
+   "level": "level_2_presidio",
+   "zone": "2c_plotting_bunker",
+   "shot": "06-door",
+   "time": "day",
+   "dark": 0.00176171875,
+   "hot": 0.000017578125,
+   "file": "2c_plotting_bunker-06-door-day.jpg"
+  },
+  {
+   "level": "level_2_presidio",
+   "zone": "2c_plotting_bunker",
+   "shot": "07-wide",
+   "time": "night",
+   "dark": 0.0015048828125,
+   "hot": 0.00050390625,
+   "file": "2c_plotting_bunker-07-wide-night.jpg"
+  },
+  {
+   "level": "level_2_presidio",
+   "zone": "2c_plotting_bunker",
+   "shot": "08-sight-a",
+   "time": "night",
+   "dark": 0.0000654296875,
+   "hot": 0.000740234375,
+   "file": "2c_plotting_bunker-08-sight-a-night.jpg"
+  }
+ ]
+}

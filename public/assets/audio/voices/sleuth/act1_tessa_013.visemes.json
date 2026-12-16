@@ -1,0 +1,168 @@
+{
+  "lineId": "act1_tessa_013",
+  "speakerId": "sleuth",
+  "ttsContentHash": "bf7d90ca9dacc4c99ada70c118f6f1be3e7c6d2ca9b1631b24493b0f93da7666",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "bd3ca20ec1ce5b8925d7f3b24006107eeff32ac1530d1468e7312295affb70b9",
+    "listCostUsd": 0.00168775,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T06:57:36.625Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 157,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 400,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 643,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 947,
+      "word": "Wig-Wag",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1312,
+      "word": "cipher",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1677,
+      "word": "disc,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1920,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2102,
+      "word": "torn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2345,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2588,
+      "word": "Harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2953,
+      "word": "Map,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3317,
+      "word": "Signal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3682,
+      "word": "Corps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3986,
+      "word": "Key",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4168,
+      "word": "'G'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4350,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4593,
+      "word": "Eleanor's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5140,
+      "word": "display",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5565,
+      "word": "mount.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5869,
+      "word": "Let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "see",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6355,
+      "word": "what",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6598,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6902,
+      "word": "Lobos",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7206,
+      "word": "telegraphed",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7875,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7997,
+      "word": "1864.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8280,
+      "mouthShape": "REST"
+    }
+  ]
+}

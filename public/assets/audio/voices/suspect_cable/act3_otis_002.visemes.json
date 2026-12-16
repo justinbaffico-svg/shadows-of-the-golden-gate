@@ -1,0 +1,143 @@
+{
+  "lineId": "act3_otis_002",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "59d8ffd7788ef84cd3fcbff63ef0d85469a22cd9806fffffc296ed44b42c71dc",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "68562a727249a35e341e5519ce1450da6f82a9b160d45bee87a51aa6dcf3ef4d",
+    "listCostUsd": 0.001183,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:00:14.569Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "That",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 296,
+      "word": "haunted",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 753,
+      "word": "fortune-teller",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1601,
+      "word": "booth's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2058,
+      "word": "been",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2319,
+      "word": "clicking",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2841,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3037,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3363,
+      "word": "eyeballs",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3885,
+      "word": "toward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4277,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4473,
+      "word": "front",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4799,
+      "word": "door",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5060,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5386,
+      "word": "ten",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5582,
+      "word": "minutes.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6039,
+      "word": "What'd",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6431,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6627,
+      "word": "dig",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6823,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6954,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7150,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7281,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7607,
+      "word": "Lobos?",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7973,
+      "mouthShape": "REST"
+    }
+  ]
+}

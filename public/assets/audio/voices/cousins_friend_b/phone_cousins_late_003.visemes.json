@@ -1,0 +1,248 @@
+{
+  "lineId": "phone_cousins_late_003",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "7c2622c8e69464bba4804fb679186d5b7c0da7fba454524a30dbcfa75521bebd",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "fbf95b3c51e1aa14a0c59eca41e74d887171c0bc51d40c7073a304cd048d2dc1",
+    "listCostUsd": 0.003738,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-12-14T17:05:17.030Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Step",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 286,
+      "word": "one:",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 474,
+      "word": "mount",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 787,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 975,
+      "word": "cast-iron",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1476,
+      "word": "handwheel",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2040,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2165,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2416,
+      "word": "4",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2541,
+      "word": "(Ocean",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2854,
+      "word": "Outlet)",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3230,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3418,
+      "word": "crank",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3731,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3856,
+      "word": "open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4107,
+      "word": "during",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4483,
+      "word": "ebb",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4671,
+      "word": "tide",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4922,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5047,
+      "word": "drain",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5360,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5548,
+      "word": "West",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5799,
+      "word": "Seawall",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "Pool",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6488,
+      "word": "completely",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7114,
+      "word": "dry",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7302,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7427,
+      "word": "0",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7552,
+      "word": "ft.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7677,
+      "word": "Step",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7928,
+      "word": "two:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8116,
+      "word": "open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8367,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8618,
+      "word": "2",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8743,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8868,
+      "word": "transfer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9369,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9557,
+      "word": "Middle",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9933,
+      "word": "Thermal",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10371,
+      "word": "Pool",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10622,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10873,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11061,
+      "word": "emptied",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11499,
+      "word": "West",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11750,
+      "word": "Pool.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12041,
+      "mouthShape": "REST"
+    }
+  ]
+}

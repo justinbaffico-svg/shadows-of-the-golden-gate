@@ -1,0 +1,163 @@
+{
+  "lineId": "act4_mira_011",
+  "speakerId": "sleuth",
+  "ttsContentHash": "21adc7232197ea5151564cce088029ebad0046a09cab8816783c88ae42360d97",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "8c9a1cd2e223e5e6b45ae8a9edce815c83eabba69e5563ffbbe6d598a4b40907",
+    "listCostUsd": 0.0015745,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:03:22.484Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 160,
+      "word": "ran",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 348,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 473,
+      "word": "Mel-spectrogram",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1350,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1475,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1663,
+      "word": "1:30",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1851,
+      "word": "AM",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1976,
+      "word": "harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2352,
+      "word": "dispatch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2853,
+      "word": "call",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3104,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3355,
+      "word": "lured",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3668,
+      "word": "Dante's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4106,
+      "word": "crew.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4357,
+      "word": "Eight-kilohertz",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5234,
+      "word": "neural",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5610,
+      "word": "vocoder",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6048,
+      "word": "seams",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6361,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6612,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6988,
+      "word": "AI's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7239,
+      "word": "acoustic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7740,
+      "word": "engine—layered",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8554,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8805,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9306,
+      "word": "Battery",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9744,
+      "word": "foghorns.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10285,
+      "mouthShape": "REST"
+    }
+  ]
+}

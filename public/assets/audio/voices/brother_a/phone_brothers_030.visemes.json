@@ -1,0 +1,193 @@
+{
+  "lineId": "phone_brothers_030",
+  "speakerId": "brother_a",
+  "ttsContentHash": "09abe7f4c81e923a19ba0c1dec7631b514b683aa4246087e0d2f8b7a5dbcf433",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "491a49020de782fd4311e7cf6bc3f13eec6ad711a785c9abe6e50fec4dcc418e",
+    "listCostUsd": 0.00131725,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:07:02.632Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 283,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 407,
+      "word": "1907,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 655,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 841,
+      "word": "'Barbary",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "Ring'",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "cornered",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "Vance",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4003,
+      "word": "bankrolled",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4933,
+      "word": "partners:",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5429,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5553,
+      "word": "Pacific",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5987,
+      "word": "Mail",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "lighterage",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "baron",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7165,
+      "word": "named",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7475,
+      "word": "Bellamy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7909,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8095,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8219,
+      "word": "North",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8529,
+      "word": "Beach",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8839,
+      "word": "tug",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9025,
+      "word": "captain",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9459,
+      "word": "named",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9769,
+      "word": "Castellano.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10429,
+      "mouthShape": "REST"
+    }
+  ]
+}

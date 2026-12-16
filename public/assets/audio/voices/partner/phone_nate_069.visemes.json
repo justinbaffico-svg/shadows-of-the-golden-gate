@@ -1,0 +1,243 @@
+{
+  "lineId": "phone_nate_069",
+  "speakerId": "partner",
+  "ttsContentHash": "126938a19f5a4162542398a0eab3f2aaa32000b47d1c21aba2bba3b2ba4601de",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "460c77c012a5847c6ccdfb035597acae375573a173d2c938c2130143611d88e9",
+    "listCostUsd": 0.0027895,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T07:12:58.190Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 403,
+      "word": "Silicon",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 833,
+      "word": "Valley",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1201,
+      "word": "ever",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1447,
+      "word": "dreamed",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1877,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2000,
+      "word": "laser",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2307,
+      "word": "shows,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2614,
+      "word": "illuminating",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3351,
+      "word": "engineer",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3842,
+      "word": "Walter",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4210,
+      "word": "D'Arcy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4578,
+      "word": "Ryan",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4824,
+      "word": "stationed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5376,
+      "word": "forty-eight",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5990,
+      "word": "U.S.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6113,
+      "word": "Marines",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6543,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6666,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6789,
+      "word": "breakwater",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7403,
+      "word": "barge",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7710,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7833,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8017,
+      "word": "1915",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8263,
+      "word": "Panama-Pacific",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9061,
+      "word": "Exposition",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9675,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9921,
+      "word": "thirty-six",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10473,
+      "word": "giant",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10780,
+      "word": "carbon-arc",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11332,
+      "word": "searchlights",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12069,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12253,
+      "word": "colored",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12683,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12990,
+      "word": "gobos—painting",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13788,
+      "word": "artificial",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14402,
+      "word": "northern",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 14893,
+      "word": "lights",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 15261,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 15568,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 15814,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15998,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 16182,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 16734,
+      "word": "fog!",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 16958,
+      "mouthShape": "REST"
+    }
+  ]
+}

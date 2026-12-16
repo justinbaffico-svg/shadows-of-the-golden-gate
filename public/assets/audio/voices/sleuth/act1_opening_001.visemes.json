@@ -1,0 +1,158 @@
+{
+  "lineId": "act1_opening_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "6a921643167e850f55d6dd11fc64491ad172b8bf2f00d6e15fd805653f403464",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b217fc721bce678511b2854eb42e5824f0b9f8b2f88069d6d2e5039bc3366c8b",
+    "listCostUsd": 0.003619,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T06:43:05.416Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Case",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 291,
+      "word": "File",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 547,
+      "word": "Zero-One:",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 994,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1186,
+      "word": "Francisco.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1761,
+      "word": "Forty-eight",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2400,
+      "word": "hours",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2720,
+      "word": "ago,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2912,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3040,
+      "word": "desk",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3296,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3552,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3680,
+      "word": "Riverview",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4255,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4447,
+      "word": "quiet...",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4767,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5087,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5407,
+      "word": "courier",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5854,
+      "word": "express",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6301,
+      "word": "dropped",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6748,
+      "word": "heavy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7068,
+      "word": "cream",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7388,
+      "word": "stationery",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8027,
+      "word": "stamped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8474,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8730,
+      "word": "Alamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9050,
+      "word": "Square.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9474,
+      "mouthShape": "REST"
+    }
+  ]
+}

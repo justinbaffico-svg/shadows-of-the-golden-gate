@@ -1,0 +1,98 @@
+{
+  "lineId": "phone_nate_040",
+  "speakerId": "sleuth",
+  "ttsContentHash": "236da94443cd1b2dcd215e07030ff82135006f1b3cdb000ad07a8268edaa54c7",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "fa358a5b3c46ca816d81e8778f0a444d63cf77891bb1e38883456ebf976e0353",
+    "listCostUsd": 0.0010205,
+    "truePeakDbtp": -3.8,
+    "synthesizedAtIso": "2026-11-16T07:12:48.863Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Nate,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 281,
+      "word": "I'm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 465,
+      "word": "calibrating",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1140,
+      "word": "Mira's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1508,
+      "word": "lagoon",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1876,
+      "word": "searchlights",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2613,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2859,
+      "word": "1915",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3412,
+      "word": "gobos—how",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3903,
+      "word": "do",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4026,
+      "word": "these",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4333,
+      "word": "color",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4640,
+      "word": "formulas",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5131,
+      "word": "blend?",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5478,
+      "mouthShape": "REST"
+    }
+  ]
+}

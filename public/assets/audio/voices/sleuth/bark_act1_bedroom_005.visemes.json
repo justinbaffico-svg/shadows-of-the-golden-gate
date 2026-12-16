@@ -1,0 +1,118 @@
+{
+  "lineId": "bark_act1_bedroom_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "5ee6b7037ece11919271f0b26666479daae8578587a4b5e99a6b95fc83cbeb3f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "71f9e9e7f02bf8556092b856829a1cddfdc53ac56e059f1c802851ececbbc44a",
+    "listCostUsd": 0.0009515,
+    "truePeakDbtp": -3.1,
+    "synthesizedAtIso": "2026-11-16T07:04:05.659Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 288,
+      "word": "below",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 604,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 731,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 921,
+      "word": "narrow",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1301,
+      "word": "tradesman's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1997,
+      "word": "alley",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2313,
+      "word": "where",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2629,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3072,
+      "word": "heard",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3388,
+      "word": "footsteps",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3957,
+      "word": "vanish",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4337,
+      "word": "toward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4717,
+      "word": "Steiner",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5160,
+      "word": "Street",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5540,
+      "word": "during",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5920,
+      "word": "last",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "night's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6616,
+      "word": "blackout.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7162,
+      "mouthShape": "REST"
+    }
+  ]
+}

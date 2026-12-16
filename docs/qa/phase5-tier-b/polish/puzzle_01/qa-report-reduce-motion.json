@@ -1,0 +1,385 @@
+{
+  "url": "http://localhost:5284",
+  "runs": [
+    {
+      "name": "laptop-amateur",
+      "steps": [
+        {
+          "step": "sconces upper half",
+          "text": "on Riser A, live"
+        },
+        {
+          "step": "chandelier drag up",
+          "text": "on Riser A",
+          "riserA": "10 A fuse, blown"
+        },
+        {
+          "step": "tap spare 3",
+          "text": "20 A fuse, unscrewed"
+        },
+        {
+          "step": "tap riser A",
+          "text": "20 A fuse"
+        },
+        {
+          "step": "twist riser B",
+          "text": "30 A fuse"
+        },
+        {
+          "step": "motor drag down",
+          "text": "on Riser B, straining"
+        },
+        {
+          "step": "brake wheel",
+          "text": "on Riser B, live"
+        },
+        {
+          "step": "hall ]",
+          "text": "on Riser B, live"
+        }
+      ],
+      "placed": true,
+      "open": {
+        "phase": "open",
+        "worldStatus": "ready",
+        "subFrameIndex": -1,
+        "focused": "socket_riser_a",
+        "controls": {
+          "socket_riser_a": "10 A fuse",
+          "socket_riser_b": "15 A fuse",
+          "socket_rack_1": "30 A fuse",
+          "socket_rack_2": "10 A fuse",
+          "socket_rack_3": "20 A fuse",
+          "socket_rack_4": "15 A fuse",
+          "blade_sconces": "open",
+          "blade_chandelier": "open",
+          "blade_motor": "open",
+          "blade_brake": "open",
+          "blade_hall": "open"
+        },
+        "caption": "Six glass fuses, five knife switches, two risers. Close every circuit without blowing a fuse.",
+        "strip": true,
+        "panel": false,
+        "sceneTriangles": 107038,
+        "sceneCalls": 106
+      },
+      "modelCost": {
+        "triangles": 10268,
+        "draws": 12
+      },
+      "solvedFrame": {
+        "phase": "open",
+        "worldStatus": "ready",
+        "subFrameIndex": 1,
+        "focused": "blade_hall",
+        "controls": {
+          "socket_riser_a": "20 A fuse",
+          "socket_riser_b": "30 A fuse",
+          "socket_rack_1": "10 A fuse",
+          "socket_rack_2": "10 A fuse, blown",
+          "socket_rack_3": "15 A fuse",
+          "socket_rack_4": "15 A fuse",
+          "blade_sconces": "on Riser A, live",
+          "blade_chandelier": "on Riser A, live",
+          "blade_motor": "on Riser B, live",
+          "blade_brake": "on Riser B, live",
+          "blade_hall": "on Riser B, live"
+        },
+        "caption": "The house relay latches. Parlor sconces glow and the dumbwaiter motor hums to life.",
+        "strip": true,
+        "panel": false,
+        "sceneTriangles": 107026,
+        "sceneCalls": 94
+      },
+      "idleAfterMs": 1851,
+      "activePuzzleAfter": null,
+      "solvedFlag": false,
+      "errors": []
+    },
+    {
+      "name": "mobile-amateur",
+      "steps": [
+        {
+          "step": "sconces upper half",
+          "text": "on Riser A, live"
+        },
+        {
+          "step": "chandelier drag up",
+          "text": "on Riser A",
+          "riserA": "10 A fuse, blown"
+        },
+        {
+          "step": "tap spare 3",
+          "text": "20 A fuse, unscrewed"
+        },
+        {
+          "step": "tap riser A",
+          "text": "20 A fuse"
+        },
+        {
+          "step": "twist riser B",
+          "text": "30 A fuse"
+        },
+        {
+          "step": "motor drag down",
+          "text": "on Riser B, straining"
+        },
+        {
+          "step": "brake wheel",
+          "text": "on Riser B, live"
+        },
+        {
+          "step": "hall ]",
+          "text": "on Riser B, live"
+        }
+      ],
+      "placed": true,
+      "open": {
+        "phase": "open",
+        "worldStatus": "ready",
+        "subFrameIndex": -1,
+        "focused": "socket_riser_a",
+        "controls": {
+          "socket_riser_a": "10 A fuse",
+          "socket_riser_b": "15 A fuse",
+          "socket_rack_1": "30 A fuse",
+          "socket_rack_2": "10 A fuse",
+          "socket_rack_3": "20 A fuse",
+          "socket_rack_4": "15 A fuse",
+          "blade_sconces": "open",
+          "blade_chandelier": "open",
+          "blade_motor": "open",
+          "blade_brake": "open",
+          "blade_hall": "open"
+        },
+        "caption": "Six glass fuses, five knife switches, two risers. Close every circuit without blowing a fuse.",
+        "strip": true,
+        "panel": false,
+        "sceneTriangles": 49880,
+        "sceneCalls": 33
+      },
+      "modelCost": {
+        "triangles": 10268,
+        "draws": 12
+      },
+      "solvedFrame": {
+        "phase": "open",
+        "worldStatus": "ready",
+        "subFrameIndex": -1,
+        "focused": "socket_riser_a",
+        "controls": {
+          "socket_riser_a": "20 A fuse",
+          "socket_riser_b": "30 A fuse",
+          "socket_rack_1": "10 A fuse",
+          "socket_rack_2": "10 A fuse, blown",
+          "socket_rack_3": "15 A fuse",
+          "socket_rack_4": "15 A fuse",
+          "blade_sconces": "on Riser A, live",
+          "blade_chandelier": "on Riser A, live",
+          "blade_motor": "on Riser B, live",
+          "blade_brake": "on Riser B, live",
+          "blade_hall": "on Riser B, live"
+        },
+        "caption": "The house relay latches. Parlor sconces glow and the dumbwaiter motor hums to life.",
+        "strip": true,
+        "panel": false,
+        "sceneTriangles": 49880,
+        "sceneCalls": 33
+      },
+      "idleAfterMs": 1344,
+      "activePuzzleAfter": null,
+      "solvedFlag": false,
+      "errors": []
+    },
+    {
+      "name": "laptop-master",
+      "steps": [
+        {
+          "step": "sconces upper half",
+          "text": "on Riser A, live"
+        },
+        {
+          "step": "chandelier drag up",
+          "text": "on Riser A",
+          "riserA": "10 A fuse, blown"
+        },
+        {
+          "step": "tap spare 3",
+          "text": "20 A fuse, unscrewed"
+        },
+        {
+          "step": "tap riser A",
+          "text": "20 A fuse"
+        },
+        {
+          "step": "twist riser B",
+          "text": "30 A fuse"
+        },
+        {
+          "step": "motor drag down",
+          "text": "on Riser B, straining"
+        },
+        {
+          "step": "brake wheel",
+          "text": "on Riser B, live"
+        },
+        {
+          "step": "hall ]",
+          "text": "on Riser B, live"
+        }
+      ],
+      "placed": true,
+      "open": {
+        "phase": "open",
+        "worldStatus": "ready",
+        "subFrameIndex": -1,
+        "focused": "socket_riser_a",
+        "controls": {
+          "socket_riser_a": "10 A fuse",
+          "socket_riser_b": "15 A fuse",
+          "socket_rack_1": "30 A fuse",
+          "socket_rack_2": "10 A fuse",
+          "socket_rack_3": "20 A fuse",
+          "socket_rack_4": "15 A fuse",
+          "blade_sconces": "open",
+          "blade_chandelier": "open",
+          "blade_motor": "open",
+          "blade_brake": "open",
+          "blade_hall": "open"
+        },
+        "caption": "Six glass fuses, five knife switches, two risers. Close every circuit without blowing a fuse.",
+        "strip": true,
+        "panel": false,
+        "sceneTriangles": 107038,
+        "sceneCalls": 106
+      },
+      "modelCost": {
+        "triangles": 10268,
+        "draws": 12
+      },
+      "solvedFrame": {
+        "phase": "open",
+        "worldStatus": "ready",
+        "subFrameIndex": 1,
+        "focused": "blade_hall",
+        "controls": {
+          "socket_riser_a": "20 A fuse",
+          "socket_riser_b": "30 A fuse",
+          "socket_rack_1": "10 A fuse",
+          "socket_rack_2": "10 A fuse, blown",
+          "socket_rack_3": "15 A fuse",
+          "socket_rack_4": "15 A fuse",
+          "blade_sconces": "on Riser A, live",
+          "blade_chandelier": "on Riser A, live",
+          "blade_motor": "on Riser B, live",
+          "blade_brake": "on Riser B, live",
+          "blade_hall": "on Riser B, live"
+        },
+        "caption": "The house relay latches. Parlor sconces glow and the dumbwaiter motor hums to life.",
+        "strip": true,
+        "panel": false,
+        "sceneTriangles": 107038,
+        "sceneCalls": 106
+      },
+      "idleAfterMs": 1846,
+      "activePuzzleAfter": null,
+      "solvedFlag": false,
+      "errors": []
+    },
+    {
+      "name": "mobile-master",
+      "steps": [
+        {
+          "step": "sconces upper half",
+          "text": "on Riser A, live"
+        },
+        {
+          "step": "chandelier drag up",
+          "text": "on Riser A",
+          "riserA": "10 A fuse, blown"
+        },
+        {
+          "step": "tap spare 3",
+          "text": "20 A fuse, unscrewed"
+        },
+        {
+          "step": "tap riser A",
+          "text": "20 A fuse"
+        },
+        {
+          "step": "twist riser B",
+          "text": "30 A fuse"
+        },
+        {
+          "step": "motor drag down",
+          "text": "on Riser B, straining"
+        },
+        {
+          "step": "brake wheel",
+          "text": "on Riser B, live"
+        },
+        {
+          "step": "hall ]",
+          "text": "on Riser B, live"
+        }
+      ],
+      "placed": true,
+      "open": {
+        "phase": "open",
+        "worldStatus": "ready",
+        "subFrameIndex": -1,
+        "focused": "socket_riser_a",
+        "controls": {
+          "socket_riser_a": "10 A fuse",
+          "socket_riser_b": "15 A fuse",
+          "socket_rack_1": "30 A fuse",
+          "socket_rack_2": "10 A fuse",
+          "socket_rack_3": "20 A fuse",
+          "socket_rack_4": "15 A fuse",
+          "blade_sconces": "open",
+          "blade_chandelier": "open",
+          "blade_motor": "open",
+          "blade_brake": "open",
+          "blade_hall": "open"
+        },
+        "caption": "Six glass fuses, five knife switches, two risers. Close every circuit without blowing a fuse.",
+        "strip": true,
+        "panel": false,
+        "sceneTriangles": 49880,
+        "sceneCalls": 33
+      },
+      "modelCost": {
+        "triangles": 10268,
+        "draws": 12
+      },
+      "solvedFrame": {
+        "phase": "open",
+        "worldStatus": "ready",
+        "subFrameIndex": -1,
+        "focused": "socket_riser_a",
+        "controls": {
+          "socket_riser_a": "20 A fuse",
+          "socket_riser_b": "30 A fuse",
+          "socket_rack_1": "10 A fuse",
+          "socket_rack_2": "10 A fuse, blown",
+          "socket_rack_3": "15 A fuse",
+          "socket_rack_4": "15 A fuse",
+          "blade_sconces": "on Riser A, live",
+          "blade_chandelier": "on Riser A, live",
+          "blade_motor": "on Riser B, live",
+          "blade_brake": "on Riser B, live",
+          "blade_hall": "on Riser B, live"
+        },
+        "caption": "The house relay latches. Parlor sconces glow and the dumbwaiter motor hums to life.",
+        "strip": true,
+        "panel": false,
+        "sceneTriangles": 49880,
+        "sceneCalls": 33
+      },
+      "idleAfterMs": 1346,
+      "activePuzzleAfter": null,
+      "solvedFlag": false,
+      "errors": []
+    }
+  ]
+}

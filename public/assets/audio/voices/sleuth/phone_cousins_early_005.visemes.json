@@ -1,0 +1,138 @@
+{
+  "lineId": "phone_cousins_early_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "c3b6ea4e6deb1f89baa5ca8901b8005ded0344816701e88f50d26f5334186ef7",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "2fab08d021071d8024239b851f198372ae2a5c9ad6c243d0556a1578cfae20ed",
+    "listCostUsd": 0.0011965,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:09:06.519Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Julian",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 403,
+      "word": "won't",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 710,
+      "word": "let",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 894,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1017,
+      "word": "near",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1447,
+      "word": "fuse",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1693,
+      "word": "panel",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2000,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2307,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2430,
+      "word": "assemble",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2921,
+      "word": "twenty",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3289,
+      "word": "ruby,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3535,
+      "word": "amber,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3842,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4026,
+      "word": "emerald",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4456,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4763,
+      "word": "shards",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5131,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5377,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5500,
+      "word": "1886",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5746,
+      "word": "fanlight",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "frame.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6584,
+      "mouthShape": "REST"
+    }
+  ]
+}

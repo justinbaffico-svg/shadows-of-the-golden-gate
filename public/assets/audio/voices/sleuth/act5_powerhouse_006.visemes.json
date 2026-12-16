@@ -1,0 +1,163 @@
+{
+  "lineId": "act5_powerhouse_006",
+  "speakerId": "sleuth",
+  "ttsContentHash": "6c51e434ac25f44081a19771a1a0cb7b842b21109329d06251d392ead171f975",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "1fd3e0a9021213045e4618dc4270f68c6eba8772bd5566fdda0063b82a0245c0",
+    "listCostUsd": 0.00140125,
+    "truePeakDbtp": -3.2,
+    "synthesizedAtIso": "2026-11-16T07:04:01.239Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Phase-lock!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 577,
+      "word": "Hear",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 818,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1059,
+      "word": "deep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1300,
+      "word": "sixty-hertz",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1902,
+      "word": "hum",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2083,
+      "word": "climbing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2565,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2746,
+      "word": "cliffside",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3288,
+      "word": "conduit?",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3709,
+      "word": "Both",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3950,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4131,
+      "word": "Main",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4372,
+      "word": "Cellhouse",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4914,
+      "word": "cages",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5215,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5335,
+      "word": "Broadway",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5817,
+      "word": "AND",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5998,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6179,
+      "word": "buried",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6540,
+      "word": "1859",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6781,
+      "word": "Citadel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7202,
+      "word": "circuit",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7623,
+      "word": "below",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7924,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8044,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8285,
+      "word": "came",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8526,
+      "word": "alive!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8867,
+      "mouthShape": "REST"
+    }
+  ]
+}

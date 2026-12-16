@@ -1,0 +1,163 @@
+{
+  "lineId": "act2_fort_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "b75d17c00bcb4f490fec9ea819838947c978fcd89694253445be753aa1a0098e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a87fa9a7078dd281c0f4adbe842b80e697a59bf46d65875a2ca02dae9df6ee9b",
+    "listCostUsd": 0.00164275,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T06:58:29.321Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Standing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 541,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 921,
+      "word": "1853",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1174,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1490,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1680,
+      "word": "brick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1996,
+      "word": "arches",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2376,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2692,
+      "word": "cars",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2945,
+      "word": "rumble",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3325,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3705,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3895,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4275,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4528,
+      "word": "Bridge",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4908,
+      "word": "girders",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5351,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5857,
+      "word": "overhead—you",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6553,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6743,
+      "word": "feel",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6996,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7186,
+      "word": "whole",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7502,
+      "word": "masonry",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7945,
+      "word": "courtyard",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8514,
+      "word": "hum",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8704,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8831,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9084,
+      "word": "ribs.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9377,
+      "mouthShape": "REST"
+    }
+  ]
+}

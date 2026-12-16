@@ -1,0 +1,153 @@
+{
+  "lineId": "bark_act2_wharf_009",
+  "speakerId": "sleuth",
+  "ttsContentHash": "ca056612c804390f3d6eef4be6ce9c4111c020e9b1a1fe327590f10c52d55d17",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b6bef09ac39dcd168d46e87a68d4e7f981a0642b52bd26e0b8329592d1ccc93e",
+    "listCostUsd": 0.00113425,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:05:39.360Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "It's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 283,
+      "word": "locked.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 655,
+      "word": "Better",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "not",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "mess",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1709,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "someone's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2825,
+      "word": "watching.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "Dante",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "has",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "clear",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "sightline",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4809,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4933,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "door",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5429,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5677,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5863,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "43",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "slip",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "during",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7041,
+      "word": "day.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7267,
+      "mouthShape": "REST"
+    }
+  ]
+}

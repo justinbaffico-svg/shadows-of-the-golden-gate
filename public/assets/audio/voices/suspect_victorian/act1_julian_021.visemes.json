@@ -1,0 +1,263 @@
+{
+  "lineId": "act1_julian_021",
+  "speakerId": "suspect_victorian",
+  "ttsContentHash": "66022f4de3b7ce864663ee6d78be6e73ba087f59df73163cf4adc6fee1edebc8",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e9c47953d3e7001244686255ee444f2bfa5e0775b4786802b777ccb273b74b73",
+    "listCostUsd": 0.005028,
+    "truePeakDbtp": -2.8,
+    "synthesizedAtIso": "2026-11-16T17:56:50.557Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Though...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 415,
+      "word": "now",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 605,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 858,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1048,
+      "word": "ask,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1238,
+      "word": "when",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1491,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1618,
+      "word": "ran",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1808,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1998,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2125,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2315,
+      "word": "curb",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2568,
+      "word": "waiting",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3201,
+      "word": "Eleanor's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3770,
+      "word": "ambulance",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4339,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4592,
+      "word": "past",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4845,
+      "word": "midnight,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5351,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5541,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5668,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5984,
+      "word": "uncanny",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6427,
+      "word": "driverless",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7060,
+      "word": "white",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7376,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7882,
+      "word": "Autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8515,
+      "word": "EVs",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8705,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8895,
+      "word": "finishing",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9464,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9591,
+      "word": "three-point",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10224,
+      "word": "turn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10477,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10604,
+      "word": "Steiner",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11047,
+      "word": "Street",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11427,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11554,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11744,
+      "word": "pea-soup",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12187,
+      "word": "fog.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 12377,
+      "word": "Spinning",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12883,
+      "word": "laser",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 13199,
+      "word": "crown",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13515,
+      "word": "whirring",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 14021,
+      "word": "away,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14274,
+      "word": "empty",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14590,
+      "word": "front",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 14906,
+      "word": "seats.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15262,
+      "mouthShape": "REST"
+    }
+  ]
+}

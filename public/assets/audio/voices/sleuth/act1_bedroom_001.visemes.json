@@ -1,0 +1,163 @@
+{
+  "lineId": "act1_bedroom_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "49d536b04484500f0130d5930157497f747129807df4aec8f29abcad1769fe76",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a7d804357a8dca1eb11dd361921e1da1152e253a4a77b48b24b516806bca6e24",
+    "listCostUsd": 0.003152,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T06:38:39.518Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "My",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 159,
+      "word": "home",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 407,
+      "word": "base",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 655,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 779,
+      "word": "#714",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 965,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1523,
+      "word": "House—complete",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2701,
+      "word": "four-poster",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "redwood",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "bed,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4065,
+      "word": "workbench",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4809,
+      "word": "audio",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "optical",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "forensics,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6607,
+      "word": "clear",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6917,
+      "word": "sightline",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7475,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7723,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7971,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8157,
+      "word": "side",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8405,
+      "word": "alley.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8755,
+      "mouthShape": "REST"
+    }
+  ]
+}

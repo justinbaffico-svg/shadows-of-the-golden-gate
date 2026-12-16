@@ -1,0 +1,133 @@
+{
+  "lineId": "phone_brothers_017",
+  "speakerId": "sleuth",
+  "ttsContentHash": "4f50f831ab36d1cc731c770722948c3b89d913f3d0199d440511312f314faf4e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "28f17d5f980cddf3f3efcc097306130b68a786ab23d4f791d99c8703e2bc2f34",
+    "listCostUsd": 0.0021055,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-12-14T17:01:49.714Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Pea-soup",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 465,
+      "word": "fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 649,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1017,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1201,
+      "word": "channel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1631,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1815,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1938,
+      "word": "cross-bay",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2429,
+      "word": "current—what's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3227,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3411,
+      "word": "trick",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3718,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3841,
+      "word": "keeping",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4271,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4517,
+      "word": "launch",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4885,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5069,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5253,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5744,
+      "word": "shoals",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6112,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "CRT",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6419,
+      "word": "radar?",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6766,
+      "mouthShape": "REST"
+    }
+  ]
+}

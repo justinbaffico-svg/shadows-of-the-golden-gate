@@ -1,0 +1,173 @@
+{
+  "lineId": "act4_mira_005",
+  "speakerId": "suspect_palace",
+  "ttsContentHash": "82ea55cab4da46a25709de86919bea701eeeddd8a4bb17e85d38c9f9aefef18e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "1bda3d572f0415d7811b73b8443b76536791dff0b7d473d00bc19f870b8d669f",
+    "listCostUsd": 0.0018275,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:02:52.978Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Relax,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 330,
+      "word": "Nancy—Dr.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 743,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1038,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1510,
+      "word": "mentioned",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2041,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2159,
+      "word": "inquisitive",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2809,
+      "word": "houseguest",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3399,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3576,
+      "word": "poking",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3930,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4343,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4520,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4992,
+      "word": "archive",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5405,
+      "word": "scans.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5700,
+      "word": "Ceremonial",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6290,
+      "word": "oat-matcha?",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6821,
+      "word": "It's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7057,
+      "word": "single-cultivar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7884,
+      "word": "Uji,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8061,
+      "word": "whisked",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8474,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8592,
+      "word": "sixty-five",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9123,
+      "word": "degrees—keeps",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9832,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10009,
+      "word": "team",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10245,
+      "word": "vertical",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10717,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11071,
+      "word": "investor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11543,
+      "word": "night.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11878,
+      "mouthShape": "REST"
+    }
+  ]
+}

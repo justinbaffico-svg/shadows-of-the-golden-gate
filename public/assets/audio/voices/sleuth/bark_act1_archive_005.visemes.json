@@ -1,0 +1,163 @@
+{
+  "lineId": "bark_act1_archive_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "edf79288f6c9b6b8c3dcfea54d47e2170cbf1d3c280eb6f0344b2838358a432a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "54a437087a43866c4964e3314192c6cabef529e196496d464b9d0a4d85fc48e9",
+    "listCostUsd": 0.00166125,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:04:01.326Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "An",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 158,
+      "word": "1854",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 404,
+      "word": "Gold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 650,
+      "word": "Rush",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 896,
+      "word": "harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1264,
+      "word": "manifest",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1755,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2001,
+      "word": "'White",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2369,
+      "word": "Squirrel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2860,
+      "word": "Maritime",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3351,
+      "word": "Co.'—complete",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4026,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4272,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4395,
+      "word": "ink",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4579,
+      "word": "sketch",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4947,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5070,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5193,
+      "word": "acorn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5500,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5623,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5807,
+      "word": "customs",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "stamp.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6544,
+      "word": "Some",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6790,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6974,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7526,
+      "word": "quirks",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7894,
+      "word": "never",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8201,
+      "word": "change.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8609,
+      "mouthShape": "REST"
+    }
+  ]
+}

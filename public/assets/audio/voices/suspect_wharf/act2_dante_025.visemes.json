@@ -1,0 +1,213 @@
+{
+  "lineId": "act2_dante_025",
+  "speakerId": "suspect_wharf",
+  "ttsContentHash": "7bdd70ed03e1d358444815b68fa16fd88fb57d59342810580911ebe0a1eb649c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "05ce530b93af09b2fa9f80a44c8786bafd30b67fb019e3543dac527ee1bd141f",
+    "listCostUsd": 0.00169175,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T06:58:19.284Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 227,
+      "word": "deadbolted",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 866,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 994,
+      "word": "stays.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1314,
+      "word": "My",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1442,
+      "word": "VHF",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1634,
+      "word": "dispatch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2145,
+      "word": "logs,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2401,
+      "word": "Coast",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2721,
+      "word": "Guard",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3041,
+      "word": "wake",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3297,
+      "word": "charts,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3681,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3873,
+      "word": "White",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4193,
+      "word": "Squirrel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4704,
+      "word": "Maritime",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5215,
+      "word": "Co.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5343,
+      "word": "archive",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5790,
+      "word": "ledgers",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6429,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6557,
+      "word": "there—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7068,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7324,
+      "word": "someone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7771,
+      "word": "framing",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8218,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8410,
+      "word": "hulls",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8730,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8858,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9050,
+      "word": "AM,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9178,
+      "word": "nobody",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9562,
+      "word": "steps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9882,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10266,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10522,
+      "word": "chandlery",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11097,
+      "word": "without",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11544,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11672,
+      "word": "say-so.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12032,
+      "mouthShape": "REST"
+    }
+  ]
+}

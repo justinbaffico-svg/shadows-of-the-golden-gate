@@ -1,0 +1,183 @@
+{
+  "lineId": "act2_dante_005",
+  "speakerId": "suspect_wharf",
+  "ttsContentHash": "561bfc4153f862cb50fc05a7ec998a9d25e344fb535a6ad9868bdb280b474705",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "852cf5c0a17450f312a26b17842f1561161aeab1a9afb358b371ba09edeaec6c",
+    "listCostUsd": 0.0028665,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:15:49.245Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Another",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 460,
+      "word": "investigator?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1189,
+      "word": "Coast",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1493,
+      "word": "Guard,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1797,
+      "word": "harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2162,
+      "word": "patrol,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2527,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2709,
+      "word": "now",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2891,
+      "word": "Eleanor's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3438,
+      "word": "private",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3863,
+      "word": "talent.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4228,
+      "word": "Say",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4410,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4653,
+      "word": "piece",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4957,
+      "word": "quick,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5261,
+      "word": "Nancy—the",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5747,
+      "word": "crab",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5990,
+      "word": "boats",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6294,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6476,
+      "word": "unloading",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7023,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7205,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7387,
+      "word": "lunch",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7691,
+      "word": "line",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7934,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8056,
+      "word": "already",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8481,
+      "word": "backing",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8906,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9028,
+      "word": "past",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9271,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9453,
+      "word": "chowder",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9878,
+      "word": "kettles.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10343,
+      "mouthShape": "REST"
+    }
+  ]
+}

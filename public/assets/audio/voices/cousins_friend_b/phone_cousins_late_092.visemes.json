@@ -1,0 +1,273 @@
+{
+  "lineId": "phone_cousins_late_092",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "43adf7462e35e9279da7fb645c22373a6b1128d9ea9b459b0d5be1cf28fd3977",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c36d237b7b99796de20af2fc638986b088b11123b044594b524137fc05058379",
+    "listCostUsd": 0.005604,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-12-14T17:10:24.795Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Seat",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 283,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 469,
+      "word": "400A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 717,
+      "word": "fuse,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 965,
+      "word": "then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "trim",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "Line",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "A,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "Crossover,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "Line",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "B",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "valves",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "Lines",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4065,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "B",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "match",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4685,
+      "word": "within",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "4",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "PSI",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5367,
+      "word": "between",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "100",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5987,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "120",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6359,
+      "word": "PSI",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6545,
+      "word": "(such",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6793,
+      "word": "as",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6917,
+      "word": "108",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "PSI",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7289,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7413,
+      "word": "104",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7599,
+      "word": "PSI).",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7785,
+      "word": "Open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8033,
+      "word": "Laundry,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8467,
+      "word": "leave",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8777,
+      "word": "Dock",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9025,
+      "word": "Tower",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9335,
+      "word": "open,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9583,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9769,
+      "word": "pull",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10017,
+      "word": "Diesel",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10389,
+      "word": "Aux,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10575,
+      "word": "Exciter,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11009,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11195,
+      "word": "Citadel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11629,
+      "word": "1859",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11877,
+      "word": "closed.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12289,
+      "mouthShape": "REST"
+    }
+  ]
+}

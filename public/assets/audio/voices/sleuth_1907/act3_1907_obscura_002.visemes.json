@@ -1,0 +1,123 @@
+{
+  "lineId": "act3_1907_obscura_002",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "8cfe1985f23bb5a212ed44a42b3c61a514d5a632e02481fb0bccee5301f69950",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "93e0fc53bb1660dc72fb5f427ad854c603fa825e8bc3cffebebea1d0461186da",
+    "listCostUsd": 0.00086125,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T06:59:41.998Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 348,
+      "word": "thread",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 724,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 912,
+      "word": "secondary",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1476,
+      "word": "meniscus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1977,
+      "word": "lens",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2228,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2479,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2667,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2980,
+      "word": "vernier",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3418,
+      "word": "tube",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3669,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3857,
+      "word": "sweep",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4170,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4358,
+      "word": "roof",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4609,
+      "word": "mirror",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4985,
+      "word": "toward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5361,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5549,
+      "word": "outer",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5862,
+      "word": "reef.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6153,
+      "mouthShape": "REST"
+    }
+  ]
+}

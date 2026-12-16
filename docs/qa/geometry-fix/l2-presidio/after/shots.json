@@ -1,0 +1,513 @@
+{
+  "tier": "laptop",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "shots": [
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2a_military_archive",
+      "shot": "01-wide",
+      "time": "day",
+      "eye": [
+        -0.06,
+        14.16,
+        53.61
+      ],
+      "look": [
+        -1.4,
+        13.84,
+        56.46
+      ],
+      "subject": null,
+      "file": "level_2_presidio/2a_military_archive-01-wide-day.jpg",
+      "triangles": 208090,
+      "drawCalls": 138,
+      "errors": []
+    },
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2a_military_archive",
+      "shot": "02-sight-a",
+      "time": "day",
+      "eye": [
+        -19.7,
+        13.62,
+        69.92
+      ],
+      "look": [
+        19.54,
+        13.3,
+        51.42
+      ],
+      "subject": null,
+      "file": "level_2_presidio/2a_military_archive-02-sight-a-day.jpg",
+      "triangles": 216007,
+      "drawCalls": 158,
+      "errors": []
+    },
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2a_military_archive",
+      "shot": "03-sight-b",
+      "time": "day",
+      "eye": [
+        19.54,
+        13.62,
+        51.42
+      ],
+      "look": [
+        -19.7,
+        13.3,
+        69.92
+      ],
+      "subject": null,
+      "file": "level_2_presidio/2a_military_archive-03-sight-b-day.jpg",
+      "triangles": 216599,
+      "drawCalls": 157,
+      "errors": []
+    },
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2a_military_archive",
+      "shot": "04-cross",
+      "time": "day",
+      "eye": [
+        -10.76,
+        14.16,
+        45.97
+      ],
+      "look": [
+        -1.4,
+        13.84,
+        56.46
+      ],
+      "subject": null,
+      "file": "level_2_presidio/2a_military_archive-04-cross-day.jpg",
+      "triangles": 215419,
+      "drawCalls": 153,
+      "errors": []
+    },
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2a_military_archive",
+      "shot": "05-junction",
+      "time": "day",
+      "eye": [
+        -0.35,
+        14.16,
+        57.51
+      ],
+      "look": [
+        0.65,
+        12.69,
+        59
+      ],
+      "subject": null,
+      "file": "level_2_presidio/2a_military_archive-05-junction-day.jpg",
+      "triangles": 196840,
+      "drawCalls": 131,
+      "errors": []
+    },
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2a_military_archive",
+      "shot": "06-door",
+      "time": "day",
+      "eye": [
+        -2.98,
+        14.16,
+        58.56
+      ],
+      "look": [
+        0,
+        13.64,
+        59.06
+      ],
+      "subject": "archive_front_door",
+      "file": "level_2_presidio/2a_military_archive-06-door-day.jpg",
+      "triangles": 208246,
+      "drawCalls": 140,
+      "errors": []
+    },
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2a_military_archive",
+      "shot": "07-wide",
+      "time": "night",
+      "eye": [
+        -0.06,
+        14.16,
+        53.61
+      ],
+      "look": [
+        -1.4,
+        13.84,
+        56.46
+      ],
+      "subject": null,
+      "file": "level_2_presidio/2a_military_archive-07-wide-night.jpg",
+      "triangles": 208358,
+      "drawCalls": 139,
+      "errors": []
+    },
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2a_military_archive",
+      "shot": "08-sight-a",
+      "time": "night",
+      "eye": [
+        -19.7,
+        13.62,
+        69.92
+      ],
+      "look": [
+        19.54,
+        13.3,
+        51.42
+      ],
+      "subject": null,
+      "file": "level_2_presidio/2a_military_archive-08-sight-a-night.jpg",
+      "triangles": 216275,
+      "drawCalls": 159,
+      "errors": []
+    },
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2b_battery_overlook",
+      "shot": "01-wide",
+      "time": "day",
+      "eye": [
+        -0.02,
+        16.32,
+        4.48
+      ],
+      "look": [
+        5.3,
+        13.3,
+        19.3
+      ],
+      "subject": null,
+      "file": "level_2_presidio/2b_battery_overlook-01-wide-day.jpg",
+      "triangles": 165369,
+      "drawCalls": 131,
+      "errors": []
+    },
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2b_battery_overlook",
+      "shot": "02-sight-a",
+      "time": "day",
+      "eye": [
+        14.1,
+        13.62,
+        49.18
+      ],
+      "look": [
+        -3.76,
+        16,
+        -3.01
+      ],
+      "subject": null,
+      "file": "level_2_presidio/2b_battery_overlook-02-sight-a-day.jpg",
+      "triangles": 165281,
+      "drawCalls": 118,
+      "errors": []
+    },
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2b_battery_overlook",
+      "shot": "03-sight-b",
+      "time": "day",
+      "eye": [
+        -3.76,
+        16.32,
+        -3.01
+      ],
+      "look": [
+        14.1,
+        13.3,
+        49.18
+      ],
+      "subject": null,
+      "file": "level_2_presidio/2b_battery_overlook-03-sight-b-day.jpg",
+      "triangles": 168153,
+      "drawCalls": 133,
+      "errors": []
+    },
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2b_battery_overlook",
+      "shot": "04-cross",
+      "time": "day",
+      "eye": [
+        22.89,
+        16.32,
+        -2.94
+      ],
+      "look": [
+        5.3,
+        13.3,
+        19.3
+      ],
+      "subject": null,
+      "file": "level_2_presidio/2b_battery_overlook-04-cross-day.jpg",
+      "triangles": 169381,
+      "drawCalls": 137,
+      "errors": []
+    },
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2b_battery_overlook",
+      "shot": "05-junction",
+      "time": "day",
+      "eye": [
+        5.3,
+        13.62,
+        10.3
+      ],
+      "look": [
+        5.3,
+        12.15,
+        8.5
+      ],
+      "subject": null,
+      "file": "level_2_presidio/2b_battery_overlook-05-junction-day.jpg",
+      "triangles": 83661,
+      "drawCalls": 80,
+      "errors": []
+    },
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2b_battery_overlook",
+      "shot": "06-door",
+      "time": "day",
+      "eye": [
+        0.8,
+        13.62,
+        43.3
+      ],
+      "look": [
+        3.35,
+        13.64,
+        44.94
+      ],
+      "subject": "archive_rear_door",
+      "file": "level_2_presidio/2b_battery_overlook-06-door-day.jpg",
+      "triangles": 144035,
+      "drawCalls": 103,
+      "errors": []
+    },
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2b_battery_overlook",
+      "shot": "07-wide",
+      "time": "night",
+      "eye": [
+        -0.02,
+        16.32,
+        4.48
+      ],
+      "look": [
+        5.3,
+        13.3,
+        19.3
+      ],
+      "subject": null,
+      "file": "level_2_presidio/2b_battery_overlook-07-wide-night.jpg",
+      "triangles": 165647,
+      "drawCalls": 132,
+      "errors": []
+    },
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2b_battery_overlook",
+      "shot": "08-sight-a",
+      "time": "night",
+      "eye": [
+        14.1,
+        13.62,
+        49.18
+      ],
+      "look": [
+        -3.76,
+        16,
+        -3.01
+      ],
+      "subject": null,
+      "file": "level_2_presidio/2b_battery_overlook-08-sight-a-night.jpg",
+      "triangles": 165559,
+      "drawCalls": 119,
+      "errors": []
+    },
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2c_plotting_bunker",
+      "shot": "01-wide",
+      "time": "day",
+      "eye": [
+        15.18,
+        12.72,
+        -1.08
+      ],
+      "look": [
+        5.82,
+        16,
+        -1.15
+      ],
+      "subject": null,
+      "file": "level_2_presidio/2c_plotting_bunker-01-wide-day.jpg",
+      "triangles": 51244,
+      "drawCalls": 61,
+      "errors": []
+    },
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2c_plotting_bunker",
+      "shot": "02-sight-a",
+      "time": "day",
+      "eye": [
+        5.82,
+        16.32,
+        -1.15
+      ],
+      "look": [
+        21.81,
+        12.4,
+        0.4
+      ],
+      "subject": null,
+      "file": "level_2_presidio/2c_plotting_bunker-02-sight-a-day.jpg",
+      "triangles": 47740,
+      "drawCalls": 64,
+      "errors": []
+    },
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2c_plotting_bunker",
+      "shot": "03-sight-b",
+      "time": "day",
+      "eye": [
+        21.81,
+        12.72,
+        0.4
+      ],
+      "look": [
+        5.82,
+        16,
+        -1.15
+      ],
+      "subject": null,
+      "file": "level_2_presidio/2c_plotting_bunker-03-sight-b-day.jpg",
+      "triangles": 53696,
+      "drawCalls": 70,
+      "errors": []
+    },
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2c_plotting_bunker",
+      "shot": "04-cross",
+      "time": "day",
+      "eye": [
+        21.07,
+        12.72,
+        -4.76
+      ],
+      "look": [
+        16.65,
+        12.4,
+        -1.08
+      ],
+      "subject": null,
+      "file": "level_2_presidio/2c_plotting_bunker-04-cross-day.jpg",
+      "triangles": 53708,
+      "drawCalls": 71,
+      "errors": []
+    },
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2c_plotting_bunker",
+      "shot": "05-junction",
+      "time": "day",
+      "eye": [
+        16.65,
+        12.72,
+        -4.03
+      ],
+      "look": [
+        16.65,
+        11.25,
+        -5.8
+      ],
+      "subject": null,
+      "file": "level_2_presidio/2c_plotting_bunker-05-junction-day.jpg",
+      "triangles": 44056,
+      "drawCalls": 49,
+      "errors": []
+    },
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2c_plotting_bunker",
+      "shot": "06-door",
+      "time": "day",
+      "eye": [
+        6.32,
+        16.32,
+        -1.15
+      ],
+      "look": [
+        4.96,
+        15.8,
+        -1.2
+      ],
+      "subject": "bunker_map_rack",
+      "file": "level_2_presidio/2c_plotting_bunker-06-door-day.jpg",
+      "triangles": 32070,
+      "drawCalls": 49,
+      "errors": []
+    },
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2c_plotting_bunker",
+      "shot": "07-wide",
+      "time": "night",
+      "eye": [
+        15.18,
+        12.72,
+        -1.08
+      ],
+      "look": [
+        5.82,
+        16,
+        -1.15
+      ],
+      "subject": null,
+      "file": "level_2_presidio/2c_plotting_bunker-07-wide-night.jpg",
+      "triangles": 51502,
+      "drawCalls": 61,
+      "errors": []
+    },
+    {
+      "levelId": "level_2_presidio",
+      "zoneId": "zone_2c_plotting_bunker",
+      "shot": "08-sight-a",
+      "time": "night",
+      "eye": [
+        5.82,
+        16.32,
+        -1.15
+      ],
+      "look": [
+        21.81,
+        12.4,
+        0.4
+      ],
+      "subject": null,
+      "file": "level_2_presidio/2c_plotting_bunker-08-sight-a-night.jpg",
+      "triangles": 47998,
+      "drawCalls": 64,
+      "errors": []
+    }
+  ]
+}

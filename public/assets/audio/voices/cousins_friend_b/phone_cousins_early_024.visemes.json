@@ -1,0 +1,133 @@
+{
+  "lineId": "phone_cousins_early_024",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "2b8576a942f40df8b52985d74a7af138abbcfab3c5caa4117e3585e428273240",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "15069f0ba95349c58dc983ade0837204f31c4113493e57a10429d5d0031da4f9",
+    "listCostUsd": 0.00121925,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:08:30.232Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Rotate",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 411,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 599,
+      "word": "concentric",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1225,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1538,
+      "word": "Myer",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1789,
+      "word": "Wig-Wag",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2165,
+      "word": "disc",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2416,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2729,
+      "word": "Outer",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3042,
+      "word": "'A'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3230,
+      "word": "clicks",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3606,
+      "word": "directly",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4107,
+      "word": "opposite",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4608,
+      "word": "Inner",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4921,
+      "word": "Quadrant",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5422,
+      "word": "Key",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5610,
+      "word": "'G'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5798,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6049,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6487,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7176,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7552,
+      "word": "plaque.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7968,
+      "mouthShape": "REST"
+    }
+  ]
+}

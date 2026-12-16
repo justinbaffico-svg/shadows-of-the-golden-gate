@@ -1,0 +1,188 @@
+{
+  "lineId": "phone_cousins_late_071",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "40a6285a360bed3c425a6698982a4fd39029b36892ee5712430527c928df43d4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d7976d3c7bb1f13e42035b1db5dc1d7518bed64d103987b179dd55ca4c2fb3d2",
+    "listCostUsd": 0.003741,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-12-14T17:08:43.111Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Each",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 278,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 400,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 582,
+      "word": "five",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 825,
+      "word": "socket",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1190,
+      "word": "wheels",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1555,
+      "word": "steps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1859,
+      "word": "clockwise",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2406,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2528,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2650,
+      "word": "fixed",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2954,
+      "word": "five-gate",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3440,
+      "word": "ring—AND,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3865,
+      "word": "OR,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3987,
+      "word": "XOR,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4169,
+      "word": "NAND,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4412,
+      "word": "NOT—so",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4716,
+      "word": "advance",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5141,
+      "word": "each",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5384,
+      "word": "socket",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5749,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "forward",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6660,
+      "word": "without",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7085,
+      "word": "overshooting,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7814,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7936,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8058,
+      "word": "full",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8301,
+      "word": "wraparound",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8909,
+      "word": "will",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9152,
+      "word": "burn",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9395,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9638,
+      "word": "move",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9881,
+      "word": "budget!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10286,
+      "mouthShape": "REST"
+    }
+  ]
+}

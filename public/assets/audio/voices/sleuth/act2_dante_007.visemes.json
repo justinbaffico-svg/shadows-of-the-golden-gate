@@ -1,0 +1,128 @@
+{
+  "lineId": "act2_dante_007",
+  "speakerId": "sleuth",
+  "ttsContentHash": "c7082ac6bdd0cb7709df3d34fce1d6f15d860cc7e6f310f858a91a97f97af3d2",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "2dfbc7ed0bdc3e40c25e8d9200dc5d6ec6dc70ff1099c96a122a7ab0536a1c5c",
+    "listCostUsd": 0.00086675,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T06:58:07.187Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Take",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 286,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 411,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 662,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 787,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1038,
+      "word": "cufflink.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1539,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1664,
+      "word": "found",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1977,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2102,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2227,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2415,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2728,
+      "word": "beside",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3104,
+      "word": "Prof.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3355,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3793,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4482,
+      "word": "pried",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4795,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5108,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5296,
+      "word": "display",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5734,
+      "word": "mount.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6087,
+      "mouthShape": "REST"
+    }
+  ]
+}

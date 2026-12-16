@@ -1,0 +1,158 @@
+{
+  "lineId": "act1_julian_001",
+  "speakerId": "suspect_victorian",
+  "ttsContentHash": "c5a80fb0e5206be7b1139d5c5028573336517040da551ed1718ed7464aef9df6",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "fb06813075370114b25384e1404f40477e2b4044ae43563dbec38818de5d8016",
+    "listCostUsd": 0.0032575,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T06:40:05.305Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Whoa—careful",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 691,
+      "word": "where",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 989,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1168,
+      "word": "step!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1406,
+      "word": "That's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1764,
+      "word": "1886",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2002,
+      "word": "heart-pine",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2539,
+      "word": "parquet,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2956,
+      "word": "not",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3254,
+      "word": "bowling",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3671,
+      "word": "alley,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3969,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4148,
+      "word": "half",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4386,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4565,
+      "word": "threshold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5102,
+      "word": "brads",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5400,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5579,
+      "word": "still",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5877,
+      "word": "unseated.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6354,
+      "word": "You",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6533,
+      "word": "must",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6771,
+      "word": "be",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6890,
+      "word": "Prof.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7128,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7545,
+      "word": "Hawthorne's—'research",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8737,
+      "word": "assistant'?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9373,
+      "mouthShape": "REST"
+    }
+  ]
+}

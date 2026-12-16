@@ -1,0 +1,218 @@
+{
+  "lineId": "act1_bedroom_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "30d8f84387e741c629291ca67324ca522dd4e0d7c0284baa0715b5ea1919bef3",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "df40809a22273264d68d09db5a53beb642d7eb0e2fb6c637b194d6441622c960",
+    "listCostUsd": 0.003616,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T06:40:05.680Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Mainspring",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 649,
+      "word": "ticks",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 956,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1202,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1325,
+      "word": "charm!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1632,
+      "word": "Anytime",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2062,
+      "word": "I'm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2246,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2492,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2615,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2861,
+      "word": "room,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3107,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3230,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3414,
+      "word": "use",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3598,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3844,
+      "word": "alarm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4151,
+      "word": "clock",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4458,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4581,
+      "word": "rest",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4827,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5134,
+      "word": "foggy",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5441,
+      "word": "daytime",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5871,
+      "word": "hours",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6178,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6301,
+      "word": "gaslit",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6669,
+      "word": "evening",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7099,
+      "word": "shifts—handy",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7774,
+      "word": "when",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8020,
+      "word": "museums",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8450,
+      "word": "close",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8757,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8880,
+      "word": "dusk",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9126,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9310,
+      "word": "waterfront",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9924,
+      "word": "offices",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10354,
+      "word": "quiet",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10661,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10907,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11030,
+      "word": "night.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11377,
+      "mouthShape": "REST"
+    }
+  ]
+}

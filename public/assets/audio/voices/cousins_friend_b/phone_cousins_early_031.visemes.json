@@ -1,0 +1,248 @@
+{
+  "lineId": "phone_cousins_early_031",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "8dadb61378e89397613b51bfd350bc041f6aa71c08d68cbfbc522f29d1ead992",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a81b803c409dc6f123641af6ea054ce06be385d9bff955a9c79b0cf547f3ece2",
+    "listCostUsd": 0.004574,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-12-14T17:04:06.849Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "For",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 219,
+      "word": "chowder",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 649,
+      "word": "slips:",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 956,
+      "word": "toast",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1447,
+      "word": "sourdough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1999,
+      "word": "boule,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2306,
+      "word": "ladle",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2613,
+      "word": "hot",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2797,
+      "word": "chowder,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3227,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3411,
+      "word": "toggle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3779,
+      "word": "Hold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4025,
+      "word": "Chives",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4393,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4516,
+      "word": "Extra",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4823,
+      "word": "Tabasco",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5253,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5376,
+      "word": "match",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5683,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5867,
+      "word": "ticket.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "For",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6419,
+      "word": "drink",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6726,
+      "word": "slips:",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7033,
+      "word": "either",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7401,
+      "word": "whisk",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7708,
+      "word": "Ceremonial",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8322,
+      "word": "Matcha",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8690,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8997,
+      "word": "times",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9304,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9427,
+      "word": "pour",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9673,
+      "word": "Nitro",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9980,
+      "word": "Cold",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10226,
+      "word": "Brew,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10472,
+      "word": "then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10718,
+      "word": "add",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10902,
+      "word": "Oat",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11086,
+      "word": "Milk",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11332,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11516,
+      "word": "Sweet",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11823,
+      "word": "Syrup",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12130,
+      "word": "only",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 12376,
+      "word": "when",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12622,
+      "word": "requested.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 13214,
+      "mouthShape": "REST"
+    }
+  ]
+}

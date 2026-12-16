@@ -1,0 +1,113 @@
+{
+  "lineId": "phone_cousins_late_118",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "f21c96b814f496bc4483e6f0e9874da15b9c9b1270a2d21c52cd7210bda1ec18",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "1eb36106f077de9d5a97e947b6e2f887c34396fdd6d186dc06585fecc5226ac5",
+    "listCostUsd": 0.0007535,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:12:22.249Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Nancy,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 330,
+      "word": "Frankie",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 743,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 920,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1038,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1274,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1510,
+      "word": "bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1687,
+      "word": "GPS",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1864,
+      "word": "ping",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2100,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2277,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2749,
+      "word": "blueprints",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3339,
+      "word": "locked",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3811,
+      "word": "screen—what's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4520,
+      "word": "happening",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5051,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5228,
+      "word": "there?!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5563,
+      "mouthShape": "REST"
+    }
+  ]
+}

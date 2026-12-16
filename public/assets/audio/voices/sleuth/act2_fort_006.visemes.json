@@ -1,0 +1,273 @@
+{
+  "lineId": "act2_fort_006",
+  "speakerId": "sleuth",
+  "ttsContentHash": "ff1f578184040dfdaff831e4bd524b3bfa62bee935f1df1be29f7cfdd2bada72",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "47b3f349d82afaa03f912646df3a50d636c88db3f06512ab815e03fe3c002730",
+    "listCostUsd": 0.002893,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T06:58:34.916Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 221,
+      "word": "hundred",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 655,
+      "word": "identical",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "granite",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "blocks—and",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "turned",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4065,
+      "word": "ten-inch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4499,
+      "word": "Columbiad",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "cannon",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5429,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5553,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "roof",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5987,
+      "word": "above",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6545,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6669,
+      "word": "giant",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "mechanical",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7599,
+      "word": "pointer.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8033,
+      "word": "Once",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8281,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8405,
+      "word": "triangulate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9087,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9273,
+      "word": "foghorn",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9707,
+      "word": "bearing",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10141,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10327,
+      "word": "sight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10637,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10823,
+      "word": "barrel",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11195,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11319,
+      "word": "312",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11505,
+      "word": "degrees",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11939,
+      "word": "Northwest",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12497,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12621,
+      "word": "plus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12869,
+      "word": "7.5",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12993,
+      "word": "degrees,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13427,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13613,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13923,
+      "word": "bore-sight",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14481,
+      "word": "will",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 14729,
+      "word": "point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 15039,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15535,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15659,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15845,
+      "word": "secret",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 16217,
+      "word": "keystone.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16753,
+      "mouthShape": "REST"
+    }
+  ]
+}

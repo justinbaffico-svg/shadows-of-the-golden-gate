@@ -1,0 +1,128 @@
+{
+  "lineId": "act3_lidar_call_007",
+  "speakerId": "sleuth",
+  "ttsContentHash": "338ab69f8f5ab01498351fc89fbecf21bc9aa6f595d8885c8143762a80a43ed7",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "26c917f2ecb0f3abcd5469f898f91f85074693fb77075a901493e28117866c50",
+    "listCostUsd": 0.0010025,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:59:59.861Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Walk",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 281,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 404,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 834,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1018,
+      "word": "905-nanometer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1755,
+      "word": "return",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2123,
+      "word": "intensity,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2675,
+      "word": "Frankie—how",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3289,
+      "word": "do",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3412,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3535,
+      "word": "strip",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3842,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4026,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4210,
+      "word": "Alamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4517,
+      "word": "Square",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4885,
+      "word": "fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5069,
+      "word": "mist",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5315,
+      "word": "without",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5745,
+      "word": "losing",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6113,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "intruder?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6828,
+      "mouthShape": "REST"
+    }
+  ]
+}

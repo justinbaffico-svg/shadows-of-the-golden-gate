@@ -1,0 +1,118 @@
+{
+  "lineId": "act3_1907_obscura_005",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "350a8850bddcb0a6e7736e45d09f7065108acd5cb1e557ea2accd8c4b77c4348",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "7be1192d954b6ff13743290d3a6332e82b78ff08a198a068a80b857b5bd02fe6",
+    "listCostUsd": 0.00099175,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T06:59:42.915Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Balance",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 478,
+      "word": "both",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 731,
+      "word": "focal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1047,
+      "word": "verniers",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1553,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1869,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2059,
+      "word": "whitecaps",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2628,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2818,
+      "word": "Seal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3071,
+      "word": "Rocks",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3387,
+      "word": "snap",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3640,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3893,
+      "word": "razor",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4209,
+      "word": "relief",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4589,
+      "word": "against",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5032,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5222,
+      "word": "stenciled",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5791,
+      "word": "azimuth",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6234,
+      "word": "rings.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6590,
+      "mouthShape": "REST"
+    }
+  ]
+}

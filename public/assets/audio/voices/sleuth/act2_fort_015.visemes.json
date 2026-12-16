@@ -1,0 +1,103 @@
+{
+  "lineId": "act2_fort_015",
+  "speakerId": "sleuth",
+  "ttsContentHash": "702f74decee447372dc38ee6423e84732fd7729819bea824d68fa3a604a5e6af",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "040d09e21a0cc6590660c6e6a425cb9f88fd4779450c824e4af26c8dfef11400",
+    "listCostUsd": 0.0007615,
+    "truePeakDbtp": -3.8,
+    "synthesizedAtIso": "2026-11-16T06:58:38.846Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Wait—did",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 452,
+      "word": "footsteps",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 989,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1227,
+      "word": "echo",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1465,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1584,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1763,
+      "word": "Tier",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2001,
+      "word": "II",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2120,
+      "word": "casemate",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2597,
+      "word": "stair?",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2895,
+      "word": "Better",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3253,
+      "word": "get",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3432,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3670,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3789,
+      "word": "there",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4087,
+      "word": "fast.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4365,
+      "mouthShape": "REST"
+    }
+  ]
+}

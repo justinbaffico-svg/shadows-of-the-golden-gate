@@ -1,0 +1,113 @@
+{
+  "lineId": "phone_cousins_early_085",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "4c010416478df2b4e2fbefd70f741d5fa913e0de31815361c198ac96e59c96aa",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "3b6b26fa919f5346f9b9874c31dfea43394d637b64c501b36ad4e96e01241a92",
+    "listCostUsd": 0.00123,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-11-16T07:09:29.704Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Um,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 154,
+      "word": "excuse",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 512,
+      "word": "me?!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 631,
+      "word": "Haunted",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1048,
+      "word": "Victorian",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "carnival",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2062,
+      "word": "mannequins",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2658,
+      "word": "speaking",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3254,
+      "word": "stolen",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3612,
+      "word": "voices",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3970,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4089,
+      "word": "officially",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4685,
+      "word": "ten",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4864,
+      "word": "levels",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5222,
+      "word": "past",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5460,
+      "word": "creepy,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5818,
+      "word": "Nancy!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6156,
+      "mouthShape": "REST"
+    }
+  ]
+}

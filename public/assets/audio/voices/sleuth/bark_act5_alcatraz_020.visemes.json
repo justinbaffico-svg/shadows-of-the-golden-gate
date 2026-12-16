@@ -1,0 +1,93 @@
+{
+  "lineId": "bark_act5_alcatraz_020",
+  "speakerId": "sleuth",
+  "ttsContentHash": "1e3a60e0eb0e71823e4b9357381d30c23ad68673954bded90964b67f74d49048",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5e6fe952c6fc66d81529e05b0df241ac23a5f1bb1f5b2c52cb251e377603f066",
+    "listCostUsd": 0.0009335,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:06:44.187Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Julian's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 526,
+      "word": "French-polishing",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1447,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1631,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1999,
+      "word": "dado",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2245,
+      "word": "rail",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2491,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2737,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3044,
+      "word": "coats",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3351,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3474,
+      "word": "shellac—under",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4211,
+      "word": "Eleanor's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4763,
+      "word": "eagle",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5070,
+      "word": "eye.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5294,
+      "mouthShape": "REST"
+    }
+  ]
+}

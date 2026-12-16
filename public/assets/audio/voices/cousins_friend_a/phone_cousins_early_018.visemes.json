@@ -1,0 +1,243 @@
+{
+  "lineId": "phone_cousins_early_018",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "39554a8452a5123788ed745748f861415e84366351eaa53eb1963e397fa5d057",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "6f6fa49285299001381416233fb624d3f538407c1f93cf5d2c9f23db1022b5d8",
+    "listCostUsd": 0.0039605,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-12-14T17:03:11.693Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 276,
+      "word": "head",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 517,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 637,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 818,
+      "word": "dumbwaiter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1420,
+      "word": "balance",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1841,
+      "word": "shelf:",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2142,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2323,
+      "word": "empty",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2624,
+      "word": "carriage",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3106,
+      "word": "already",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3527,
+      "word": "weighs",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3888,
+      "word": "36",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4008,
+      "word": "pounds",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4369,
+      "word": "toward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4730,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4911,
+      "word": "55-pound",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5332,
+      "word": "mark,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5573,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5693,
+      "word": "load",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5934,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6115,
+      "word": "12-pound,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6536,
+      "word": "5-pound,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6897,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7078,
+      "word": "2-pound",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7439,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7680,
+      "word": "sash",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7921,
+      "word": "weights",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8342,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8523,
+      "word": "19",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8643,
+      "word": "pounds",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9004,
+      "word": "added,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9305,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9486,
+      "word": "pull",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9727,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9908,
+      "word": "hoist",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10209,
+      "word": "latch—the",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10691,
+      "word": "hidden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11052,
+      "word": "staircase",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11594,
+      "word": "door",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11835,
+      "word": "will",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12076,
+      "word": "rumble",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12437,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12738,
+      "word": "open!",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 13019,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "lineId": "act2_otis_001",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "7326e41e2c46450d1ee95ceef0c5c6b849a52147ba371d2655d1561539325e07",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "4b58fac0d3baba35654044fa79436934e8673b8ff6eb200c17f29ed8e647b46d",
+    "listCostUsd": 0.0025195,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T06:59:02.602Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Mind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 278,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 521,
+      "word": "toes",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 764,
+      "word": "around",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1129,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1311,
+      "word": "wooden",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1676,
+      "word": "turntable,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2223,
+      "word": "Nancy!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2527,
+      "word": "Nine-and-a-half-mile-an-hour",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3864,
+      "word": "steel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4168,
+      "word": "rope",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4411,
+      "word": "hums",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4654,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4958,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5262,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5505,
+      "word": "slot,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5748,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5930,
+      "word": "between",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6355,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6477,
+      "word": "mysterious",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7085,
+      "word": "600-volt",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7510,
+      "word": "substation",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8118,
+      "word": "drag",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8361,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8543,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8847,
+      "word": "confounded",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9455,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9941,
+      "word": "Autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10549,
+      "word": "robotaxis",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11096,
+      "word": "stalling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11582,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11704,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11886,
+      "word": "Hyde",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12129,
+      "word": "Street",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12494,
+      "word": "fog,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 12676,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12798,
+      "word": "blood",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13102,
+      "word": "pressure's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13710,
+      "word": "hitting",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14135,
+      "word": "boiler",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14500,
+      "word": "limit.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 14844,
+      "mouthShape": "REST"
+    }
+  ]
+}

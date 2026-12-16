@@ -1,0 +1,158 @@
+{
+  "lineId": "act3_seacave_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "7c4b78434f6ba762db5bb0cdbde04149a1fb6344ee54d0a5219860095efa8149",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0e3ea8836282013cf2eedddcf25540788b0594f3ea38ff1585bfac8cc48bf06e",
+    "listCostUsd": 0.0017335,
+    "truePeakDbtp": -3,
+    "synthesizedAtIso": "2026-11-16T07:02:11.878Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hmm...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 225,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 478,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 605,
+      "word": "that.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 858,
+      "word": "Wedged",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1238,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1618,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1871,
+      "word": "dry",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2061,
+      "word": "basalt",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2441,
+      "word": "masonry",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2884,
+      "word": "course—high",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3517,
+      "word": "above",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3833,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4023,
+      "word": "winter",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4403,
+      "word": "storm",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4719,
+      "word": "line—is",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5099,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5226,
+      "word": "verdigris-covered",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6238,
+      "word": "copper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6618,
+      "word": "dispatch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7124,
+      "word": "chest",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7440,
+      "word": "sealed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7820,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8073,
+      "word": "paraffin",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8579,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8769,
+      "word": "marine",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9149,
+      "word": "grease.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9569,
+      "mouthShape": "REST"
+    }
+  ]
+}

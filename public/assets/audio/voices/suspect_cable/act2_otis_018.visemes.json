@@ -1,0 +1,258 @@
+{
+  "lineId": "act2_otis_018",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "d6771297a2b1d4ce91f220746067e6cab1ac6114d63c2a85f690f1096e3325c3",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "6518b2fced4bfddc969d90325bf459a665c45ff09ce6aab0fcb6f28d189ce623",
+    "listCostUsd": 0.00258925,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:59:17.582Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Old",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 223,
+      "word": "Shanghaiing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 912,
+      "word": "slip",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1163,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1414,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1602,
+      "word": "Barbary",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2040,
+      "word": "Coast",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2353,
+      "word": "days!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2604,
+      "word": "Dante",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2917,
+      "word": "uses",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3168,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3419,
+      "word": "harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3795,
+      "word": "fog-bell",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4233,
+      "word": "code",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4484,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4609,
+      "word": "night",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4922,
+      "word": "when",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5173,
+      "word": "crab",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5424,
+      "word": "boats",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5737,
+      "word": "drop",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5988,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6176,
+      "word": "private",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6614,
+      "word": "manifests—but",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7366,
+      "word": "mark",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7617,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7742,
+      "word": "words,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8055,
+      "word": "kid,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8243,
+      "word": "Dante",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8556,
+      "word": "couldn't",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9057,
+      "word": "solder",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9433,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9558,
+      "word": "neural",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9934,
+      "word": "mesh",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10185,
+      "word": "transceiver",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10874,
+      "word": "if",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10999,
+      "word": "his",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11187,
+      "word": "life",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11438,
+      "word": "depended",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11939,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 12064,
+      "word": "it.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12189,
+      "word": "That",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12440,
+      "word": "hardware",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12941,
+      "word": "smells",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13317,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 13568,
+      "word": "Marina",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13944,
+      "word": "venture",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 14382,
+      "word": "money.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14735,
+      "mouthShape": "REST"
+    }
+  ]
+}

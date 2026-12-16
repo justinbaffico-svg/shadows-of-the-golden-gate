@@ -1,0 +1,168 @@
+{
+  "lineId": "act2_otis_017",
+  "speakerId": "sleuth",
+  "ttsContentHash": "675e0e1d20c08b3d85f5b78ca9e664d47b54a99560dbf7a8c383b97120e9d37a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a95071feb839468a2a3e9635891e23d8b51a17af85b87b9ed755f3833fb622b6",
+    "listCostUsd": 0.00143425,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T06:59:16.649Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 221,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 407,
+      "word": "vault",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 717,
+      "word": "doesn't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1151,
+      "word": "end",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "concrete",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "wall—there's",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2825,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "1850s",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "tidal",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "boat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "slip",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4065,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "43",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4995,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "rope",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5367,
+      "word": "ladder",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "leading",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6545,
+      "word": "trapdoor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7041,
+      "word": "beneath",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7475,
+      "word": "Castellano's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8219,
+      "word": "chandlery.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8817,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,894 @@
+.hist-workbench {
+  color: #ead9b2;
+  background: repeating-linear-gradient(
+    2deg,
+    #29201b 0,
+    #35271e 3px,
+    #29201b 6px
+  );
+  border: 8px solid #68513a;
+  border-radius: 14px;
+  padding: clamp(10px, calc(2vw / var(--nd-ui-scale, 1)), 24px);
+  box-shadow:
+    inset 0 0 30px #0b100c,
+    0 12px 30px #0006;
+  max-width: 1040px;
+  margin: auto;
+  font-family: Georgia, serif;
+}
+.hist-workbench * {
+  box-sizing: border-box;
+}
+.hist-instructions {
+  font:
+    13px/1.6 system-ui,
+    sans-serif;
+  color: #d0c4aa;
+  margin: 0 0 12px;
+}
+.hist-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  margin: 18px 0;
+}
+.hist-part {
+  min-width: 56px;
+  min-height: 56px;
+  border: 2px solid #b79a61;
+  border-radius: 9px;
+  background: linear-gradient(
+    125deg,
+    #78603b,
+    #d3b77c 20%,
+    #71542e 45%,
+    #967846
+  );
+  color: #fff3d4;
+  text-shadow: 0 1px 2px #000;
+  font:
+    15px/1.35 Georgia,
+    serif;
+  padding: 12px 16px;
+  box-shadow:
+    inset 0 0 0 2px #40351e,
+    0 4px 1px #151813;
+  cursor: pointer;
+  touch-action: manipulation;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+.hist-part[data-rotate] {
+  touch-action: none;
+}
+.hist-part:hover {
+  filter: brightness(1.13);
+}
+.hist-part:focus-visible {
+  outline: 4px solid #c1edfa;
+  outline-offset: 4px;
+}
+.hist-part[aria-pressed="true"] {
+  outline: 3px solid #f1df99;
+  background: linear-gradient(135deg, #304e41, #627d56);
+}
+.hist-part:active {
+  transform: translateY(2px);
+  box-shadow: inset 0 3px 5px #0008;
+}
+.hist-note {
+  color: #392b1c;
+  background: linear-gradient(120deg, #e2d2aa, #c5b188);
+  padding: 16px 20px;
+  box-shadow: 2px 3px 10px #0005;
+  line-height: 1.5;
+  transform: rotate(-0.3deg);
+  font-size: 15px;
+}
+.hist-note p {
+  margin: 8px 0;
+}
+.hist-note small {
+  display: block;
+  line-height: 1.7;
+}
+.hist-plate {
+  border: 2px solid #a38c57;
+  background: #1f2c28;
+  padding: 16px;
+  border-radius: 7px;
+  line-height: 1.6;
+  flex: 1;
+  min-width: 180px;
+}
+.hist-plate strong {
+  display: block;
+  letter-spacing: 2px;
+  padding: 8px 0;
+}
+.hist-dial {
+  background: #403b2f;
+  border-radius: 16px;
+  min-width: 145px;
+}
+.hist-dial__face {
+  width: 108px;
+  height: 108px;
+  border-radius: 50%;
+  background: repeating-conic-gradient(#b59b65 0deg 2deg, #2b352f 2deg 15deg);
+  border: 8px ridge #b89a5f;
+  display: block;
+  position: relative;
+}
+.hist-dial__face:before {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border-radius: 50%;
+  background: radial-gradient(#4a5445, #151c19);
+}
+.hist-dial__needle {
+  position: absolute;
+  left: calc(50% - 2px);
+  bottom: 50%;
+  height: 36px;
+  width: 4px;
+  background: #efda98;
+  transform-origin: bottom;
+}
+.hist-dial__hub {
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  left: calc(50% - 7.5px);
+  top: calc(50% - 7.5px);
+  border-radius: 50%;
+  background: #b6a477;
+}
+.hist-status {
+  padding: 14px;
+  border-left: 4px solid #e2ba66;
+  background: #0a1512;
+  min-height: 52px;
+  line-height: 1.5;
+}
+.hist-lightbox {
+  background: #fff2ba;
+  box-shadow:
+    inset 0 0 25px #e7c97d,
+    0 0 20px #deb87344;
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 20px 0;
+}
+.hist-lightbox > div {
+  flex: 1;
+  min-width: 150px;
+}
+.hist-paper {
+  width: 100%;
+  min-height: 120px;
+  border: 0;
+  color: #332315;
+  text-shadow: none;
+  border-radius: 0;
+  background: repeating-linear-gradient(3deg, #e8d69f 0 2px, #e1ce98 3px 4px);
+  clip-path: polygon(
+    0 2%,
+    94% 0,
+    100% 10%,
+    94% 23%,
+    100% 40%,
+    94% 60%,
+    100% 80%,
+    94% 100%,
+    0 97%,
+    4% 80%,
+    0 55%,
+    4% 35%
+  );
+}
+.hist-paper code {
+  font-size: 13px;
+  letter-spacing: 1px;
+  word-break: break-word;
+}
+.hist-grain {
+  font-size: 10px;
+  max-width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.hist-paper--0 .hist-grain {
+  align-self: flex-start;
+}
+.hist-stopwatch {
+  border-radius: 50%;
+  min-width: 130px;
+  min-height: 130px;
+  background: radial-gradient(#ebddb6, #b59b62 65%, #625039 68%);
+  color: #382c19;
+  text-shadow: none;
+}
+.hist-stopwatch b {
+  font: 25px monospace;
+}
+.hist-fog {
+  margin: 18px 0;
+  background: radial-gradient(#465b5b, #102925);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.hist-fog svg {
+  width: 100%;
+  max-height: 180px;
+}
+.hist-echo {
+  text-align: center;
+  min-height: 56px;
+  padding: 18px;
+  background: #182f2b;
+  letter-spacing: 2px;
+}
+.hist-echo--lit {
+  background: #dddfa0;
+  color: #182d20;
+  box-shadow: 0 0 25px #eff99b;
+}
+.hist-cannon {
+  background: radial-gradient(#67716a, #18221f);
+  position: relative;
+}
+.hist-cannon svg {
+  width: 100%;
+  max-height: 300px;
+}
+.hist-sight {
+  position: absolute;
+  bottom: 10px;
+  left: 20px;
+  background: #0d201bd9;
+  padding: 8px;
+  color: #eef2bb;
+  font: 15px monospace;
+}
+.hist-quoin {
+  background: repeating-linear-gradient(
+    5deg,
+    #977043 0px,
+    #ad8552 3px,
+    #987443 6px
+  );
+  min-width: 160px;
+  border-color: #6a4827;
+}
+.hist-grate {
+  background: repeating-linear-gradient(
+    0deg,
+    #6c5144 0 18px,
+    #362c29 19px 23px
+  );
+  margin: 16px 0;
+}
+.hist-grate svg {
+  width: 100%;
+  max-height: 250px;
+}
+.hist-guided {
+  outline: 3px solid #c1d998;
+  box-shadow: 0 0 15px #c1d998;
+}
+.hist-projection {
+  max-width: 620px;
+  margin: 16px auto;
+  position: relative;
+  background: #101814;
+  border-radius: 50%;
+  border: 12px ridge #8c7752;
+  box-shadow: 0 0 30px #000a;
+}
+.hist-projection svg {
+  display: block;
+  width: 100%;
+  border-radius: 50%;
+}
+.hist-rotunda {
+  position: relative;
+  width: min(100%, 520px);
+  aspect-ratio: 1;
+  margin: 18px auto;
+}
+.hist-rotunda svg {
+  width: 100%;
+  height: 100%;
+}
+.hist-plinth {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 104px;
+  min-height: 62px;
+  padding: 6px;
+  font-size: 13px;
+  background: linear-gradient(110deg, #8e947d, #404f44);
+  border-color: #c1b793;
+}
+.hist-plinth:active {
+  transform: translate(-50%, -50%);
+}
+.hist-plinth small {
+  font-size: 11px;
+}
+.hist-chime {
+  height: 110px;
+  border-radius: 14px 14px 4px 4px;
+  background: linear-gradient(90deg, #7a5d2d, #e0c278 45%, #91703f);
+  min-width: 70px;
+}
+.hist-tide {
+  position: relative;
+  isolation: isolate;
+  border: 1px solid #8cc3c4;
+  background: #182d33;
+  padding: 10px;
+  text-align: center;
+  font: 14px monospace;
+  margin-bottom: 16px;
+  overflow: hidden;
+  min-height: 44px;
+}
+.hist-tide span {
+  position: absolute;
+  z-index: -1;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  background: #307985;
+}
+@media (max-width: 550px) {
+  .hist-workbench {
+    padding: 10px;
+    border-width: 4px;
+  }
+  .hist-row {
+    gap: 8px;
+  }
+  .hist-dial {
+    min-width: 110px;
+    padding: 8px;
+  }
+  .hist-dial__face {
+    width: 84px;
+    height: 84px;
+  }
+  .hist-dial__needle {
+    height: 26px;
+  }
+  .hist-plinth {
+    width: 74px;
+    min-height: 58px;
+    font-size: 11px;
+  }
+  .hist-plinth small {
+    font-size: 9px;
+  }
+  .hist-note {
+    padding: 12px;
+  }
+  .hist-part {
+    font-size: 13px;
+  }
+  .hist-stopwatch {
+    min-width: 112px;
+    min-height: 112px;
+  }
+  .hist-lightbox {
+    padding: 10px;
+  }
+  .hist-grain {
+    letter-spacing: 0;
+  }
+}
+.hist-chart {
+  width: min(100%, 340px);
+  border: 7px ridge #ad996a;
+  overflow: hidden;
+}
+.hist-chart svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* ---------- Wide workbenches ---------- */
+@media (min-width: 900px), (min-width: 641px) and (max-height: 500px) {
+  .hist-workbench {
+    height: 100%;
+    max-width: none;
+    margin: 0;
+    border-width: 5px;
+    border-radius: 12px;
+    padding: 8px 12px;
+    display: grid;
+    gap: 6px 12px;
+    overflow: hidden;
+    align-content: stretch;
+  }
+  .hist-workbench > * {
+    margin: 0;
+    min-width: 0;
+    min-height: 0;
+  }
+  .hist-workbench .hist-instructions {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+  .hist-workbench .hist-status {
+    padding: 8px 12px;
+    min-height: 0;
+    font-size: 14px;
+    line-height: 1.35;
+  }
+  .hist-workbench .hist-note {
+    padding: 8px 12px;
+    font-size: 14px;
+    line-height: 1.4;
+    transform: none;
+  }
+  .hist-workbench .hist-note p {
+    margin: 4px 0;
+  }
+  .hist-workbench small,
+  .hist-workbench .hist-note small {
+    line-height: 1.4;
+    font-size: 14px;
+  }
+  .hist-workbench .hist-row {
+    margin: 0;
+    gap: 6px 8px;
+  }
+  .hist-workbench .hist-part {
+    min-height: 48px;
+    padding: 6px 12px;
+    font-size: 14px;
+    gap: 2px;
+  }
+  .hist-workbench .hist-dial {
+    min-width: 0;
+    padding: 4px 8px;
+  }
+  .hist-workbench .hist-dial__face {
+    width: 64px;
+    height: 64px;
+    border-width: 5px;
+  }
+  .hist-workbench .hist-dial__face:before {
+    inset: 5px;
+  }
+  .hist-workbench .hist-dial__needle {
+    height: 22px;
+  }
+  .hist-workbench .hist-plate {
+    padding: 8px 12px;
+    line-height: 1.4;
+    min-width: 0;
+    font-size: 14px;
+  }
+  .hist-workbench .hist-plate strong {
+    padding: 2px 0;
+  }
+  .hist-workbench .hist-stopwatch {
+    min-width: 96px;
+    min-height: 96px;
+  }
+  .hist-workbench .hist-stopwatch b {
+    font-size: 20px;
+  }
+  .hist-workbench .hist-tide {
+    margin: 0;
+    padding: 6px 10px;
+    min-height: 0;
+  }
+  .hist-workbench .hist-sight {
+    font-size: 14px;
+  }
+  /* Pictures fill the cell they are given and keep their own proportions. */
+  .hist-workbench .hist-fog,
+  .hist-workbench .hist-cannon,
+  .hist-workbench .hist-grate,
+  .hist-workbench .hist-projection,
+  .hist-workbench .hist-rotunda {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 0;
+  }
+  .hist-workbench .hist-fog svg,
+  .hist-workbench .hist-cannon svg,
+  .hist-workbench .hist-grate svg {
+    flex: 1 1 0;
+    min-height: 0;
+    height: 100%;
+    max-height: none;
+    width: 100%;
+  }
+  .hist-workbench .hist-fog,
+  .hist-workbench .hist-grate {
+    margin: 0;
+  }
+
+  /* 7: cipher. Text and strips on the left, the disc beside them. */
+  .hist-workbench--7 {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+    grid-template-rows: auto auto auto 1fr auto;
+    grid-template-areas:
+      "i i"
+      "n d"
+      "l d"
+      "r d"
+      "s s";
+  }
+  .hist-workbench--7 > :nth-child(1) { grid-area: i; }
+  .hist-workbench--7 > :nth-child(2) { grid-area: n; }
+  .hist-workbench--7 > :nth-child(3) { grid-area: l; }
+  .hist-workbench--7 > :nth-child(4) { grid-area: d; }
+  .hist-workbench--7 > :nth-child(5) { grid-area: r; }
+  .hist-workbench--7 > :nth-child(6) { grid-area: s; }
+  .hist-workbench--7 > svg {
+    max-width: none !important;
+    margin: 0 !important;
+    height: 100% !important;
+    width: 100% !important;
+  }
+  .hist-workbench--7 .hist-lightbox {
+    margin: 0;
+    padding: 8px;
+  }
+  .hist-workbench--7 .hist-paper {
+    min-height: 100px;
+  }
+
+  /* 9: cannon. The pointer across the top, notes and controls under it. */
+  .hist-workbench--9 {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+    grid-template-rows: auto minmax(0, 1fr) auto auto;
+    grid-template-areas:
+      "i i"
+      "v v"
+      "n r"
+      "s s";
+  }
+  .hist-workbench--9 > :nth-child(1) { grid-area: i; }
+  .hist-workbench--9 > :nth-child(2) { grid-area: n; }
+  .hist-workbench--9 > :nth-child(3) { grid-area: v; }
+  .hist-workbench--9 > :nth-child(4) { grid-area: r; }
+  .hist-workbench--9 > :nth-child(5) { grid-area: s; }
+
+  /* 8: foghorn. */
+  .hist-workbench--8 {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-rows: auto auto 1fr auto auto;
+    grid-template-areas:
+      "i i i"
+      "n f p"
+      "n c p"
+      "m c p"
+      "s s s";
+  }
+  .hist-workbench--8 > :nth-child(1) { grid-area: i; }
+  .hist-workbench--8 > :nth-child(2) { grid-area: n; }
+  .hist-workbench--8 > :nth-child(3) { grid-area: f; }
+  .hist-workbench--8 > :nth-child(4) { grid-area: c; }
+  .hist-workbench--8 > :nth-child(5) { grid-area: p; }
+  .hist-workbench--8 > :nth-child(6) { grid-area: m; }
+  .hist-workbench--8 > :nth-child(7) { grid-area: s; }
+  .hist-workbench--8 .hist-plate {
+    flex: 1 1 100%;
+  }
+  .hist-workbench--8 .hist-chart {
+    width: 190px;
+    border-width: 5px;
+    flex: none;
+  }
+  .hist-workbench--8 .hist-fog svg {
+    flex: none;
+    height: auto;
+    max-height: 120px;
+  }
+  .hist-workbench--8 .hist-stopwatch {
+    min-width: 88px;
+    min-height: 88px;
+  }
+  .hist-workbench--8 .hist-part {
+    padding: 6px 8px;
+  }
+
+  /* 10: magazine. */
+  .hist-workbench--10 {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    grid-template-rows: auto auto auto auto 1fr auto;
+    grid-template-areas:
+      "i i"
+      "t t"
+      "n g"
+      "a g"
+      "b g"
+      "s s";
+  }
+  .hist-workbench--10 > :nth-child(1) { grid-area: i; }
+  .hist-workbench--10 > :nth-child(2) { grid-area: t; }
+  .hist-workbench--10 > :nth-child(3) { grid-area: n; }
+  .hist-workbench--10 > :nth-child(4) { grid-area: g; }
+  .hist-workbench--10 > :nth-child(5) { grid-area: a; }
+  .hist-workbench--10 > :nth-child(6) { grid-area: b; }
+  .hist-workbench--10 > :nth-child(7) { grid-area: s; }
+
+  /* 11: camera obscura. */
+  .hist-workbench--11 {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    grid-template-rows: auto auto auto auto 1fr auto;
+    grid-template-areas:
+      "i i"
+      "n p"
+      "j p"
+      "r p"
+      "l p"
+      "s s";
+  }
+  .hist-workbench--11 > :nth-child(1) { grid-area: i; }
+  .hist-workbench--11 > :nth-child(2) { grid-area: n; }
+  .hist-workbench--11 > :nth-child(3) { grid-area: j; }
+  .hist-workbench--11 > :nth-child(4) { grid-area: p; }
+  .hist-workbench--11 > :nth-child(5) { grid-area: r; }
+  .hist-workbench--11 > :nth-child(6) { grid-area: l; }
+  .hist-workbench--11 > :nth-child(7) { grid-area: s; }
+  .hist-workbench--11 .hist-projection {
+    max-width: none;
+    align-self: center;
+    border-width: 8px;
+  }
+  .hist-workbench--11 .hist-plate .hist-row {
+    margin-top: 4px;
+  }
+
+  /* 12: rotunda. The round room keeps its aspect; the chimes sit beside it. */
+  .hist-workbench--12 {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas:
+      "i i"
+      "n v"
+      "c v"
+      "s s";
+  }
+  .hist-workbench--12 > :nth-child(1) { grid-area: i; }
+  .hist-workbench--12 > :nth-child(2) { grid-area: n; }
+  .hist-workbench--12 > :nth-child(3) { grid-area: v; }
+  .hist-workbench--12 > :nth-child(4) { grid-area: c; }
+  .hist-workbench--12 > :nth-child(5) { grid-area: s; }
+  .hist-workbench--12 .hist-rotunda svg {
+    display: block;
+  }
+  .hist-workbench--12 .hist-rotunda {
+    display: block;
+    height: 100%;
+    width: auto;
+    aspect-ratio: 1;
+    margin: 0;
+  }
+  .hist-workbench--12 .hist-plinth {
+    width: 100px;
+    min-height: 52px;
+    padding: 2px;
+  }
+  .hist-workbench--12 .hist-plinth {
+    line-height: 1.1;
+  }
+  .hist-workbench--12 .hist-plinth small {
+    font-size: 14px;
+  }
+  .hist-workbench--12 .hist-chime {
+    height: 64px;
+    min-width: 64px;
+  }
+
+
+}
+
+@media (min-width: 641px) and (max-height: 500px) {
+  .hist-workbench {
+    box-sizing: border-box;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: none;
+    align-items: start;
+    width: 100%;
+    height: auto;
+  }
+
+  .hist-workbench .hist-row {
+    justify-content: start;
+  }
+
+  .hist-workbench :is(.hist-fog, .hist-cannon, .hist-grate) svg {
+    flex: none;
+    height: auto;
+  }
+
+  .hist-workbench--7 {
+    grid-template-areas: "i i" "n l" "d r" "s s";
+  }
+
+  .hist-workbench--7 .hist-paper {
+    min-height: 66px;
+  }
+
+  .hist-workbench--8 {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr) minmax(0, 1.3fr);
+    grid-template-areas: "i i i" "n f c" "p p m" "s s s";
+  }
+
+  .hist-workbench--9 {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.5fr);
+    grid-template-areas: "i i i" "n v r" "s s s";
+  }
+
+  .hist-workbench--10 {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr) minmax(0, 1.2fr);
+    grid-template-areas: "i i i" "t t t" "n g a" "n g b" "s s s";
+  }
+
+  .hist-workbench--11 {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr) minmax(0, 1.3fr);
+    grid-template-areas: "i i i" "n p r" "j l l" "s s s";
+  }
+
+  .hist-workbench--12 {
+    grid-template-columns: 280px minmax(0, 1fr);
+    grid-template-areas: "i i" "v n" "v c" "s s";
+  }
+
+  .hist-workbench--12 .hist-rotunda {
+    width: 100%;
+    height: auto;
+  }
+
+  .hist-workbench--12 .hist-plinth {
+    width: 64px;
+  }
+
+}
+
+@media (min-width: 900px) {
+  .hist-grain {
+    font-size: 14px;
+  }
+  .hist-paper code {
+    font-size: 14px;
+  }
+}
+
+[data-ui-compact="true"] .hist-workbench,
+[data-ui-short="true"] .hist-workbench {
+  box-sizing: border-box;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+[data-ui-narrow="true"] .hist-workbench {
+  display: block;
+  padding: 10px;
+  border-width: 4px;
+}
+
+[data-ui-narrow="true"] .hist-row {
+  gap: 8px;
+}
+
+[data-ui-narrow="true"] .hist-dial {
+  min-width: 110px;
+  padding: 8px;
+}
+
+[data-ui-narrow="true"] .hist-dial__face {
+  width: 84px;
+  height: 84px;
+}
+
+[data-ui-narrow="true"] .hist-dial__needle {
+  height: 26px;
+}
+
+[data-ui-narrow="true"] .hist-plinth {
+  width: 74px;
+  min-height: 58px;
+  font-size: 11px;
+}
+
+[data-ui-narrow="true"] .hist-plinth small {
+  font-size: 9px;
+}
+
+[data-ui-narrow="true"] .hist-note {
+  padding: 12px;
+}
+
+[data-ui-narrow="true"] .hist-part {
+  font-size: 13px;
+}
+
+[data-ui-narrow="true"] .hist-stopwatch {
+  min-width: 112px;
+  min-height: 112px;
+}
+
+[data-ui-narrow="true"] .hist-lightbox {
+  padding: 10px;
+}
+
+[data-ui-narrow="true"] .hist-grain {
+  letter-spacing: 0;
+}
+
+[data-ui-narrow="false"][data-ui-short="true"] .hist-workbench {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: none;
+  align-items: start;
+}
+
+[data-ui-narrow="false"][data-ui-short="true"] .hist-workbench .hist-row {
+  justify-content: start;
+}
+
+[data-ui-narrow="false"][data-ui-short="true"] .hist-workbench :is(.hist-fog, .hist-cannon, .hist-grate) svg {
+  flex: none;
+  height: auto;
+}
+
+[data-ui-narrow="false"][data-ui-short="true"] .hist-workbench--7 {
+  grid-template-areas: "i i" "n l" "d r" "s s";
+}
+
+[data-ui-narrow="false"][data-ui-short="true"] .hist-workbench--7 .hist-paper {
+  min-height: 66px;
+}
+
+[data-ui-narrow="false"][data-ui-short="true"] .hist-workbench--8 {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr) minmax(0, 1.3fr);
+  grid-template-areas: "i i i" "n f c" "p p m" "s s s";
+}
+
+[data-ui-narrow="false"][data-ui-short="true"] .hist-workbench--9 {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.5fr);
+  grid-template-areas: "i i i" "n v r" "s s s";
+}
+
+[data-ui-narrow="false"][data-ui-short="true"] .hist-workbench--10 {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr) minmax(0, 1.2fr);
+  grid-template-areas: "i i i" "t t t" "n g a" "n g b" "s s s";
+}
+
+[data-ui-narrow="false"][data-ui-short="true"] .hist-workbench--11 {
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr) minmax(0, 1.3fr);
+  grid-template-areas: "i i i" "n p r" "j l l" "s s s";
+}
+
+[data-ui-narrow="false"][data-ui-short="true"] .hist-workbench--12 {
+  grid-template-columns: 280px minmax(0, 1fr);
+  grid-template-areas: "i i" "v n" "v c" "s s";
+}
+
+[data-ui-narrow="false"][data-ui-short="true"] .hist-workbench--12 .hist-rotunda {
+  width: 100%;
+  height: auto;
+}
+
+[data-ui-narrow="false"][data-ui-short="true"] .hist-workbench--12 .hist-plinth {
+  width: 64px;
+}

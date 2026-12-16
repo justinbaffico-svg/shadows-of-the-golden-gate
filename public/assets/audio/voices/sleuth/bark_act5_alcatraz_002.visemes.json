@@ -1,0 +1,123 @@
+{
+  "lineId": "bark_act5_alcatraz_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "0ad78e5b574b26219ebf804d150412fc57dc4513159342eb34823cf5cf4ca3a1",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5ad2e3f27af8863a3e7205522885903940d889121c95821fbcef75db3affa545",
+    "listCostUsd": 0.0012595,
+    "truePeakDbtp": -2.6,
+    "synthesizedAtIso": "2026-11-16T07:06:34.125Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 219,
+      "word": "rigid-hull",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 771,
+      "word": "inflatables",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1446,
+      "word": "tied",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1692,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1876,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2244,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2428,
+      "word": "coal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2674,
+      "word": "dock—one",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3104,
+      "word": "marked",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3472,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3718,
+      "word": "Marina",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4086,
+      "word": "yacht-club",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4638,
+      "word": "numbers,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5068,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5252,
+      "word": "other",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5559,
+      "word": "carrying",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6050,
+      "word": "federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6480,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6971,
+      "word": "dry-bags.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7441,
+      "mouthShape": "REST"
+    }
+  ]
+}

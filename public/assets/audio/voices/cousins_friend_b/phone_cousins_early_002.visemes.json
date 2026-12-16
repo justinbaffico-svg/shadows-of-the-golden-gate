@@ -1,0 +1,193 @@
+{
+  "lineId": "phone_cousins_early_002",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "ca49bc9eb2f83830b05df17ab0730dc8afacdd0de0d587939620eb51dac5e2ec",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "4c24573131cfe356ce92634211860763325317e75607bdae2b39e31c4314e0e2",
+    "listCostUsd": 0.00170525,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T07:09:02.183Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "It's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 281,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 404,
+      "word": "classic",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 834,
+      "word": "graph-coloring",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1632,
+      "word": "constraint!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2246,
+      "word": "Start",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2553,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2676,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2860,
+      "word": "three-way",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3351,
+      "word": "lead",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3597,
+      "word": "junctions",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4149,
+      "word": "around",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4517,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4701,
+      "word": "inner",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5008,
+      "word": "semi-circular",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5745,
+      "word": "arch—anywhere",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6482,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6789,
+      "word": "panes",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7096,
+      "word": "meet",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7342,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7465,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7588,
+      "word": "single",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7956,
+      "word": "vertex,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8324,
+      "word": "you're",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8692,
+      "word": "forced",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9060,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9183,
+      "word": "use",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9367,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9551,
+      "word": "ruby,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9797,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9981,
+      "word": "amber,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10288,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10472,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10656,
+      "word": "emerald.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11126,
+      "mouthShape": "REST"
+    }
+  ]
+}

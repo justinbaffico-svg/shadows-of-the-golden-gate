@@ -1,0 +1,273 @@
+{
+  "lineId": "phone_cousins_late_107",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "ca66e34cdb40420dd97ed697edfebc1539991ee845f0beb9798f6ad2abca3e01",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "577406f212e5d798bd289864309186dd61ab6d08375cb1be97d112479036c850",
+    "listCostUsd": 0.00278325,
+    "truePeakDbtp": -3,
+    "synthesizedAtIso": "2026-11-16T07:10:07.745Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 216,
+      "word": "regular",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 637,
+      "word": "RGB",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 818,
+      "word": "cameras",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1239,
+      "word": "only",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1480,
+      "word": "saw",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1661,
+      "word": "thick",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1962,
+      "word": "white",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2263,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2444,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2986,
+      "word": "fog—which",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3468,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3588,
+      "word": "what",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3829,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4010,
+      "word": "thief",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4311,
+      "word": "counted",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4732,
+      "word": "on.",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4852,
+      "word": "But",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5033,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5515,
+      "word": "Autonomous's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "spinning",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6719,
+      "word": "905-nanometer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7441,
+      "word": "laser",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7742,
+      "word": "LiDAR",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8043,
+      "word": "slices",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8404,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8886,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9307,
+      "word": "fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9488,
+      "word": "droplets",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9970,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10090,
+      "word": "3D!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10210,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10330,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10571,
+      "word": "pushed",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10932,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11113,
+      "word": "raw",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11294,
+      "word": "point-cloud",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11896,
+      "word": "packet",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12257,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12377,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12618,
+      "word": "workbench.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 13160,
+      "word": "Scrub",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13461,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13581,
+      "word": "12:04",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13822,
+      "word": "AM—someone's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14484,
+      "word": "alibi",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14785,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14905,
+      "word": "about",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15206,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15326,
+      "word": "evaporate!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15908,
+      "mouthShape": "REST"
+    }
+  ]
+}

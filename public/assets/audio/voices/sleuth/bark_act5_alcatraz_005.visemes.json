@@ -1,0 +1,143 @@
+{
+  "lineId": "bark_act5_alcatraz_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "4a434eddad8ef4341e65d2b16872d2fb10a1144d20c24e53e9fac7789b6d2b94",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "67d4b1ea3b9d22f8541a1a6c6ed5f5340b94771ab069de3262580a8a5845e7d6",
+    "listCostUsd": 0.00174875,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:06:38.252Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Stamped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 465,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 711,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 895,
+      "word": "cast-iron",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1386,
+      "word": "conduit",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1816,
+      "word": "collar:",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2184,
+      "word": "'LOWER",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2552,
+      "word": "CITADEL",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2982,
+      "word": "SUMP",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3228,
+      "word": "&",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3351,
+      "word": "BROADWAY",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3842,
+      "word": "HOIST—U.S.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4272,
+      "word": "ARMY",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4518,
+      "word": "QUARTERMASTER.'",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5377,
+      "word": "Even",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5623,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5807,
+      "word": "Bureau",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6175,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6298,
+      "word": "Prisons",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6728,
+      "word": "tapped",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7096,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7280,
+      "word": "1859",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7526,
+      "word": "fortress",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8017,
+      "word": "wiring!",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8425,
+      "mouthShape": "REST"
+    }
+  ]
+}

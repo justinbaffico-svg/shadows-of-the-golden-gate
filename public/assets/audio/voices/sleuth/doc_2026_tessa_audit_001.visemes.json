@@ -1,0 +1,158 @@
+{
+  "lineId": "doc_2026_tessa_audit_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "4486321452ecef21a5b0d9b6e5f07e63914557282abee7c1d6e243e145e2ccf1",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ddb15bb0b0da0999a71e455860160ee6e144672329169ddfd67cc6c3f3fa920d",
+    "listCostUsd": 0.0019025,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-11-16T07:06:52.210Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 155,
+      "word": "four-hundred-twelve-thousand-eight-hundred-dollar",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2743,
+      "word": "federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3164,
+      "word": "endowment",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3706,
+      "word": "deficit",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "against",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4548,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4668,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4969,
+      "word": "Sterling—and",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5631,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5812,
+      "word": "own",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5993,
+      "word": "curatorial",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6595,
+      "word": "keycard",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7016,
+      "word": "overrode",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7498,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7739,
+      "word": "Point's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8160,
+      "word": "gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8401,
+      "word": "eight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8702,
+      "word": "minutes",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9123,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9484,
+      "word": "someone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9905,
+      "word": "locked",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10266,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10386,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10747,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10928,
+      "word": "powder",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11289,
+      "word": "magazine!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11811,
+      "mouthShape": "REST"
+    }
+  ]
+}

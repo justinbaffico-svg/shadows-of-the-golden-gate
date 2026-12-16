@@ -1,0 +1,158 @@
+{
+  "lineId": "bark_act4_palace_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "e6bcd4d3a0df3073f9c41201b0bfa1f18ab3518d5c48a56aaf77a8cd8d156a4b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "13cd816d80fa245ee98d4544808e570b00516b592784d66de48e2447931e082d",
+    "listCostUsd": 0.00124575,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-11-16T07:06:29.095Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Better",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 400,
+      "word": "not",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 582,
+      "word": "mess",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 825,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1068,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1311,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1615,
+      "word": "someone's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2162,
+      "word": "watching.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2648,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2891,
+      "word": "has",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3195,
+      "word": "clear",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3499,
+      "word": "sightline",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4046,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4168,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4350,
+      "word": "VIP",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4532,
+      "word": "server",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4897,
+      "word": "rack",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5140,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5444,
+      "word": "keynote",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5869,
+      "word": "rehearsal",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6416,
+      "word": "pulls",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6720,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6902,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7145,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7327,
+      "word": "lagoon",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7692,
+      "word": "podium.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8097,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "lineId": "act5_broadway_009",
+  "speakerId": "suspect_palace",
+  "ttsContentHash": "795502f1d6e27c4f0c1137142f077dea5868587f385ad399e9256ac640d7555c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "097d8b509ed200ede28f0924d42af61ec3a68a259b907f8a5b4565e9f0bb71f2",
+    "listCostUsd": 0.0031285,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:46:04.760Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "But",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 209,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 325,
+      "word": "never",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 615,
+      "word": "set",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 789,
+      "word": "foot",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1021,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1369,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1890,
+      "word": "House,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2180,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2354,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2470,
+      "word": "never",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2760,
+      "word": "locked",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3108,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3282,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3398,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3630,
+      "word": "Point!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3920,
+      "word": "That",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4152,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4326,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4500,
+      "word": "Tessa—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4964,
+      "word": "she",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5138,
+      "word": "brought",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5544,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5660,
+      "word": "forged",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6008,
+      "word": "lead-cored",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6529,
+      "word": "1854",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6761,
+      "word": "gold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6993,
+      "word": "slug",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7225,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7457,
+      "word": "there",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7747,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7863,
+      "word": "cheat",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8153,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8327,
+      "word": "treasury",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8791,
+      "word": "scale!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9121,
+      "mouthShape": "REST"
+    }
+  ]
+}

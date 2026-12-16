@@ -1,0 +1,101 @@
+{
+  "browser": "156.0.8078.4",
+  "results": [
+    {
+      "viewport": "desktop",
+      "checkpoint": "parlor",
+      "zoneId": "zone_1a_parlor",
+      "walked": true,
+      "navToggle": true,
+      "reloadResume": true
+    },
+    {
+      "viewport": "desktop",
+      "checkpoint": "wharf",
+      "zoneId": "zone_3b_pier43_boardwalk",
+      "walked": true,
+      "navToggle": true,
+      "reloadResume": true
+    },
+    {
+      "viewport": "desktop",
+      "checkpoint": "cliff-house",
+      "zoneId": "zone_5a1_lands_end_terrace",
+      "walked": true,
+      "navToggle": true,
+      "reloadResume": true
+    },
+    {
+      "viewport": "desktop",
+      "checkpoint": "cliff-house-1907",
+      "zoneId": "zone_5b1_1907_ocean_parlor",
+      "walked": true,
+      "navToggle": true,
+      "reloadResume": true
+    },
+    {
+      "viewport": "desktop",
+      "checkpoint": "palace",
+      "zoneId": "zone_6a_lagoon_pavilion",
+      "walked": true,
+      "navToggle": true,
+      "reloadResume": true
+    },
+    {
+      "viewport": "desktop",
+      "checkpoint": "alcatraz",
+      "zoneId": "zone_7a_alcatraz_powerhouse",
+      "walked": true,
+      "navToggle": true,
+      "reloadResume": true
+    },
+    {
+      "viewport": "touch",
+      "checkpoint": "parlor",
+      "zoneId": "zone_1a_parlor",
+      "walked": true,
+      "navToggle": true,
+      "reloadResume": true
+    },
+    {
+      "viewport": "touch",
+      "checkpoint": "wharf",
+      "zoneId": "zone_3b_pier43_boardwalk",
+      "walked": true,
+      "navToggle": true,
+      "reloadResume": true
+    },
+    {
+      "viewport": "touch",
+      "checkpoint": "cliff-house",
+      "zoneId": "zone_5a1_lands_end_terrace",
+      "walked": true,
+      "navToggle": true,
+      "reloadResume": true
+    },
+    {
+      "viewport": "touch",
+      "checkpoint": "cliff-house-1907",
+      "zoneId": "zone_5b1_1907_ocean_parlor",
+      "walked": true,
+      "navToggle": true,
+      "reloadResume": true
+    },
+    {
+      "viewport": "touch",
+      "checkpoint": "palace",
+      "zoneId": "zone_6a_lagoon_pavilion",
+      "walked": true,
+      "navToggle": true,
+      "reloadResume": true
+    },
+    {
+      "viewport": "touch",
+      "checkpoint": "alcatraz",
+      "zoneId": "zone_7a_alcatraz_powerhouse",
+      "walked": true,
+      "navToggle": true,
+      "reloadResume": true
+    }
+  ]
+}

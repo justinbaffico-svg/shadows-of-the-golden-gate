@@ -1,0 +1,268 @@
+{
+  "lineId": "act2_tessa_012",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "1efe3674748b893756ebe9966ecbe9bbca655802fb9c50e0e7fc7039366ec65c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ff4bcf65999a57b19a3033536e83bb1cb2eefb0b2c76c26439e9b5757f963a29",
+    "listCostUsd": 0.00233375,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T06:59:30.433Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Half",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 281,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 465,
+      "word": "Marina",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 833,
+      "word": "District",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1324,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1447,
+      "word": "packed",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1815,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2061,
+      "word": "robotics",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2552,
+      "word": "founders",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3043,
+      "word": "chasing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3473,
+      "word": "Series",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3841,
+      "word": "B",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3964,
+      "word": "headlines",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4516,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4884,
+      "word": "Mira's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5252,
+      "word": "showcase",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5743,
+      "word": "tomorrow",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6234,
+      "word": "night.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6541,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6909,
+      "word": "AI's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7155,
+      "word": "archive",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7585,
+      "word": "grant",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7892,
+      "word": "covered",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8322,
+      "word": "charred",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8752,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8998,
+      "word": "paper—once",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9550,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9673,
+      "word": "private",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10103,
+      "word": "vendor",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10471,
+      "word": "delivers",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10962,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11146,
+      "word": "readout,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11576,
+      "word": "their",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11883,
+      "word": "clearance",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12435,
+      "word": "ends",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12681,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12804,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12988,
+      "word": "perimeter",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13540,
+      "word": "fence.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 13847,
+      "word": "Ask",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14031,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14277,
+      "word": "Bellamy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14707,
+      "word": "about",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15014,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15198,
+      "word": "radio",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 15505,
+      "word": "permits",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 15935,
+      "word": "yourself",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16426,
+      "word": "after",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16733,
+      "word": "dark.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 17019,
+      "mouthShape": "REST"
+    }
+  ]
+}

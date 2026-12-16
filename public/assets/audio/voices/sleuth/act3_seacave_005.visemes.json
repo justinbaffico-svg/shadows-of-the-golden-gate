@@ -1,0 +1,108 @@
+{
+  "lineId": "act3_seacave_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "a89484de3ee40b16c687615650224b0807554ac7ab2c0eb89bd33359a97bfcf0",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "069c8cd05b27d5f3ca451e49861b1c0e7df2636816b2a3327e388bbca9228caf",
+    "listCostUsd": 0.00069375,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:02:13.489Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I'd",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 221,
+      "word": "better",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 593,
+      "word": "keep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 841,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 965,
+      "word": "eye",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1151,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "tide",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1709,
+      "word": "line",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "outside",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "Pacific",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "starts",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "reclaiming",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4561,
+      "word": "basin.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4911,
+      "mouthShape": "REST"
+    }
+  ]
+}

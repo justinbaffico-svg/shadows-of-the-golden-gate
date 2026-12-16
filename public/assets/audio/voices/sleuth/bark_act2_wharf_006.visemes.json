@@ -1,0 +1,153 @@
+{
+  "lineId": "bark_act2_wharf_006",
+  "speakerId": "sleuth",
+  "ttsContentHash": "682e2a220eba7af8645124b09c52487449fbf918740cee335c50a14d52445f10",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "41191cb288321682209272dfa7015160ce20e62f23c4a377d1d430304b0e17ba",
+    "listCostUsd": 0.00174175,
+    "truePeakDbtp": -3.2,
+    "synthesizedAtIso": "2026-11-16T07:06:19.918Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "One",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 227,
+      "word": "mile",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 483,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 994,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1378,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1570,
+      "word": "whitecaps",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2145,
+      "word": "sits",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2401,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2912,
+      "word": "Island—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3487,
+      "word": "buried",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3871,
+      "word": "underneath",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4510,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4766,
+      "word": "concrete",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5277,
+      "word": "cellhouse",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5852,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5980,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6172,
+      "word": "original",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6683,
+      "word": "1859",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6939,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7259,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7451,
+      "word": "brick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7771,
+      "word": "Citadel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8218,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8665,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8985,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9560,
+      "word": "fortified.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10175,
+      "mouthShape": "REST"
+    }
+  ]
+}

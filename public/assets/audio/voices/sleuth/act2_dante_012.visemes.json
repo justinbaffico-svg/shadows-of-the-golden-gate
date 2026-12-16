@@ -1,0 +1,138 @@
+{
+  "lineId": "act2_dante_012",
+  "speakerId": "sleuth",
+  "ttsContentHash": "98ee5797f8dd0449c7fb8b2015edd6223acb60df3ab99cd13e6fa6caa638896b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a3f161188ffd9da0522f0076943529043f0f6c28853760ba54bd36df6fb583ed",
+    "listCostUsd": 0.0012915,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:58:13.591Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 158,
+      "word": "climbed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 588,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 834,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1018,
+      "word": "cable",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1325,
+      "word": "vault",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1632,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1939,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2123,
+      "word": "turnaround.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2737,
+      "word": "Care",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2983,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3106,
+      "word": "explain",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3536,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3720,
+      "word": "hidden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4088,
+      "word": "rowboat",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4518,
+      "word": "slip",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4764,
+      "word": "beneath",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5194,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5440,
+      "word": "chandlery—or",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6115,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6361,
+      "word": "915-megahertz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7098,
+      "word": "radio",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7405,
+      "word": "tap?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7629,
+      "mouthShape": "REST"
+    }
+  ]
+}

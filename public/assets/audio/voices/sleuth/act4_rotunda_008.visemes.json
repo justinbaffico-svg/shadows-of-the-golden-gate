@@ -1,0 +1,163 @@
+{
+  "lineId": "act4_rotunda_008",
+  "speakerId": "sleuth",
+  "ttsContentHash": "44e37693e16f449544195fe47e2bed31a298fa977d319a782ff1a5e2f6ae7e24",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b3f0659765a742e00f1e57d348be2a2259480bc27e36fe1d6d3987989e853f08",
+    "listCostUsd": 0.001366,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T07:03:30.775Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Gah—blinding",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 644,
+      "word": "tactical",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1087,
+      "word": "strobes!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1474,
+      "word": "Hey!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1640,
+      "word": "Someone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2027,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2138,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2249,
+      "word": "hooded",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2581,
+      "word": "federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2968,
+      "word": "slicker",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3355,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3576,
+      "word": "wrenched",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4019,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4185,
+      "word": "Sentinel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4628,
+      "word": "Ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4849,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5126,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5292,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5403,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5569,
+      "word": "sub-plinth",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6067,
+      "word": "cradle—and",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6565,
+      "word": "locked",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6897,
+      "word": "Mira's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7229,
+      "word": "own",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7395,
+      "word": "drone",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7672,
+      "word": "swarm",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7949,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8281,
+      "word": "them!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8542,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "lineId": "act4_deepfake_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "bee8b85fdb1927a58b8e1abe5ca97f0216e1c03cd009519fea72422d0a8c36b5",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "598fe05ab6e3d61f947b7122c38955e538a0480c7a1e1c35777714e3b1ef494d",
+    "listCostUsd": 0.001318,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:02:46.535Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "First",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 339,
+      "word": "let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 643,
+      "word": "overlay",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1068,
+      "word": "Coast",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1372,
+      "word": "Guard",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1676,
+      "word": "buoy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1919,
+      "word": "wakes",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2223,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2466,
+      "word": "these",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2770,
+      "word": "impossible",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3378,
+      "word": "forty-two-knot",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4107,
+      "word": "GPS",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4289,
+      "word": "tracks—then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4897,
+      "word": "translate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5444,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5626,
+      "word": "ship's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5991,
+      "word": "watch",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6295,
+      "word": "bells",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6599,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6842,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7085,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7389,
+      "word": "dial.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7672,
+      "mouthShape": "REST"
+    }
+  ]
+}

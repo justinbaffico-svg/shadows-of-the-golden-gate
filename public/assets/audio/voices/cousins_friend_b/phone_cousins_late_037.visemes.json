@@ -1,0 +1,183 @@
+{
+  "lineId": "phone_cousins_late_037",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "19f233006eac350c8d6c7f970f5d87a886f798f6ac69a747aa755add1f6a2ad4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "eba96146a304b9135d4db461fcc4d1d80ad09e9528b9ee1cd6d3002166d08ced",
+    "listCostUsd": 0.0013365,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:09:42.414Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Check",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 339,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 521,
+      "word": "locked",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 886,
+      "word": "ordnance",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1372,
+      "word": "drawer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1737,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1859,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2041,
+      "word": "archive",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2466,
+      "word": "desk",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2709,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2891,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3013,
+      "word": "heavy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3317,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3499,
+      "word": "Department",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4107,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4411,
+      "word": "key,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4593,
+      "word": "then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4836,
+      "word": "head",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5079,
+      "word": "outside",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5504,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5626,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5808,
+      "word": "Concrete",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6294,
+      "word": "Coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6719,
+      "word": "Battery",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7144,
+      "word": "Overlook",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7630,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7812,
+      "word": "inspect",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8237,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8419,
+      "word": "sliding",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8844,
+      "word": "steel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9148,
+      "word": "map",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9330,
+      "word": "rack!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9613,
+      "mouthShape": "REST"
+    }
+  ]
+}

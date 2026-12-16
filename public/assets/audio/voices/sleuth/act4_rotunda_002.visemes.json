@@ -1,0 +1,173 @@
+{
+  "lineId": "act4_rotunda_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "5e19aa4d8625a98035bf69275bc45fe7723e2636946a5fc710b0917bb5a3c48a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "513e29021d708f31cda48c9d1520c1bcde74e6bb4f98f1c1e91083bec6f13b46",
+    "listCostUsd": 0.00170775,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:03:29.414Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hmm...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 219,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 465,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 588,
+      "word": "that.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 834,
+      "word": "Four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1080,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1203,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1387,
+      "word": "weeping-maiden",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2185,
+      "word": "planter",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2615,
+      "word": "sculptures",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3229,
+      "word": "face",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3475,
+      "word": "inward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3843,
+      "word": "toward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4211,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4395,
+      "word": "center",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4763,
+      "word": "travertine",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5377,
+      "word": "urn,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5561,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5745,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5929,
+      "word": "Vance",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6236,
+      "word": "chiseled",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6727,
+      "word": "tiny",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6973,
+      "word": "Roman",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7280,
+      "word": "numerals",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7771,
+      "word": "along",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8078,
+      "word": "their",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8385,
+      "word": "plinth",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8753,
+      "word": "moldings",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9244,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9367,
+      "word": "1915!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9653,
+      "mouthShape": "REST"
+    }
+  ]
+}

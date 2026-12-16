@@ -1,0 +1,138 @@
+{
+  "lineId": "act4_terminal_008",
+  "speakerId": "sleuth",
+  "ttsContentHash": "6491322ff06e8f59896354919cc1dfe6677e83a404d5f1a4ec9a5f270053db99",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "732b75d00f108b17838d51af1852ecb55b364808202a44f66dac71655a0dc2d8",
+    "listCostUsd": 0.001608,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:03:35.464Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 273,
+      "word": "cloned",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 631,
+      "word": "Prof.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 869,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1286,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1942,
+      "word": "voice",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2240,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2478,
+      "word": "Clause",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2836,
+      "word": "4B",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2955,
+      "word": "oral-history",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3611,
+      "word": "studio",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3969,
+      "word": "recordings!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4565,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4744,
+      "word": "read",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4982,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5220,
+      "word": "encrypted",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5757,
+      "word": "Signal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6115,
+      "word": "thread",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6473,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6711,
+      "word": "handle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7069,
+      "word": "'FERRYMAN-SF'—Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7904,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8202,
+      "word": "Sterling!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8719,
+      "mouthShape": "REST"
+    }
+  ]
+}

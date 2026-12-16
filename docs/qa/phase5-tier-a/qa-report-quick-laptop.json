@@ -1,0 +1,908 @@
+{
+  "summary": {
+    "runs": 0,
+    "quickRuns": 34,
+    "errors": [],
+    "openedWithinLimit": "0/0",
+    "a5": {
+      "rule": "deviceRect extent along the view's narrow axis (height on landscape, width on portrait) >= 35 %, centre within 10 % of the view centre on both axes (Free Roam runs)",
+      "pass": "34/34",
+      "passAmongPlannedDollies": "34/34",
+      "failing": []
+    },
+    "a6": {
+      "pass": "0/0"
+    },
+    "a7": {
+      "pass": "0/0",
+      "failing": []
+    },
+    "openedWithinLimitQuick": "34/34"
+  },
+  "results": [
+    {
+      "puzzleId": "puzzle_16_gas_sconce_dumbwaiter_passage",
+      "hotspotId": "hotspot_1a_puzzle_16_gas_sconce_dumbwaiter_passage",
+      "zoneId": "zone_1a_parlor",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 553.6999999880791,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 493.0848503126086,
+        "top": 185.53825974622237,
+        "width": 293.8302993747831,
+        "height": 348.92348050755515
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.48461594514938217,
+        "heightFraction": 0.48461594514938217,
+        "widthFraction": 0.22955492138654932,
+        "centreOffsetX": 8.881784197001253e-17,
+        "centreOffsetY": 7.894919286223336e-17,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_20_wayfarer_lidar_forensics",
+      "hotspotId": "hotspot_1c_puzzle_20_wayfarer_lidar_forensics",
+      "zoneId": "zone_1c_guest_bedroom",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 367.59999999403954,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 466.8279658163013,
+        "top": 211.56682784254332,
+        "width": 346.3440683673977,
+        "height": 296.86634431491336
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.41231436710404634,
+        "heightFraction": 0.41231436710404634,
+        "widthFraction": 0.27058130341202946,
+        "centreOffsetX": 8.881784197001253e-17,
+        "centreOffsetY": 0,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_22_deepfake_foghorn_spectrogram",
+      "hotspotId": "hotspot_1c_puzzle_22_deepfake_foghorn_spectrogram",
+      "zoneId": "zone_1c_guest_bedroom",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 377.5,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 466.8279658163013,
+        "top": 211.56682784254332,
+        "width": 346.3440683673977,
+        "height": 296.86634431491336
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.41231436710404634,
+        "heightFraction": 0.41231436710404634,
+        "widthFraction": 0.27058130341202946,
+        "centreOffsetX": 8.881784197001253e-17,
+        "centreOffsetY": 0,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_01_victorian_fuse_box",
+      "hotspotId": "hotspot_1d_puzzle_01_victorian_fuse_box",
+      "zoneId": "zone_1d_cellar_workshop",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 355.19999998807907,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 497.51890494929887,
+        "top": 181.89863118662356,
+        "width": 284.96219010140214,
+        "height": 356.2027376267529
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.49472602448160125,
+        "heightFraction": 0.49472602448160125,
+        "widthFraction": 0.22262671101672044,
+        "centreOffsetX": 0,
+        "centreOffsetY": 0,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_15_stained_glass_transom",
+      "hotspotId": "hotspot_1d_puzzle_15_stained_glass_transom",
+      "zoneId": "zone_1d_cellar_workshop",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 364.59999999403954,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 456.2431490909009,
+        "top": 217.6153413283215,
+        "width": 367.5137018181985,
+        "height": 279.1179365161807
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.38766380071691764,
+        "heightFraction": 0.38766380071691764,
+        "widthFraction": 0.2871200795454676,
+        "centreOffsetX": 8.881784197001253e-17,
+        "centreOffsetY": 0.0039245700188724674,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_16_gas_sconce_dumbwaiter_passage",
+      "hotspotId": "hotspot_1d_puzzle_16_dumbwaiter_car",
+      "zoneId": "zone_1d_cellar_workshop",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 447.69999998807907,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 485.8800251405995,
+        "top": 191.8691183351997,
+        "width": 308.23994971880063,
+        "height": 336.2617633296006
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.46703022684666756,
+        "heightFraction": 0.46703022684666756,
+        "widthFraction": 0.24081246071781298,
+        "centreOffsetX": 1.7763568394002506e-16,
+        "centreOffsetY": 0,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_07_presidio_wigwag_cipher",
+      "hotspotId": "hotspot_2a_puzzle_07_presidio_wigwag_cipher",
+      "zoneId": "zone_2a_military_archive",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 368.7999999821186,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 478.72235117654213,
+        "top": 198.7223511765422,
+        "width": 322.55529764691596,
+        "height": 322.5552976469159
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.44799346895404984,
+        "heightFraction": 0.44799346895404984,
+        "widthFraction": 0.2519963262866531,
+        "centreOffsetX": 8.881784197001253e-17,
+        "centreOffsetY": 1.5789838572446671e-16,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_22_deepfake_foghorn_spectrogram",
+      "hotspotId": "hotspot_2b_puzzle_22_foghorn_reference_post",
+      "zoneId": "zone_2b_battery_overlook",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 374.59999999403954,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 491.5668278425437,
+        "top": 186.82796581630038,
+        "width": 296.86634431491257,
+        "height": 346.3440683673983
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.4810334282880532,
+        "heightFraction": 0.4810334282880532,
+        "widthFraction": 0.23192683149602544,
+        "centreOffsetX": 0,
+        "centreOffsetY": 6.315935428978669e-16,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_03_cable_car_bell_rhythm",
+      "hotspotId": "hotspot_3a_puzzle_cable_bell_rhythm",
+      "zoneId": "zone_3a_cable_turnaround",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 353.09999999403954,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 489.80758532928036,
+        "top": 188.35152609060623,
+        "width": 300.3848293414391,
+        "height": 343.2969478187875
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.47680131641498263,
+        "heightFraction": 0.47680131641498263,
+        "widthFraction": 0.2346756479229993,
+        "centreOffsetX": 8.881784197001253e-17,
+        "centreOffsetY": 0,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_14_pier43_chowder_matcha_rush",
+      "hotspotId": "hotspot_3b_puzzle_chowder_matcha_rush",
+      "zoneId": "zone_3b_pier43_boardwalk",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 368.5,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 487.4218294430113,
+        "top": 190.46869938112368,
+        "width": 305.1563411139775,
+        "height": 339.0626012377526
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.4709202794968786,
+        "heightFraction": 0.4709202794968786,
+        "widthFraction": 0.2384033914952949,
+        "centreOffsetX": 0,
+        "centreOffsetY": 0,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_24_midnight_bay_radar_navigation",
+      "hotspotId": "hotspot_3b_puzzle_midnight_radar_launch",
+      "zoneId": "zone_3b_pier43_boardwalk",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 372,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 486.5760907267969,
+        "top": 191.23369979947665,
+        "width": 306.8478185464062,
+        "height": 337.5326004010467
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.46879527833478707,
+        "heightFraction": 0.46879527833478707,
+        "widthFraction": 0.23972485823937983,
+        "centreOffsetX": 0,
+        "centreOffsetY": 0,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_18_hacked_golden_gate_oracle",
+      "hotspotId": "hotspot_3c_puzzle_hacked_golden_gate_oracle",
+      "zoneId": "zone_3c_penny_arcade",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 371.2000000178814,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 487.4218294430117,
+        "top": 190.468699381124,
+        "width": 305.1563411139763,
+        "height": 339.062601237752
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.47092027949687776,
+        "heightFraction": 0.47092027949687776,
+        "widthFraction": 0.23840339149529396,
+        "centreOffsetX": 1.7763568394002506e-16,
+        "centreOffsetY": 0,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_19_ais_transponder_spoof_trace",
+      "hotspotId": "hotspot_3d_puzzle_ais_spoof_trace",
+      "zoneId": "zone_3d_chandlery_office",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 358.90000000596046,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 451.3537168495671,
+        "top": 164.24515118521836,
+        "width": 363.3650194111172,
+        "height": 403.40556631550726
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.5602855087715378,
+        "heightFraction": 0.5602855087715378,
+        "widthFraction": 0.2838789214149353,
+        "centreOffsetX": 0.005440448003808029,
+        "centreOffsetY": 0.008261019920794392,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_21_clipper_ship_safe",
+      "hotspotId": "hotspot_3d_puzzle_clipper_ship_safe",
+      "zoneId": "zone_3d_chandlery_office",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 373.80000001192093,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 478.7223511765426,
+        "top": 198.7223511765422,
+        "width": 322.55529764691505,
+        "height": 322.55529764691556
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.4479934689540494,
+        "heightFraction": 0.4479934689540494,
+        "widthFraction": 0.25199632628665236,
+        "centreOffsetX": 8.881784197001253e-17,
+        "centreOffsetY": 0,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_02_substation_sheave_tensioner",
+      "hotspotId": "hotspot_3e_puzzle_substation_sheave_tensioner",
+      "zoneId": "zone_3e_cable_sheave_vault",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 373.80000001192093,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 451.4329336364895,
+        "top": 208.16300605426102,
+        "width": 349.9198981136922,
+        "height": 303.67398789147796
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.4217694276270527,
+        "heightFraction": 0.4217694276270527,
+        "widthFraction": 0.27337492040132205,
+        "centreOffsetX": 0.010630560395831523,
+        "centreOffsetY": 0,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_24_midnight_bay_radar_navigation",
+      "hotspotId": "hotspot_3e_puzzle_midnight_radar_navigation",
+      "zoneId": "zone_3e_cable_sheave_vault",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 370.40000000596046,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 463.4750156181359,
+        "top": 215.57046732392917,
+        "width": 353.0499687637282,
+        "height": 288.85906535214144
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.40119314632241865,
+        "heightFraction": 0.40119314632241865,
+        "widthFraction": 0.27582028809666265,
+        "centreOffsetX": 0,
+        "centreOffsetY": 1.5789838572446671e-16,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_09_columbiad_cannon_sight",
+      "hotspotId": "hotspot_4a_puzzle_columbiad_boresight_target",
+      "zoneId": "zone_4a_fort_courtyard",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 363.10000002384186,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 490.96573805323885,
+        "top": 175.75651585855488,
+        "width": 298.0685238935223,
+        "height": 352.96671307885083
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.4902315459428484,
+        "heightFraction": 0.4902315459428484,
+        "widthFraction": 0.2328660342918143,
+        "centreOffsetX": 0,
+        "centreOffsetY": 0.01077795500280511,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_10_powder_magazine_escape",
+      "hotspotId": "hotspot_4b_puzzle_magazine_escape",
+      "zoneId": "zone_4b_powder_magazine",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 369.59999999403954,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 464.783292925419,
+        "top": 213.9860774378492,
+        "width": 350.433414149162,
+        "height": 292.0278451243016
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.40559422933930783,
+        "heightFraction": 0.40559422933930783,
+        "widthFraction": 0.2737761048040328,
+        "centreOffsetX": 0,
+        "centreOffsetY": 0,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_08_foghorn_acoustic_rangefinder",
+      "hotspotId": "hotspot_4c_puzzle_foghorn_rangefinder",
+      "zoneId": "zone_4c_barbette_roof",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 362.09999999403954,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 478.7223511765422,
+        "top": 198.7223511765425,
+        "width": 322.5552976469157,
+        "height": 322.55529764691505
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.4479934689540487,
+        "heightFraction": 0.4479934689540487,
+        "widthFraction": 0.25199632628665286,
+        "centreOffsetX": 0,
+        "centreOffsetY": 0,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_09_columbiad_cannon_sight",
+      "hotspotId": "hotspot_4c_puzzle_columbiad_cannon_sight",
+      "zoneId": "zone_4c_barbette_roof",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 354.80000001192093,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 459.8557461698608,
+        "top": 218.48331715887932,
+        "width": 360.28850766027836,
+        "height": 281.7820808512572
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.3913640011823017,
+        "heightFraction": 0.3913640011823017,
+        "widthFraction": 0.2814753966095925,
+        "centreOffsetX": 0,
+        "centreOffsetY": 0.0008689477992945172,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_09_columbiad_cannon_sight",
+      "hotspotId": "hotspot_4d_puzzle_counterscarp_trunnion_latch",
+      "zoneId": "zone_4d_counterscarp_gallery",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 382.30000001192093,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 493.98607743784936,
+        "top": 184.78329292541915,
+        "width": 292.02784512430145,
+        "height": 350.43341414916165
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.48671307520716894,
+        "heightFraction": 0.48671307520716894,
+        "widthFraction": 0.2281467540033605,
+        "centreOffsetX": 8.881784197001253e-17,
+        "centreOffsetY": 0,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_17_sutro_tide_sluice_wheel",
+      "hotspotId": "hotspot_5a2_sutro_sluice_puzzle",
+      "zoneId": "zone_5a2_sutro_baths_ruins",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 367.59999999403954,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 478.72235117654185,
+        "top": 198.72235117654205,
+        "width": 322.555297646916,
+        "height": 322.55529764691596
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.44799346895404996,
+        "heightFraction": 0.44799346895404996,
+        "widthFraction": 0.25199632628665314,
+        "centreOffsetX": 8.881784197001253e-17,
+        "centreOffsetY": 0,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_17_sutro_tide_sluice_wheel",
+      "hotspotId": "hotspot_5a3_sutro_sluice_drain_channel",
+      "zoneId": "zone_5a3_basalt_sea_cave",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 378.40000000596046,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 453.3307837661704,
+        "top": 226.43802049985072,
+        "width": 373.33843246765923,
+        "height": 275.8221586883755
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.3830863315116326,
+        "heightFraction": 0.3830863315116326,
+        "widthFraction": 0.2916706503653588,
+        "centreOffsetX": 0,
+        "centreOffsetY": 0.00604041645005348,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_18_hacked_golden_gate_oracle",
+      "hotspotId": "hotspot_5b1_oracle_1907_escapement",
+      "zoneId": "zone_5b1_1907_ocean_parlor",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 381.40000000596046,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 493.9860774378493,
+        "top": 184.78329292541872,
+        "width": 292.0278451243015,
+        "height": 350.4334141491626
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.4867130752071703,
+        "heightFraction": 0.4867130752071703,
+        "widthFraction": 0.22814675400336054,
+        "centreOffsetX": 0,
+        "centreOffsetY": 0,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_04_1907_edison_dynamo_balancer",
+      "hotspotId": "hotspot_5b2_pneumatic_hoist_receiver",
+      "zoneId": "zone_5b2_1907_camera_obscura",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 379.2999999821186,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 478.7223511765419,
+        "top": 198.7223511765413,
+        "width": 322.5552976469161,
+        "height": 322.5552976469173
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.44799346895405184,
+        "heightFraction": 0.44799346895405184,
+        "widthFraction": 0.2519963262866532,
+        "centreOffsetX": 0,
+        "centreOffsetY": 0,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_11_1907_camera_obscura_alignment",
+      "hotspotId": "hotspot_5b2_camera_obscura_puzzle",
+      "zoneId": "zone_5b2_1907_camera_obscura",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 369.59999999403954,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 459.41608839475134,
+        "top": 175.9360269205111,
+        "width": 378.8241791022242,
+        "height": 382.57719203099947
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.5313572111541659,
+        "heightFraction": 0.5313572111541659,
+        "widthFraction": 0.2959563899236127,
+        "centreOffsetX": 0.006897014020205816,
+        "centreOffsetY": 0.010034198522237305,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_04_1907_edison_dynamo_balancer",
+      "hotspotId": "hotspot_5b3_edison_dynamo_puzzle",
+      "zoneId": "zone_5b3_1907_edison_dynamo",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 369.09999999403954,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 464.7832929254189,
+        "top": 213.9860774378492,
+        "width": 350.433414149162,
+        "height": 292.0278451243016
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.40559422933930783,
+        "heightFraction": 0.40559422933930783,
+        "widthFraction": 0.2737761048040328,
+        "centreOffsetX": 8.881784197001253e-17,
+        "centreOffsetY": 0,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_05_keynote_rgb_searchlight",
+      "hotspotId": "hotspot_6a_puzzle_05_rgb_searchlight",
+      "zoneId": "zone_6a_lagoon_pavilion",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 1044,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 466.827965816301,
+        "top": 211.56682784254372,
+        "width": 346.344068367398,
+        "height": 296.86634431491257
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.41231436710404523,
+        "heightFraction": 0.41231436710404523,
+        "widthFraction": 0.2705813034120297,
+        "centreOffsetX": 0,
+        "centreOffsetY": 0,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_23_pythia_tensor_firewall",
+      "hotspotId": "hotspot_6a_puzzle_23_tensor_firewall",
+      "zoneId": "zone_6a_lagoon_pavilion",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 1170.5999999940395,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 462.98311303466573,
+        "top": 216.1737793406661,
+        "width": 354.03377393066853,
+        "height": 287.6524413186678
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.3995172796092608,
+        "heightFraction": 0.3995172796092608,
+        "widthFraction": 0.2765888858833348,
+        "centreOffsetX": 0,
+        "centreOffsetY": 0,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_12_whispering_rotunda_resonance",
+      "hotspotId": "hotspot_6b_puzzle_12_rotunda_resonance",
+      "zoneId": "zone_6b_whispering_rotunda",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 452.80000001192093,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 457.53516938097675,
+        "top": 223.15137703573228,
+        "width": 364.9296612380465,
+        "height": 273.6972459285354
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.38013506378963247,
+        "heightFraction": 0.38013506378963247,
+        "widthFraction": 0.2851012978422238,
+        "centreOffsetX": 0,
+        "centreOffsetY": 0,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_06_alcatraz_powerhouse_manifold",
+      "hotspotId": "hotspot_7a_puzzle_06_powerhouse_manifold",
+      "zoneId": "zone_7a_alcatraz_powerhouse",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 355.60000002384186,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 461.74987699379614,
+        "top": 216.7797879053004,
+        "width": 356.5002460124078,
+        "height": 291.39938592714685
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.40472136934325953,
+        "heightFraction": 0.40472136934325953,
+        "widthFraction": 0.2785158171971936,
+        "centreOffsetX": 0,
+        "centreOffsetY": 0.0034437234289913794,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_24_midnight_bay_radar_navigation",
+      "hotspotId": "hotspot_7a_puzzle_24_radar_crossing",
+      "zoneId": "zone_7a_alcatraz_powerhouse",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 397.80000001192093,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 478.72235117654213,
+        "top": 198.7223511765421,
+        "width": 322.55529764691585,
+        "height": 322.55529764691573
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.4479934689540496,
+        "heightFraction": 0.4479934689540496,
+        "widthFraction": 0.251996326286653,
+        "centreOffsetX": 0,
+        "centreOffsetY": 0,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_06_alcatraz_powerhouse_manifold",
+      "hotspotId": "hotspot_7b_utility_powerhouse_relay",
+      "zoneId": "zone_7b_cellhouse_broadway",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 362.59999999403954,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 489.80758532927973,
+        "top": 188.35152609060586,
+        "width": 300.38482934144076,
+        "height": 343.2969478187882
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.47680131641498363,
+        "heightFraction": 0.47680131641498363,
+        "widthFraction": 0.2346756479230006,
+        "centreOffsetX": 8.881784197001253e-17,
+        "centreOffsetY": 0,
+        "pass": true
+      }
+    },
+    {
+      "puzzleId": "puzzle_13_assay_balance_triad_vault",
+      "hotspotId": "hotspot_7c_puzzle_13_assay_triad_vault",
+      "zoneId": "zone_7c_brick_citadel_vault",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 371.60000002384186,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 469.5156873777494,
+        "top": 206.60108867565665,
+        "width": 340.96862524450125,
+        "height": 305.092348019798
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.42373937224971947,
+        "heightFraction": 0.42373937224971947,
+        "widthFraction": 0.2663817384722666,
+        "centreOffsetX": 0,
+        "centreOffsetY": 0.0011843573811726553,
+        "pass": true
+      }
+    }
+  ]
+}

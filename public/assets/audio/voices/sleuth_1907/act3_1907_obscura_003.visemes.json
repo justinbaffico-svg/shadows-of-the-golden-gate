@@ -1,0 +1,108 @@
+{
+  "lineId": "act3_1907_obscura_003",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "b1392664499a6df9a028ee2f8e4d438ba49a032df0ba196bfe969708b681e297",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "393ca024cb60ffc28d4bf3409688628383a3dea888b54d33f210d63f5e6adc4b",
+    "listCostUsd": 0.00124625,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T06:59:42.515Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "There's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 456,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 637,
+      "word": "cutter's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1119,
+      "word": "shuttered",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1661,
+      "word": "bull's-eye",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2203,
+      "word": "lantern",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2624,
+      "word": "cutting",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3045,
+      "word": "cleanly",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3466,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3827,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4008,
+      "word": "coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4429,
+      "word": "grid!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4670,
+      "word": "Seventeen...",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5212,
+      "word": "eleven...",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5573,
+      "word": "twenty-three...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "thirteen...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6717,
+      "word": "nineteen!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7239,
+      "mouthShape": "REST"
+    }
+  ]
+}

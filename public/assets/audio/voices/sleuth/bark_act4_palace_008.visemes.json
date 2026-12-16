@@ -1,0 +1,123 @@
+{
+  "lineId": "bark_act4_palace_008",
+  "speakerId": "sleuth",
+  "ttsContentHash": "217475b41eed4ef361b9965673fe3b89f37b03b3461514252ff2a66636d738c1",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b385de0a9377a5b25206f1d0b0e6a8317e95e28d7945b688cc2bc2a68ab21ae8",
+    "listCostUsd": 0.001439,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:06:29.443Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 655,
+      "word": "perimeter",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "quadcopters",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "fitted",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "high-lumen",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "strobe",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "arrays...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "Wait—Unit",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "Two's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "telemetry",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "tether",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5553,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "manually",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "overridden",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7227,
+      "word": "private",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7661,
+      "word": "radio",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7971,
+      "word": "channel.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8445,
+      "mouthShape": "REST"
+    }
+  ]
+}

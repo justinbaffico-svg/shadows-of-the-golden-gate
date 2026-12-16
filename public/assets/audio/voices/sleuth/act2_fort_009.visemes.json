@@ -1,0 +1,138 @@
+{
+  "lineId": "act2_fort_009",
+  "speakerId": "sleuth",
+  "ttsContentHash": "bb934062c2a4abf30754f7d371f2e6968bd3730cffb0127cbf3a2ba28dc07c7c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "dc4e43a23767e19ee3b6f1f1ef3568d268c8de1f2681084ac58da51c485c3b71",
+    "listCostUsd": 0.0012505,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:58:36.375Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Acoustic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 521,
+      "word": "baseline",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1007,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1129,
+      "word": "locked!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1494,
+      "word": "Now",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1676,
+      "word": "let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1980,
+      "word": "haul",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2223,
+      "word": "these",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2527,
+      "word": "eccentric",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3074,
+      "word": "traverse",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3560,
+      "word": "gears",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3864,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3986,
+      "word": "312",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4168,
+      "word": "degrees",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4593,
+      "word": "Northwest",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5140,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5322,
+      "word": "wedge",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5626,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5808,
+      "word": "oak",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5990,
+      "word": "quoins",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6355,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6659,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6841,
+      "word": "breech.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7246,
+      "mouthShape": "REST"
+    }
+  ]
+}

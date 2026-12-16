@@ -1,0 +1,248 @@
+{
+  "lineId": "act3_lidar_call_002",
+  "speakerId": "dad",
+  "ttsContentHash": "4626a239d743aefb1dad2194332f5319a6c97a4ba31323924bf1c23bff15f432",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "36f00fba2bb3201ec2081f3801bbe384b616f719dd30c38efafc4530eeb2fa0b",
+    "listCostUsd": 0.00269775,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T06:59:53.548Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Afternoon,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 599,
+      "word": "sweetheart.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1225,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1726,
+      "word": "Autonomous's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2478,
+      "word": "general",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2916,
+      "word": "counsel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3354,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3542,
+      "word": "surprisingly",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4294,
+      "word": "cooperative",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4983,
+      "word": "once",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5234,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5359,
+      "word": "cited",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5672,
+      "word": "California",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6298,
+      "word": "civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6611,
+      "word": "spoliation",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7237,
+      "word": "statutes",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7738,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7989,
+      "word": "Prof.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8240,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8678,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9367,
+      "word": "stolen",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9743,
+      "word": "heirloom.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10244,
+      "word": "Remember",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10745,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10996,
+      "word": "white",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11309,
+      "word": "driverless",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11935,
+      "word": "EV",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12060,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12311,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12499,
+      "word": "spinning",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13000,
+      "word": "roof",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 13251,
+      "word": "dome",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13502,
+      "word": "doing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13815,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13940,
+      "word": "three-point",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14566,
+      "word": "turn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14817,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 14942,
+      "word": "Steiner",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15380,
+      "word": "Street",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15756,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15944,
+      "word": "night",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 16257,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16821,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 17134,
+      "word": "lost",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 17385,
+      "word": "power?",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 17738,
+      "mouthShape": "REST"
+    }
+  ]
+}

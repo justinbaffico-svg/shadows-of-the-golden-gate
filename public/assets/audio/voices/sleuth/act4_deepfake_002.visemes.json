@@ -1,0 +1,213 @@
+{
+  "lineId": "act4_deepfake_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "7e964052f43888077009e41a7fe7d05b9b8e752e7b8a807259eaf9bc9f19112a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "342aecd656c3fe2b7f813cb7196ce3fc4b2277a69bbd405b3e0e3a33a8a9fb79",
+    "listCostUsd": 0.00200325,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:02:45.975Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 158,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 588,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 772,
+      "word": "tidal-slip",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1324,
+      "word": "trapdoor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1815,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1999,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2245,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2429,
+      "word": "Castellano",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3043,
+      "word": "chandlery!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3595,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3841,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4209,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4455,
+      "word": "oil",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4639,
+      "word": "painting",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5130,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5253,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5437,
+      "word": "1851",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5683,
+      "word": "clipper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6113,
+      "word": "Flying",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6481,
+      "word": "Cloud—a",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6849,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7156,
+      "word": "wall",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7402,
+      "word": "safe",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7648,
+      "word": "paired",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8016,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8262,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8385,
+      "word": "harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8753,
+      "word": "watch-bell",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9305,
+      "word": "log,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9489,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9796,
+      "word": "beside",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10164,
+      "word": "Dante's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10594,
+      "word": "backlit",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11024,
+      "word": "SF",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11147,
+      "word": "Bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11331,
+      "word": "AIS",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11515,
+      "word": "chart.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11862,
+      "mouthShape": "REST"
+    }
+  ]
+}

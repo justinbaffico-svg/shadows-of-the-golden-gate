@@ -1,0 +1,133 @@
+{
+  "lineId": "bark_act1_staircase_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "156a1c4d9bd0cb36852efa6178e60c8e38abf6339136d47ba2dcda37681eb93f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "2750e5c8523b68edac5a213db2030c36922b366b481d9eed2bef84a96f8bd936",
+    "listCostUsd": 0.00132675,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:06:08.036Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Unvarnished",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 731,
+      "word": "1886",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 984,
+      "word": "redwood",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1427,
+      "word": "treads",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1807,
+      "word": "spiraling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2376,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2756,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2946,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3326,
+      "word": "chimney—every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4085,
+      "word": "Victorian",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4654,
+      "word": "mansion",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5097,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5224,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5414,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5983,
+      "word": "really",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6363,
+      "word": "does",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6616,
+      "word": "keep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6869,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6996,
+      "word": "secret",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7376,
+      "word": "between",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7819,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8009,
+      "word": "walls.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8365,
+      "mouthShape": "REST"
+    }
+  ]
+}

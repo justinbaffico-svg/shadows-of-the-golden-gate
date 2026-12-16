@@ -1,0 +1,148 @@
+{
+  "lineId": "bark_act1_turret_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "f2843293cb6302da0f72161e02ee40827cf165687153b2bf5e5282de280d5d3b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "faf4f0f8967a92ca1e43bcb0202844c19519777fb887995d34f2f6513aecabac",
+    "listCostUsd": 0.001721,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:06:08.783Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 473,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 786,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1350,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1538,
+      "word": "his",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1726,
+      "word": "daughters,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2290,
+      "word": "painted",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2728,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2853,
+      "word": "1886.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3104,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3355,
+      "word": "closely",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3793,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3918,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4106,
+      "word": "background",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4732,
+      "word": "gasoliers—forty-five",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5859,
+      "word": "degrees,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6485,
+      "word": "hundred",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6923,
+      "word": "thirty-five",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7549,
+      "word": "degrees,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7987,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8175,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8363,
+      "word": "hundred",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8801,
+      "word": "seventy",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9239,
+      "word": "degrees.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9717,
+      "mouthShape": "REST"
+    }
+  ]
+}

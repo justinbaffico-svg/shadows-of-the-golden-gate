@@ -1,0 +1,138 @@
+{
+  "lineId": "phone_cousins_late_086",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "3bb6ce983b5baa451273cc50d5bdb5cf1acf796b3528aef3af2b701e222506f8",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "769f73b6ffdea968a7d0b653eb4e8d53e80c7766688eac7b7d0db10afc57e909",
+    "listCostUsd": 0.002554,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-12-14T17:09:52.752Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 281,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 527,
+      "word": "steady",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 895,
+      "word": "-10-degree",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1386,
+      "word": "port",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1632,
+      "word": "crab",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1878,
+      "word": "clear",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2185,
+      "word": "between",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2615,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2799,
+      "word": "western",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3229,
+      "word": "searchlight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3904,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4088,
+      "word": "eastern",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4518,
+      "word": "patrol",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4886,
+      "word": "sweep",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5193,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5500,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5746,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5930,
+      "word": "northern",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6912,
+      "word": "Powerhouse",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7526,
+      "word": "Service",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7956,
+      "word": "Dock!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8242,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,3171 @@
+{
+  "version": 1,
+  "levelId": "level_1_hawthorne_house",
+  "glb": "assets/levels/level_1_hawthorne_house.glb",
+  "zones": [
+    {
+      "zoneId": "zone_1a_parlor",
+      "origin": {
+        "position": [0, 0, 0],
+        "yawQuarterTurns": 0
+      },
+      "volumes": [
+        {
+          "min": [-4.77, -0.25, -4.62],
+          "max": [8.21, 3.78, 11.56]
+        },
+        {
+          "min": [4.77, 3.78, -4.62],
+          "max": [8.21, 7.3, 4.12]
+        },
+        {
+          "min": [-20, -2.2, -22],
+          "max": [20, 14, -5.75]
+        },
+        {
+          "min": [-20, -2.2, -5.75],
+          "max": [20, 3.78, -4.62]
+        },
+        {
+          "min": [-20, 3.78, -5.75],
+          "max": [-2.9, 14, -4.62]
+        },
+        {
+          "min": [2.9, 3.78, -5.75],
+          "max": [20, 14, -4.62]
+        }
+      ],
+      "spawn": {
+        "position": [0, 0, 3.2],
+        "yawRad": 0
+      }
+    },
+    {
+      "zoneId": "zone_1b_turret_library",
+      "origin": {
+        "position": [0, 3.96, -0.7],
+        "yawQuarterTurns": 0
+      },
+      "volumes": [
+        {
+          "min": [-4.12, 3.78, -4.62],
+          "max": [4.77, 7.3, 4.12]
+        },
+        {
+          "min": [-2.9, 3.78, -5.75],
+          "max": [2.9, 7.3, -4.62]
+        }
+      ],
+      "spawn": {
+        "position": [0, 3.96, 2.1],
+        "yawRad": 0
+      }
+    },
+    {
+      "zoneId": "zone_1c_guest_bedroom",
+      "origin": {
+        "position": [4.09, 3.96, 7.84],
+        "yawQuarterTurns": 0
+      },
+      "volumes": [
+        {
+          "min": [-0.03, 3.78, 4.12],
+          "max": [8.21, 7.3, 11.56]
+        }
+      ],
+      "spawn": {
+        "position": [4.09, 3.96, 10.54],
+        "yawRad": 0
+      }
+    },
+    {
+      "zoneId": "zone_1d_cellar_workshop",
+      "origin": {
+        "position": [-5.34, -2.7, -0.5],
+        "yawQuarterTurns": 0
+      },
+      "volumes": [
+        {
+          "min": [-9.72, -2.8, -4.62],
+          "max": [-0.72, -0.25, 3.72]
+        },
+        {
+          "min": [-7.27, -2.8, 3.72],
+          "max": [-4.77, 3.7, 8.81]
+        },
+        {
+          "min": [-6.07, -0.25, 1.88],
+          "max": [-4.77, 3.7, 3.72]
+        }
+      ],
+      "spawn": {
+        "position": [-5.34, -2.7, 2.7],
+        "yawRad": 0
+      }
+    },
+    {
+      "zoneId": "zone_1e_hidden_staircase",
+      "origin": {
+        "position": [-7.19, 0, -2.1],
+        "yawQuarterTurns": 1
+      },
+      "volumes": [
+        {
+          "min": [-9.72, -0.25, -4.22],
+          "max": [-4.77, 3.7, 0.02]
+        },
+        {
+          "min": [-10.86, -2.8, -2.82],
+          "max": [-9.72, 3.7, 3.37]
+        }
+      ],
+      "spawn": {
+        "position": [-5.39, 0, -2.1],
+        "yawRad": 1.5708
+      }
+    }
+  ],
+  "nav": {
+    "supports": [
+      {
+        "id": "bedroom_door_n0",
+        "y": 3.96,
+        "minXZ": [3.55, 4.12],
+        "maxXZ": [4.45, 4.24]
+      },
+      {
+        "id": "bedroom_door_n1",
+        "y": 3.96,
+        "minXZ": [5.3, 4.12],
+        "maxXZ": [6.2, 4.24]
+      },
+      {
+        "id": "bedroom_floor",
+        "y": 3.96,
+        "minXZ": [0.09, 4.24],
+        "maxXZ": [8.09, 11.44]
+      },
+      {
+        "id": "cellar_door_s0",
+        "y": -2.7,
+        "minXZ": [-7.1, 3.6],
+        "maxXZ": [-6.24, 3.72]
+      },
+      {
+        "id": "cellar_door_w0",
+        "y": -2.7,
+        "minXZ": [-9.72, 2.25],
+        "maxXZ": [-9.6, 3.15]
+      },
+      {
+        "id": "cellar_floor",
+        "y": -2.7,
+        "minXZ": [-9.6, -4.5],
+        "maxXZ": [-0.84, 3.6]
+      },
+      {
+        "id": "cellar_stair_tread_01",
+        "y": -2.52,
+        "minXZ": [-5.92, 7.34],
+        "maxXZ": [-4.92, 7.59]
+      },
+      {
+        "id": "cellar_stair_tread_02",
+        "y": -2.34,
+        "minXZ": [-5.92, 7.09],
+        "maxXZ": [-4.92, 7.34]
+      },
+      {
+        "id": "cellar_stair_tread_03",
+        "y": -2.16,
+        "minXZ": [-5.92, 6.84],
+        "maxXZ": [-4.92, 7.09]
+      },
+      {
+        "id": "cellar_stair_tread_04",
+        "y": -1.98,
+        "minXZ": [-5.92, 6.59],
+        "maxXZ": [-4.92, 6.84]
+      },
+      {
+        "id": "cellar_stair_tread_05",
+        "y": -1.8,
+        "minXZ": [-5.92, 6.34],
+        "maxXZ": [-4.92, 6.59]
+      },
+      {
+        "id": "cellar_stair_tread_06",
+        "y": -1.62,
+        "minXZ": [-5.92, 6.09],
+        "maxXZ": [-4.92, 6.34]
+      },
+      {
+        "id": "cellar_stair_tread_07",
+        "y": -1.44,
+        "minXZ": [-5.92, 5.84],
+        "maxXZ": [-4.92, 6.09]
+      },
+      {
+        "id": "cellar_stair_tread_08",
+        "y": -1.26,
+        "minXZ": [-5.92, 5.59],
+        "maxXZ": [-4.92, 5.84]
+      },
+      {
+        "id": "cellar_stair_tread_09",
+        "y": -1.08,
+        "minXZ": [-5.92, 5.34],
+        "maxXZ": [-4.92, 5.59]
+      },
+      {
+        "id": "cellar_stair_tread_10",
+        "y": -0.9,
+        "minXZ": [-5.92, 5.09],
+        "maxXZ": [-4.92, 5.34]
+      },
+      {
+        "id": "cellar_stair_tread_11",
+        "y": -0.72,
+        "minXZ": [-5.92, 4.84],
+        "maxXZ": [-4.92, 5.09]
+      },
+      {
+        "id": "cellar_stair_tread_12",
+        "y": -0.54,
+        "minXZ": [-5.92, 4.59],
+        "maxXZ": [-4.92, 4.84]
+      },
+      {
+        "id": "cellar_stair_tread_13",
+        "y": -0.36,
+        "minXZ": [-5.92, 4.34],
+        "maxXZ": [-4.92, 4.59]
+      },
+      {
+        "id": "cellar_stair_tread_14",
+        "y": -0.18,
+        "minXZ": [-5.92, 4.09],
+        "maxXZ": [-4.92, 4.34]
+      },
+      {
+        "id": "cellar_stair_tread_15",
+        "y": 0,
+        "minXZ": [-5.92, 3.84],
+        "maxXZ": [-4.92, 4.09]
+      },
+      {
+        "id": "chamber_door_e0",
+        "y": 0,
+        "minXZ": [-4.89, -2.3],
+        "maxXZ": [-4.77, -1.3]
+      },
+      {
+        "id": "chamber_door_w0",
+        "y": 0,
+        "minXZ": [-9.72, -2.55],
+        "maxXZ": [-9.6, -1.65]
+      },
+      {
+        "id": "chamber_floor",
+        "y": 0,
+        "minXZ": [-9.6, -4.1],
+        "maxXZ": [-4.89, -0.1]
+      },
+      {
+        "id": "dining_door_e0",
+        "y": 0,
+        "minXZ": [3, 5.1],
+        "maxXZ": [3.12, 6]
+      },
+      {
+        "id": "dining_door_n0",
+        "y": 0,
+        "minXZ": [-1.5, 4.62],
+        "maxXZ": [1.5, 4.74]
+      },
+      {
+        "id": "dining_floor",
+        "y": 0,
+        "minXZ": [-4.65, 4.74],
+        "maxXZ": [3, 11.44]
+      },
+      {
+        "id": "garden",
+        "y": -1.44,
+        "minXZ": [-10.9, -9.78],
+        "maxXZ": [8.25, -4.62]
+      },
+      {
+        "id": "grand_stair_tread_01",
+        "y": 0.18,
+        "minXZ": [6.995, -3],
+        "maxXZ": [8.06, -2.73]
+      },
+      {
+        "id": "grand_stair_tread_02",
+        "y": 0.36,
+        "minXZ": [6.995, -2.73],
+        "maxXZ": [8.06, -2.46]
+      },
+      {
+        "id": "grand_stair_tread_03",
+        "y": 0.54,
+        "minXZ": [6.995, -2.46],
+        "maxXZ": [8.06, -2.19]
+      },
+      {
+        "id": "grand_stair_tread_04",
+        "y": 0.72,
+        "minXZ": [6.995, -2.19],
+        "maxXZ": [8.06, -1.92]
+      },
+      {
+        "id": "grand_stair_tread_05",
+        "y": 0.9,
+        "minXZ": [6.995, -1.92],
+        "maxXZ": [8.06, -1.65]
+      },
+      {
+        "id": "grand_stair_tread_06",
+        "y": 1.08,
+        "minXZ": [6.995, -1.65],
+        "maxXZ": [8.06, -1.38]
+      },
+      {
+        "id": "grand_stair_tread_07",
+        "y": 1.26,
+        "minXZ": [6.995, -1.38],
+        "maxXZ": [8.06, -1.11]
+      },
+      {
+        "id": "grand_stair_tread_08",
+        "y": 1.44,
+        "minXZ": [6.995, -1.11],
+        "maxXZ": [8.06, -0.84]
+      },
+      {
+        "id": "grand_stair_tread_09",
+        "y": 1.62,
+        "minXZ": [6.995, -0.84],
+        "maxXZ": [8.06, -0.57]
+      },
+      {
+        "id": "grand_stair_tread_10",
+        "y": 1.8,
+        "minXZ": [6.995, -0.57],
+        "maxXZ": [8.06, -0.3]
+      },
+      {
+        "id": "grand_stair_tread_11",
+        "y": 1.98,
+        "minXZ": [6.995, -0.3],
+        "maxXZ": [8.06, -0.03]
+      },
+      {
+        "id": "grand_stair_tread_12",
+        "y": 2.16,
+        "minXZ": [6.995, -0.03],
+        "maxXZ": [8.06, 0.24]
+      },
+      {
+        "id": "grand_stair_tread_13",
+        "y": 2.34,
+        "minXZ": [6.995, 0.24],
+        "maxXZ": [8.06, 0.51]
+      },
+      {
+        "id": "grand_stair_tread_14",
+        "y": 2.52,
+        "minXZ": [6.995, 0.51],
+        "maxXZ": [8.06, 0.78]
+      },
+      {
+        "id": "grand_stair_tread_15",
+        "y": 2.7,
+        "minXZ": [6.995, 0.78],
+        "maxXZ": [8.06, 1.05]
+      },
+      {
+        "id": "grand_stair_tread_16",
+        "y": 2.88,
+        "minXZ": [6.995, 1.05],
+        "maxXZ": [8.06, 1.32]
+      },
+      {
+        "id": "grand_stair_tread_17",
+        "y": 3.06,
+        "minXZ": [6.995, 1.32],
+        "maxXZ": [8.06, 1.59]
+      },
+      {
+        "id": "grand_stair_tread_18",
+        "y": 3.24,
+        "minXZ": [6.995, 1.59],
+        "maxXZ": [8.06, 1.86]
+      },
+      {
+        "id": "grand_stair_tread_19",
+        "y": 3.42,
+        "minXZ": [6.995, 1.86],
+        "maxXZ": [8.06, 2.13]
+      },
+      {
+        "id": "grand_stair_tread_20",
+        "y": 3.6,
+        "minXZ": [6.995, 2.13],
+        "maxXZ": [8.06, 2.4]
+      },
+      {
+        "id": "grand_stair_tread_21",
+        "y": 3.78,
+        "minXZ": [6.995, 2.4],
+        "maxXZ": [8.06, 2.67]
+      },
+      {
+        "id": "grand_stair_tread_22",
+        "y": 3.96,
+        "minXZ": [6.995, 2.67],
+        "maxXZ": [8.06, 2.94]
+      },
+      {
+        "id": "hall_door_n0",
+        "y": 0,
+        "minXZ": [5.5, -4.62],
+        "maxXZ": [6.5, -4.5]
+      },
+      {
+        "id": "hall_door_s0",
+        "y": 0,
+        "minXZ": [5.3, 4.5],
+        "maxXZ": [6.2, 4.62]
+      },
+      {
+        "id": "hall_door_w0",
+        "y": 0,
+        "minXZ": [4.77, -2.9],
+        "maxXZ": [4.89, -1.2]
+      },
+      {
+        "id": "hall_floor",
+        "y": 0,
+        "minXZ": [4.89, -4.5],
+        "maxXZ": [8.09, 4.5]
+      },
+      {
+        "id": "hidden_stair_tread_01",
+        "y": -2.52,
+        "minXZ": [-10.71, 1.9],
+        "maxXZ": [-9.87, 2.15]
+      },
+      {
+        "id": "hidden_stair_tread_02",
+        "y": -2.34,
+        "minXZ": [-10.71, 1.65],
+        "maxXZ": [-9.87, 1.9]
+      },
+      {
+        "id": "hidden_stair_tread_03",
+        "y": -2.16,
+        "minXZ": [-10.71, 1.4],
+        "maxXZ": [-9.87, 1.65]
+      },
+      {
+        "id": "hidden_stair_tread_04",
+        "y": -1.98,
+        "minXZ": [-10.71, 1.15],
+        "maxXZ": [-9.87, 1.4]
+      },
+      {
+        "id": "hidden_stair_tread_05",
+        "y": -1.8,
+        "minXZ": [-10.71, 0.9],
+        "maxXZ": [-9.87, 1.15]
+      },
+      {
+        "id": "hidden_stair_tread_06",
+        "y": -1.62,
+        "minXZ": [-10.71, 0.65],
+        "maxXZ": [-9.87, 0.9]
+      },
+      {
+        "id": "hidden_stair_tread_07",
+        "y": -1.44,
+        "minXZ": [-10.71, 0.4],
+        "maxXZ": [-9.87, 0.65]
+      },
+      {
+        "id": "hidden_stair_tread_08",
+        "y": -1.26,
+        "minXZ": [-10.71, 0.15],
+        "maxXZ": [-9.87, 0.4]
+      },
+      {
+        "id": "hidden_stair_tread_09",
+        "y": -1.08,
+        "minXZ": [-10.71, -0.1],
+        "maxXZ": [-9.87, 0.15]
+      },
+      {
+        "id": "hidden_stair_tread_10",
+        "y": -0.9,
+        "minXZ": [-10.71, -0.35],
+        "maxXZ": [-9.87, -0.1]
+      },
+      {
+        "id": "hidden_stair_tread_11",
+        "y": -0.72,
+        "minXZ": [-10.71, -0.6],
+        "maxXZ": [-9.87, -0.35]
+      },
+      {
+        "id": "hidden_stair_tread_12",
+        "y": -0.54,
+        "minXZ": [-10.71, -0.85],
+        "maxXZ": [-9.87, -0.6]
+      },
+      {
+        "id": "hidden_stair_tread_13",
+        "y": -0.36,
+        "minXZ": [-10.71, -1.1],
+        "maxXZ": [-9.87, -0.85]
+      },
+      {
+        "id": "hidden_stair_tread_14",
+        "y": -0.18,
+        "minXZ": [-10.71, -1.35],
+        "maxXZ": [-9.87, -1.1]
+      },
+      {
+        "id": "hidden_stair_tread_15",
+        "y": 0,
+        "minXZ": [-10.71, -1.6],
+        "maxXZ": [-9.87, -1.35]
+      },
+      {
+        "id": "hidden_top",
+        "y": 0,
+        "minXZ": [-10.74, -2.7],
+        "maxXZ": [-9.84, -1.6]
+      },
+      {
+        "id": "kitchen_door_n0",
+        "y": 0,
+        "minXZ": [5.3, 4.62],
+        "maxXZ": [6.2, 4.74]
+      },
+      {
+        "id": "kitchen_door_w0",
+        "y": 0,
+        "minXZ": [3.12, 5.1],
+        "maxXZ": [3.24, 6]
+      },
+      {
+        "id": "kitchen_floor",
+        "y": 0,
+        "minXZ": [3.24, 4.74],
+        "maxXZ": [8.09, 11.44]
+      },
+      {
+        "id": "library_door_e0",
+        "y": 3.96,
+        "minXZ": [4.65, 1],
+        "maxXZ": [4.77, 1.9]
+      },
+      {
+        "id": "library_door_s0",
+        "y": 3.96,
+        "minXZ": [3.55, 4],
+        "maxXZ": [4.45, 4.12]
+      },
+      {
+        "id": "library_floor",
+        "y": 3.96,
+        "minXZ": [-4, -4.5],
+        "maxXZ": [4.65, 4]
+      },
+      {
+        "id": "parlor_door_e0",
+        "y": 0,
+        "minXZ": [4.65, -2.9],
+        "maxXZ": [4.77, -1.2]
+      },
+      {
+        "id": "parlor_door_s0",
+        "y": 0,
+        "minXZ": [-1.5, 4.5],
+        "maxXZ": [1.5, 4.62]
+      },
+      {
+        "id": "parlor_door_w0",
+        "y": 0,
+        "minXZ": [-4.77, 2.1],
+        "maxXZ": [-4.65, 3]
+      },
+      {
+        "id": "parlor_door_w1",
+        "y": 0,
+        "minXZ": [-4.77, -2.3],
+        "maxXZ": [-4.65, -1.3]
+      },
+      {
+        "id": "parlor_floor",
+        "y": 0,
+        "minXZ": [-4.65, -4.5],
+        "maxXZ": [4.65, 4.5]
+      },
+      {
+        "id": "passage_door_e0",
+        "y": 0,
+        "minXZ": [-4.89, 2.1],
+        "maxXZ": [-4.77, 3]
+      },
+      {
+        "id": "passage_door_s0",
+        "y": 0,
+        "minXZ": [-5.91, 3.6],
+        "maxXZ": [-4.93, 3.72]
+      },
+      {
+        "id": "passage_floor",
+        "y": 0,
+        "minXZ": [-5.95, 2],
+        "maxXZ": [-4.89, 3.6]
+      },
+      {
+        "id": "porch",
+        "y": -0.18,
+        "minXZ": [4.6, -6.4],
+        "maxXZ": [8.4, -4.62]
+      },
+      {
+        "id": "porch_steps_tread_01",
+        "y": -1.26,
+        "minXZ": [5.23, -8.5],
+        "maxXZ": [6.77, -8.2]
+      },
+      {
+        "id": "porch_steps_tread_02",
+        "y": -1.08,
+        "minXZ": [5.23, -8.2],
+        "maxXZ": [6.77, -7.9]
+      },
+      {
+        "id": "porch_steps_tread_03",
+        "y": -0.9,
+        "minXZ": [5.23, -7.9],
+        "maxXZ": [6.77, -7.6]
+      },
+      {
+        "id": "porch_steps_tread_04",
+        "y": -0.72,
+        "minXZ": [5.23, -7.6],
+        "maxXZ": [6.77, -7.3]
+      },
+      {
+        "id": "porch_steps_tread_05",
+        "y": -0.54,
+        "minXZ": [5.23, -7.3],
+        "maxXZ": [6.77, -7]
+      },
+      {
+        "id": "porch_steps_tread_06",
+        "y": -0.36,
+        "minXZ": [5.23, -7],
+        "maxXZ": [6.77, -6.7]
+      },
+      {
+        "id": "porch_steps_tread_07",
+        "y": -0.18,
+        "minXZ": [5.23, -6.7],
+        "maxXZ": [6.77, -6.4]
+      },
+      {
+        "id": "road",
+        "y": -1.59,
+        "minXZ": [-17, -21],
+        "maxXZ": [15, -13]
+      },
+      {
+        "id": "shaft_door_e0",
+        "y": -2.7,
+        "minXZ": [-9.84, 2.25],
+        "maxXZ": [-9.72, 3.15]
+      },
+      {
+        "id": "shaft_door_e1",
+        "y": 0,
+        "minXZ": [-9.84, -2.55],
+        "maxXZ": [-9.72, -1.65]
+      },
+      {
+        "id": "shaft_floor",
+        "y": -2.7,
+        "minXZ": [-10.74, -2.7],
+        "maxXZ": [-9.84, 3.25]
+      },
+      {
+        "id": "sidewalk",
+        "y": -1.44,
+        "minXZ": [-17, -13],
+        "maxXZ": [15, -9.78]
+      },
+      {
+        "id": "stairroom_door_n0",
+        "y": -2.7,
+        "minXZ": [-7.1, 3.72],
+        "maxXZ": [-6.24, 3.84]
+      },
+      {
+        "id": "stairroom_door_n1",
+        "y": 0,
+        "minXZ": [-5.91, 3.72],
+        "maxXZ": [-4.93, 3.84]
+      },
+      {
+        "id": "stairroom_floor",
+        "y": -2.7,
+        "minXZ": [-7.15, 3.84],
+        "maxXZ": [-4.89, 8.69]
+      },
+      {
+        "id": "uphall_door_s0",
+        "y": 3.96,
+        "minXZ": [5.3, 4],
+        "maxXZ": [6.2, 4.12]
+      },
+      {
+        "id": "uphall_door_w0",
+        "y": 3.96,
+        "minXZ": [4.77, 1],
+        "maxXZ": [4.89, 1.9]
+      },
+      {
+        "id": "uphall_up_a",
+        "y": 3.96,
+        "minXZ": [4.89, -4.5],
+        "maxXZ": [8.09, -0.4]
+      },
+      {
+        "id": "uphall_up_b",
+        "y": 3.96,
+        "minXZ": [4.89, -0.4],
+        "maxXZ": [6.95, 2.94]
+      },
+      {
+        "id": "uphall_up_c",
+        "y": 3.96,
+        "minXZ": [4.89, 2.94],
+        "maxXZ": [8.09, 4]
+      }
+    ],
+    "stepLinks": [
+      ["cellar_stair_tread_01", "cellar_stair_tread_02"],
+      ["cellar_stair_tread_01", "stairroom_floor"],
+      ["cellar_stair_tread_02", "cellar_stair_tread_03"],
+      ["cellar_stair_tread_03", "cellar_stair_tread_04"],
+      ["cellar_stair_tread_04", "cellar_stair_tread_05"],
+      ["cellar_stair_tread_05", "cellar_stair_tread_06"],
+      ["cellar_stair_tread_06", "cellar_stair_tread_07"],
+      ["cellar_stair_tread_07", "cellar_stair_tread_08"],
+      ["cellar_stair_tread_08", "cellar_stair_tread_09"],
+      ["cellar_stair_tread_09", "cellar_stair_tread_10"],
+      ["cellar_stair_tread_10", "cellar_stair_tread_11"],
+      ["cellar_stair_tread_11", "cellar_stair_tread_12"],
+      ["cellar_stair_tread_12", "cellar_stair_tread_13"],
+      ["cellar_stair_tread_13", "cellar_stair_tread_14"],
+      ["cellar_stair_tread_14", "cellar_stair_tread_15"],
+      ["garden", "porch_steps_tread_01"],
+      ["grand_stair_tread_01", "grand_stair_tread_02"],
+      ["grand_stair_tread_01", "hall_floor"],
+      ["grand_stair_tread_02", "grand_stair_tread_03"],
+      ["grand_stair_tread_03", "grand_stair_tread_04"],
+      ["grand_stair_tread_04", "grand_stair_tread_05"],
+      ["grand_stair_tread_05", "grand_stair_tread_06"],
+      ["grand_stair_tread_06", "grand_stair_tread_07"],
+      ["grand_stair_tread_07", "grand_stair_tread_08"],
+      ["grand_stair_tread_08", "grand_stair_tread_09"],
+      ["grand_stair_tread_09", "grand_stair_tread_10"],
+      ["grand_stair_tread_10", "grand_stair_tread_11"],
+      ["grand_stair_tread_11", "grand_stair_tread_12"],
+      ["grand_stair_tread_12", "grand_stair_tread_13"],
+      ["grand_stair_tread_13", "grand_stair_tread_14"],
+      ["grand_stair_tread_14", "grand_stair_tread_15"],
+      ["grand_stair_tread_15", "grand_stair_tread_16"],
+      ["grand_stair_tread_16", "grand_stair_tread_17"],
+      ["grand_stair_tread_17", "grand_stair_tread_18"],
+      ["grand_stair_tread_18", "grand_stair_tread_19"],
+      ["grand_stair_tread_19", "grand_stair_tread_20"],
+      ["grand_stair_tread_20", "grand_stair_tread_21"],
+      ["grand_stair_tread_21", "grand_stair_tread_22"],
+      ["hall_door_n0", "porch"],
+      ["hidden_stair_tread_01", "hidden_stair_tread_02"],
+      ["hidden_stair_tread_01", "shaft_floor"],
+      ["hidden_stair_tread_02", "hidden_stair_tread_03"],
+      ["hidden_stair_tread_03", "hidden_stair_tread_04"],
+      ["hidden_stair_tread_04", "hidden_stair_tread_05"],
+      ["hidden_stair_tread_05", "hidden_stair_tread_06"],
+      ["hidden_stair_tread_06", "hidden_stair_tread_07"],
+      ["hidden_stair_tread_07", "hidden_stair_tread_08"],
+      ["hidden_stair_tread_08", "hidden_stair_tread_09"],
+      ["hidden_stair_tread_09", "hidden_stair_tread_10"],
+      ["hidden_stair_tread_10", "hidden_stair_tread_11"],
+      ["hidden_stair_tread_11", "hidden_stair_tread_12"],
+      ["hidden_stair_tread_12", "hidden_stair_tread_13"],
+      ["hidden_stair_tread_13", "hidden_stair_tread_14"],
+      ["hidden_stair_tread_14", "hidden_stair_tread_15"],
+      ["porch_steps_tread_01", "porch_steps_tread_02"],
+      ["porch_steps_tread_02", "porch_steps_tread_03"],
+      ["porch_steps_tread_03", "porch_steps_tread_04"],
+      ["porch_steps_tread_04", "porch_steps_tread_05"],
+      ["porch_steps_tread_05", "porch_steps_tread_06"],
+      ["porch_steps_tread_06", "porch_steps_tread_07"],
+      ["road", "sidewalk"]
+    ],
+    "solids": [
+      {
+        "id": "bedroom_chair",
+        "min": [1.6796, 3.96, 10.1796],
+        "max": [2.3153, 4.92, 10.8063]
+      },
+      {
+        "id": "bedroom_detective_trunk",
+        "min": [1.7, 3.96, 8.39],
+        "max": [2.28, 4.528, 9.39]
+      },
+      {
+        "id": "bedroom_dresser",
+        "min": [5.62, 3.96, 10.91],
+        "max": [6.98, 4.84, 11.44]
+      },
+      {
+        "id": "bedroom_e0",
+        "min": [8.09, 3.96, 4.24],
+        "max": [8.21, 7.16, 11.44]
+      },
+      {
+        "id": "bedroom_forensics_bench",
+        "min": [5.89, 3.96, 6.115],
+        "max": [7.09, 4.86, 8.265]
+      },
+      {
+        "id": "bedroom_four_poster",
+        "min": [1.14, 3.96, 5.33],
+        "max": [3.04, 6.11, 7.45]
+      },
+      {
+        "id": "bedroom_n0",
+        "min": [-0.03, 3.96, 4.12],
+        "max": [3.55, 7.16, 4.24]
+      },
+      {
+        "id": "bedroom_n1",
+        "min": [3.55, 6.16, 4.12],
+        "max": [4.45, 7.16, 4.24]
+      },
+      {
+        "id": "bedroom_n2",
+        "min": [4.45, 3.96, 4.12],
+        "max": [5.3, 7.16, 4.24]
+      },
+      {
+        "id": "bedroom_n3",
+        "min": [5.3, 6.16, 4.12],
+        "max": [6.2, 7.16, 4.24]
+      },
+      {
+        "id": "bedroom_n4",
+        "min": [6.2, 3.96, 4.12],
+        "max": [8.21, 7.16, 4.24]
+      },
+      {
+        "id": "bedroom_nightstand",
+        "min": [3.22, 3.96, 5.33],
+        "max": [3.86, 4.8, 5.88]
+      },
+      {
+        "id": "bedroom_radiator",
+        "min": [7.83, 3.96, 5.2825],
+        "max": [8.09, 4.66, 5.9975]
+      },
+      {
+        "id": "bedroom_reading_chair",
+        "min": [6.7591, 3.96, 9.3958],
+        "max": [7.834, 4.96, 10.4229]
+      },
+      {
+        "id": "bedroom_reading_table",
+        "min": [7.28, 3.96, 8.73],
+        "max": [7.72, 4.58, 9.17]
+      },
+      {
+        "id": "bedroom_s0",
+        "min": [-0.03, 3.96, 11.44],
+        "max": [8.21, 7.16, 11.56]
+      },
+      {
+        "id": "bedroom_side_table",
+        "min": [0.39, 3.96, 5.39],
+        "max": [0.81, 4.62, 5.81]
+      },
+      {
+        "id": "bedroom_w0",
+        "min": [-0.03, 3.96, 4.24],
+        "max": [0.09, 7.16, 11.44]
+      },
+      {
+        "id": "bedroom_wardrobe",
+        "min": [0.09, 3.96, 8.87],
+        "max": [0.74, 6.21, 10.33]
+      },
+      {
+        "id": "blueprint_closet",
+        "min": [-6.67, 0, -4.1],
+        "max": [-5.61, 2.1, -3.47]
+      },
+      {
+        "id": "cellar_bench_old",
+        "min": [-9.55, -2.7, 0.3],
+        "max": [-8.88, -1.82, 1.9]
+      },
+      {
+        "id": "cellar_crate_1",
+        "min": [-2.95, -2.7, 2.9],
+        "max": [-2.25, -2.2, 3.4]
+      },
+      {
+        "id": "cellar_crate_2",
+        "min": [-2.9236, -2.2, 2.8889],
+        "max": [-2.3164, -1.8, 3.4111]
+      },
+      {
+        "id": "cellar_crate_3",
+        "min": [-3.8475, -2.7, 2.8525],
+        "max": [-3.1525, -2.25, 3.5475]
+      },
+      {
+        "id": "cellar_dumbwaiter",
+        "min": [-9.115, -2.7, -3.975],
+        "max": [-7.865, -0.5, -2.825]
+      },
+      {
+        "id": "cellar_e0",
+        "min": [-0.84, -2.7, 2.5],
+        "max": [-0.72, -0.3, 3.6]
+      },
+      {
+        "id": "cellar_e1",
+        "min": [-0.84, -0.7, 1.6],
+        "max": [-0.72, -0.3, 2.5]
+      },
+      {
+        "id": "cellar_e2",
+        "min": [-0.84, -2.7, -4.5],
+        "max": [-0.72, -0.3, 1.6]
+      },
+      {
+        "id": "cellar_n0",
+        "min": [-9.72, -2.7, -4.62],
+        "max": [-0.72, -0.3, -4.5]
+      },
+      {
+        "id": "cellar_pier_0",
+        "min": [-1.8, -2.7, -3.9],
+        "max": [-0.84, -0.3, -3.5]
+      },
+      {
+        "id": "cellar_pier_1",
+        "min": [-1.8, -2.7, -0.7],
+        "max": [-0.84, -0.3, -0.3]
+      },
+      {
+        "id": "cellar_pier_2",
+        "min": [-1.8, -2.7, 2.5],
+        "max": [-0.84, -0.3, 2.9]
+      },
+      {
+        "id": "cellar_pier_3",
+        "min": [-9.6, -2.7, -0.7],
+        "max": [-8.88, -0.3, -0.3]
+      },
+      {
+        "id": "cellar_pier_free",
+        "min": [-3.84, -2.7, 0.8],
+        "max": [-2.84, -0.3, 1.5]
+      },
+      {
+        "id": "cellar_s0",
+        "min": [-9.72, -2.7, 3.6],
+        "max": [-7.1, -0.3, 3.72]
+      },
+      {
+        "id": "cellar_s1",
+        "min": [-7.1, -0.6, 3.6],
+        "max": [-6.24, -0.3, 3.72]
+      },
+      {
+        "id": "cellar_s2",
+        "min": [-6.24, -2.7, 3.6],
+        "max": [-0.72, -0.3, 3.72]
+      },
+      {
+        "id": "cellar_shelves",
+        "min": [-5.8, -2.7, -4.5],
+        "max": [-4.2, -0.8, -4.05]
+      },
+      {
+        "id": "cellar_sorting_bench",
+        "min": [-7.965, -2.7, -1.975],
+        "max": [-6.315, -1.78, -0.025]
+      },
+      {
+        "id": "cellar_stair_under_03",
+        "min": [-5.95, -2.7, 6.84],
+        "max": [-4.89, -2.54, 7.09]
+      },
+      {
+        "id": "cellar_stair_under_04",
+        "min": [-5.95, -2.7, 6.59],
+        "max": [-4.89, -2.36, 6.84]
+      },
+      {
+        "id": "cellar_stair_under_05",
+        "min": [-5.95, -2.7, 6.34],
+        "max": [-4.89, -2.18, 6.59]
+      },
+      {
+        "id": "cellar_stair_under_06",
+        "min": [-5.95, -2.7, 6.09],
+        "max": [-4.89, -2, 6.34]
+      },
+      {
+        "id": "cellar_stair_under_07",
+        "min": [-5.95, -2.7, 5.84],
+        "max": [-4.89, -1.82, 6.09]
+      },
+      {
+        "id": "cellar_stair_under_08",
+        "min": [-5.95, -2.7, 5.59],
+        "max": [-4.89, -1.64, 5.84]
+      },
+      {
+        "id": "cellar_stair_under_09",
+        "min": [-5.95, -2.7, 5.34],
+        "max": [-4.89, -1.46, 5.59]
+      },
+      {
+        "id": "cellar_stair_under_10",
+        "min": [-5.95, -2.7, 5.09],
+        "max": [-4.89, -1.28, 5.34]
+      },
+      {
+        "id": "cellar_stair_under_11",
+        "min": [-5.95, -2.7, 4.84],
+        "max": [-4.89, -1.1, 5.09]
+      },
+      {
+        "id": "cellar_stair_under_12",
+        "min": [-5.95, -2.7, 4.59],
+        "max": [-4.89, -0.92, 4.84]
+      },
+      {
+        "id": "cellar_stair_under_13",
+        "min": [-5.95, -2.7, 4.34],
+        "max": [-4.89, -0.74, 4.59]
+      },
+      {
+        "id": "cellar_stair_under_14",
+        "min": [-5.95, -2.7, 4.09],
+        "max": [-4.89, -0.56, 4.34]
+      },
+      {
+        "id": "cellar_stair_under_15",
+        "min": [-5.95, -2.7, 3.84],
+        "max": [-4.89, -0.38, 4.09]
+      },
+      {
+        "id": "cellar_tradesman_door",
+        "min": [-0.84, -2.7, 1.6],
+        "max": [-0.72, -0.7, 2.5]
+      },
+      {
+        "id": "cellar_w0",
+        "min": [-9.72, -2.7, 3.15],
+        "max": [-9.6, -0.3, 3.6]
+      },
+      {
+        "id": "cellar_w1",
+        "min": [-9.72, -0.6, 2.25],
+        "max": [-9.6, -0.3, 3.15]
+      },
+      {
+        "id": "cellar_w2",
+        "min": [-9.72, -2.7, -4.5],
+        "max": [-9.6, -0.3, 2.25]
+      },
+      {
+        "id": "cellar_weight_locker",
+        "min": [-7.71, -2.7, -4.41],
+        "max": [-7.07, -1.72, -4.03]
+      },
+      {
+        "id": "chamber_chimney_back",
+        "min": [-5.104, 0, -3.95],
+        "max": [-4.89, 3.6, -2.55]
+      },
+      {
+        "id": "chamber_crate_1",
+        "min": [-6.3, 0, -0.775],
+        "max": [-5.7, 0.4, -0.325]
+      },
+      {
+        "id": "chamber_crate_2",
+        "min": [-6.3117, 0.4, -0.8424],
+        "max": [-5.7883, 0.72, -0.3576]
+      },
+      {
+        "id": "chamber_dumbwaiter",
+        "min": [-8.915, 0, -3.81],
+        "max": [-8.065, 3.55, -2.97]
+      },
+      {
+        "id": "chamber_e0",
+        "min": [-4.89, 0, -1.3],
+        "max": [-4.77, 3.6, -0.1]
+      },
+      {
+        "id": "chamber_e1",
+        "min": [-4.89, 2.3, -2.3],
+        "max": [-4.77, 3.6, -1.3]
+      },
+      {
+        "id": "chamber_e2",
+        "min": [-4.89, 0, -4.1],
+        "max": [-4.77, 3.6, -2.3]
+      },
+      {
+        "id": "chamber_n0",
+        "min": [-9.72, 0, -4.22],
+        "max": [-4.77, 3.6, -4.1]
+      },
+      {
+        "id": "chamber_s0",
+        "min": [-9.72, 0, -0.1],
+        "max": [-4.77, 3.6, 0.02]
+      },
+      {
+        "id": "chamber_shelves",
+        "min": [-9.6, 0, -3.75],
+        "max": [-9.28, 1.9, -2.75]
+      },
+      {
+        "id": "chamber_w0",
+        "min": [-9.72, 0, -1.65],
+        "max": [-9.6, 3.6, -0.1]
+      },
+      {
+        "id": "chamber_w1",
+        "min": [-9.72, 2.1, -2.55],
+        "max": [-9.6, 3.6, -1.65]
+      },
+      {
+        "id": "chamber_w2",
+        "min": [-9.72, 0, -4.1],
+        "max": [-9.6, 3.6, -2.55]
+      },
+      {
+        "id": "dining_chair_e",
+        "min": [0.425, 0, 7.8],
+        "max": [0.91, 0.96, 8.38]
+      },
+      {
+        "id": "dining_chair_n0",
+        "min": [-1.675, 0, 7.075],
+        "max": [-1.175, 0.96, 7.56]
+      },
+      {
+        "id": "dining_chair_n1",
+        "min": [-0.475, 0, 7.075],
+        "max": [0.025, 0.96, 7.56]
+      },
+      {
+        "id": "dining_chair_s0",
+        "min": [-1.675, 0, 8.62],
+        "max": [-1.175, 0.96, 9.105]
+      },
+      {
+        "id": "dining_chair_s1",
+        "min": [-0.475, 0, 8.62],
+        "max": [0.025, 0.96, 9.105]
+      },
+      {
+        "id": "dining_chair_w",
+        "min": [-2.56, 0, 7.8],
+        "max": [-2.075, 0.96, 8.38]
+      },
+      {
+        "id": "dining_china",
+        "min": [2.52, 0, 7.48],
+        "max": [3, 2.2, 8.72]
+      },
+      {
+        "id": "dining_e0",
+        "min": [3, 0, 6],
+        "max": [3.12, 3.6, 11.44]
+      },
+      {
+        "id": "dining_e1",
+        "min": [3, 2.2, 5.1],
+        "max": [3.12, 3.6, 6]
+      },
+      {
+        "id": "dining_e2",
+        "min": [3, 0, 4.74],
+        "max": [3.12, 3.6, 5.1]
+      },
+      {
+        "id": "dining_fireplace_0",
+        "min": [-4.65, 0, 6.65],
+        "max": [-4.2, 3.6, 8.55]
+      },
+      {
+        "id": "dining_fireplace_1",
+        "min": [-4.27, 1.14, 6.88],
+        "max": [-4.03, 1.185, 8.32]
+      },
+      {
+        "id": "dining_n0",
+        "min": [-4.77, 0, 4.62],
+        "max": [-1.5, 3.6, 4.74]
+      },
+      {
+        "id": "dining_n1",
+        "min": [-1.5, 2.8, 4.62],
+        "max": [1.5, 3.6, 4.74]
+      },
+      {
+        "id": "dining_n2",
+        "min": [1.5, 0, 4.62],
+        "max": [3.12, 3.6, 4.74]
+      },
+      {
+        "id": "dining_s0",
+        "min": [-4.77, 0, 11.44],
+        "max": [3.12, 3.6, 11.56]
+      },
+      {
+        "id": "dining_sideboard",
+        "min": [-4.175, 0, 4.74],
+        "max": [-2.225, 0.92, 5.315]
+      },
+      {
+        "id": "dining_table",
+        "min": [-2.025, 0, 7.54],
+        "max": [0.375, 0.76, 8.64]
+      },
+      {
+        "id": "dining_w0",
+        "min": [-4.77, 0, 4.74],
+        "max": [-4.65, 3.6, 11.44]
+      },
+      {
+        "id": "door_bedroom_door_1c",
+        "min": [5.3, 3.96, 4.12],
+        "max": [6.2, 6.16, 4.24]
+      },
+      {
+        "id": "door_cellar_door_1d",
+        "min": [-4.77, 0, 2.1],
+        "max": [-4.65, 2.1, 3]
+      },
+      {
+        "id": "door_connecting_door_1b_1c",
+        "min": [3.55, 3.96, 4],
+        "max": [4.45, 6.16, 4.12]
+      },
+      {
+        "id": "door_front_door",
+        "min": [5.5, 0, -4.62],
+        "max": [6.5, 2.45, -4.5]
+      },
+      {
+        "id": "door_hidden_cellar_door_1e",
+        "min": [-9.72, -2.7, 2.25],
+        "max": [-9.6, -0.6, 3.15]
+      },
+      {
+        "id": "door_library_door_1b",
+        "min": [4.65, 3.96, 1],
+        "max": [4.77, 6.16, 1.9]
+      },
+      {
+        "id": "door_pocket_door_1e",
+        "min": [-4.77, 0, -2.3],
+        "max": [-4.65, 2.3, -1.3]
+      },
+      {
+        "id": "far_kerb",
+        "min": [-17, -1.59, -21.5],
+        "max": [15, -0.39, -21]
+      },
+      {
+        "id": "fence_e",
+        "min": [6.8, -1.44, -9.78],
+        "max": [8.21, -0.09, -9.54]
+      },
+      {
+        "id": "fence_ne",
+        "min": [9.2, -1.44, -9.78],
+        "max": [16.6, -0.09, -9.54]
+      },
+      {
+        "id": "fence_nw",
+        "min": [-18.4, -1.44, -9.78],
+        "max": [-11, -0.09, -9.54]
+      },
+      {
+        "id": "fence_w",
+        "min": [-10.86, -1.44, -9.78],
+        "max": [5.2, -0.09, -9.54]
+      },
+      {
+        "id": "fuse_backboard",
+        "min": [-1.79, -2.45, -2.95],
+        "max": [-1.7, -0.45, -1.25]
+      },
+      {
+        "id": "fuse_post_0",
+        "min": [-1.76, -2.7, -1.35],
+        "max": [-1.62, -0.3, -1.25]
+      },
+      {
+        "id": "fuse_post_1",
+        "min": [-1.76, -2.7, -2.95],
+        "max": [-1.62, -0.3, -2.85]
+      },
+      {
+        "id": "garden_urn_1",
+        "min": [3.78, -1.44, -9.12],
+        "max": [4.42, -0.64, -8.48]
+      },
+      {
+        "id": "garden_urn_2",
+        "min": [7.58, -1.44, -9.12],
+        "max": [8.22, -0.64, -8.48]
+      },
+      {
+        "id": "gate_pier_0",
+        "min": [5.04, -1.44, -9.82],
+        "max": [5.36, -0.04, -9.5]
+      },
+      {
+        "id": "gate_pier_1",
+        "min": [6.64, -1.44, -9.82],
+        "max": [6.96, -0.04, -9.5]
+      },
+      {
+        "id": "grand_stair_rail",
+        "min": [6.9225, 0, -3.19],
+        "max": [7.0225, 5.11, 3.085]
+      },
+      {
+        "id": "grand_stair_under_03",
+        "min": [6.95, 0, -2.46],
+        "max": [8.09, 0.16, -2.19]
+      },
+      {
+        "id": "grand_stair_under_04",
+        "min": [6.95, 0, -2.19],
+        "max": [8.09, 0.34, -1.92]
+      },
+      {
+        "id": "grand_stair_under_05",
+        "min": [6.95, 0, -1.92],
+        "max": [8.09, 0.52, -1.65]
+      },
+      {
+        "id": "grand_stair_under_06",
+        "min": [6.95, 0, -1.65],
+        "max": [8.09, 0.7, -1.38]
+      },
+      {
+        "id": "grand_stair_under_07",
+        "min": [6.95, 0, -1.38],
+        "max": [8.09, 0.88, -1.11]
+      },
+      {
+        "id": "grand_stair_under_08",
+        "min": [6.95, 0, -1.11],
+        "max": [8.09, 1.06, -0.84]
+      },
+      {
+        "id": "grand_stair_under_09",
+        "min": [6.95, 0, -0.84],
+        "max": [8.09, 1.24, -0.57]
+      },
+      {
+        "id": "grand_stair_under_10",
+        "min": [6.95, 0, -0.57],
+        "max": [8.09, 1.42, -0.3]
+      },
+      {
+        "id": "grand_stair_under_11",
+        "min": [6.95, 0, -0.3],
+        "max": [8.09, 1.6, -0.03]
+      },
+      {
+        "id": "grand_stair_under_12",
+        "min": [6.95, 0, -0.03],
+        "max": [8.09, 1.78, 0.24]
+      },
+      {
+        "id": "grand_stair_under_13",
+        "min": [6.95, 0, 0.24],
+        "max": [8.09, 1.96, 0.51]
+      },
+      {
+        "id": "grand_stair_under_14",
+        "min": [6.95, 0, 0.51],
+        "max": [8.09, 2.14, 0.78]
+      },
+      {
+        "id": "grand_stair_under_15",
+        "min": [6.95, 0, 0.78],
+        "max": [8.09, 2.32, 1.05]
+      },
+      {
+        "id": "grand_stair_under_16",
+        "min": [6.95, 0, 1.05],
+        "max": [8.09, 2.5, 1.32]
+      },
+      {
+        "id": "grand_stair_under_17",
+        "min": [6.95, 0, 1.32],
+        "max": [8.09, 2.68, 1.59]
+      },
+      {
+        "id": "grand_stair_under_18",
+        "min": [6.95, 0, 1.59],
+        "max": [8.09, 2.86, 1.86]
+      },
+      {
+        "id": "grand_stair_under_19",
+        "min": [6.95, 0, 1.86],
+        "max": [8.09, 3.04, 2.13]
+      },
+      {
+        "id": "grand_stair_under_20",
+        "min": [6.95, 0, 2.13],
+        "max": [8.09, 3.22, 2.4]
+      },
+      {
+        "id": "grand_stair_under_21",
+        "min": [6.95, 0, 2.4],
+        "max": [8.09, 3.4, 2.67]
+      },
+      {
+        "id": "grand_stair_under_22",
+        "min": [6.95, 0, 2.67],
+        "max": [8.09, 3.58, 2.94]
+      },
+      {
+        "id": "hall_bench_chair",
+        "min": [4.965, 0, 3.15],
+        "max": [5.45, 0.96, 3.65]
+      },
+      {
+        "id": "hall_coat_stand",
+        "min": [5, 0, -4.2],
+        "max": [5.5, 1.86, -3.7]
+      },
+      {
+        "id": "hall_console",
+        "min": [4.92, 0, 1.05],
+        "max": [5.32, 0.82, 2.15]
+      },
+      {
+        "id": "hall_e0",
+        "min": [8.09, 0, -4.5],
+        "max": [8.21, 3.6, 4.5]
+      },
+      {
+        "id": "hall_n0",
+        "min": [4.77, 0, -4.62],
+        "max": [5.5, 3.6, -4.5]
+      },
+      {
+        "id": "hall_n1",
+        "min": [5.5, 2.45, -4.62],
+        "max": [6.5, 3.6, -4.5]
+      },
+      {
+        "id": "hall_n2",
+        "min": [6.5, 0, -4.62],
+        "max": [8.21, 3.6, -4.5]
+      },
+      {
+        "id": "hall_s0",
+        "min": [4.77, 0, 4.5],
+        "max": [5.3, 3.6, 4.62]
+      },
+      {
+        "id": "hall_s1",
+        "min": [5.3, 2.2, 4.5],
+        "max": [6.2, 3.6, 4.62]
+      },
+      {
+        "id": "hall_s2",
+        "min": [6.2, 0, 4.5],
+        "max": [8.21, 3.6, 4.62]
+      },
+      {
+        "id": "hall_w0",
+        "min": [4.77, 0, -1.2],
+        "max": [4.89, 3.6, 4.5]
+      },
+      {
+        "id": "hall_w1",
+        "min": [4.77, 2.75, -2.9],
+        "max": [4.89, 3.6, -1.2]
+      },
+      {
+        "id": "hall_w2",
+        "min": [4.77, 0, -4.5],
+        "max": [4.89, 3.6, -2.9]
+      },
+      {
+        "id": "hedge_front_e",
+        "min": [3, -1.44, -5.6],
+        "max": [4.45, -0.64, -5]
+      },
+      {
+        "id": "hedge_front_w",
+        "min": [-10.7, -1.44, -5.6],
+        "max": [-3, -0.64, -5]
+      },
+      {
+        "id": "hidden_stair_under_03",
+        "min": [-10.74, -2.7, 1.4],
+        "max": [-9.84, -2.54, 1.65]
+      },
+      {
+        "id": "hidden_stair_under_04",
+        "min": [-10.74, -2.7, 1.15],
+        "max": [-9.84, -2.36, 1.4]
+      },
+      {
+        "id": "hidden_stair_under_05",
+        "min": [-10.74, -2.7, 0.9],
+        "max": [-9.84, -2.18, 1.15]
+      },
+      {
+        "id": "hidden_stair_under_06",
+        "min": [-10.74, -2.7, 0.65],
+        "max": [-9.84, -2, 0.9]
+      },
+      {
+        "id": "hidden_stair_under_07",
+        "min": [-10.74, -2.7, 0.4],
+        "max": [-9.84, -1.82, 0.65]
+      },
+      {
+        "id": "hidden_stair_under_08",
+        "min": [-10.74, -2.7, 0.15],
+        "max": [-9.84, -1.64, 0.4]
+      },
+      {
+        "id": "hidden_stair_under_09",
+        "min": [-10.74, -2.7, -0.1],
+        "max": [-9.84, -1.46, 0.15]
+      },
+      {
+        "id": "hidden_stair_under_10",
+        "min": [-10.74, -2.7, -0.35],
+        "max": [-9.84, -1.28, -0.1]
+      },
+      {
+        "id": "hidden_stair_under_11",
+        "min": [-10.74, -2.7, -0.6],
+        "max": [-9.84, -1.1, -0.35]
+      },
+      {
+        "id": "hidden_stair_under_12",
+        "min": [-10.74, -2.7, -0.85],
+        "max": [-9.84, -0.92, -0.6]
+      },
+      {
+        "id": "hidden_stair_under_13",
+        "min": [-10.74, -2.7, -1.1],
+        "max": [-9.84, -0.74, -0.85]
+      },
+      {
+        "id": "hidden_stair_under_14",
+        "min": [-10.74, -2.7, -1.35],
+        "max": [-9.84, -0.56, -1.1]
+      },
+      {
+        "id": "hidden_stair_under_15",
+        "min": [-10.74, -2.7, -1.6],
+        "max": [-9.84, -0.38, -1.35]
+      },
+      {
+        "id": "hidden_top_under",
+        "min": [-10.74, -2.7, -2.7],
+        "max": [-9.84, -0.4, -1.6]
+      },
+      {
+        "id": "kitchen_chair_1",
+        "min": [5.15, 0, 8.4],
+        "max": [5.65, 0.96, 8.885]
+      },
+      {
+        "id": "kitchen_chair_2",
+        "min": [6.05, 0, 6.915],
+        "max": [6.55, 0.96, 7.4]
+      },
+      {
+        "id": "kitchen_dresser",
+        "min": [7.56, 0, 8.97],
+        "max": [8.09, 0.92, 10.43]
+      },
+      {
+        "id": "kitchen_dresser_rack",
+        "min": [7.79, 0.92, 9.05],
+        "max": [8.09, 2.12, 10.35]
+      },
+      {
+        "id": "kitchen_e0",
+        "min": [8.09, 0, 4.74],
+        "max": [8.21, 3.6, 11.44]
+      },
+      {
+        "id": "kitchen_icebox",
+        "min": [7.28, 0, 4.925],
+        "max": [7.9, 1.3, 5.715]
+      },
+      {
+        "id": "kitchen_n0",
+        "min": [3.12, 0, 4.62],
+        "max": [5.3, 3.6, 4.74]
+      },
+      {
+        "id": "kitchen_n1",
+        "min": [5.3, 2.2, 4.62],
+        "max": [6.2, 3.6, 4.74]
+      },
+      {
+        "id": "kitchen_n2",
+        "min": [6.2, 0, 4.62],
+        "max": [8.21, 3.6, 4.74]
+      },
+      {
+        "id": "kitchen_pantry",
+        "min": [3.325, 0, 4.74],
+        "max": [4.575, 2.2, 5.14]
+      },
+      {
+        "id": "kitchen_range",
+        "min": [3.24, 0, 8.62],
+        "max": [3.96, 1.39, 9.78]
+      },
+      {
+        "id": "kitchen_s0",
+        "min": [3.12, 0, 11.44],
+        "max": [8.21, 3.6, 11.56]
+      },
+      {
+        "id": "kitchen_sink_run",
+        "min": [4.56, 0, 10.8],
+        "max": [7.24, 0.9, 11.44]
+      },
+      {
+        "id": "kitchen_w0",
+        "min": [3.12, 0, 6],
+        "max": [3.24, 3.6, 11.44]
+      },
+      {
+        "id": "kitchen_w1",
+        "min": [3.12, 2.2, 5.1],
+        "max": [3.24, 3.6, 6]
+      },
+      {
+        "id": "kitchen_w2",
+        "min": [3.12, 0, 4.74],
+        "max": [3.24, 3.6, 5.1]
+      },
+      {
+        "id": "kitchen_work_table",
+        "min": [5, 0, 7.475],
+        "max": [6.6, 0.82, 8.325]
+      },
+      {
+        "id": "library_armchair",
+        "min": [-3.2869, 3.96, 1.999],
+        "max": [-2.099, 4.96, 3.1869]
+      },
+      {
+        "id": "library_bay_seat",
+        "min": [-1.42, 3.96, -5.38],
+        "max": [1.42, 4.41, -4.64]
+      },
+      {
+        "id": "library_case_e0",
+        "min": [4.29, 3.96, -0.765],
+        "max": [4.65, 6.36, 0.765]
+      },
+      {
+        "id": "library_case_e1",
+        "min": [4.29, 3.96, -2.865],
+        "max": [4.65, 6.36, -1.335]
+      },
+      {
+        "id": "library_case_s0",
+        "min": [-3.965, 3.96, 3.64],
+        "max": [-2.335, 6.36, 4]
+      },
+      {
+        "id": "library_case_s1",
+        "min": [-2.265, 3.96, 3.64],
+        "max": [-0.635, 6.36, 4]
+      },
+      {
+        "id": "library_chair_1",
+        "min": [-0.67, 3.96, -2.055],
+        "max": [-0.17, 4.92, -1.57]
+      },
+      {
+        "id": "library_chair_2",
+        "min": [0.17, 3.96, -2.055],
+        "max": [0.67, 4.92, -1.57]
+      },
+      {
+        "id": "library_e0",
+        "min": [4.65, 3.96, 1.9],
+        "max": [4.77, 7.16, 4]
+      },
+      {
+        "id": "library_e1",
+        "min": [4.65, 6.16, 1],
+        "max": [4.77, 7.16, 1.9]
+      },
+      {
+        "id": "library_e2",
+        "min": [4.65, 3.96, -4.5],
+        "max": [4.77, 7.16, 1]
+      },
+      {
+        "id": "library_globe_stand",
+        "min": [2.11, 3.96, 2.41],
+        "max": [2.79, 5.26, 3.09]
+      },
+      {
+        "id": "library_heritage_case",
+        "min": [-3.915, 3.96, -4.5],
+        "max": [-2.285, 6.56, -4.14]
+      },
+      {
+        "id": "library_n0",
+        "min": [-4.12, 3.96, -4.62],
+        "max": [4.77, 7.16, -4.5]
+      },
+      {
+        "id": "library_palm",
+        "min": [3.94, 3.96, -4.16],
+        "max": [4.46, 4.61, -3.64]
+      },
+      {
+        "id": "library_reading_table",
+        "min": [-0.7, 3.96, -1.5],
+        "max": [0.7, 4.74, -0.7]
+      },
+      {
+        "id": "library_rolltop_0",
+        "min": [2.405, 3.96, -2.762],
+        "max": [3.22, 4.725, -1.438]
+      },
+      {
+        "id": "library_rolltop_1",
+        "min": [3.07, 4.725, -2.762],
+        "max": [3.22, 5.26, -1.438]
+      },
+      {
+        "id": "library_s0",
+        "min": [-4.12, 3.96, 4],
+        "max": [3.55, 7.16, 4.12]
+      },
+      {
+        "id": "library_s1",
+        "min": [3.55, 6.16, 4],
+        "max": [4.45, 7.16, 4.12]
+      },
+      {
+        "id": "library_s2",
+        "min": [4.45, 3.96, 4],
+        "max": [4.77, 7.16, 4.12]
+      },
+      {
+        "id": "library_side_table",
+        "min": [-3.68, 3.96, 1.72],
+        "max": [-3.22, 4.64, 2.18]
+      },
+      {
+        "id": "library_steps",
+        "min": [-0.12, 3.96, 3.23],
+        "max": [0.52, 5.01, 3.87]
+      },
+      {
+        "id": "library_w0",
+        "min": [-4.12, 3.96, -4.5],
+        "max": [-4, 7.16, 4]
+      },
+      {
+        "id": "neighbour_gardens_e",
+        "min": [8.25, -1.44, -9.66],
+        "max": [16.6, 1.56, -4.62]
+      },
+      {
+        "id": "neighbour_gardens_w",
+        "min": [-18.4, -1.44, -9.66],
+        "max": [-10.9, 1.56, -4.62]
+      },
+      {
+        "id": "niche_desk",
+        "min": [-8.795, 0, -0.63],
+        "max": [-7.785, 1.36, -0.1]
+      },
+      {
+        "id": "niche_writing_leaf",
+        "min": [-8.765, 0.65, -0.945],
+        "max": [-7.815, 0.76, -0.632]
+      },
+      {
+        "id": "parlor_armchair_e",
+        "min": [1.34, 0, -0.59],
+        "max": [2.14, 1, 0.29]
+      },
+      {
+        "id": "parlor_armchair_s",
+        "min": [-1.5261, 0, 0.9749],
+        "max": [-0.3639, 1, 2.1077]
+      },
+      {
+        "id": "parlor_clock_plinth",
+        "min": [1.84, 0, -4.14],
+        "max": [2.46, 0.2, -3.7]
+      },
+      {
+        "id": "parlor_display_case_base",
+        "min": [-3.325, 0, -1.34],
+        "max": [-2.145, 1.1, -0.56]
+      },
+      {
+        "id": "parlor_e0",
+        "min": [4.65, 0, -1.2],
+        "max": [4.77, 3.6, 4.5]
+      },
+      {
+        "id": "parlor_e1",
+        "min": [4.65, 2.75, -2.9],
+        "max": [4.77, 3.6, -1.2]
+      },
+      {
+        "id": "parlor_e2",
+        "min": [4.65, 0, -4.5],
+        "max": [4.77, 3.6, -2.9]
+      },
+      {
+        "id": "parlor_fern",
+        "min": [-2.7, 0, -4.05],
+        "max": [-2.3, 1.25, -3.65]
+      },
+      {
+        "id": "parlor_lamp_table",
+        "min": [1.51, 0, -1.29],
+        "max": [1.99, 0.68, -0.81]
+      },
+      {
+        "id": "parlor_n0",
+        "min": [-4.77, 0, -4.62],
+        "max": [4.77, 3.6, -4.5]
+      },
+      {
+        "id": "parlor_palm",
+        "min": [3.62, 0, -4.18],
+        "max": [4.18, 0.7, -3.62]
+      },
+      {
+        "id": "parlor_restoration_bench",
+        "min": [3.57, 0, -0.55],
+        "max": [4.36, 0.92, 1.55]
+      },
+      {
+        "id": "parlor_s0",
+        "min": [-4.77, 0, 4.5],
+        "max": [-1.5, 3.6, 4.62]
+      },
+      {
+        "id": "parlor_s1",
+        "min": [-1.5, 2.8, 4.5],
+        "max": [1.5, 3.6, 4.62]
+      },
+      {
+        "id": "parlor_s2",
+        "min": [1.5, 0, 4.5],
+        "max": [4.77, 3.6, 4.62]
+      },
+      {
+        "id": "parlor_settee",
+        "min": [-0.845, 0, -1.56],
+        "max": [0.845, 1, -0.76]
+      },
+      {
+        "id": "parlor_tea_table",
+        "min": [-0.625, 0, -0.51],
+        "max": [0.625, 0.74, 0.11]
+      },
+      {
+        "id": "parlor_w0",
+        "min": [-4.77, 0, 3],
+        "max": [-4.65, 3.6, 4.5]
+      },
+      {
+        "id": "parlor_w1",
+        "min": [-4.77, 2.1, 2.1],
+        "max": [-4.65, 3.6, 3]
+      },
+      {
+        "id": "parlor_w2",
+        "min": [-4.77, 0, -1.3],
+        "max": [-4.65, 3.6, 2.1]
+      },
+      {
+        "id": "parlor_w3",
+        "min": [-4.77, 2.3, -2.3],
+        "max": [-4.65, 3.6, -1.3]
+      },
+      {
+        "id": "parlor_w4",
+        "min": [-4.77, 0, -4.5],
+        "max": [-4.65, 3.6, -2.3]
+      },
+      {
+        "id": "parlor_window_seat",
+        "min": [-1.82, 0, -4.49],
+        "max": [1.74, 0.45, -3.7]
+      },
+      {
+        "id": "passage_e0",
+        "min": [-4.89, 0, 3],
+        "max": [-4.77, 3.6, 3.6]
+      },
+      {
+        "id": "passage_e1",
+        "min": [-4.89, 2.1, 2.1],
+        "max": [-4.77, 3.6, 3]
+      },
+      {
+        "id": "passage_e2",
+        "min": [-4.89, 0, 2],
+        "max": [-4.77, 3.6, 2.1]
+      },
+      {
+        "id": "passage_n0",
+        "min": [-6.07, 0, 1.88],
+        "max": [-4.77, 3.6, 2]
+      },
+      {
+        "id": "passage_s0",
+        "min": [-6.07, 0, 3.6],
+        "max": [-5.91, 3.6, 3.72]
+      },
+      {
+        "id": "passage_s1",
+        "min": [-5.91, 2.4, 3.6],
+        "max": [-4.93, 3.6, 3.72]
+      },
+      {
+        "id": "passage_s2",
+        "min": [-4.93, 0, 3.6],
+        "max": [-4.77, 3.6, 3.72]
+      },
+      {
+        "id": "passage_w0",
+        "min": [-6.07, 0, 2],
+        "max": [-5.95, 3.6, 3.6]
+      },
+      {
+        "id": "porch_base",
+        "min": [4.6, -1.44, -6.4],
+        "max": [8.4, -0.58, -4.62]
+      },
+      {
+        "id": "porch_post_0",
+        "min": [4.62, -0.18, -6.38],
+        "max": [4.82, 2.77, -6.18]
+      },
+      {
+        "id": "porch_post_1",
+        "min": [5.02, -0.18, -6.38],
+        "max": [5.22, 2.77, -6.18]
+      },
+      {
+        "id": "porch_post_2",
+        "min": [6.78, -0.18, -6.38],
+        "max": [6.98, 2.77, -6.18]
+      },
+      {
+        "id": "porch_post_3",
+        "min": [8.18, -0.18, -6.38],
+        "max": [8.38, 2.77, -6.18]
+      },
+      {
+        "id": "porch_rail_e",
+        "min": [6.88, -0.18, -6.33],
+        "max": [8.28, 0.87, -6.23]
+      },
+      {
+        "id": "porch_rail_side",
+        "min": [8.23, -0.18, -6.28],
+        "max": [8.33, 0.87, -4.7]
+      },
+      {
+        "id": "porch_rail_side_w",
+        "min": [4.67, -0.18, -6.28],
+        "max": [4.77, 0.87, -4.7]
+      },
+      {
+        "id": "porch_rail_w",
+        "min": [4.72, -0.18, -6.33],
+        "max": [5.12, 0.87, -6.23]
+      },
+      {
+        "id": "porch_step_rail_0",
+        "min": [5.12, -0.81, -8.54],
+        "max": [5.22, 0.29, -6.45]
+      },
+      {
+        "id": "porch_step_rail_1",
+        "min": [6.78, -0.81, -8.54],
+        "max": [6.88, 0.29, -6.45]
+      },
+      {
+        "id": "porch_steps_under_03",
+        "min": [5.2, -1.44, -7.9],
+        "max": [6.8, -1.28, -7.6]
+      },
+      {
+        "id": "porch_steps_under_04",
+        "min": [5.2, -1.44, -7.6],
+        "max": [6.8, -1.1, -7.3]
+      },
+      {
+        "id": "porch_steps_under_05",
+        "min": [5.2, -1.44, -7.3],
+        "max": [6.8, -0.92, -7]
+      },
+      {
+        "id": "porch_steps_under_06",
+        "min": [5.2, -1.44, -7],
+        "max": [6.8, -0.74, -6.7]
+      },
+      {
+        "id": "porch_steps_under_07",
+        "min": [5.2, -1.44, -6.7],
+        "max": [6.8, -0.56, -6.4]
+      },
+      {
+        "id": "robotaxi",
+        "min": [0.88, -1.59, -15.21],
+        "max": [5.59, 0.26, -13.29]
+      },
+      {
+        "id": "shaft_e0",
+        "min": [-9.84, -2.7, 3.15],
+        "max": [-9.72, 3.6, 3.25]
+      },
+      {
+        "id": "shaft_e1",
+        "min": [-9.84, -0.6, 2.25],
+        "max": [-9.72, 3.6, 3.15]
+      },
+      {
+        "id": "shaft_e2",
+        "min": [-9.84, -2.7, -1.65],
+        "max": [-9.72, 3.6, 2.25]
+      },
+      {
+        "id": "shaft_e3",
+        "min": [-9.84, -2.7, -2.55],
+        "max": [-9.72, -0.05, -1.65]
+      },
+      {
+        "id": "shaft_e4",
+        "min": [-9.84, 2.1, -2.55],
+        "max": [-9.72, 3.6, -1.65]
+      },
+      {
+        "id": "shaft_e5",
+        "min": [-9.84, -2.7, -2.7],
+        "max": [-9.72, 3.6, -2.55]
+      },
+      {
+        "id": "shaft_n0",
+        "min": [-10.86, -2.7, -2.82],
+        "max": [-9.72, 3.6, -2.7]
+      },
+      {
+        "id": "shaft_s0",
+        "min": [-10.86, -2.7, 3.25],
+        "max": [-9.72, 3.6, 3.37]
+      },
+      {
+        "id": "shaft_w0",
+        "min": [-10.86, -2.7, -2.7],
+        "max": [-10.74, 3.6, 3.25]
+      },
+      {
+        "id": "side_gate",
+        "min": [8.46, -1.44, -4.87],
+        "max": [9, 0.36, -4.63]
+      },
+      {
+        "id": "stairroom_e0",
+        "min": [-4.89, -2.7, 3.84],
+        "max": [-4.77, 3.6, 8.69]
+      },
+      {
+        "id": "stairroom_n0",
+        "min": [-7.27, -2.7, 3.72],
+        "max": [-7.1, 3.6, 3.84]
+      },
+      {
+        "id": "stairroom_n1",
+        "min": [-7.1, -0.6, 3.72],
+        "max": [-6.24, 3.6, 3.84]
+      },
+      {
+        "id": "stairroom_n2",
+        "min": [-6.24, -2.7, 3.72],
+        "max": [-5.91, 3.6, 3.84]
+      },
+      {
+        "id": "stairroom_n3",
+        "min": [-5.91, -2.7, 3.72],
+        "max": [-4.93, -0.05, 3.84]
+      },
+      {
+        "id": "stairroom_n4",
+        "min": [-5.91, 2.4, 3.72],
+        "max": [-4.93, 3.6, 3.84]
+      },
+      {
+        "id": "stairroom_n5",
+        "min": [-4.93, -2.7, 3.72],
+        "max": [-4.77, 3.6, 3.84]
+      },
+      {
+        "id": "stairroom_partition",
+        "min": [-6.19, -2.7, 3.84],
+        "max": [-5.95, 3.6, 7.59]
+      },
+      {
+        "id": "stairroom_s0",
+        "min": [-7.27, -2.7, 8.69],
+        "max": [-4.77, 3.6, 8.81]
+      },
+      {
+        "id": "stairroom_w0",
+        "min": [-7.27, -2.7, 3.84],
+        "max": [-7.15, 3.6, 8.69]
+      },
+      {
+        "id": "street_end_barrier_e",
+        "min": [14.4, -1.59, -20.8],
+        "max": [14.8, -0.49, -13.2]
+      },
+      {
+        "id": "street_end_barrier_w",
+        "min": [-16.8, -1.59, -20.8],
+        "max": [-16.4, -0.49, -13.2]
+      },
+      {
+        "id": "street_end_e",
+        "min": [14.2, -1.59, -21],
+        "max": [15, -0.09, -13]
+      },
+      {
+        "id": "street_end_hedge_e",
+        "min": [14.2, -1.44, -12.8],
+        "max": [15, 0.06, -9.82]
+      },
+      {
+        "id": "street_end_hedge_w",
+        "min": [-17, -1.44, -12.8],
+        "max": [-16.2, 0.06, -9.82]
+      },
+      {
+        "id": "street_end_w",
+        "min": [-17, -1.59, -21],
+        "max": [-16.2, -0.09, -13]
+      },
+      {
+        "id": "street_lamp_0",
+        "min": [-12.17, -1.44, -12.72],
+        "max": [-11.83, 2.26, -12.38]
+      },
+      {
+        "id": "street_lamp_1",
+        "min": [0.33, -1.44, -12.72],
+        "max": [0.67, 2.26, -12.38]
+      },
+      {
+        "id": "street_lamp_2",
+        "min": [11.33, -1.44, -12.72],
+        "max": [11.67, 2.26, -12.38]
+      },
+      {
+        "id": "uphall_chair",
+        "min": [6.95, 3.96, -3.835],
+        "max": [7.45, 4.92, -3.35]
+      },
+      {
+        "id": "uphall_console",
+        "min": [4.93, 3.96, -2.8],
+        "max": [5.31, 4.76, -1.8]
+      },
+      {
+        "id": "uphall_e0",
+        "min": [8.09, 3.96, -4.5],
+        "max": [8.21, 7.16, 4]
+      },
+      {
+        "id": "uphall_n0",
+        "min": [4.77, 3.96, -4.62],
+        "max": [8.21, 7.16, -4.5]
+      },
+      {
+        "id": "uphall_s0",
+        "min": [4.77, 3.96, 4],
+        "max": [5.3, 7.16, 4.12]
+      },
+      {
+        "id": "uphall_s1",
+        "min": [5.3, 6.16, 4],
+        "max": [6.2, 7.16, 4.12]
+      },
+      {
+        "id": "uphall_s2",
+        "min": [6.2, 3.96, 4],
+        "max": [8.21, 7.16, 4.12]
+      },
+      {
+        "id": "uphall_w0",
+        "min": [4.77, 3.96, 1.9],
+        "max": [4.89, 7.16, 4]
+      },
+      {
+        "id": "uphall_w1",
+        "min": [4.77, 6.16, 1],
+        "max": [4.89, 7.16, 1.9]
+      },
+      {
+        "id": "uphall_w2",
+        "min": [4.77, 3.96, -4.5],
+        "max": [4.89, 7.16, 1]
+      },
+      {
+        "id": "well_rail_n",
+        "min": [6.97, 4.04, -0.47],
+        "max": [8.09, 5.08, -0.37]
+      },
+      {
+        "id": "well_rail_w",
+        "min": [6.92, 4.04, -0.51],
+        "max": [7.02, 5.08, 2.88]
+      },
+      {
+        "id": "yard_laundry_a",
+        "min": [-5.55, -1.44, 15.15],
+        "max": [-5.45, 0.66, 15.25]
+      },
+      {
+        "id": "yard_laundry_b",
+        "min": [-0.55, -1.44, 15.15],
+        "max": [-0.45, 0.66, 15.25]
+      }
+    ]
+  },
+  "doors": [
+    {
+      "doorId": "bedroom_door_1c",
+      "nodeName": "DOOR_bedroom_door_1c",
+      "solidId": "door_bedroom_door_1c",
+      "motion": {
+        "kind": "hinge",
+        "openYawRad": 1.5708
+      },
+      "fromZoneId": "zone_1a_parlor",
+      "toZoneId": "zone_1c_guest_bedroom",
+      "transitionHotspotId": "hotspot_1a_to_1c_guest_bedroom"
+    },
+    {
+      "doorId": "cellar_door_1d",
+      "nodeName": "DOOR_cellar_door_1d",
+      "solidId": "door_cellar_door_1d",
+      "motion": {
+        "kind": "hinge",
+        "openYawRad": -1.5708
+      },
+      "fromZoneId": "zone_1a_parlor",
+      "toZoneId": "zone_1d_cellar_workshop",
+      "transitionHotspotId": "hotspot_1a_to_1d_cellar_workshop"
+    },
+    {
+      "doorId": "connecting_door_1b_1c",
+      "nodeName": "DOOR_connecting_door_1b_1c",
+      "solidId": "door_connecting_door_1b_1c",
+      "motion": {
+        "kind": "hinge",
+        "openYawRad": -1.5708
+      },
+      "fromZoneId": "zone_1b_turret_library",
+      "toZoneId": "zone_1c_guest_bedroom",
+      "transitionHotspotId": "hotspot_1b_to_1c_guest_bedroom"
+    },
+    {
+      "doorId": "front_door",
+      "nodeName": "DOOR_front_door",
+      "solidId": "door_front_door",
+      "motion": {
+        "kind": "hinge",
+        "openYawRad": 1.5708
+      },
+      "fromZoneId": "zone_1a_parlor",
+      "toZoneId": "zone_1a_parlor"
+    },
+    {
+      "doorId": "hidden_cellar_door_1e",
+      "nodeName": "DOOR_hidden_cellar_door_1e",
+      "solidId": "door_hidden_cellar_door_1e",
+      "motion": {
+        "kind": "hinge",
+        "openYawRad": -1.5708
+      },
+      "fromZoneId": "zone_1d_cellar_workshop",
+      "toZoneId": "zone_1e_hidden_staircase",
+      "transitionHotspotId": "hotspot_1d_to_1e_hidden_staircase"
+    },
+    {
+      "doorId": "library_door_1b",
+      "nodeName": "DOOR_library_door_1b",
+      "solidId": "door_library_door_1b",
+      "motion": {
+        "kind": "hinge",
+        "openYawRad": 1.5708
+      },
+      "fromZoneId": "zone_1a_parlor",
+      "toZoneId": "zone_1b_turret_library",
+      "transitionHotspotId": "hotspot_1a_to_1b_turret_library"
+    },
+    {
+      "doorId": "pocket_door_1e",
+      "nodeName": "DOOR_pocket_door_1e",
+      "solidId": "door_pocket_door_1e",
+      "motion": {
+        "kind": "slide",
+        "offset": [0, 0, -0.97]
+      },
+      "fromZoneId": "zone_1a_parlor",
+      "toZoneId": "zone_1e_hidden_staircase",
+      "transitionHotspotId": "hotspot_1a_to_1e_hidden_staircase"
+    }
+  ],
+  "hotspots": [
+    {
+      "hotspotId": "hotspot_1a_alamo_front_stoop_transit",
+      "zoneId": "zone_1a_parlor",
+      "position": [6, -0.19, -9.25]
+    },
+    {
+      "hotspotId": "hotspot_1a_to_1b_turret_library",
+      "zoneId": "zone_1a_parlor",
+      "position": [5.3, 5.31, 1.45]
+    },
+    {
+      "hotspotId": "hotspot_1a_to_1c_guest_bedroom",
+      "zoneId": "zone_1a_parlor",
+      "position": [5.75, 5.31, 3.45]
+    },
+    {
+      "hotspotId": "hotspot_1a_transit_to_2a_military_archive",
+      "zoneId": "zone_1a_parlor",
+      "position": [5.4, -0.19, -10.15]
+    },
+    {
+      "hotspotId": "hotspot_1a_transit_to_3a_cable_turnaround",
+      "zoneId": "zone_1a_parlor",
+      "position": [5.8, -0.19, -10.15]
+    },
+    {
+      "hotspotId": "hotspot_1a_transit_to_5a1_lands_end_terrace",
+      "zoneId": "zone_1a_parlor",
+      "position": [6.2, -0.19, -10.15]
+    },
+    {
+      "hotspotId": "hotspot_1a_transit_to_6a_lagoon_pavilion",
+      "zoneId": "zone_1a_parlor",
+      "position": [6.6, -0.19, -10.15]
+    },
+    {
+      "hotspotId": "hotspot_1b_to_1a_parlor",
+      "zoneId": "zone_1b_turret_library",
+      "position": [4.05, 5.31, 1.45]
+    },
+    {
+      "hotspotId": "hotspot_1b_to_1c_guest_bedroom",
+      "zoneId": "zone_1b_turret_library",
+      "position": [4, 5.31, 3.4]
+    },
+    {
+      "hotspotId": "hotspot_1c_to_1a_parlor",
+      "zoneId": "zone_1c_guest_bedroom",
+      "position": [5.75, 5.31, 4.85]
+    },
+    {
+      "hotspotId": "hotspot_1c_to_1b_turret_library",
+      "zoneId": "zone_1c_guest_bedroom",
+      "position": [4, 5.31, 4.85]
+    },
+    {
+      "hotspotId": "hotspot_1d_to_1a_parlor",
+      "zoneId": "zone_1d_cellar_workshop",
+      "position": [-5.35, 1.35, 2.55]
+    },
+    {
+      "hotspotId": "hotspot_1d_to_1e_hidden_staircase",
+      "zoneId": "zone_1d_cellar_workshop",
+      "position": [-9, -1.35, 2.7]
+    },
+    {
+      "hotspotId": "hotspot_1e_spiral_servant_treads",
+      "zoneId": "zone_1e_hidden_staircase",
+      "position": [-10.29, -0.36, 0.3]
+    },
+    {
+      "hotspotId": "hotspot_1e_to_1d_cellar_workshop",
+      "zoneId": "zone_1e_hidden_staircase",
+      "position": [-10.29, -1.35, 2.7]
+    }
+  ],
+  "cameraNodes": [
+    {
+      "zoneId": "zone_1e_hidden_staircase",
+      "nodeId": "staircase_dumbwaiter_access",
+      "position": [-8, 1.62, -2.24],
+      "quaternion": [0, 0.3386, 0, 0.9409]
+    },
+    {
+      "zoneId": "zone_1e_hidden_staircase",
+      "nodeId": "staircase_mid_landing",
+      "position": [-10.29, 0.36, 0.28],
+      "quaternion": [0.1414, 0, 0, 0.9899]
+    },
+    {
+      "zoneId": "zone_1e_hidden_staircase",
+      "nodeId": "staircase_secret_study_niche",
+      "position": [-8.29, 1.58, -1.74],
+      "quaternion": [0, -0.9413, -0.3375, 0]
+    }
+  ],
+  "lights": [
+    {
+      "id": "bedroom_alley_window",
+      "kind": "spot",
+      "position": [11, 7.16, 5.64],
+      "target": [5.5, 3.96, 6],
+      "color": "#d8e2f0",
+      "intensity": 24,
+      "distance": 12,
+      "angleRad": 0.55,
+      "castShadow": true,
+      "minTier": "laptop",
+      "zoneIds": ["zone_1c_guest_bedroom"]
+    },
+    {
+      "id": "bedroom_bed_sconces",
+      "kind": "point",
+      "position": [2.1, 5.86, 4.54],
+      "color": "#ffb46b",
+      "intensity": 2.5,
+      "distance": 5.5,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_1c_guest_bedroom"]
+    },
+    {
+      "id": "bedroom_lamp",
+      "kind": "point",
+      "position": [0.6, 5, 5.6],
+      "color": "#ffa95e",
+      "intensity": 2,
+      "distance": 4.5,
+      "castShadow": false,
+      "minTier": "laptop",
+      "zoneIds": ["zone_1c_guest_bedroom"]
+    },
+    {
+      "id": "bedroom_pendant",
+      "kind": "point",
+      "position": [4.3, 6.21, 8],
+      "color": "#ffb46b",
+      "intensity": 4.5,
+      "distance": 8,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_1c_guest_bedroom"]
+    },
+    {
+      "id": "cellar_bulb_0",
+      "kind": "point",
+      "position": [-7.3, -1.05, -1],
+      "color": "#ffbf80",
+      "intensity": 3.5,
+      "distance": 6.5,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_1d_cellar_workshop"]
+    },
+    {
+      "id": "cellar_bulb_1",
+      "kind": "point",
+      "position": [-3.4, -1.05, -2],
+      "color": "#ffbf80",
+      "intensity": 3.5,
+      "distance": 6.5,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_1d_cellar_workshop"]
+    },
+    {
+      "id": "cellar_bulb_2",
+      "kind": "point",
+      "position": [-4.6, -1.05, 2.4],
+      "color": "#ffbf80",
+      "intensity": 3.5,
+      "distance": 6.5,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_1d_cellar_workshop"]
+    },
+    {
+      "id": "cellar_corridor",
+      "kind": "point",
+      "position": [-6.67, -0.6, 5.6],
+      "color": "#ffbf80",
+      "intensity": 2,
+      "distance": 5,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_1d_cellar_workshop"]
+    },
+    {
+      "id": "cellar_stair_foot",
+      "kind": "point",
+      "position": [-6, 1.55, 8.15],
+      "color": "#ffbf80",
+      "intensity": 3,
+      "distance": 6,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_1d_cellar_workshop"]
+    },
+    {
+      "id": "cellar_stair_top",
+      "kind": "point",
+      "position": [-5.42, 2.95, 2.8],
+      "color": "#ffbf80",
+      "intensity": 3,
+      "distance": 6,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_1d_cellar_workshop", "zone_1a_parlor"]
+    },
+    {
+      "id": "cellar_window",
+      "kind": "spot",
+      "position": [-2.75, -0.54, -6.6],
+      "target": [-3.5, -2.7, -0.5],
+      "color": "#d8e2f0",
+      "intensity": 10,
+      "distance": 12,
+      "angleRad": 0.5,
+      "castShadow": true,
+      "minTier": "laptop",
+      "zoneIds": ["zone_1d_cellar_workshop"]
+    },
+    {
+      "id": "chamber_sconce",
+      "kind": "point",
+      "position": [-5.27, 1.99, -3.62],
+      "color": "#ffb46b",
+      "intensity": 3,
+      "distance": 6,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_1e_hidden_staircase", "zone_1a_parlor"]
+    },
+    {
+      "id": "dining_gasolier",
+      "kind": "point",
+      "position": [-0.825, 2.57, 8.09],
+      "color": "#ffb46b",
+      "intensity": 5.5,
+      "distance": 8,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_1a_parlor"]
+    },
+    {
+      "id": "dining_sconces",
+      "kind": "point",
+      "position": [-4.35, 1.95, 7.6],
+      "color": "#ffb46b",
+      "intensity": 3,
+      "distance": 6,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_1a_parlor"]
+    },
+    {
+      "id": "dining_sideboard",
+      "kind": "point",
+      "position": [-3.2, 2.2, 5.24],
+      "color": "#ff9a48",
+      "intensity": 2,
+      "distance": 4.5,
+      "castShadow": false,
+      "minTier": "laptop",
+      "zoneIds": ["zone_1a_parlor"]
+    },
+    {
+      "id": "dining_window",
+      "kind": "spot",
+      "position": [-1, 2.8, 13.94],
+      "target": [-1, 0, 7.5],
+      "color": "#d8e2f0",
+      "intensity": 14,
+      "distance": 12,
+      "angleRad": 0.6,
+      "castShadow": false,
+      "minTier": "laptop",
+      "zoneIds": ["zone_1a_parlor"]
+    },
+    {
+      "id": "hall_front_fanlight",
+      "kind": "spot",
+      "position": [6, 3, -7.5],
+      "target": [6, 0, -1.5],
+      "color": "#d8e2f0",
+      "intensity": 12,
+      "distance": 12,
+      "angleRad": 0.45,
+      "castShadow": true,
+      "minTier": "laptop",
+      "zoneIds": ["zone_1a_parlor"]
+    },
+    {
+      "id": "hall_lantern_1",
+      "kind": "point",
+      "position": [5.9, 2.65, -2.6],
+      "color": "#ffb46b",
+      "intensity": 4.5,
+      "distance": 7,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_1a_parlor"]
+    },
+    {
+      "id": "hall_lantern_2",
+      "kind": "point",
+      "position": [5.9, 2.65, 2.4],
+      "color": "#ffb46b",
+      "intensity": 4.5,
+      "distance": 7,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_1a_parlor"]
+    },
+    {
+      "id": "kitchen_pendant_1",
+      "kind": "point",
+      "position": [5.8, 2.45, 7],
+      "color": "#ffb46b",
+      "intensity": 4.5,
+      "distance": 7,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_1a_parlor"]
+    },
+    {
+      "id": "kitchen_pendant_2",
+      "kind": "point",
+      "position": [5.8, 2.45, 10],
+      "color": "#ffb46b",
+      "intensity": 4,
+      "distance": 6,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_1a_parlor"]
+    },
+    {
+      "id": "kitchen_window",
+      "kind": "spot",
+      "position": [5.9, 3, 13.94],
+      "target": [5.9, 0, 8],
+      "color": "#d8e2f0",
+      "intensity": 14,
+      "distance": 12,
+      "angleRad": 0.6,
+      "castShadow": false,
+      "minTier": "laptop",
+      "zoneIds": ["zone_1a_parlor"]
+    },
+    {
+      "id": "library_bankers_lamp",
+      "kind": "point",
+      "position": [0.35, 5.12, -1.2],
+      "color": "#ffa95e",
+      "intensity": 2.5,
+      "distance": 5,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_1b_turret_library"]
+    },
+    {
+      "id": "library_gasolier",
+      "kind": "point",
+      "position": [0, 6.53, -0.6],
+      "color": "#ffb46b",
+      "intensity": 5,
+      "distance": 8,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_1b_turret_library"]
+    },
+    {
+      "id": "library_sconces",
+      "kind": "point",
+      "position": [-3.7, 5.91, -0.3],
+      "color": "#ffb46b",
+      "intensity": 2.5,
+      "distance": 6,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_1b_turret_library"]
+    },
+    {
+      "id": "library_side_lamp",
+      "kind": "point",
+      "position": [-3.45, 5.02, 1.95],
+      "color": "#ffa95e",
+      "intensity": 2,
+      "distance": 4.5,
+      "castShadow": false,
+      "minTier": "laptop",
+      "zoneIds": ["zone_1b_turret_library"]
+    },
+    {
+      "id": "library_turret_window",
+      "kind": "spot",
+      "position": [0, 6.96, -8],
+      "target": [0, 3.96, -1],
+      "color": "#d8e2f0",
+      "intensity": 24,
+      "distance": 12,
+      "angleRad": 0.7,
+      "castShadow": true,
+      "minTier": "laptop",
+      "zoneIds": ["zone_1b_turret_library"]
+    },
+    {
+      "id": "niche_lamp",
+      "kind": "point",
+      "position": [-7.99, 1.14, -0.4],
+      "color": "#ff9a48",
+      "intensity": 3,
+      "distance": 5,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_1e_hidden_staircase"]
+    },
+    {
+      "id": "parlor_bay_window",
+      "kind": "spot",
+      "position": [0, 3.4, -7.2],
+      "target": [0, 0, -0.5],
+      "color": "#d8e2f0",
+      "intensity": 24,
+      "distance": 12,
+      "angleRad": 0.7,
+      "castShadow": true,
+      "minTier": "laptop",
+      "zoneIds": ["zone_1a_parlor"]
+    },
+    {
+      "id": "parlor_gasolier",
+      "kind": "point",
+      "position": [0, 2.77, -0.2],
+      "color": "#ffb46b",
+      "intensity": 6,
+      "distance": 9,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_1a_parlor", "zone_1e_hidden_staircase"]
+    },
+    {
+      "id": "parlor_lamp",
+      "kind": "point",
+      "position": [1.75, 1.06, -1.05],
+      "color": "#ffa95e",
+      "intensity": 2.5,
+      "distance": 5,
+      "castShadow": false,
+      "minTier": "laptop",
+      "zoneIds": ["zone_1a_parlor"]
+    },
+    {
+      "id": "parlor_sconce_e",
+      "kind": "point",
+      "position": [4.47, 1.94, 2.9],
+      "color": "#ffb46b",
+      "intensity": 3,
+      "distance": 6,
+      "castShadow": false,
+      "minTier": "laptop",
+      "zoneIds": ["zone_1a_parlor"]
+    },
+    {
+      "id": "parlor_sconce_s",
+      "kind": "point",
+      "position": [0, 1.95, 4.2],
+      "color": "#ffb46b",
+      "intensity": 3,
+      "distance": 6,
+      "castShadow": false,
+      "minTier": "laptop",
+      "zoneIds": ["zone_1a_parlor"]
+    },
+    {
+      "id": "parlor_sconce_w",
+      "kind": "point",
+      "position": [-4.47, 1.89, -0.75],
+      "color": "#ffb46b",
+      "intensity": 3,
+      "distance": 6,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_1a_parlor", "zone_1e_hidden_staircase", "zone_1d_cellar_workshop"]
+    },
+    {
+      "id": "porch_lantern",
+      "kind": "point",
+      "position": [6, 2.07, -5.4],
+      "color": "#ffb878",
+      "intensity": 4,
+      "distance": 7,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_1a_parlor"],
+      "pool": {
+        "y": -0.18,
+        "radius": 3.2
+      },
+      "nightOnly": true
+    },
+    {
+      "id": "shaft_bottom",
+      "kind": "point",
+      "position": [-10.56, -0.66, 2.6],
+      "color": "#ff9a48",
+      "intensity": 2.5,
+      "distance": 5,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_1e_hidden_staircase", "zone_1d_cellar_workshop"]
+    },
+    {
+      "id": "shaft_top",
+      "kind": "point",
+      "position": [-10.29, 2.35, -0.5],
+      "color": "#ff9a48",
+      "intensity": 2.5,
+      "distance": 5,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_1e_hidden_staircase"]
+    },
+    {
+      "id": "stair_sconce",
+      "kind": "point",
+      "position": [7.89, 4.29, 0.4],
+      "color": "#ffb46b",
+      "intensity": 3.5,
+      "distance": 7,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_1a_parlor", "zone_1b_turret_library", "zone_1c_guest_bedroom"]
+    },
+    {
+      "id": "stairwell_mid",
+      "kind": "point",
+      "position": [7.5, 5.56, 1.5],
+      "color": "#ffb46b",
+      "intensity": 2.5,
+      "distance": 6,
+      "castShadow": false,
+      "minTier": "laptop",
+      "zoneIds": ["zone_1a_parlor"]
+    },
+    {
+      "id": "street_lamp_0",
+      "kind": "point",
+      "position": [-12, 2.02, -12.55],
+      "color": "#ffb878",
+      "intensity": 6,
+      "distance": 11,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_1a_parlor"],
+      "pool": {
+        "y": -1.44,
+        "radius": 6.5
+      },
+      "nightOnly": true
+    },
+    {
+      "id": "street_lamp_1",
+      "kind": "point",
+      "position": [0.5, 2.02, -12.55],
+      "color": "#ffb878",
+      "intensity": 6,
+      "distance": 11,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_1a_parlor"],
+      "pool": {
+        "y": -1.44,
+        "radius": 6.5
+      },
+      "nightOnly": true
+    },
+    {
+      "id": "street_lamp_2",
+      "kind": "point",
+      "position": [11.5, 2.02, -12.55],
+      "color": "#ffb878",
+      "intensity": 6,
+      "distance": 11,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_1a_parlor"],
+      "pool": {
+        "y": -1.44,
+        "radius": 6.5
+      },
+      "nightOnly": true
+    },
+    {
+      "id": "uphall_lantern_1",
+      "kind": "point",
+      "position": [6.4, 6.31, -2.6],
+      "color": "#ffb46b",
+      "intensity": 4,
+      "distance": 7,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_1a_parlor", "zone_1b_turret_library"]
+    },
+    {
+      "id": "uphall_lantern_2",
+      "kind": "point",
+      "position": [6.3, 6.31, 3.45],
+      "color": "#ffb46b",
+      "intensity": 4,
+      "distance": 7,
+      "castShadow": false,
+      "minTier": "mobile",
+      "zoneIds": ["zone_1a_parlor", "zone_1c_guest_bedroom"]
+    }
+  ],
+  "tierNodes": {
+    "laptopOnly": ["CellarDoorPadlock", "ChamberCavityContents", "OpticalPrism", "STATIC_bedroom_laptop_pbr_linen_e8e2d4", "STATIC_bedroom_laptop_pbr_paintingSeascape", "STATIC_bedroom_laptop_pbr_rug_4a4450", "STATIC_bedroom_laptop_pbr_sand_b3865a", "STATIC_bedroom_laptop_pbr_varnishedWood", "STATIC_bedroom_laptop_pbr_velvet_5a4a6a", "STATIC_bedroom_laptop_pbr_wroughtIron", "STATIC_cellar_laptop_pbr_brass", "STATIC_cellar_laptop_pbr_paintedTimber_e8dcc4", "STATIC_cellar_laptop_pbr_plaster", "STATIC_cellar_laptop_pbr_porcelain", "STATIC_cellar_laptop_pbr_varnishedWood", "STATIC_house_laptop_emissive_ffc98a", "STATIC_house_laptop_glass", "STATIC_house_laptop_pbr_brass", "STATIC_house_laptop_pbr_castIron", "STATIC_house_laptop_pbr_foliage_5a6e44", "STATIC_house_laptop_pbr_paintedTimber_e8dcc4", "STATIC_house_laptop_pbr_paintingLandscape", "STATIC_house_laptop_pbr_paintingPortrait", "STATIC_house_laptop_pbr_paintingSeascape", "STATIC_house_laptop_pbr_plaster", "STATIC_house_laptop_pbr_porcelain", "STATIC_house_laptop_pbr_redBrick", "STATIC_house_laptop_pbr_rug_4a3a30", "STATIC_house_laptop_pbr_rug_4a4038", "STATIC_house_laptop_pbr_rug_5a4a3a", "STATIC_house_laptop_pbr_varnishedWood", "STATIC_house_laptop_pbr_varnishedWood_36241a", "STATIC_house_laptop_pbr_velvet_6a3040", "STATIC_house_laptop_pbr_wroughtIron", "STATIC_library_laptop_glass", "STATIC_library_laptop_pbr_bookSpines", "STATIC_library_laptop_pbr_brass", "STATIC_library_laptop_pbr_castIron_d5a555", "STATIC_library_laptop_pbr_foliage_5a6e44", "STATIC_library_laptop_pbr_leather_5a3020", "STATIC_library_laptop_pbr_linen_c8b890", "STATIC_library_laptop_pbr_paintedTimber_e8dcc4", "STATIC_library_laptop_pbr_porcelain", "STATIC_library_laptop_pbr_rug_3e4448", "STATIC_library_laptop_pbr_varnishedWood", "STATIC_street_laptop_emissive_3ad8e8", "STATIC_street_laptop_glass", "STATIC_street_laptop_pbr_bark_5a4a3c", "STATIC_street_laptop_pbr_carPaint_ece9e2", "STATIC_street_laptop_pbr_concrete_5c5a57", "STATIC_street_laptop_pbr_foliageCard_506839", "STATIC_street_laptop_pbr_foliage_5a6e44", "STATIC_street_laptop_pbr_grass", "STATIC_street_laptop_pbr_paintedTimber_7f8f84", "STATIC_street_laptop_pbr_paintedTimber_a6967a", "STATIC_street_laptop_pbr_paintedTimber_e8dcc4", "STATIC_street_laptop_pbr_wroughtIron", "cellar_reed_sensor"],
+    "ultraOnly": ["STATIC_bedroom_ultra_pbr_varnishedWood", "STATIC_bedroom_ultra_pbr_velvet_5a4a6a", "STATIC_cellar_ultra_pbr_brass", "STATIC_cellar_ultra_pbr_varnishedWood", "STATIC_house_ultra_pbr_brass", "STATIC_house_ultra_pbr_varnishedWood", "STATIC_house_ultra_pbr_velvet_6a3040", "STATIC_library_ultra_pbr_brass", "STATIC_library_ultra_pbr_leather_5a3020", "STATIC_library_ultra_pbr_varnishedWood", "STATIC_street_ultra_pbr_paintedTimber_6e5a78", "STATIC_street_ultra_pbr_paintedTimber_e8dcc4"]
+  },
+  "chunks": [
+    {
+      "chunkId": "house",
+      "nodes": ["DOOR_cellar_door_1d", "DOOR_front_door", "DOOR_pocket_door_1e", "STATIC_house_laptop_emissive_ffc98a", "STATIC_house_laptop_glass", "STATIC_house_laptop_pbr_brass", "STATIC_house_laptop_pbr_castIron", "STATIC_house_laptop_pbr_foliage_5a6e44", "STATIC_house_laptop_pbr_paintedTimber_e8dcc4", "STATIC_house_laptop_pbr_paintingLandscape", "STATIC_house_laptop_pbr_paintingPortrait", "STATIC_house_laptop_pbr_paintingSeascape", "STATIC_house_laptop_pbr_plaster", "STATIC_house_laptop_pbr_porcelain", "STATIC_house_laptop_pbr_redBrick", "STATIC_house_laptop_pbr_rug_4a3a30", "STATIC_house_laptop_pbr_rug_4a4038", "STATIC_house_laptop_pbr_rug_5a4a3a", "STATIC_house_laptop_pbr_varnishedWood", "STATIC_house_laptop_pbr_varnishedWood_36241a", "STATIC_house_laptop_pbr_velvet_6a3040", "STATIC_house_laptop_pbr_wroughtIron", "STATIC_house_mobile_emissive_ffc98a", "STATIC_house_mobile_pbr_brass", "STATIC_house_mobile_pbr_castIron", "STATIC_house_mobile_pbr_paintedTimber_e8dcc4", "STATIC_house_mobile_pbr_plaster", "STATIC_house_mobile_pbr_porcelain", "STATIC_house_mobile_pbr_redBrick", "STATIC_house_mobile_pbr_rug_6a4a5a", "STATIC_house_mobile_pbr_varnishedWood", "STATIC_house_mobile_pbr_velvet_6a3040", "STATIC_house_mobile_pbr_wallpaper_93a07e", "STATIC_house_mobile_pbr_wallpaper_b3a37a", "STATIC_house_mobile_pbr_woodFloor", "STATIC_house_ultra_pbr_brass", "STATIC_house_ultra_pbr_varnishedWood", "STATIC_house_ultra_pbr_velvet_6a3040"],
+      "visibleFromZones": ["zone_1a_parlor", "zone_1b_turret_library", "zone_1c_guest_bedroom", "zone_1d_cellar_workshop", "zone_1e_hidden_staircase"],
+      "stats": {
+        "mobile": {
+          "triangles": 32588,
+          "meshes": 17
+        },
+        "laptop": {
+          "triangles": 70370,
+          "meshes": 36
+        },
+        "ultra": {
+          "triangles": 83902,
+          "meshes": 39
+        }
+      }
+    },
+    {
+      "chunkId": "cellar",
+      "nodes": ["CellarWattageTags", "DOOR_hidden_cellar_door_1e", "PZLSTAND_puzzle_01_victorian_fuse_box", "STATIC_cellar_laptop_pbr_brass", "STATIC_cellar_laptop_pbr_paintedTimber_e8dcc4", "STATIC_cellar_laptop_pbr_plaster", "STATIC_cellar_laptop_pbr_porcelain", "STATIC_cellar_laptop_pbr_varnishedWood", "STATIC_cellar_mobile_emissive_ffc98a", "STATIC_cellar_mobile_pbr_brass", "STATIC_cellar_mobile_pbr_concrete", "STATIC_cellar_mobile_pbr_paintedTimber_6a6250", "STATIC_cellar_mobile_pbr_paintedTimber_e8dcc4", "STATIC_cellar_mobile_pbr_plaster", "STATIC_cellar_mobile_pbr_porcelain", "STATIC_cellar_mobile_pbr_redBrick_8a4a3c", "STATIC_cellar_mobile_pbr_varnishedWood", "STATIC_cellar_mobile_pbr_varnishedWood_6a5440", "STATIC_cellar_mobile_pbr_woodFloor", "STATIC_cellar_ultra_pbr_brass", "STATIC_cellar_ultra_pbr_varnishedWood", "SpareGlassFuses", "cellar_reed_sensor"],
+      "visibleFromZones": ["zone_1d_cellar_workshop", "zone_1e_hidden_staircase"],
+      "stats": {
+        "mobile": {
+          "triangles": 12384,
+          "meshes": 17
+        },
+        "laptop": {
+          "triangles": 16372,
+          "meshes": 23
+        },
+        "ultra": {
+          "triangles": 18408,
+          "meshes": 25
+        }
+      }
+    },
+    {
+      "chunkId": "library",
+      "nodes": ["DOOR_connecting_door_1b_1c", "DOOR_library_door_1b", "RolltopPigeonholes", "RolltopShutter", "STATIC_library_laptop_glass", "STATIC_library_laptop_pbr_bookSpines", "STATIC_library_laptop_pbr_brass", "STATIC_library_laptop_pbr_castIron_d5a555", "STATIC_library_laptop_pbr_foliage_5a6e44", "STATIC_library_laptop_pbr_leather_5a3020", "STATIC_library_laptop_pbr_linen_c8b890", "STATIC_library_laptop_pbr_paintedTimber_e8dcc4", "STATIC_library_laptop_pbr_porcelain", "STATIC_library_laptop_pbr_rug_3e4448", "STATIC_library_laptop_pbr_varnishedWood", "STATIC_library_mobile_pbr_bookSpines", "STATIC_library_mobile_pbr_brass", "STATIC_library_mobile_pbr_castIron_d5a555", "STATIC_library_mobile_pbr_leather_5a3020", "STATIC_library_mobile_pbr_paintedTimber_e8dcc4", "STATIC_library_mobile_pbr_paintingPortrait", "STATIC_library_mobile_pbr_plaster", "STATIC_library_mobile_pbr_rug_4e5a6a", "STATIC_library_mobile_pbr_varnishedWood", "STATIC_library_mobile_pbr_wallpaper_8e9c8e", "STATIC_library_mobile_pbr_woodFloor", "STATIC_library_ultra_pbr_brass", "STATIC_library_ultra_pbr_leather_5a3020", "STATIC_library_ultra_pbr_varnishedWood"],
+      "visibleFromZones": ["zone_1a_parlor", "zone_1b_turret_library", "zone_1c_guest_bedroom"],
+      "stats": {
+        "mobile": {
+          "triangles": 9556,
+          "meshes": 15
+        },
+        "laptop": {
+          "triangles": 19240,
+          "meshes": 26
+        },
+        "ultra": {
+          "triangles": 23332,
+          "meshes": 29
+        }
+      }
+    },
+    {
+      "chunkId": "bedroom",
+      "nodes": ["DOOR_bedroom_door_1c", "STATIC_bedroom_laptop_pbr_linen_e8e2d4", "STATIC_bedroom_laptop_pbr_paintingSeascape", "STATIC_bedroom_laptop_pbr_rug_4a4450", "STATIC_bedroom_laptop_pbr_sand_b3865a", "STATIC_bedroom_laptop_pbr_varnishedWood", "STATIC_bedroom_laptop_pbr_velvet_5a4a6a", "STATIC_bedroom_laptop_pbr_wroughtIron", "STATIC_bedroom_mobile_pbr_leather_8e6c48", "STATIC_bedroom_mobile_pbr_linen_e8e2d4", "STATIC_bedroom_mobile_pbr_rug_7a5a6a", "STATIC_bedroom_mobile_pbr_varnishedWood", "STATIC_bedroom_mobile_pbr_velvet_5a4a6a", "STATIC_bedroom_mobile_pbr_wallpaper_9aa6b4", "STATIC_bedroom_mobile_pbr_wroughtIron", "STATIC_bedroom_ultra_pbr_varnishedWood", "STATIC_bedroom_ultra_pbr_velvet_5a4a6a"],
+      "visibleFromZones": ["zone_1a_parlor", "zone_1b_turret_library", "zone_1c_guest_bedroom"],
+      "stats": {
+        "mobile": {
+          "triangles": 5308,
+          "meshes": 8
+        },
+        "laptop": {
+          "triangles": 9560,
+          "meshes": 15
+        },
+        "ultra": {
+          "triangles": 12440,
+          "meshes": 17
+        }
+      }
+    },
+    {
+      "chunkId": "street",
+      "nodes": ["STATIC_street_laptop_emissive_3ad8e8", "STATIC_street_laptop_glass", "STATIC_street_laptop_pbr_bark_5a4a3c", "STATIC_street_laptop_pbr_carPaint_ece9e2", "STATIC_street_laptop_pbr_concrete_5c5a57", "STATIC_street_laptop_pbr_foliageCard_506839", "STATIC_street_laptop_pbr_foliage_5a6e44", "STATIC_street_laptop_pbr_grass", "STATIC_street_laptop_pbr_paintedTimber_7f8f84", "STATIC_street_laptop_pbr_paintedTimber_a6967a", "STATIC_street_laptop_pbr_paintedTimber_e8dcc4", "STATIC_street_laptop_pbr_wroughtIron", "STATIC_street_mobile_pbr_bark_5a4a3c", "STATIC_street_mobile_pbr_concrete", "STATIC_street_mobile_pbr_concrete_5c5a57", "STATIC_street_mobile_pbr_foliageCard_506839", "STATIC_street_mobile_pbr_foliage_5a6e44", "STATIC_street_mobile_pbr_grass_6a7a4a", "STATIC_street_mobile_pbr_paintedTimber_7f8f84", "STATIC_street_mobile_pbr_paintedTimber_a6967a", "STATIC_street_mobile_pbr_paintedTimber_e8dcc4", "STATIC_street_mobile_pbr_wroughtIron", "STATIC_street_mobile_window_room_ffd9a0", "STATIC_street_ultra_pbr_paintedTimber_6e5a78", "STATIC_street_ultra_pbr_paintedTimber_e8dcc4"],
+      "visibleFromZones": ["zone_1a_parlor", "zone_1b_turret_library", "zone_1c_guest_bedroom"],
+      "stats": {
+        "mobile": {
+          "triangles": 14368,
+          "meshes": 11
+        },
+        "laptop": {
+          "triangles": 46920,
+          "meshes": 23
+        },
+        "ultra": {
+          "triangles": 50176,
+          "meshes": 25
+        }
+      }
+    },
+    {
+      "chunkId": "parlor_hardware",
+      "nodes": ["CellarDoorPadlock"],
+      "visibleFromZones": ["zone_1a_parlor"],
+      "stats": {
+        "mobile": {
+          "triangles": 0,
+          "meshes": 0
+        },
+        "laptop": {
+          "triangles": 420,
+          "meshes": 1
+        },
+        "ultra": {
+          "triangles": 420,
+          "meshes": 1
+        }
+      }
+    },
+    {
+      "chunkId": "cavity_contents",
+      "nodes": ["ChamberCavityContents"],
+      "visibleFromZones": ["zone_1e_hidden_staircase"],
+      "stats": {
+        "mobile": {
+          "triangles": 0,
+          "meshes": 0
+        },
+        "laptop": {
+          "triangles": 372,
+          "meshes": 2
+        },
+        "ultra": {
+          "triangles": 372,
+          "meshes": 2
+        }
+      }
+    },
+    {
+      "chunkId": "library_optics",
+      "nodes": ["OpticalPrism"],
+      "visibleFromZones": ["zone_1b_turret_library"],
+      "stats": {
+        "mobile": {
+          "triangles": 0,
+          "meshes": 0
+        },
+        "laptop": {
+          "triangles": 20,
+          "meshes": 2
+        },
+        "ultra": {
+          "triangles": 20,
+          "meshes": 2
+        }
+      }
+    }
+  ],
+  "stats": {
+    "mobile": {
+      "triangles": 74204,
+      "meshes": 68
+    },
+    "laptop": {
+      "triangles": 163274,
+      "meshes": 128
+    },
+    "ultra": {
+      "triangles": 189070,
+      "meshes": 140
+    }
+  }
+}

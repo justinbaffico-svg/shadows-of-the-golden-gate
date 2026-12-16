@@ -1,0 +1,118 @@
+{
+  "lineId": "phone_nate_028",
+  "speakerId": "sleuth",
+  "ttsContentHash": "d9944c8eeb4a61f0f8357184da6866402d07e5b29f41a143f4ba4a6eab44d477",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0c0601fe8b001c9c379fcf88846fd3fd6b69c7890a50e058e2b2a2fb609c3f2b",
+    "listCostUsd": 0.0011145,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:12:44.311Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Tell",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 281,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 404,
+      "word": "how",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 588,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 772,
+      "word": "Vance",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1079,
+      "word": "balanced",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1570,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1754,
+      "word": "storm-surging",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2491,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2737,
+      "word": "Edison",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "DC",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3228,
+      "word": "dynamos",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3658,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3904,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4088,
+      "word": "marble",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4456,
+      "word": "busbar",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4824,
+      "word": "without",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5254,
+      "word": "blowing",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5684,
+      "word": "them!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5970,
+      "mouthShape": "REST"
+    }
+  ]
+}

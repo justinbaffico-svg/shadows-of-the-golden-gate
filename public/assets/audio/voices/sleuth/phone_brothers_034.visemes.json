@@ -1,0 +1,123 @@
+{
+  "lineId": "phone_brothers_034",
+  "speakerId": "sleuth",
+  "ttsContentHash": "ac6602f5b1b4ff04cdb80640f5136338106c4672b383612e075012e3b0fd60d2",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "7831356053d1b0f6c2a9057e7a11acf13671c8b5bfc4dbf6d61f4de786a32f13",
+    "listCostUsd": 0.00081275,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:07:59.913Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "They",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 273,
+      "word": "snatched",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 750,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 929,
+      "word": "Sentinel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1406,
+      "word": "Ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1644,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1763,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1942,
+      "word": "Palace",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2300,
+      "word": "rotunda",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2717,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2896,
+      "word": "bolted",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3254,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3433,
+      "word": "Alcatraz!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3910,
+      "word": "Did",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4089,
+      "word": "'Ferryman'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4685,
+      "word": "ping",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4923,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5161,
+      "word": "Geneva",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5519,
+      "word": "account",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5936,
+      "word": "tonight?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6393,
+      "mouthShape": "REST"
+    }
+  ]
+}

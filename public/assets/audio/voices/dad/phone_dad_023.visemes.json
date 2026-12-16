@@ -1,0 +1,178 @@
+{
+  "lineId": "phone_dad_023",
+  "speakerId": "dad",
+  "ttsContentHash": "41727a0519959a26579f4f39dc90daf2972fdf97838be102c2823dcfa47ce537",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "40b57158e0db86d9445fd0f36abc094fba625449125e852351a8e29c317d25cb",
+    "listCostUsd": 0.001969,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:12:33.638Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Not",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 225,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 352,
+      "word": "chance",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 732,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1048,
+      "word": "California's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1807,
+      "word": "right-of-publicity",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2819,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3009,
+      "word": "digital",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3452,
+      "word": "voice-replica",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4211,
+      "word": "statutes!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4717,
+      "word": "Recording",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5286,
+      "word": "oral",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5539,
+      "word": "history",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5982,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6172,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6299,
+      "word": "museum",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6679,
+      "word": "kiosk",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6995,
+      "word": "never",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7311,
+      "word": "authorizes",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7944,
+      "word": "cloning",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8387,
+      "word": "someone's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8956,
+      "word": "voice",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9272,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9399,
+      "word": "impersonate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10095,
+      "word": "them",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10348,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10601,
+      "word": "phone",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10917,
+      "word": "lines",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11233,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11360,
+      "word": "carnival",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11866,
+      "word": "speakers.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12412,
+      "mouthShape": "REST"
+    }
+  ]
+}

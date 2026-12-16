@@ -1,0 +1,163 @@
+{
+  "lineId": "phone_client_027",
+  "speakerId": "client",
+  "ttsContentHash": "7b996af7e114a7ae6c47b703f4e153f35a29da618df1cb333b8abb09bd278367",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "878f803024e79c2bcd809474cff8c4091c86cb2ac45692d9712ce12f55159b23",
+    "listCostUsd": 0.00164775,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:09:01.816Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 166,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 492,
+      "word": "Sterling...",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1014,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1145,
+      "word": "welcomed",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1667,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1928,
+      "word": "woman",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2254,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2646,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3038,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3299,
+      "word": "Oolong",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3691,
+      "word": "tea!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3887,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4083,
+      "word": "Dante",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4409,
+      "word": "Castellano—whom",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5323,
+      "word": "half",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5584,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5780,
+      "word": "city",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6041,
+      "word": "rushed",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6433,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6564,
+      "word": "blame—was",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7086,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7282,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7478,
+      "word": "trying",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7870,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8001,
+      "word": "warn",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8262,
+      "word": "me.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8433,
+      "mouthShape": "REST"
+    }
+  ]
+}

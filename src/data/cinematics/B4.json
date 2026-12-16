@@ -1,0 +1,43 @@
+{
+  "id": "B4",
+  "shots": [
+    {
+      "id": "clock-change",
+      "kind": "PANEL",
+      "syncLineIds": [],
+      "durationMs": 1200,
+      "panelId": "P08_alamo_dusk_or_dawn",
+      "kenBurns": {
+        "from": {
+          "x": 50,
+          "y": 50,
+          "scale": 1
+        },
+        "to": {
+          "x": 50,
+          "y": 50,
+          "scale": 1.08
+        }
+      },
+      "fadeIn": {
+        "color": "black",
+        "ms": 300
+      },
+      "fadeOut": {
+        "color": "black",
+        "ms": 300
+      }
+    }
+  ],
+  "handoff": {
+    "mode": "gameplay"
+  },
+  "trigger": {
+    "kind": "clock"
+  },
+  "repeatable": true,
+  "variants": {
+    "day": "P08_alamo_dusk_or_dawn",
+    "night": "P08_alamo_dusk_or_dawn"
+  }
+}

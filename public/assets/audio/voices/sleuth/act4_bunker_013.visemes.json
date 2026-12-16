@@ -1,0 +1,188 @@
+{
+  "lineId": "act4_bunker_013",
+  "speakerId": "sleuth",
+  "ttsContentHash": "9f953ad4ef0dcf54b0c93039a41a7ddf074967fd69abef2a1e431e89f4587c36",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "6e6e5c203bb5fcd4d51de7e144f03fe80e49b9b278f03e9b48c0b9d398b31828",
+    "listCostUsd": 0.00180575,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:02:43.560Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hmm...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 221,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 469,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 593,
+      "word": "that.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 841,
+      "word": "An",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 965,
+      "word": "Inspector",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1523,
+      "word": "General",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "audit",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2701,
+      "word": "notice!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4003,
+      "word": "diverted",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4499,
+      "word": "four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "hundred",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "twelve",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5553,
+      "word": "thousand",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6049,
+      "word": "eight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6359,
+      "word": "hundred",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6793,
+      "word": "dollars",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7227,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7475,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7661,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7909,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8219,
+      "word": "Coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8653,
+      "word": "Endowment—and",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9397,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9583,
+      "word": "repayment",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10141,
+      "word": "deadline",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10637,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10761,
+      "word": "Monday",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11133,
+      "word": "morning!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11607,
+      "mouthShape": "REST"
+    }
+  ]
+}

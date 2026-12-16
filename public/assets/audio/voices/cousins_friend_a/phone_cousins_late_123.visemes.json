@@ -1,0 +1,223 @@
+{
+  "lineId": "phone_cousins_late_123",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "258200380104bee0d78b4855f394b9c74ba058982e8523ecb7751f8d4c6b35f2",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "7722ae8a6bd178cbd06cd8ba960d975ef4da0c500fe00e27b3d908d5cba14be3",
+    "listCostUsd": 0.002071,
+    "truePeakDbtp": -2.6,
+    "synthesizedAtIso": "2026-11-16T07:12:22.499Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 217,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 521,
+      "word": "octagonal",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1068,
+      "word": "1854",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1311,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1493,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2040,
+      "word": "Assay",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2344,
+      "word": "Office",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2709,
+      "word": "fifty-dollar",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3378,
+      "word": "gold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3621,
+      "word": "'slugs'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4046,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4228,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4410,
+      "word": "holy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4653,
+      "word": "grail",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4957,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5079,
+      "word": "Gold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5322,
+      "word": "Rush",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5565,
+      "word": "numismatics—United",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6598,
+      "word": "States",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6963,
+      "word": "Assayer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7388,
+      "word": "Augustus",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7874,
+      "word": "Humbert",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8299,
+      "word": "stamped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8724,
+      "word": "them",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8967,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9089,
+      "word": "Commercial",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9697,
+      "word": "Street",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10062,
+      "word": "when",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10305,
+      "word": "coin",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10548,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10730,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10852,
+      "word": "scarce",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11217,
+      "word": "merchants",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11764,
+      "word": "weighed",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12189,
+      "word": "gold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12432,
+      "word": "dust",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12675,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12797,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13101,
+      "word": "counter!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13566,
+      "mouthShape": "REST"
+    }
+  ]
+}

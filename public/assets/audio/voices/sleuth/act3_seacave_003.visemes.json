@@ -1,0 +1,113 @@
+{
+  "lineId": "act3_seacave_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "4a39462c636e700f9b14d258db80fac35262e078eae73e96dc762a5eb2f04626",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "70ade03dd9bb3f3d243a6e22a1b4a06c386fe47104f8b19eef49cbb2e1c27868",
+    "listCostUsd": 0.0010255,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:02:12.546Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "'Look",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 358,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 810,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1004,
+      "word": "glass—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1521,
+      "word": "trace",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1844,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2167,
+      "word": "switch",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2555,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2684,
+      "word": "hands",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3007,
+      "word": "touch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3330,
+      "word": "tonight.'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3847,
+      "word": "Let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4170,
+      "word": "step",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4428,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4686,
+      "word": "September",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5267,
+      "word": "6th,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5461,
+      "word": "1907,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5719,
+      "word": "Ada.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5953,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "lineId": "act4_terminal_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "a62ea25267dbdd89d52a5d203a0ef9032697628be4ca02c588426830173719de",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e127210f0309eb84962d05b915465fb52c25a00adfd6e8a5545ebce7bdd5bdef",
+    "listCostUsd": 0.00052625,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:03:35.099Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 288,
+      "word": "on—let",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 604,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 731,
+      "word": "double-check",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1427,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1617,
+      "word": "coast",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1933,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2313,
+      "word": "touching",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2819,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3072,
+      "word": "server",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3452,
+      "word": "blade.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3808,
+      "mouthShape": "REST"
+    }
+  ]
+}

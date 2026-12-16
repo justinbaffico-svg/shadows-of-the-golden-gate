@@ -1,0 +1,138 @@
+{
+  "lineId": "phone_cousins_late_040",
+  "speakerId": "sleuth",
+  "ttsContentHash": "11fbee23e77798331769fddd583303755751216d8cdd6b9fbee4623eb293728e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "4a18ec05a341d3ca722088cad7f0b14c931dbd6c2c3fb7eadf3a37190d9205e3",
+    "listCostUsd": 0.0011865,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:09:42.376Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 219,
+      "word": "LiDAR",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 526,
+      "word": "point-cloud",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1140,
+      "word": "ties",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1386,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1509,
+      "word": "federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1939,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2430,
+      "word": "SUV",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2614,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3228,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3780,
+      "word": "House,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4087,
+      "word": "but",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4271,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4394,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4701,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5192,
+      "word": "guards",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5560,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5744,
+      "word": "archive",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6174,
+      "word": "desk",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6420,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6666,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6789,
+      "word": "hawk.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7075,
+      "mouthShape": "REST"
+    }
+  ]
+}

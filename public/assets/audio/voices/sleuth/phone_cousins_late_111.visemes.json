@@ -1,0 +1,203 @@
+{
+  "lineId": "phone_cousins_late_111",
+  "speakerId": "sleuth",
+  "ttsContentHash": "b97e81679c7de134e0f164dc32d196dbe7f26f45c5be28fef0e61b5b0d8bfbb0",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f53093315b1a2f26f87cbb5c4bd7ce42cbe5ce00750aa1ad89e5c91674ce42fd",
+    "listCostUsd": 0.001708,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:12:21.529Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 217,
+      "word": "LiDAR",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 521,
+      "word": "point-cloud",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1129,
+      "word": "caught",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1494,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1616,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2102,
+      "word": "Trust",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2406,
+      "word": "SUV",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2588,
+      "word": "planting",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3074,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3256,
+      "word": "cufflink!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3742,
+      "word": "Bea,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3924,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4106,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4288,
+      "word": "call",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4531,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4653,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4775,
+      "word": "emergency",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5322,
+      "word": "beach",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5626,
+      "word": "sighting",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6112,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6234,
+      "word": "Crissy",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6599,
+      "word": "Field",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6903,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7025,
+      "word": "pull",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7268,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7390,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7694,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8180,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8362,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8484,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8666,
+      "word": "Military",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9152,
+      "word": "Archive",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9577,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9759,
+      "word": "twenty",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10124,
+      "word": "minutes?",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10589,
+      "mouthShape": "REST"
+    }
+  ]
+}

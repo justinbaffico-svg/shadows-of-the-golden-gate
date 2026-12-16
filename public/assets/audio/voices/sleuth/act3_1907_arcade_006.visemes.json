@@ -1,0 +1,188 @@
+{
+  "lineId": "act3_1907_arcade_006",
+  "speakerId": "sleuth",
+  "ttsContentHash": "687333fd963b7d64a0a705e3ccbfb0b8ace2c7389c8c04481b649ba482baa38d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5b42d7fdfd32cd2de5d9c1bb59f1f427df80ed40cbfa08df82dfbfbeb2649f59",
+    "listCostUsd": 0.00173025,
+    "truePeakDbtp": -3.8,
+    "synthesizedAtIso": "2026-11-16T06:59:38.524Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Whoa...",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 283,
+      "word": "Lowering",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 779,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 965,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "stereoscope",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "feels",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "surfacing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "deep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "water.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "Thank",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "you,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4561,
+      "word": "Vance—I",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4933,
+      "word": "know",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5491,
+      "word": "gear",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "tooth",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6049,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "'The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6669,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7041,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7289,
+      "word": "Oracle',",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7723,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7909,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8033,
+      "word": "know",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8281,
+      "word": "exactly",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8715,
+      "word": "who",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8901,
+      "word": "kept",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9149,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9397,
+      "word": "chest",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9707,
+      "word": "safe.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9995,
+      "mouthShape": "REST"
+    }
+  ]
+}

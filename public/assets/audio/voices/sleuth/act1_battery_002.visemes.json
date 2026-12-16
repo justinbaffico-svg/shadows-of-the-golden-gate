@@ -1,0 +1,98 @@
+{
+  "lineId": "act1_battery_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "da27b48e3a3981b8dee1c799532dfc40157f84b8d08e3bd52d686c70185a4e50",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c86b4283770e415a9c5f85a8591b6409d95de18543f6de162c59e1f067eebc56",
+    "listCostUsd": 0.001648,
+    "truePeakDbtp": -3.2,
+    "synthesizedAtIso": "2026-11-16T06:38:38.082Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "There's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 469,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 593,
+      "word": "heavy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 903,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "US",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "Army",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "Coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "Artillery",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "reference",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "plate",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "bolted",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "concrete",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "parapet.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5097,
+      "mouthShape": "REST"
+    }
+  ]
+}

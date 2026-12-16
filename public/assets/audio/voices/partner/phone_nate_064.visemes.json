@@ -1,0 +1,233 @@
+{
+  "lineId": "phone_nate_064",
+  "speakerId": "partner",
+  "ttsContentHash": "d658b7723401570fe28e1af0ff253d6e83b822ce13f5a448d65fc5e175ca993e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e761b46c7374f6b7607dcdd360d0fe7377647802502fd21c323e57d8782c05b5",
+    "listCostUsd": 0.002321,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:12:58.539Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Andrew",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 403,
+      "word": "Hallidie's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1017,
+      "word": "1873",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "miracle!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1693,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1877,
+      "word": "cars",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2123,
+      "word": "themselves",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2737,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2983,
+      "word": "zero",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3229,
+      "word": "engines—just",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3904,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4027,
+      "word": "giant",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4334,
+      "word": "forged",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4702,
+      "word": "steel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5009,
+      "word": "'grip'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5377,
+      "word": "reaching",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5868,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6114,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6544,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6728,
+      "word": "street",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7096,
+      "word": "slot",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7342,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7588,
+      "word": "pliers",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7956,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8079,
+      "word": "pinch",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8386,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8509,
+      "word": "endless",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8939,
+      "word": "1.25-inch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9369,
+      "word": "wire",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9615,
+      "word": "rope",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9861,
+      "word": "running",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10291,
+      "word": "steadily",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10782,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10905,
+      "word": "9.5",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11028,
+      "word": "miles",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11335,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11458,
+      "word": "hour",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11704,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11950,
+      "word": "twelve-foot",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12564,
+      "word": "underground",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 13239,
+      "word": "tension",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13669,
+      "word": "sheaves.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14139,
+      "mouthShape": "REST"
+    }
+  ]
+}

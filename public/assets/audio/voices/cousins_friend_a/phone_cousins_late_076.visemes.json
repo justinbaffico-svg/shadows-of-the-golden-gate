@@ -1,0 +1,198 @@
+{
+  "lineId": "phone_cousins_late_076",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "18dd53f47aff3f4780fb2f83cf87d35fc2d57f1b50d22dc8f1c2e1695ad8852f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b9db41b706faf19df2f59182ce73d206e7cb95354f4d7b03f596d9fb4e0b99c6",
+    "listCostUsd": 0.003732,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-12-14T17:09:11.419Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 281,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 404,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 527,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 711,
+      "word": "weeping-maiden",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1509,
+      "word": "sculptures",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2123,
+      "word": "crowning",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2614,
+      "word": "each",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2860,
+      "word": "compass-marked",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3658,
+      "word": "plinth!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4026,
+      "word": "Bernard",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4456,
+      "word": "Maybeck",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4886,
+      "word": "posed",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5193,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5377,
+      "word": "four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5623,
+      "word": "cardinal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6114,
+      "word": "piers",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "facing",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6789,
+      "word": "inward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7157,
+      "word": "toward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7525,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7709,
+      "word": "urn",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7893,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8016,
+      "word": "focus",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8323,
+      "word": "sound",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8630,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8998,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9182,
+      "word": "dome,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9428,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9735,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9919,
+      "word": "intercardinal",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10717,
+      "word": "piers",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11024,
+      "word": "scatter",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11454,
+      "word": "echoes",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11822,
+      "word": "outward.",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 12292,
+      "mouthShape": "REST"
+    }
+  ]
+}

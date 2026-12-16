@@ -1,0 +1,128 @@
+{
+  "lineId": "bark_act1_turret_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "8f880907597c91158d1c40a9a20f06cc621dbdc63162210e31a4af4da60e0ff2",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "7870dab2252ea82dca752a170766fe4166fea1de31d73c98f2884234d86fa25f",
+    "listCostUsd": 0.00149625,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:06:08.730Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Floor-to-ceiling",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 903,
+      "word": "volumes",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1709,
+      "word": "Alcatraz's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "1859",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "brick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "Citadel,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "Adolph",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "Sutro's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "1896",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4685,
+      "word": "House,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4995,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "bookmarked",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "monograph",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6607,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6731,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7041,
+      "word": "Sterling.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7577,
+      "mouthShape": "REST"
+    }
+  ]
+}

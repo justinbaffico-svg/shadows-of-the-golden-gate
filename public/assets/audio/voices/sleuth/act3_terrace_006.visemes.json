@@ -1,0 +1,98 @@
+{
+  "lineId": "act3_terrace_006",
+  "speakerId": "sleuth",
+  "ttsContentHash": "865b712fa7cb2e4742642c1e065cc5869f1abb50a95645ac0d357a32907d34c5",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "585c0634fcb87e4c02bfa0f5f0291580a57b92a549f6710833d545539007bddd",
+    "listCostUsd": 0.00083825,
+    "truePeakDbtp": -3,
+    "synthesizedAtIso": "2026-11-16T07:02:27.954Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 278,
+      "word": "on—something",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 947,
+      "word": "heavy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1251,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1433,
+      "word": "cast-iron",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1919,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2041,
+      "word": "half-buried",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2649,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2771,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2953,
+      "word": "ice",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "plant",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3439,
+      "word": "beside",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3804,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3986,
+      "word": "lower",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4290,
+      "word": "steps.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4634,
+      "mouthShape": "REST"
+    }
+  ]
+}

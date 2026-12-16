@@ -1,0 +1,208 @@
+{
+  "lineId": "act1_tessa_006",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "083dd3e53af964acc1b2be34e5e769eb9e0a26f70cdb2f8395dfafea34a24048",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e316cb340ec2c3f49f1e13467de0c84b86c9627fdcc4ff8a00bd86b0e91320d7",
+    "listCostUsd": 0.00165875,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:57:27.870Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "News",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 273,
+      "word": "travels",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 690,
+      "word": "fast",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 928,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1345,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1524,
+      "word": "fog.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1703,
+      "word": "Yes,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1882,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2001,
+      "word": "oversee",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2418,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2776,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3014,
+      "word": "Military",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3491,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3670,
+      "word": "Gold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3908,
+      "word": "Rush",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4146,
+      "word": "Antiquities—which",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5100,
+      "word": "currently",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5637,
+      "word": "means",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5935,
+      "word": "doing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6233,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6412,
+      "word": "job",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6591,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6710,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7008,
+      "word": "archivists",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7604,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7902,
+      "word": "Washington",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8498,
+      "word": "trims",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8796,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8975,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9213,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9511,
+      "word": "masonry",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9928,
+      "word": "budget.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10286,
+      "word": "State",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10584,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10822,
+      "word": "questions",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11359,
+      "word": "concisely,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11896,
+      "word": "Nancy.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12234,
+      "mouthShape": "REST"
+    }
+  ]
+}

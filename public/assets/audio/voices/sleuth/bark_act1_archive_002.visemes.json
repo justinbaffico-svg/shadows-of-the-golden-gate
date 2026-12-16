@@ -1,0 +1,193 @@
+{
+  "lineId": "bark_act1_archive_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "90b51e55d762a98588f65f432da24bb00097bfef5f1b27cfdf684e858c13f4d9",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "20b95cb6bd691622d7c8416da43cc2c774226a46bf7e5255a2810db3c4babcae",
+    "listCostUsd": 0.00183425,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:04:01.741Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Torn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 283,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 531,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 841,
+      "word": "Lobos",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1151,
+      "word": "telegraph",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1709,
+      "word": "strips",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "laid",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "warm",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "archival",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "lightbox.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "Once",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4499,
+      "word": "align",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4809,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4995,
+      "word": "paper",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "fibers",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5677,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5863,
+      "word": "apply",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6359,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6669,
+      "word": "Wig-Wag",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7041,
+      "word": "cipher",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7413,
+      "word": "disc,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7661,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7909,
+      "word": "garrison",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8405,
+      "word": "message",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8839,
+      "word": "will",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9087,
+      "word": "read",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9335,
+      "word": "loud",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9583,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9769,
+      "word": "clear.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10119,
+      "mouthShape": "REST"
+    }
+  ]
+}

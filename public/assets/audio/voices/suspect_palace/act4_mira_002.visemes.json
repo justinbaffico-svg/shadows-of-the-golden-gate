@@ -1,0 +1,193 @@
+{
+  "lineId": "act4_mira_002",
+  "speakerId": "suspect_palace",
+  "ttsContentHash": "f2ad194fbe3df7a279f6061b1951c5b50cebca179a897212c7a2462772bc4a03",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "3df95104e028a45300920aeb18c355ddb99f997e4673c5bd12ab6188310b9a32",
+    "listCostUsd": 0.0036795,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T06:16:09.159Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "...Cut",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 214,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 393,
+      "word": "lagoon",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 751,
+      "word": "teleprompter,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1466,
+      "word": "crew,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1704,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1883,
+      "word": "lighting",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2360,
+      "word": "bus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2539,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2658,
+      "word": "still",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2956,
+      "word": "washing",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3373,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3552,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3731,
+      "word": "travertine",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4327,
+      "word": "urns.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4565,
+      "word": "Oh!",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4684,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4922,
+      "word": "who",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5101,
+      "word": "traded",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5459,
+      "word": "cable",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5757,
+      "word": "cars",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5995,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6174,
+      "word": "Cerebral",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6651,
+      "word": "Valley.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7009,
+      "word": "You",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7188,
+      "word": "must",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7426,
+      "word": "be",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7545,
+      "word": "Prof.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7783,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8200,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8856,
+      "word": "analog",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9214,
+      "word": "detective—Nancy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10049,
+      "word": "Drew,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10287,
+      "word": "right?",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10625,
+      "mouthShape": "REST"
+    }
+  ]
+}

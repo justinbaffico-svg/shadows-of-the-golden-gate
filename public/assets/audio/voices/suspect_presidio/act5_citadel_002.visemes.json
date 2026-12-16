@@ -1,0 +1,193 @@
+{
+  "lineId": "act5_citadel_002",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "8c36a3b0730b792e13bb074a4f12baf37b6f445b191a25143cee68ee2614a62e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "2670f46bb7c92d55ca3f785077b29e6739fe62d351decd51fee5eca47af5b257",
+    "listCostUsd": 0.001552,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:03:42.531Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Don't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 319,
+      "word": "touch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 603,
+      "word": "another",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1001,
+      "word": "step,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1229,
+      "word": "Nancy!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1513,
+      "word": "Something's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2139,
+      "word": "wrong",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2423,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2651,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3277,
+      "word": "cursed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3618,
+      "word": "counterweight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4357,
+      "word": "rack—the",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4755,
+      "word": "moment",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5096,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5210,
+      "word": "touched",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5608,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5779,
+      "word": "assay",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6063,
+      "word": "casket,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6404,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6575,
+      "word": "outer",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6859,
+      "word": "moat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7087,
+      "word": "portcullis",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7656,
+      "word": "dropped",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8054,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8168,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8282,
+      "word": "sleeve",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8623,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8794,
+      "word": "bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8965,
+      "word": "tidewater",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9477,
+      "word": "started",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9875,
+      "word": "pouring",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10273,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10501,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10672,
+      "word": "cistern!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11110,
+      "mouthShape": "REST"
+    }
+  ]
+}

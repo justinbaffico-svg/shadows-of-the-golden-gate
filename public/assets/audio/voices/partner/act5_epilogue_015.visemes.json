@@ -1,0 +1,143 @@
+{
+  "lineId": "act5_epilogue_015",
+  "speakerId": "partner",
+  "ttsContentHash": "54efac3045b4d6fbe9541a4fdc2d7d35773e37feb8e43d3c200bbc924f911ad4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "26a1983e6d1762e5f24f95acbe1a58597a4f337dda819f1808c1fbd17c152f5f",
+    "listCostUsd": 0.0016275,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:03:50.820Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Seriously—an",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 697,
+      "word": "1861",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 938,
+      "word": "Columbiad",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1480,
+      "word": "bore-sight,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2022,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2203,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2444,
+      "word": "Edison",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2805,
+      "word": "bipolar",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3226,
+      "word": "dynamos,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3647,
+      "word": "AND",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3828,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3948,
+      "word": "buried",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4309,
+      "word": "1859",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4550,
+      "word": "brick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4851,
+      "word": "Citadel?",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5272,
+      "word": "Save",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5513,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5814,
+      "word": "sketch",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6175,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6295,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6536,
+      "word": "notebook",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7018,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7199,
+      "word": "me,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7319,
+      "word": "Nancy!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7660,
+      "mouthShape": "REST"
+    }
+  ]
+}

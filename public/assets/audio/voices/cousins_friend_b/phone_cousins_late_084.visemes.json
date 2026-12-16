@@ -1,0 +1,218 @@
+{
+  "lineId": "phone_cousins_late_084",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "156f6a040fe0670e3f594390ace073b033c8e4e016cfb3a287e90cebdda8ad6c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "30ddd1bad010b7752cc0b2e2db7b9d792a4402168758c0c37ab564ca45b15279",
+    "listCostUsd": 0.003381,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-12-14T17:09:46.742Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Keep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 281,
+      "word": "brisk",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 588,
+      "word": "throttle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1079,
+      "word": "headway",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1509,
+      "word": "rather",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1877,
+      "word": "than",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2123,
+      "word": "slowing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2553,
+      "word": "down—at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2921,
+      "word": "low",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "throttle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3596,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3780,
+      "word": "eastward",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4271,
+      "word": "set",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4455,
+      "word": "shoves",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4823,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5007,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5191,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5375,
+      "word": "center",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5743,
+      "word": "buoy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5989,
+      "word": "line!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "Angle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6542,
+      "word": "slightly",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7033,
+      "word": "port-west",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7524,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7647,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7893,
+      "word": "true",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8139,
+      "word": "ground",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8507,
+      "word": "course",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8875,
+      "word": "threads",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9305,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9796,
+      "word": "north",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10103,
+      "word": "between",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10533,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10717,
+      "word": "western",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11147,
+      "word": "searchlight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11822,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12006,
+      "word": "eastern",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12436,
+      "word": "patrol",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12804,
+      "word": "sweep.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13151,
+      "mouthShape": "REST"
+    }
+  ]
+}

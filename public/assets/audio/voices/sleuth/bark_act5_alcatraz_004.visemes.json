@@ -1,0 +1,128 @@
+{
+  "lineId": "bark_act5_alcatraz_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "270f9727d932b4188f7de5e487962eea1380efea3e57408d72dae03317d40c9e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "fcd07e1e2c099fc42db6e596d8c7f87eaf3ae98a212c145cd5e4377fb3374ee8",
+    "listCostUsd": 0.00118775,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:06:38.081Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 159,
+      "word": "1939",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 407,
+      "word": "industrial",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "rotary",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "synchroscope—close",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2701,
+      "word": "breaker",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "anywhere",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "twelve",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "o'clock",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "phase-zero",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5367,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5553,
+      "word": "generator",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "torque",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "will",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6731,
+      "word": "buck",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7227,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7351,
+      "word": "mule.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7639,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "lineId": "act5_epilogue_004",
+  "speakerId": "client",
+  "ttsContentHash": "9200ba1d52e6adb4d6b4d69a4ec38849813daad079fe5a9d11b30c2c29cdd923",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "72ea034f65237e4d1384f9dc3196c88774ac0b425c20196057078206e82eda20",
+    "listCostUsd": 0.00131025,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:03:48.959Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Half",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 288,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 415,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 605,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1174,
+      "word": "has",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1364,
+      "word": "been",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1617,
+      "word": "ringing",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2060,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2250,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2630,
+      "word": "bell",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2883,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3010,
+      "word": "phoning",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3453,
+      "word": "since",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3769,
+      "word": "dawn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4022,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4149,
+      "word": "thank",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4465,
+      "word": "you,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4655,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4782,
+      "word": "dear.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5035,
+      "word": "What",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5288,
+      "word": "would",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5604,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5794,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6047,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6174,
+      "word": "catch",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6490,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6617,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6744,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7124,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7377,
+      "word": "flight",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7757,
+      "word": "home",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8010,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8137,
+      "word": "Riverview?",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8746,
+      "mouthShape": "REST"
+    }
+  ]
+}

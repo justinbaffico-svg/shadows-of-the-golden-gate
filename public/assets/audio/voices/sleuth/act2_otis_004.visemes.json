@@ -1,0 +1,153 @@
+{
+  "lineId": "act2_otis_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "2cda7df066a1e8ed76020c9227a6588b538a4df8e0b70678a4660d5cca96bacf",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "516ee73ea7d6dc1c844c639633e2078e4c91d10ccf28e2a1584e1499f39e689c",
+    "listCostUsd": 0.00118775,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T06:59:03.835Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Rumor",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 339,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 582,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 704,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 947,
+      "word": "43",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1069,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1191,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1313,
+      "word": "veteran",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1738,
+      "word": "Gripman",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2163,
+      "word": "never",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2467,
+      "word": "turns",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2771,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3014,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3136,
+      "word": "Coco",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3379,
+      "word": "Fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3561,
+      "word": "Sourdough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4108,
+      "word": "Crisp",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4412,
+      "word": "Bar",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4594,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4716,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4838,
+      "word": "foggy",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5142,
+      "word": "shift.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5446,
+      "word": "Care",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5689,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5811,
+      "word": "split",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6115,
+      "word": "one?",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6337,
+      "mouthShape": "REST"
+    }
+  ]
+}

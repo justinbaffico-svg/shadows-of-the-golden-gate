@@ -1,0 +1,133 @@
+{
+  "lineId": "act3_seacave_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "0560745e133ae9899376740e780e0ae3c605b7ff99148a8417a7438cf8d92502",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "08e7400180194d19699dd005792392e2cf87a3c5309c0ed034b98294650e2be8",
+    "listCostUsd": 0.00143625,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:02:13.140Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Seventeen,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 572,
+      "word": "eleven,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 930,
+      "word": "twenty-three,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1586,
+      "word": "thirteen,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2063,
+      "word": "nineteen—and",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2719,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2898,
+      "word": "Sea-Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3375,
+      "word": "Ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3613,
+      "word": "has",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3792,
+      "word": "been",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4030,
+      "word": "riding",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4388,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4746,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4925,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5283,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5521,
+      "word": "Oracle's",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5998,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6296,
+      "word": "escapement",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6892,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7071,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7309,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7428,
+      "word": "century!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7885,
+      "mouthShape": "REST"
+    }
+  ]
+}

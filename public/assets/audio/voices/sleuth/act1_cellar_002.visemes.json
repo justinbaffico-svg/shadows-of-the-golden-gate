@@ -1,0 +1,128 @@
+{
+  "lineId": "act1_cellar_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "214917f240191923a33f2667179a1d1c9b616d6f18dedcf9b18bd59f4bca7d66",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "6db25d433bd8e988dd3fa3f008d3d5758f020ed8b4a8a65f3a5b27246b32f1d8",
+    "listCostUsd": 0.0023725,
+    "truePeakDbtp": -2.6,
+    "synthesizedAtIso": "2026-11-16T06:40:04.073Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Time",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 278,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 400,
+      "word": "keep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 643,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 765,
+      "word": "end",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 947,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1069,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1251,
+      "word": "bargain:",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1676,
+      "word": "twenty",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2041,
+      "word": "beveled",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2466,
+      "word": "shards,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2831,
+      "word": "four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3074,
+      "word": "lead-came",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3560,
+      "word": "quadrants,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4107,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4289,
+      "word": "zero",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4532,
+      "word": "matching",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5018,
+      "word": "colors",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5383,
+      "word": "sharing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5808,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5930,
+      "word": "border.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6335,
+      "mouthShape": "REST"
+    }
+  ]
+}

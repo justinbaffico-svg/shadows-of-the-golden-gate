@@ -1,0 +1,133 @@
+{
+  "lineId": "act5_powerhouse_001",
+  "speakerId": "suspect_wharf",
+  "ttsContentHash": "0773340808971d8461825e7c5a0336d5d91fa6062cf6faf6e0652217081f496f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e931fd340ab26f87c97ab44c89ed2411cace26fd274a30d4a2d49eb832b59b07",
+    "listCostUsd": 0.0018885,
+    "truePeakDbtp": -3.2,
+    "synthesizedAtIso": "2026-12-14T17:01:31.845Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 336,
+      "word": "bell",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 577,
+      "word": "buoys",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 878,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 998,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1239,
+      "word": "soup",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1480,
+      "word": "without",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1901,
+      "word": "scraping",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2383,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2503,
+      "word": "single",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2864,
+      "word": "barnacle.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3346,
+      "word": "Otis",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3587,
+      "word": "wasn't",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3948,
+      "word": "kidding,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4369,
+      "word": "kid.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4550,
+      "word": "You've",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4911,
+      "word": "got",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5092,
+      "word": "salt",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5333,
+      "word": "water",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5634,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5754,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5995,
+      "word": "veins!",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6336,
+      "mouthShape": "REST"
+    }
+  ]
+}

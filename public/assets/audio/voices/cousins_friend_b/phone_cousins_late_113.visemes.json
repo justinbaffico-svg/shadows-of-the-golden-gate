@@ -1,0 +1,188 @@
+{
+  "lineId": "phone_cousins_late_113",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "d1f3cea1b771544191987349182d004e416eaaa0f98ed2a81f46a1b7725a2e20",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "02ab6220b21f8823bfa2674dea422274a449abf5d0b48ad831f7e086d133d286",
+    "listCostUsd": 0.00127125,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:12:21.750Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "She",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 216,
+      "word": "bolted",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 577,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 758,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 939,
+      "word": "red-brick",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1421,
+      "word": "colonnade",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1963,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2204,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2324,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2625,
+      "word": "caliper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3046,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3227,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3347,
+      "word": "park",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3588,
+      "word": "ranger",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3949,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4250,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4611,
+      "word": "her!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4792,
+      "word": "You've",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5153,
+      "word": "got",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5334,
+      "word": "twenty",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5695,
+      "word": "minutes",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6116,
+      "word": "clean",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6417,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6537,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6718,
+      "word": "Military",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7200,
+      "word": "Archive",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7621,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7802,
+      "word": "Battery",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8223,
+      "word": "Overlook,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8705,
+      "word": "Nancy—make",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9247,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9548,
+      "word": "second",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9909,
+      "word": "count!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10250,
+      "mouthShape": "REST"
+    }
+  ]
+}

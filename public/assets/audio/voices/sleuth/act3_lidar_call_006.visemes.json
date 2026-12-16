@@ -1,0 +1,143 @@
+{
+  "lineId": "act3_lidar_call_006",
+  "speakerId": "sleuth",
+  "ttsContentHash": "78d911e6275c1621eac49d453dae7b382b89ae7483918bd8bb640672406e84df",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "4efe3ba91fef25c1a4a4d1c77ee722d84827c5a333858644946e0654fcfaecae",
+    "listCostUsd": 0.00145025,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:59:59.404Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 157,
+      "word": "recovered",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 704,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 886,
+      "word": "Vance's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1311,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1554,
+      "word": "Sea-Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2040,
+      "word": "Ring—and",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2465,
+      "word": "pulled",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2830,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2952,
+      "word": "prototype",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3499,
+      "word": "neural",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3864,
+      "word": "vision",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4229,
+      "word": "board",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4533,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4715,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4837,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5019,
+      "word": "Oracle",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5384,
+      "word": "stamped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5809,
+      "word": "'Pythia",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6234,
+      "word": "AI",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6356,
+      "word": "Marina",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6721,
+      "word": "Lab,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6903,
+      "word": "Rev",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7085,
+      "word": "4B.'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7307,
+      "mouthShape": "REST"
+    }
+  ]
+}

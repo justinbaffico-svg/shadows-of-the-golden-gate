@@ -1,0 +1,148 @@
+{
+  "lineId": "act5_powerhouse_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "0576da5605fd9c35242372a4a44fa4e530d8bdcdf00e6d37b81841060508d7ae",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "6e1e7a72307aaf45cc8f560125b37053e10b0f51d2bd66acf4d40cb3a9e27f27",
+    "listCostUsd": 0.00133025,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:04:00.586Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Got",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 214,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 393,
+      "word": "400-amp",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 751,
+      "word": "fuse",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 989,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1168,
+      "word": "exciter",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "handle!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1943,
+      "word": "Pull",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2181,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2419,
+      "word": "outside",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2836,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3015,
+      "word": "searchlight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3671,
+      "word": "sweep",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3969,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4148,
+      "word": "hail",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4386,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4565,
+      "word": "Coast",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4863,
+      "word": "Guard,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5161,
+      "word": "Dante—I'm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5638,
+      "word": "bringing",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6115,
+      "word": "Alcatraz's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6711,
+      "word": "1939",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6949,
+      "word": "powerhouse",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7545,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7783,
+      "word": "online.",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8181,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "lineId": "act4_mira_022",
+  "speakerId": "suspect_palace",
+  "ttsContentHash": "0da92f6dcb33ecd54ea868c7b982ef4552d44b1f6915d44e4866ff048cc6a27e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f7c34c0b8a18d1b48358175609df5b34f1fac91fc17eb3c0eaea7c888b5a999d",
+    "listCostUsd": 0.0019555,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:03:29.843Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "As",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 158,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 342,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 526,
+      "word": "Castellanos,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1201,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1324,
+      "word": "great-grandfather's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2429,
+      "word": "Pacific",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2859,
+      "word": "Heights",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3289,
+      "word": "steamships",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3903,
+      "word": "stopped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4333,
+      "word": "feuding",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4763,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5009,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5255,
+      "word": "43",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5378,
+      "word": "rum-runners",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5992,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6360,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6544,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6912,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7158,
+      "word": "Bridge",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7526,
+      "word": "had",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7710,
+      "word": "paint",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8017,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8140,
+      "word": "it.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8263,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8447,
+      "word": "if",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8570,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8816,
+      "word": "LiDAR",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9123,
+      "word": "caught",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9491,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9614,
+      "word": "federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10044,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10535,
+      "word": "SUV",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10719,
+      "word": "rack...",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10965,
+      "word": "shouldn't",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11517,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11701,
+      "word": "be",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11824,
+      "word": "asking",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12192,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12315,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12622,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13113,
+      "word": "who",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 13297,
+      "word": "drove",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13604,
+      "word": "it?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13767,
+      "mouthShape": "REST"
+    }
+  ]
+}

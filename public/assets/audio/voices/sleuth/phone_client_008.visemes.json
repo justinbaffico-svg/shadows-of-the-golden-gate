@@ -1,0 +1,138 @@
+{
+  "lineId": "phone_client_008",
+  "speakerId": "sleuth",
+  "ttsContentHash": "1c35ec5e34f66ee5fd247b0070cf92498af3864b30b1c6b4e1a7fb148e018a31",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b7e08bb6d1286be991f7d47efc99e0eebbfabae2cbf199f26598c78ae9ae6df5",
+    "listCostUsd": 0.00092175,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:08:01.006Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I'm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 221,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 469,
+      "word": "relieved",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 965,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "only",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1523,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "sprained",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "wrist,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "Prof.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2701,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "Hawthorne!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "Can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4065,
+      "word": "tell",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "everything",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5243,
+      "word": "remember",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5987,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "midnight",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6669,
+      "word": "break-in?",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7143,
+      "mouthShape": "REST"
+    }
+  ]
+}

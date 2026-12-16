@@ -1,0 +1,183 @@
+{
+  "lineId": "phone_client_018",
+  "speakerId": "sleuth",
+  "ttsContentHash": "a0b9d177d4e0c7ecfe24d8abda5da122839717e7a361ccde18dd077970ad3feb",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b744ca2c661df082ad4552ab01ec0bd820b30c0635bfe46bef4f26e6a6e359bc",
+    "listCostUsd": 0.00157375,
+    "truePeakDbtp": -2.6,
+    "synthesizedAtIso": "2026-11-16T07:09:00.781Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Eleanor,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 465,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 588,
+      "word": "drained",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1018,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1202,
+      "word": "Sutro",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1509,
+      "word": "Baths",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1816,
+      "word": "cave",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2062,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2246,
+      "word": "found",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2553,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2737,
+      "word": "Vance's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3167,
+      "word": "copper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3535,
+      "word": "chest",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3842,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4088,
+      "word": "September",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4640,
+      "word": "6,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4763,
+      "word": "1907—she",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5193,
+      "word": "hid",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5377,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5561,
+      "word": "Sea-Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6052,
+      "word": "Ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6298,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6666,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6850,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7218,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7464,
+      "word": "Oracle",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7832,
+      "word": "hours",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8139,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8507,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8691,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8998,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9305,
+      "word": "burned!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9713,
+      "mouthShape": "REST"
+    }
+  ]
+}

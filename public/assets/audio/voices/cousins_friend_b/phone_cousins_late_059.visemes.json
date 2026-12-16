@@ -1,0 +1,198 @@
+{
+  "lineId": "phone_cousins_late_059",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "487d136e0f87e764c3b78cd887c5db20dbb8a8b232d30cf30f1901bfd9f5b872",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "2b617a249ac00864f4cecbf1560f4f88eafb6df145c6461ebfe070b7b55623b8",
+    "listCostUsd": 0.0042695,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-12-14T17:08:08.042Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Step",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 281,
+      "word": "two:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 465,
+      "word": "raise",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 772,
+      "word": "Noise-Floor",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1386,
+      "word": "Gain",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1632,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1755,
+      "word": "+24",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1878,
+      "word": "dB,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2001,
+      "word": "tune",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2247,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2431,
+      "word": "Voice-Rejection",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3290,
+      "word": "Notch",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3597,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3720,
+      "word": "200",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3904,
+      "word": "Hz,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4027,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4211,
+      "word": "select",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4579,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4763,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5254,
+      "word": "Battery",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5684,
+      "word": "Overlook",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6175,
+      "word": "reference",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6727,
+      "word": "profile—matching",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7648,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7832,
+      "word": "eucalyptus",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8446,
+      "word": "wind",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8692,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8876,
+      "word": "58.27",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9122,
+      "word": "Hz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9245,
+      "word": "B-flat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9552,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9920,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10166,
+      "word": "South",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10473,
+      "word": "Tower",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10780,
+      "word": "horn!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11066,
+      "mouthShape": "REST"
+    }
+  ]
+}

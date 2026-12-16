@@ -1,0 +1,158 @@
+{
+  "lineId": "phone_cousins_late_114",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "1717903229e85bede98ad7991c7b373c256c186404d027f440e55cdabf6ce5ee",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "bccc35c1f84b76058a89c768138d0e3ce700587b6796a9751c8f86cbe8c60199",
+    "listCostUsd": 0.00148525,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:12:21.819Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "My",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 154,
+      "word": "cousin's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 631,
+      "word": "roommate",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1108,
+      "word": "catered",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1525,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1704,
+      "word": "Bellamy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2121,
+      "word": "family",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2479,
+      "word": "mansion",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2896,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3015,
+      "word": "Broadway",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3492,
+      "word": "last",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3730,
+      "word": "month—apparently",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4624,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4862,
+      "word": "Bellamy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5279,
+      "word": "mortgaged",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5816,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5995,
+      "word": "trust's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6412,
+      "word": "last",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6650,
+      "word": "Marina",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7008,
+      "word": "parcel",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7366,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7485,
+      "word": "lease",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7783,
+      "word": "GPU",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7962,
+      "word": "clusters",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8439,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8618,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8976,
+      "word": "AI!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9135,
+      "mouthShape": "REST"
+    }
+  ]
+}

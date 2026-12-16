@@ -1,0 +1,73 @@
+{
+  "lineId": "act2_fort_018",
+  "speakerId": "sleuth",
+  "ttsContentHash": "09b86276424c1578a73a04fa913fd6a1830880d697a05fcb2e11448ccb784546",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9236c5ca47e1b45ef2a252be4e704716bba30f7147eb38c9070db6d837b65c8b",
+    "listCostUsd": 0.00055425,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T06:58:40.592Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hey—who's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 490,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 661,
+      "word": "there",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 945,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1059,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1230,
+      "word": "munition",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1685,
+      "word": "arch?!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1913,
+      "word": "Wait—hold",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2368,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2596,
+      "word": "grate—!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2920,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "n": 2,
+    "mode": "amateur",
+    "view": "world",
+    "trial": "trip",
+    "hotspot": "hotspot_3e_puzzle_substation_sheave_tensioner",
+    "focus": "hotspot_3e_puzzle_substation_sheave_tensioner",
+    "immediate": {
+      "failure": true,
+      "afterBack": true,
+      "cinematic": "S1"
+    },
+    "retried": true
+  },
+  {
+    "n": 2,
+    "mode": "amateur",
+    "view": "world",
+    "trial": "solve",
+    "hotspot": "hotspot_3e_puzzle_substation_sheave_tensioner",
+    "focus": "hotspot_3e_puzzle_substation_sheave_tensioner",
+    "solved": true
+  },
+  {
+    "n": 2,
+    "mode": "master",
+    "view": "world",
+    "trial": "trip",
+    "hotspot": "hotspot_3e_puzzle_substation_sheave_tensioner",
+    "focus": "hotspot_3e_puzzle_substation_sheave_tensioner",
+    "immediate": {
+      "failure": true,
+      "afterBack": true,
+      "cinematic": "S1"
+    },
+    "retried": true
+  },
+  {
+    "n": 2,
+    "mode": "master",
+    "view": "world",
+    "trial": "solve",
+    "hotspot": "hotspot_3e_puzzle_substation_sheave_tensioner",
+    "focus": "hotspot_3e_puzzle_substation_sheave_tensioner",
+    "solved": true
+  },
+  {
+    "n": 1,
+    "mode": "amateur",
+    "view": "world",
+    "trial": "controls",
+    "hotspot": "hotspot_1d_puzzle_01_victorian_fuse_box",
+    "focus": "hotspot_1d_puzzle_01_victorian_fuse_box",
+    "left": "Parlor Sconces switch\non Riser A, live",
+    "right": "Parlor Sconces switch\non Riser B, live"
+  },
+  {
+    "n": 1,
+    "mode": "master",
+    "view": "world",
+    "trial": "controls",
+    "hotspot": "hotspot_1d_puzzle_01_victorian_fuse_box",
+    "focus": "hotspot_1d_puzzle_01_victorian_fuse_box",
+    "left": "Parlor Sconces switch\non Riser A, live",
+    "right": "Parlor Sconces switch\non Riser B, live"
+  },
+  {
+    "n": 21,
+    "mode": "amateur",
+    "view": "world",
+    "trial": "controls",
+    "hotspot": "hotspot_3d_puzzle_clipper_ship_safe",
+    "focus": "hotspot_3d_puzzle_clipper_ship_safe",
+    "windowChanges": true,
+    "windowResets": true,
+    "reference": "Three semaphore pennants read PORT · STARBOARD · PORT. Shipboard bells mark half-hours within each four-hour watch.\n\n1851 watch log\n\n1. 6 bells of the Middle watch · PORT pennant\n\n2. 4 bells of the Forenoon watch · STARBOARD pennant\n\n3. 4 bells of the First watch · PORT pennant\n\nWatch\tBegins\tBells → dial\nMiddle watch\t0:00\t6 bells → 3\nForenoon watch\t8:00\t4 bells → 10\nFirst watch\t20:00\t4 bells → 22"
+  },
+  {
+    "n": 21,
+    "mode": "master",
+    "view": "world",
+    "trial": "controls",
+    "hotspot": "hotspot_3d_puzzle_clipper_ship_safe",
+    "focus": "hotspot_3d_puzzle_clipper_ship_safe",
+    "windowChanges": true,
+    "windowResets": true,
+    "reference": "Three semaphore pennants read PORT · STARBOARD · PORT. Shipboard bells mark half-hours within each four-hour watch.\n\n1851 watch log\n\n1. 6 bells of the Middle watch · PORT pennant\n\n2. 4 bells of the Forenoon watch · STARBOARD pennant\n\n3. 4 bells of the First watch · PORT pennant\n\nStanding orders: Middle 00:00–04:00; Morning 04:00–08:00; Forenoon 08:00–12:00; Afternoon 12:00–16:00; Dog watches 16:00–20:00; First 20:00–24:00. The brass dial records the twenty-four-hour clock."
+  }
+]

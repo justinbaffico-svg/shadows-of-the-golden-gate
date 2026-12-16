@@ -1,0 +1,884 @@
+[
+  {
+    "file": "5a1_lands_end_terrace-01-wide-day.jpg",
+    "zone": "zone_5a1_lands_end_terrace",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      0.59,
+      13.62,
+      4.77
+    ],
+    "look": [
+      16.84,
+      13.3,
+      4.04
+    ],
+    "triangles": 102734,
+    "drawCalls": 78
+  },
+  {
+    "file": "5a1_lands_end_terrace-02-sight-a-day.jpg",
+    "zone": "zone_5a1_lands_end_terrace",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      70.2,
+      16.14,
+      -23.4
+    ],
+    "look": [
+      -56.2,
+      13.3,
+      9.45
+    ],
+    "triangles": 106302,
+    "drawCalls": 76
+  },
+  {
+    "file": "5a1_lands_end_terrace-03-sight-b-day.jpg",
+    "zone": "zone_5a1_lands_end_terrace",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      -56.2,
+      13.62,
+      9.45
+    ],
+    "look": [
+      70.2,
+      15.82,
+      -23.4
+    ],
+    "triangles": 106806,
+    "drawCalls": 84
+  },
+  {
+    "file": "5a1_lands_end_terrace-04-cross-day.jpg",
+    "zone": "zone_5a1_lands_end_terrace",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      70.2,
+      16.14,
+      21.6
+    ],
+    "look": [
+      16.84,
+      13.3,
+      4.04
+    ],
+    "triangles": 106302,
+    "drawCalls": 76
+  },
+  {
+    "file": "5a1_lands_end_terrace-05-junction-day.jpg",
+    "zone": "zone_5a1_lands_end_terrace",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      16.84,
+      13.62,
+      5.61
+    ],
+    "look": [
+      15.65,
+      12.15,
+      4.35
+    ],
+    "triangles": 101302,
+    "drawCalls": 61
+  },
+  {
+    "file": "5a1_lands_end_terrace-06-door-day.jpg",
+    "zone": "zone_5a1_lands_end_terrace",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      -5.32,
+      13.62,
+      -4.69
+    ],
+    "look": [
+      -5.5,
+      13.1,
+      -7.72
+    ],
+    "triangles": 102130,
+    "drawCalls": 58
+  },
+  {
+    "file": "5a1_lands_end_terrace-07-wide-night.jpg",
+    "zone": "zone_5a1_lands_end_terrace",
+    "time": "night",
+    "tier": "laptop",
+    "eye": [
+      0.59,
+      13.62,
+      4.77
+    ],
+    "look": [
+      16.84,
+      13.3,
+      4.04
+    ],
+    "triangles": 102976,
+    "drawCalls": 79
+  },
+  {
+    "file": "5a1_lands_end_terrace-08-sight-a-night.jpg",
+    "zone": "zone_5a1_lands_end_terrace",
+    "time": "night",
+    "tier": "laptop",
+    "eye": [
+      70.2,
+      16.14,
+      -23.4
+    ],
+    "look": [
+      -56.2,
+      13.3,
+      9.45
+    ],
+    "triangles": 106544,
+    "drawCalls": 77
+  },
+  {
+    "file": "5a2_sutro_baths_ruins-01-wide-day.jpg",
+    "zone": "zone_5a2_sutro_baths_ruins",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      25.8,
+      1.62,
+      -31.1
+    ],
+    "look": [
+      26.7,
+      1.3,
+      -28.1
+    ],
+    "triangles": 107062,
+    "drawCalls": 70
+  },
+  {
+    "file": "5a2_sutro_baths_ruins-02-sight-a-day.jpg",
+    "zone": "zone_5a2_sutro_baths_ruins",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      -6.1,
+      11.82,
+      -12.1
+    ],
+    "look": [
+      40.6,
+      1.3,
+      -33.6
+    ],
+    "triangles": 110902,
+    "drawCalls": 89
+  },
+  {
+    "file": "5a2_sutro_baths_ruins-03-sight-b-day.jpg",
+    "zone": "zone_5a2_sutro_baths_ruins",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      40.6,
+      1.62,
+      -33.6
+    ],
+    "look": [
+      -6.1,
+      11.5,
+      -12.1
+    ],
+    "triangles": 105230,
+    "drawCalls": 70
+  },
+  {
+    "file": "5a2_sutro_baths_ruins-04-cross-day.jpg",
+    "zone": "zone_5a2_sutro_baths_ruins",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      12.8,
+      0,
+      -44.7
+    ],
+    "look": [
+      26.7,
+      1.3,
+      -28.1
+    ],
+    "triangles": 111002,
+    "drawCalls": 91
+  },
+  {
+    "file": "5a2_sutro_baths_ruins-05-junction-day.jpg",
+    "zone": "zone_5a2_sutro_baths_ruins",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      25.8,
+      1.62,
+      -19.3
+    ],
+    "look": [
+      24.28,
+      0.15,
+      -18.41
+    ],
+    "triangles": 100978,
+    "drawCalls": 58
+  },
+  {
+    "file": "5a2_sutro_baths_ruins-06-door-day.jpg",
+    "zone": "zone_5a2_sutro_baths_ruins",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      40.6,
+      1.62,
+      -24.1
+    ],
+    "look": [
+      44,
+      0.74,
+      -24.2
+    ],
+    "triangles": 96498,
+    "drawCalls": 71
+  },
+  {
+    "file": "5a2_sutro_baths_ruins-07-wide-night.jpg",
+    "zone": "zone_5a2_sutro_baths_ruins",
+    "time": "night",
+    "tier": "laptop",
+    "eye": [
+      25.8,
+      1.62,
+      -31.1
+    ],
+    "look": [
+      26.7,
+      1.3,
+      -28.1
+    ],
+    "triangles": 107290,
+    "drawCalls": 71
+  },
+  {
+    "file": "5a2_sutro_baths_ruins-08-sight-a-night.jpg",
+    "zone": "zone_5a2_sutro_baths_ruins",
+    "time": "night",
+    "tier": "laptop",
+    "eye": [
+      -6.1,
+      11.82,
+      -12.1
+    ],
+    "look": [
+      40.6,
+      1.3,
+      -33.6
+    ],
+    "triangles": 111130,
+    "drawCalls": 90
+  },
+  {
+    "file": "5a3_basalt_sea_cave-01-wide-day.jpg",
+    "zone": "zone_5a3_basalt_sea_cave",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      44.8,
+      1.26,
+      -24.1
+    ],
+    "look": [
+      53.14,
+      0.94,
+      -23.82
+    ],
+    "triangles": 8854,
+    "drawCalls": 45
+  },
+  {
+    "file": "5a3_basalt_sea_cave-02-sight-a-day.jpg",
+    "zone": "zone_5a3_basalt_sea_cave",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      60.6,
+      1.26,
+      -26.2
+    ],
+    "look": [
+      44.8,
+      0.94,
+      -23.6
+    ],
+    "triangles": 9350,
+    "drawCalls": 48
+  },
+  {
+    "file": "5a3_basalt_sea_cave-03-sight-b-day.jpg",
+    "zone": "zone_5a3_basalt_sea_cave",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      44.8,
+      1.26,
+      -23.6
+    ],
+    "look": [
+      60.6,
+      0.94,
+      -26.2
+    ],
+    "triangles": 8854,
+    "drawCalls": 45
+  },
+  {
+    "file": "5a3_basalt_sea_cave-04-cross-day.jpg",
+    "zone": "zone_5a3_basalt_sea_cave",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      60.06,
+      1.26,
+      -22.09
+    ],
+    "look": [
+      53.14,
+      0.94,
+      -23.82
+    ],
+    "triangles": 9350,
+    "drawCalls": 48
+  },
+  {
+    "file": "5a3_basalt_sea_cave-05-junction-day.jpg",
+    "zone": "zone_5a3_basalt_sea_cave",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      53.14,
+      1.26,
+      -23.25
+    ],
+    "look": [
+      53.14,
+      -0.21,
+      -21.4
+    ],
+    "triangles": 6978,
+    "drawCalls": 31
+  },
+  {
+    "file": "5a3_basalt_sea_cave-06-door-day.jpg",
+    "zone": "zone_5a3_basalt_sea_cave",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      46.8,
+      1.26,
+      -23.82
+    ],
+    "look": [
+      44,
+      0.74,
+      -24.2
+    ],
+    "triangles": 7358,
+    "drawCalls": 31
+  },
+  {
+    "file": "5a3_basalt_sea_cave-07-wide-night.jpg",
+    "zone": "zone_5a3_basalt_sea_cave",
+    "time": "night",
+    "tier": "laptop",
+    "eye": [
+      44.8,
+      1.26,
+      -24.1
+    ],
+    "look": [
+      53.14,
+      0.94,
+      -23.82
+    ],
+    "triangles": 9070,
+    "drawCalls": 45
+  },
+  {
+    "file": "5a3_basalt_sea_cave-08-sight-a-night.jpg",
+    "zone": "zone_5a3_basalt_sea_cave",
+    "time": "night",
+    "tier": "laptop",
+    "eye": [
+      60.6,
+      1.26,
+      -26.2
+    ],
+    "look": [
+      44.8,
+      0.94,
+      -23.6
+    ],
+    "triangles": 9566,
+    "drawCalls": 48
+  },
+  {
+    "file": "x01-coast-trail-west-day.jpg",
+    "zone": "zone_5a1_lands_end_terrace",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      -30,
+      10.92,
+      -10.6
+    ],
+    "look": [
+      -52,
+      8,
+      -13.5
+    ],
+    "triangles": 90906,
+    "drawCalls": 42
+  },
+  {
+    "file": "x01-coast-trail-west-night.jpg",
+    "zone": "zone_5a1_lands_end_terrace",
+    "time": "night",
+    "tier": "laptop",
+    "eye": [
+      -30,
+      10.92,
+      -10.6
+    ],
+    "look": [
+      -52,
+      8,
+      -13.5
+    ],
+    "triangles": 91148,
+    "drawCalls": 43
+  },
+  {
+    "file": "x02-coast-trail-east-day.jpg",
+    "zone": "zone_5a1_lands_end_terrace",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      -52,
+      9.48,
+      -12.6
+    ],
+    "look": [
+      -30,
+      10.5,
+      -11
+    ],
+    "triangles": 106806,
+    "drawCalls": 84
+  },
+  {
+    "file": "x02-coast-trail-east-night.jpg",
+    "zone": "zone_5a1_lands_end_terrace",
+    "time": "night",
+    "tier": "laptop",
+    "eye": [
+      -52,
+      9.48,
+      -12.6
+    ],
+    "look": [
+      -30,
+      10.5,
+      -11
+    ],
+    "triangles": 107048,
+    "drawCalls": 85
+  },
+  {
+    "file": "x03-west-overlook-day.jpg",
+    "zone": "zone_5a1_lands_end_terrace",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      -56,
+      9.48,
+      -15.6
+    ],
+    "look": [
+      -20,
+      -2,
+      -40
+    ],
+    "triangles": 106250,
+    "drawCalls": 77
+  },
+  {
+    "file": "x03-west-overlook-night.jpg",
+    "zone": "zone_5a1_lands_end_terrace",
+    "time": "night",
+    "tier": "laptop",
+    "eye": [
+      -56,
+      9.48,
+      -15.6
+    ],
+    "look": [
+      -20,
+      -2,
+      -40
+    ],
+    "triangles": 106492,
+    "drawCalls": 78
+  },
+  {
+    "file": "x04-trail-from-meadow-day.jpg",
+    "zone": "zone_5a1_lands_end_terrace",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      -40,
+      13.62,
+      -5
+    ],
+    "look": [
+      -46,
+      7,
+      -16
+    ],
+    "triangles": 92486,
+    "drawCalls": 43
+  },
+  {
+    "file": "x05-tide-bench-north-day.jpg",
+    "zone": "zone_5a2_sutro_baths_ruins",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      20,
+      0,
+      -44
+    ],
+    "look": [
+      40,
+      -1.5,
+      -50
+    ],
+    "triangles": 95482,
+    "drawCalls": 64
+  },
+  {
+    "file": "x05-tide-bench-north-night.jpg",
+    "zone": "zone_5a2_sutro_baths_ruins",
+    "time": "night",
+    "tier": "laptop",
+    "eye": [
+      20,
+      0,
+      -44
+    ],
+    "look": [
+      40,
+      -1.5,
+      -50
+    ],
+    "triangles": 95710,
+    "drawCalls": 65
+  },
+  {
+    "file": "x06-tide-bench-outer-day.jpg",
+    "zone": "zone_5a2_sutro_baths_ruins",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      30,
+      0,
+      -51.5
+    ],
+    "look": [
+      14,
+      1,
+      -40
+    ],
+    "triangles": 103498,
+    "drawCalls": 68
+  },
+  {
+    "file": "x06-tide-bench-outer-night.jpg",
+    "zone": "zone_5a2_sutro_baths_ruins",
+    "time": "night",
+    "tier": "laptop",
+    "eye": [
+      30,
+      0,
+      -51.5
+    ],
+    "look": [
+      14,
+      1,
+      -40
+    ],
+    "triangles": 103726,
+    "drawCalls": 69
+  },
+  {
+    "file": "x07-lower-ruin-terrace-day.jpg",
+    "zone": "zone_5a2_sutro_baths_ruins",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      11,
+      0.72,
+      -28.6
+    ],
+    "look": [
+      -2,
+      -0.4,
+      -31
+    ],
+    "triangles": 100442,
+    "drawCalls": 55
+  },
+  {
+    "file": "x07-lower-ruin-terrace-night.jpg",
+    "zone": "zone_5a2_sutro_baths_ruins",
+    "time": "night",
+    "tier": "laptop",
+    "eye": [
+      11,
+      0.72,
+      -28.6
+    ],
+    "look": [
+      -2,
+      -0.4,
+      -31
+    ],
+    "triangles": 100670,
+    "drawCalls": 56
+  },
+  {
+    "file": "x08-ruin-terrace-back-day.jpg",
+    "zone": "zone_5a2_sutro_baths_ruins",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      -4,
+      0.72,
+      -31
+    ],
+    "look": [
+      14,
+      3,
+      -26
+    ],
+    "triangles": 111002,
+    "drawCalls": 91
+  },
+  {
+    "file": "x08-ruin-terrace-back-night.jpg",
+    "zone": "zone_5a2_sutro_baths_ruins",
+    "time": "night",
+    "tier": "laptop",
+    "eye": [
+      -4,
+      0.72,
+      -31
+    ],
+    "look": [
+      14,
+      3,
+      -26
+    ],
+    "triangles": 111230,
+    "drawCalls": 92
+  },
+  {
+    "file": "x09-cliff-house-sea-front-day.jpg",
+    "zone": "zone_5a2_sutro_baths_ruins",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      30,
+      1.62,
+      -30
+    ],
+    "look": [
+      13,
+      16,
+      -7
+    ],
+    "triangles": 103146,
+    "drawCalls": 67
+  },
+  {
+    "file": "x09-cliff-house-sea-front-night.jpg",
+    "zone": "zone_5a2_sutro_baths_ruins",
+    "time": "night",
+    "tier": "laptop",
+    "eye": [
+      30,
+      1.62,
+      -30
+    ],
+    "look": [
+      13,
+      16,
+      -7
+    ],
+    "triangles": 103374,
+    "drawCalls": 68
+  },
+  {
+    "file": "x10-cliff-house-terrace-day.jpg",
+    "zone": "zone_5a1_lands_end_terrace",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      -2,
+      13.62,
+      0
+    ],
+    "look": [
+      8,
+      15.5,
+      -2
+    ],
+    "triangles": 104734,
+    "drawCalls": 80
+  },
+  {
+    "file": "x10-cliff-house-terrace-night.jpg",
+    "zone": "zone_5a1_lands_end_terrace",
+    "time": "night",
+    "tier": "laptop",
+    "eye": [
+      -2,
+      13.62,
+      0
+    ],
+    "look": [
+      8,
+      15.5,
+      -2
+    ],
+    "triangles": 104976,
+    "drawCalls": 81
+  },
+  {
+    "file": "x11-cliff-house-entrance-day.jpg",
+    "zone": "zone_5a1_lands_end_terrace",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      13.4,
+      13.62,
+      9
+    ],
+    "look": [
+      13.4,
+      14.6,
+      2.8
+    ],
+    "triangles": 104286,
+    "drawCalls": 73
+  },
+  {
+    "file": "x11-cliff-house-entrance-night.jpg",
+    "zone": "zone_5a1_lands_end_terrace",
+    "time": "night",
+    "tier": "laptop",
+    "eye": [
+      13.4,
+      13.62,
+      9
+    ],
+    "look": [
+      13.4,
+      14.6,
+      2.8
+    ],
+    "triangles": 104528,
+    "drawCalls": 74
+  },
+  {
+    "file": "x12-lawn-tufts-day.jpg",
+    "zone": "zone_5a1_lands_end_terrace",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      -26,
+      13.62,
+      -2
+    ],
+    "look": [
+      -44,
+      12.3,
+      2
+    ],
+    "triangles": 90906,
+    "drawCalls": 42
+  },
+  {
+    "file": "x13-basin-water-day.jpg",
+    "zone": "zone_5a2_sutro_baths_ruins",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      27.4,
+      1.62,
+      -30.6
+    ],
+    "look": [
+      21,
+      -1.2,
+      -24
+    ],
+    "triangles": 101654,
+    "drawCalls": 63
+  },
+  {
+    "file": "x14-flood-door-day.jpg",
+    "zone": "zone_5a2_sutro_baths_ruins",
+    "time": "day",
+    "tier": "laptop",
+    "eye": [
+      41.6,
+      1.62,
+      -24.2
+    ],
+    "look": [
+      44,
+      0.8,
+      -24.2
+    ],
+    "triangles": 96498,
+    "drawCalls": 71
+  },
+  {
+    "file": "x14-flood-door-night.jpg",
+    "zone": "zone_5a2_sutro_baths_ruins",
+    "time": "night",
+    "tier": "laptop",
+    "eye": [
+      41.6,
+      1.62,
+      -24.2
+    ],
+    "look": [
+      44,
+      0.8,
+      -24.2
+    ],
+    "triangles": 96726,
+    "drawCalls": 72
+  }
+]

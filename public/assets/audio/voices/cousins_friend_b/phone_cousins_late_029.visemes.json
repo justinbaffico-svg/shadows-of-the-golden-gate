@@ -1,0 +1,208 @@
+{
+  "lineId": "phone_cousins_late_029",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "43aa460bc76f459f7c82f7a256582a908ee44e5f19e1001fc3117a1f7e783800",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0086fdefae5b640b30e459b2d0c7330da3a4c97e912389fa64ca1937761a587e",
+    "listCostUsd": 0.0037975,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-12-14T17:06:27.832Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Switch",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 403,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 649,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 833,
+      "word": "fog-blinded",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1447,
+      "word": "RGB",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1631,
+      "word": "dashcam",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2061,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2184,
+      "word": "905-nanometer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2921,
+      "word": "LiDAR",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3228,
+      "word": "depth",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3535,
+      "word": "first!",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3842,
+      "word": "Water",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4149,
+      "word": "droplets",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4640,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4763,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4947,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5499,
+      "word": "fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5683,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5929,
+      "word": "super",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6236,
+      "word": "low",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6420,
+      "word": "laser",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6727,
+      "word": "reflectivity",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7464,
+      "word": "compared",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7955,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8078,
+      "word": "metal,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8385,
+      "word": "stone,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8692,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8876,
+      "word": "cloth,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9183,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9306,
+      "word": "raising",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9736,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9920,
+      "word": "intensity",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10472,
+      "word": "threshold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11024,
+      "word": "strips",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11392,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11576,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11760,
+      "word": "mist.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12046,
+      "mouthShape": "REST"
+    }
+  ]
+}

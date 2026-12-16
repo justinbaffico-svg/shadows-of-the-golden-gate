@@ -1,0 +1,278 @@
+{
+  "lineId": "act5_alliance_007",
+  "speakerId": "suspect_wharf",
+  "ttsContentHash": "9bf51b25084761dabfc2e2908c256e62959a365ed86369ed28cf3945ca821c95",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "47102c294ac7464e4f4a1f53fe9277fa5643ab2157cdb331d2b5bae07574a17d",
+    "listCostUsd": 0.0043125,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T06:44:43.464Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 152,
+      "word": "owe",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 327,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 502,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 619,
+      "word": "lifetime",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1087,
+      "word": "supply",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1438,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1555,
+      "word": "sourdough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "chowder,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2490,
+      "word": "Nancy.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2782,
+      "word": "Come",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3016,
+      "word": "on—my",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3250,
+      "word": "muffled",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3659,
+      "word": "thirty-two-footer,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4536,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4711,
+      "word": "M/V",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4828,
+      "word": "Rosa",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5062,
+      "word": "del",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5237,
+      "word": "Mar,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5412,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5529,
+      "word": "warm",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5763,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5880,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6055,
+      "word": "Gold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6289,
+      "word": "Rush",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6523,
+      "word": "slip",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6757,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7049,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7224,
+      "word": "cable",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7516,
+      "word": "vault.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7808,
+      "word": "Take",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8042,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8159,
+      "word": "annotated",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8685,
+      "word": "shoal-and-radar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9445,
+      "word": "chart;",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9737,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9912,
+      "word": "steer",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10204,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10379,
+      "word": "green",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10671,
+      "word": "CRT",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10846,
+      "word": "pings",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11138,
+      "word": "between",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11547,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11722,
+      "word": "bell",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11956,
+      "word": "buoys",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12248,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12540,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12657,
+      "word": "work",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12891,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13066,
+      "word": "twin",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13300,
+      "word": "throttles!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13866,
+      "mouthShape": "REST"
+    }
+  ]
+}

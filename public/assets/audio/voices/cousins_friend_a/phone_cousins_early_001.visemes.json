@@ -1,0 +1,163 @@
+{
+  "lineId": "phone_cousins_early_001",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "525df3d6a32e25841894678f322e7b3c1353605b887d994b8e43c0a744ceb952",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ed2bd3a8e078bebecc3412d178431787be0fae9bda2bb4ac2e5c2fe82fc44758",
+    "listCostUsd": 0.00255,
+    "truePeakDbtp": -3.6,
+    "synthesizedAtIso": "2026-11-16T06:16:18.986Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Ooh,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 216,
+      "word": "authentic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 758,
+      "word": "Eastlake",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1240,
+      "word": "stained",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1661,
+      "word": "glass!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1962,
+      "word": "Treat",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2263,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2383,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2624,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2744,
+      "word": "Victorian",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3286,
+      "word": "dressmaker's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4008,
+      "word": "color",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4309,
+      "word": "wheel,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4610,
+      "word": "Nancy—no",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5031,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5212,
+      "word": "shards",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5573,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5693,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5874,
+      "word": "same",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6115,
+      "word": "jewel",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6416,
+      "word": "tone",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6657,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6838,
+      "word": "touch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7139,
+      "word": "along",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7440,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7560,
+      "word": "shared",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7921,
+      "word": "lead-came",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8403,
+      "word": "seam.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8684,
+      "mouthShape": "REST"
+    }
+  ]
+}

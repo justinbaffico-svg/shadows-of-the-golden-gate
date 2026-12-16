@@ -1,0 +1,128 @@
+{
+  "lineId": "phone_dad_032",
+  "speakerId": "sleuth",
+  "ttsContentHash": "fe0eb1748e01ef5036b2f0043970764c705043a64b215e228021828c445b3978",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "bca27ede5c6031f5e2f9e2a2055a1f5fecd288aafeb484ff8ef06b9fd496d4f3",
+    "listCostUsd": 0.00092125,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:12:34.248Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Dante",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 339,
+      "word": "brought",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 764,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 886,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1251,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1433,
+      "word": "bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1615,
+      "word": "safely,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1980,
+      "word": "Dad.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2162,
+      "word": "Did",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2344,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2526,
+      "word": "trace",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2830,
+      "word": "'Pacific",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3316,
+      "word": "Rim",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3498,
+      "word": "Brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3802,
+      "word": "Conservation'",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4592,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4835,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4957,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5261,
+      "word": "Sterling's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5869,
+      "word": "audit",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "file?",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6456,
+      "mouthShape": "REST"
+    }
+  ]
+}

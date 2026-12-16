@@ -1,0 +1,158 @@
+{
+  "lineId": "act3_otis_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "b2af574fbb4897c9d5735d4646363689e6be107dbda3a74611c3a3035bf93626",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "7f02bdcf4cb6ae4b34fe9926e2a11a2bb0191a0b1c327e8391c508b6af1840d4",
+    "listCostUsd": 0.0012885,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:00:15.125Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 159,
+      "word": "drained",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 593,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 779,
+      "word": "Sutro",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "sluice",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "pools",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1771,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "opened",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "Vance's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "copper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "chest",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "basalt",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "sea-cave,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "Otis.",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4995,
+      "word": "Care",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5243,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5367,
+      "word": "explain",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6049,
+      "word": "penciled",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6545,
+      "word": "note",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6793,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7165,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7351,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7599,
+      "word": "diary?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7949,
+      "mouthShape": "REST"
+    }
+  ]
+}

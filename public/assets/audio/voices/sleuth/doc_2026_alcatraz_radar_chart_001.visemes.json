@@ -1,0 +1,193 @@
+{
+  "lineId": "doc_2026_alcatraz_radar_chart_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "3e9c3826149f89f6d4a26746058ff45a5916b53488ac91165bed976f90554298",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "14b4cb0d931a760f6f6409db0cbc681d9293ebfc791428300d8b12666bf11736",
+    "listCostUsd": 0.002605,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-12-14T17:01:37.177Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Dante",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 339,
+      "word": "marked",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 704,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 826,
+      "word": "lane",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1069,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1555,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1980,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2162,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2466,
+      "word": "bell",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2709,
+      "word": "buoys.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3013,
+      "word": "With",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3256,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3438,
+      "word": "current",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3863,
+      "word": "pushing",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4288,
+      "word": "east,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4531,
+      "word": "I'll",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4774,
+      "word": "crab",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5017,
+      "word": "ten",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5199,
+      "word": "degrees",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5624,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5746,
+      "word": "port",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5989,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6171,
+      "word": "hold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6414,
+      "word": "full",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6657,
+      "word": "throttle,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7143,
+      "word": "notch",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7447,
+      "word": "four,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7690,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7872,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8054,
+      "word": "way",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8236,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8358,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8540,
+      "word": "powerhouse",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9148,
+      "word": "dock.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9431,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "lineId": "act1_staircase_008",
+  "speakerId": "sleuth",
+  "ttsContentHash": "032a7b401cadf48b8b93c117663d66f19266a73d98aac9be6035cfe5ac8c99e7",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "3df034738449dd892b88eafebe5af1dc3f711bf854cbc9efbaaef9f10c0f27b9",
+    "listCostUsd": 0.00187125,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:57:24.616Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "There's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 465,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 588,
+      "word": "modern",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 956,
+      "word": "folder",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1324,
+      "word": "beside",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1692,
+      "word": "it,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1815,
+      "word": "too:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1999,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2122,
+      "word": "machine-vision",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2920,
+      "word": "contract",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3411,
+      "word": "signed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3779,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3902,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4025,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4332,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4823,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4946,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5130,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5621,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5805,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6051,
+      "word": "Bellamy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6481,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6604,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6972,
+      "word": "AI",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7095,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7218,
+      "word": "reconstruct",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7893,
+      "word": "burned",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8261,
+      "word": "1906",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8507,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8691,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8937,
+      "word": "handwriting",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9612,
+      "word": "fragments!",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10204,
+      "mouthShape": "REST"
+    }
+  ]
+}

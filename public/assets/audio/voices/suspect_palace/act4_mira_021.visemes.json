@@ -1,0 +1,128 @@
+{
+  "lineId": "act4_mira_021",
+  "speakerId": "suspect_palace",
+  "ttsContentHash": "f54e4a04765bcb4ee60f177787abffb4d2c6d6866b6897232089131ecdd707d7",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c6ac3f581292873d91212c8b7ad9484fb8793c25ba6b39c8a065c1deccd52afe",
+    "listCostUsd": 0.00144175,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:03:24.398Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "You",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 216,
+      "word": "pulled",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 577,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 697,
+      "word": "raw",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 878,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1360,
+      "word": "Autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1962,
+      "word": "905-nanometer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2684,
+      "word": "point-cloud?",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3286,
+      "word": "Okay,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3527,
+      "word": "color",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3828,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3948,
+      "word": "impressed—most",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4731,
+      "word": "detectives",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5333,
+      "word": "wouldn't",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5815,
+      "word": "know",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6056,
+      "word": "time-of-flight",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6778,
+      "word": "laser",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7079,
+      "word": "scatter",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7500,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7741,
+      "word": "fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7922,
+      "word": "drizzle.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8383,
+      "mouthShape": "REST"
+    }
+  ]
+}

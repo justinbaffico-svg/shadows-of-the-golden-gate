@@ -1,0 +1,168 @@
+{
+  "lineId": "phone_nate_044",
+  "speakerId": "partner",
+  "ttsContentHash": "27a331b4160e581238225e84001aabcf73f28012a6601b44571bb551272cb8e2",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b4d1d821f22e3636e7451f8bed5fea1d88f11327c0e69c38784f17235b59305c",
+    "listCostUsd": 0.002475,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-12-14T17:11:39.567Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Because",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 465,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 649,
+      "word": "octagonal",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1201,
+      "word": "dome",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1447,
+      "word": "ceiling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1877,
+      "word": "acts",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2123,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2369,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2492,
+      "word": "giant",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2799,
+      "word": "parabolic",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3351,
+      "word": "acoustic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3842,
+      "word": "mirror,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4210,
+      "word": "any",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4394,
+      "word": "sound",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4701,
+      "word": "struck",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5069,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5192,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5315,
+      "word": "inward-facing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6052,
+      "word": "cardinal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6543,
+      "word": "plinth",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6911,
+      "word": "bounces",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7341,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7832,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8200,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8384,
+      "word": "center",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8752,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8875,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9059,
+      "word": "opposite",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9550,
+      "word": "twin!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9836,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "lineId": "phone_cousins_late_112",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "27a894419805d71e83cd9eaa8ba3de0b1316446d3b229116a87a26af21634158",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c9f12fa1baebe1c6738711730baff910cc5eecea1bd509c8c91ef6b117837f91",
+    "listCostUsd": 0.00147925,
+    "truePeakDbtp": -2.6,
+    "synthesizedAtIso": "2026-11-16T07:12:21.800Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Ahem—watch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 572,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 691,
+      "word": "artist",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1049,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1168,
+      "word": "work!",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1406,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1525,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1763,
+      "word": "dialed",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2121,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2300,
+      "word": "archive",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2717,
+      "word": "annex",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3015,
+      "word": "as",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3134,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3253,
+      "word": "breathless",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3849,
+      "word": "Crissy",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4207,
+      "word": "Field",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4505,
+      "word": "Labradoodle",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5161,
+      "word": "walker",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5519,
+      "word": "who",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5698,
+      "word": "spotted",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6115,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6234,
+      "word": "rusted",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6592,
+      "word": "ten-inch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7009,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7307,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7486,
+      "word": "Parrott",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7903,
+      "word": "shell",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8201,
+      "word": "rolling",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8618,
+      "word": "around",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8976,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9095,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9274,
+      "word": "low-tide",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9691,
+      "word": "kelp!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9969,
+      "mouthShape": "REST"
+    }
+  ]
+}

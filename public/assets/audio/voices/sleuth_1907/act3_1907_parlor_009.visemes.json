@@ -1,0 +1,178 @@
+{
+  "lineId": "act3_1907_parlor_009",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "44dd2f0f6bc468b8063bdc13709ae47970a01fb71fdc07e6074d5ba222601142",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b75149a2b6290fe445e1724cd01ac14bd68ca33b8cc72307a6470ecec4eb3d5e",
+    "listCostUsd": 0.00134275,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:59:49.725Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "My",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 162,
+      "word": "junior",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 542,
+      "word": "wire-apprentice,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1428,
+      "word": "young",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1744,
+      "word": "Magda",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2060,
+      "word": "Kowalski,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2566,
+      "word": "oiled",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2882,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3072,
+      "word": "pneumatic",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3641,
+      "word": "lens",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3894,
+      "word": "tube",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4147,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4527,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4654,
+      "word": "sent",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4907,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5097,
+      "word": "safely",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5477,
+      "word": "home",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5730,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5857,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6047,
+      "word": "last",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6300,
+      "word": "steam",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6616,
+      "word": "tram.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6869,
+      "word": "Now",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7059,
+      "word": "it's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7312,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7439,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7566,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7693,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7820,
+      "word": "steady",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8200,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8390,
+      "word": "generators.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9063,
+      "mouthShape": "REST"
+    }
+  ]
+}

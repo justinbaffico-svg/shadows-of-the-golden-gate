@@ -1,0 +1,212 @@
+{
+  "base": "http://localhost:5284",
+  "runs": [
+    {
+      "name": "laptop-auto",
+      "placed": true,
+      "open": {
+        "phase": "open",
+        "worldStatus": "ready",
+        "controls": {
+          "dial": "At 0. 0 of 3 tumblers seated.",
+          "lever": "Pull to seat tumbler 1."
+        },
+        "caption": "Read the ship log, turn Left–Right–Left, and seat each tumbler.",
+        "strip": true,
+        "panel": false,
+        "triangles": 141637,
+        "calls": 97
+      },
+      "afterDrag": {
+        "phase": "open",
+        "worldStatus": "ready",
+        "controls": {
+          "dial": "At 3, last turned port (left). 0 of 3 tumblers seated.",
+          "lever": "Pull to seat tumbler 1."
+        },
+        "caption": "Read the ship log, turn Left–Right–Left, and seat each tumbler.",
+        "strip": true,
+        "panel": false,
+        "triangles": 141637,
+        "calls": 97
+      },
+      "afterSeat1": {
+        "phase": "open",
+        "worldStatus": "ready",
+        "controls": {
+          "dial": "At 3, last turned port (left). 1 of 3 tumblers seated.",
+          "lever": "Pull to seat tumbler 2."
+        },
+        "caption": "Tumbler seated. Reverse direction for the next watch.",
+        "strip": true,
+        "panel": false,
+        "triangles": 141637,
+        "calls": 97
+      },
+      "afterWheel": {
+        "phase": "open",
+        "worldStatus": "ready",
+        "controls": {
+          "dial": "At 10, last turned starboard (right). 1 of 3 tumblers seated.",
+          "lever": "Pull to seat tumbler 2."
+        },
+        "caption": "Tumbler seated. Reverse direction for the next watch.",
+        "strip": true,
+        "panel": false,
+        "triangles": 141637,
+        "calls": 97
+      },
+      "afterSeat2": {
+        "phase": "open",
+        "worldStatus": "ready",
+        "controls": {
+          "dial": "At 10, last turned starboard (right). 2 of 3 tumblers seated.",
+          "lever": "Pull to seat tumbler 3."
+        },
+        "caption": "Tumbler seated. Reverse direction for the next watch.",
+        "strip": true,
+        "panel": false,
+        "triangles": 141637,
+        "calls": 97
+      },
+      "afterDrag3": {
+        "phase": "open",
+        "worldStatus": "ready",
+        "controls": {
+          "dial": "At 22, last turned port (left). 2 of 3 tumblers seated.",
+          "lever": "Pull to seat tumbler 3."
+        },
+        "caption": "Tumbler seated. Reverse direction for the next watch.",
+        "strip": true,
+        "panel": false,
+        "triangles": 141637,
+        "calls": 97
+      },
+      "solved": {
+        "phase": "open",
+        "worldStatus": "ready",
+        "controls": {
+          "dial": "At 22, last turned port (left). 3 of 3 tumblers seated.",
+          "lever": "The lock is released."
+        },
+        "caption": "The lock releases.",
+        "strip": true,
+        "panel": false,
+        "triangles": 141637,
+        "calls": 97
+      },
+      "idleAfterMs": 1027,
+      "solvedFlag": null
+    },
+    {
+      "name": "mobile-world",
+      "placed": true,
+      "open": {
+        "phase": "open",
+        "worldStatus": "ready",
+        "controls": {
+          "dial": "At 0. 0 of 3 tumblers seated.",
+          "lever": "Pull to seat tumbler 1."
+        },
+        "caption": "Read the ship log, turn Left–Right–Left, and seat each tumbler.",
+        "strip": true,
+        "panel": false,
+        "triangles": 64063,
+        "calls": 42
+      },
+      "afterDrag": {
+        "phase": "open",
+        "worldStatus": "ready",
+        "controls": {
+          "dial": "At 3, last turned port (left). 0 of 3 tumblers seated.",
+          "lever": "Pull to seat tumbler 1."
+        },
+        "caption": "Read the ship log, turn Left–Right–Left, and seat each tumbler.",
+        "strip": true,
+        "panel": false,
+        "triangles": 64063,
+        "calls": 42
+      },
+      "afterSeat1": {
+        "phase": "open",
+        "worldStatus": "ready",
+        "controls": {
+          "dial": "At 3, last turned port (left). 1 of 3 tumblers seated.",
+          "lever": "Pull to seat tumbler 2."
+        },
+        "caption": "Tumbler seated. Reverse direction for the next watch.",
+        "strip": true,
+        "panel": false,
+        "triangles": 64063,
+        "calls": 42
+      },
+      "closer": {
+        "phase": "open",
+        "worldStatus": "ready",
+        "controls": {
+          "dial": "At 3, last turned port (left). 1 of 3 tumblers seated.",
+          "lever": "Pull to seat tumbler 2."
+        },
+        "caption": "Tumbler seated. Reverse direction for the next watch.",
+        "strip": true,
+        "panel": false,
+        "triangles": 64063,
+        "calls": 42
+      },
+      "afterWheel": {
+        "phase": "open",
+        "worldStatus": "ready",
+        "controls": {
+          "dial": "At 10, last turned starboard (right). 1 of 3 tumblers seated.",
+          "lever": "Pull to seat tumbler 2."
+        },
+        "caption": "Tumbler seated. Reverse direction for the next watch.",
+        "strip": true,
+        "panel": false,
+        "triangles": 64063,
+        "calls": 42
+      },
+      "afterSeat2": {
+        "phase": "open",
+        "worldStatus": "ready",
+        "controls": {
+          "dial": "At 10, last turned starboard (right). 2 of 3 tumblers seated.",
+          "lever": "Pull to seat tumbler 3."
+        },
+        "caption": "Tumbler seated. Reverse direction for the next watch.",
+        "strip": true,
+        "panel": false,
+        "triangles": 64063,
+        "calls": 42
+      },
+      "afterDrag3": {
+        "phase": "open",
+        "worldStatus": "ready",
+        "controls": {
+          "dial": "At 22, last turned port (left). 2 of 3 tumblers seated.",
+          "lever": "Pull to seat tumbler 3."
+        },
+        "caption": "Tumbler seated. Reverse direction for the next watch.",
+        "strip": true,
+        "panel": false,
+        "triangles": 64063,
+        "calls": 42
+      },
+      "solved": {
+        "phase": "open",
+        "worldStatus": "ready",
+        "controls": {
+          "dial": "At 22, last turned port (left). 3 of 3 tumblers seated.",
+          "lever": "The lock is released."
+        },
+        "caption": "The lock releases.",
+        "strip": true,
+        "panel": false,
+        "triangles": 64063,
+        "calls": 42
+      },
+      "idleAfterMs": 937,
+      "solvedFlag": null
+    }
+  ]
+}

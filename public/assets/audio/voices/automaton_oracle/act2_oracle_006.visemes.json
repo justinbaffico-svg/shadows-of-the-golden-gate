@@ -1,0 +1,103 @@
+{
+  "lineId": "act2_oracle_006",
+  "speakerId": "automaton_oracle",
+  "ttsContentHash": "0ec27de5edbefcfac99740e9a59138a9df313a219b2b5e8c3e070eb20d7df394",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "3f2e51b594663c0d4ff2d7c216e39f1258e2a1fd5b45ecd521855f13aeefc8d1",
+    "listCostUsd": 0.0011215,
+    "truePeakDbtp": -3,
+    "synthesizedAtIso": "2026-11-16T06:58:48.877Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Leave",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 387,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 880,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1232,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2007,
+      "word": "rings",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2359,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2500,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2711,
+      "word": "fog...",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2922,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3063,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3274,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3556,
+      "word": "will",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3838,
+      "word": "close",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4190,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4613,
+      "word": "you,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4824,
+      "word": "too.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5075,
+      "mouthShape": "REST"
+    }
+  ]
+}

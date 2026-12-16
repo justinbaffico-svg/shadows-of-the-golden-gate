@@ -1,0 +1,248 @@
+{
+  "lineId": "act1_tessa_028",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "e1cf96be2ed87b620fa9ae65fe8623c8cb79ad0bfcba1844980615ae7e325c94",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5d690efdb2f76bc50b81dcd533e7f05b6435d912c3c1971100af96e2101ef999",
+    "listCostUsd": 0.001937,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T06:57:49.968Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 158,
+      "word": "bargain",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 588,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 711,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 834,
+      "word": "bargain.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1264,
+      "word": "Here",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1510,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1633,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1756,
+      "word": "signed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2124,
+      "word": "Federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2554,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2800,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3107,
+      "word": "Casemate",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3598,
+      "word": "Clearance",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4150,
+      "word": "Pass—watch",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4702,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4886,
+      "word": "wind",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5132,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5439,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5623,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5991,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "Bridge",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6605,
+      "word": "girders",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7035,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7158,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7342,
+      "word": "barbette",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7833,
+      "word": "roof.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8079,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8263,
+      "word": "here",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8509,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8632,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8816,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9184,
+      "word": "AI",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9307,
+      "word": "OCR",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9491,
+      "word": "printout",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9982,
+      "word": "folder",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10350,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10596,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10903,
+      "word": "scorched",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11394,
+      "word": "September",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11946,
+      "word": "6,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12069,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12315,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12622,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12929,
+      "word": "fragments.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 13521,
+      "mouthShape": "REST"
+    }
+  ]
+}

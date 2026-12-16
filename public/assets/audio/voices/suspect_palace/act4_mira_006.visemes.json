@@ -1,0 +1,148 @@
+{
+  "lineId": "act4_mira_006",
+  "speakerId": "suspect_palace",
+  "ttsContentHash": "6389138b8d85192898227bea1af43051f2de9d52b2a826ebe751ff2a9edb0469",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "30ab38997917a35620b3e62f753fec7ceb7c7c6462c7bb9dd9b1a1a72f2198cb",
+    "listCostUsd": 0.0011865,
+    "truePeakDbtp": -2.6,
+    "synthesizedAtIso": "2026-11-16T07:03:22.948Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 157,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 400,
+      "word": "fifteen",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 825,
+      "word": "minutes",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1250,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1615,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1737,
+      "word": "VC",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1859,
+      "word": "board",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2163,
+      "word": "arrives",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2588,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2770,
+      "word": "dress",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3074,
+      "word": "rehearsal",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3621,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3925,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4107,
+      "word": "dome.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4350,
+      "word": "Ask",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4532,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4775,
+      "word": "analog",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5140,
+      "word": "questions—I",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5748,
+      "word": "genuinely",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6295,
+      "word": "love",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6538,
+      "word": "watching",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7024,
+      "word": "classic",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7449,
+      "word": "deduction",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7996,
+      "word": "work.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8279,
+      "mouthShape": "REST"
+    }
+  ]
+}

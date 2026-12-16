@@ -1,0 +1,35 @@
+{
+  "id": "S4",
+  "treeId": "tree_act5_fail_citadel_flood_trap",
+  "startNodeId": "fail_citadel_assay_trap",
+  "nodeIds": [
+    "fail_citadel_assay_trap"
+  ],
+  "shots": [
+    {
+      "id": "hazard",
+      "kind": "ENGINE",
+      "syncLineIds": [
+        "act5_fail_citadel_001",
+        "act5_fail_citadel_002"
+      ],
+      "durationMs": "line",
+      "zoneId": "zone_7c_brick_citadel_vault",
+      "cameraNode": "node_7c_assay_balance_table",
+      "move": "hold",
+      "letterbox": false,
+      "audioCue": "sfx_gold_slug_water_plunge",
+      "propCues": [
+        {
+          "prop": "prop-cistern_water",
+          "action": "surge"
+        }
+      ],
+      "nodeId": "fail_citadel_assay_trap"
+    }
+  ],
+  "handoff": {
+    "mode": "secondChance"
+  },
+  "maxDurationMs": 6000
+}

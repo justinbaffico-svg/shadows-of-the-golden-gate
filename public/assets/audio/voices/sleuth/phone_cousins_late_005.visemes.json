@@ -1,0 +1,168 @@
+{
+  "lineId": "phone_cousins_late_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "13671a8918eb577a2d81895203912a13037bd1a617e81690cedaaef2e41b6d98",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "715bc98f6623d8bc5a7a893f44a014a6f47886a8182eed472b92a93e1eacf8ce",
+    "listCostUsd": 0.00131925,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:09:30.615Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 158,
+      "word": "mounted",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 588,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 772,
+      "word": "rusted",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1140,
+      "word": "valve",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1447,
+      "word": "wheel",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1754,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2000,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2123,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2307,
+      "word": "Sutro",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2614,
+      "word": "Baths",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2921,
+      "word": "ruins,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3228,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3412,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3535,
+      "word": "need",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3781,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3904,
+      "word": "drop",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4150,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4334,
+      "word": "inner",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4641,
+      "word": "sea-cave",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5071,
+      "word": "threshold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5623,
+      "word": "below",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5930,
+      "word": "1.5",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6053,
+      "word": "feet",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6299,
+      "word": "without",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6729,
+      "word": "overflowing",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7404,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7588,
+      "word": "west",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7834,
+      "word": "seawall.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8304,
+      "mouthShape": "REST"
+    }
+  ]
+}

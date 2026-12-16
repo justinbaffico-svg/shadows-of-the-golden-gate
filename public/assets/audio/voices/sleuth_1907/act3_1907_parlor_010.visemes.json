@@ -1,0 +1,168 @@
+{
+  "lineId": "act3_1907_parlor_010",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "5b36d1871d28f1397a389822def94016d51b1fba9b7506527c8748f419b293ae",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5ca38ed7c52757e83af1936e6786c01c5f35271b021a0b069f6d16fdbbfcfaf1",
+    "listCostUsd": 0.001871,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T06:59:50.436Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Even",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 286,
+      "word": "half-crated",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 912,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1225,
+      "word": "drop",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1476,
+      "word": "cloths,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1852,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2040,
+      "word": "Sutro",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2353,
+      "word": "Mechanical",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2979,
+      "word": "Arcade",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3355,
+      "word": "Gallery",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3793,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3918,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4043,
+      "word": "marvel—penny",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4732,
+      "word": "calliopes,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5296,
+      "word": "clockwork",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5860,
+      "word": "regattas,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6361,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6549,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6862,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6987,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7175,
+      "word": "center,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7551,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7676,
+      "word": "custom-wired",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8365,
+      "word": "fortune",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8803,
+      "word": "teller:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9179,
+      "word": "'The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9430,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9806,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10057,
+      "word": "Oracle.'",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10535,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "lineId": "bark_act3_1907_cliff_008",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "3ad418ae0ee0583c06b4135d3f8afb7128c5da4476017c0d320dbc3b90565889",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ce87e9b267b9ff6dd609857538c2973bc1cf9c1aeaea8e546a21450131455f42",
+    "listCostUsd": 0.00134925,
+    "truePeakDbtp": -3,
+    "synthesizedAtIso": "2026-11-16T07:05:39.666Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Twin",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 286,
+      "word": "Weston",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 662,
+      "word": "illuminated-dial",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1601,
+      "word": "DC",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1726,
+      "word": "voltmeters",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2352,
+      "word": "mounted",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2790,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2915,
+      "word": "Vermont",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3353,
+      "word": "marble.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3729,
+      "word": "Both",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3980,
+      "word": "needles",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4418,
+      "word": "must",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4669,
+      "word": "settle",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5045,
+      "word": "squarely",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5546,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5671,
+      "word": "115",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5859,
+      "word": "volts",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6172,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6548,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6736,
+      "word": "turret",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7112,
+      "word": "hoist",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7425,
+      "word": "circuit",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7863,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8051,
+      "word": "close.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8404,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "lineId": "phone_client_016",
+  "speakerId": "client",
+  "ttsContentHash": "7d3d788c5ea43a2bb59a5a46cd60274c2897cf839a054d5cbfd23fc9f59ec96c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d635aff1a99408b54a3a8021d381d92cb16453742e54fbcf122724a19cc7dd6f",
+    "listCostUsd": 0.00069375,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:09:00.475Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Nancy,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 358,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 487,
+      "word": "dear—tell",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1004,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1133,
+      "word": "what",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1391,
+      "word": "else",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1649,
+      "word": "you've",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2037,
+      "word": "uncovered",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2618,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2812,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2941,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3329,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3910,
+      "word": "fog.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4144,
+      "mouthShape": "REST"
+    }
+  ]
+}

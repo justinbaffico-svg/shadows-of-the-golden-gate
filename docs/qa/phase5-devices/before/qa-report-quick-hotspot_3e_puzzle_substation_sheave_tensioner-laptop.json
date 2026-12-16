@@ -1,0 +1,50 @@
+{
+  "summary": {
+    "runs": 0,
+    "quickRuns": 1,
+    "errors": [],
+    "openedWithinLimit": "0/0",
+    "a5": {
+      "rule": "deviceRect extent along the view's narrow axis (height on landscape, width on portrait) >= 35 %, centre within 10 % of the view centre on both axes (Free Roam runs)",
+      "pass": "1/1",
+      "passAmongPlannedDollies": "1/1",
+      "failing": []
+    },
+    "a6": {
+      "pass": "0/0"
+    },
+    "a7": {
+      "pass": "0/0",
+      "failing": []
+    },
+    "openedWithinLimitQuick": "1/1"
+  },
+  "results": [
+    {
+      "puzzleId": "puzzle_02_substation_sheave_tensioner",
+      "hotspotId": "hotspot_3e_puzzle_substation_sheave_tensioner",
+      "zoneId": "zone_3e_cable_sheave_vault",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 353.10000002384186,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 451.4329336364895,
+        "top": 208.16300605426102,
+        "width": 349.9198981136922,
+        "height": 303.67398789147796
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.4217694276270527,
+        "heightFraction": 0.4217694276270527,
+        "widthFraction": 0.27337492040132205,
+        "centreOffsetX": 0.010630560395831523,
+        "centreOffsetY": 0,
+        "pass": true
+      }
+    }
+  ]
+}

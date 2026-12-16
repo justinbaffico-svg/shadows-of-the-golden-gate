@@ -1,0 +1,178 @@
+{
+  "lineId": "phone_cousins_early_081",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "ce4b4bed93842295dca23bca87331667ced13d7fc2828a889fb38938859aafc1",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "131c95981fd2b9e736294e4a9342dcbd1b8b47cc1c612deae183e19b134cd1db",
+    "listCostUsd": 0.0015405,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:09:25.042Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 214,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 512,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 750,
+      "word": "39",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 869,
+      "word": "sea",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1048,
+      "word": "lions",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1346,
+      "word": "barking",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1763,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1882,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2061,
+      "word": "background?!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2657,
+      "word": "Nancy,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2955,
+      "word": "if",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3074,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3253,
+      "word": "walk",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3491,
+      "word": "past",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3729,
+      "word": "Fisherman's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4385,
+      "word": "Wharf",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4683,
+      "word": "without",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5100,
+      "word": "grabbing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5577,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5696,
+      "word": "Coco",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5934,
+      "word": "Fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6113,
+      "word": "Sourdough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6650,
+      "word": "Crisp",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6948,
+      "word": "Bar,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7127,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7306,
+      "word": "friendship",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7902,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8021,
+      "word": "officially",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8617,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8736,
+      "word": "probation!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9313,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "lineId": "act1_bedroom_006",
+  "speakerId": "sleuth",
+  "ttsContentHash": "15d9c6789bf37e2b8672680e284a3c8fa2542179021515891eda02b1d3cec23f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "cb8e23f0632061a8f17d12d270f87605336f6d0030995686b5c938686bd3886e",
+    "listCostUsd": 0.0033925,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:40:05.155Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 158,
+      "word": "should",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 526,
+      "word": "definitely",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1140,
+      "word": "call",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1386,
+      "word": "Prof.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1632,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2062,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2614,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2737,
+      "word": "hear",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2983,
+      "word": "what",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3229,
+      "word": "she",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3413,
+      "word": "glimpsed",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3904,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4027,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4211,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4457,
+      "word": "stairs—and",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5009,
+      "word": "once",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5255,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5378,
+      "word": "know",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5624,
+      "word": "what",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5870,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6116,
+      "word": "twin-trident",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6791,
+      "word": "cufflink",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7282,
+      "word": "means,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7589,
+      "word": "Bea",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7773,
+      "word": "&",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7896,
+      "word": "Frankie",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8326,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8510,
+      "word": "dig",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8694,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8817,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9001,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9553,
+      "word": "waterfront",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10167,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10351,
+      "word": "tech-gala",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10842,
+      "word": "background",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11456,
+      "word": "faster",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 11824,
+      "word": "than",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12070,
+      "word": "anyone.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12478,
+      "mouthShape": "REST"
+    }
+  ]
+}

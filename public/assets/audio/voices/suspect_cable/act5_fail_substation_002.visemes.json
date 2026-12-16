@@ -1,0 +1,148 @@
+{
+  "lineId": "act5_fail_substation_002",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "842a61d6874529fffd369e6f3afd8635381c8d501c5ec1864bf3891381bffbdf",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9d5b169448d98792cb0f7e5cc309c2872a7aa650d4742c1b1a14e258a04640cd",
+    "listCostUsd": 0.00122725,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:04:00.535Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "HEY!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 209,
+      "word": "Did",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 383,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 557,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 789,
+      "word": "weld",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1021,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1137,
+      "word": "primary",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1543,
+      "word": "busbar",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1891,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2123,
+      "word": "there,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2413,
+      "word": "kid?!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2587,
+      "word": "Trip",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2819,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2993,
+      "word": "feeder",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3341,
+      "word": "relays",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3689,
+      "word": "FIRST",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3979,
+      "word": "unless",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4327,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4501,
+      "word": "want",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4733,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4965,
+      "word": "eyebrows",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5429,
+      "word": "toasted",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5835,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5951,
+      "word": "North",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6241,
+      "word": "Beach!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6571,
+      "mouthShape": "REST"
+    }
+  ]
+}

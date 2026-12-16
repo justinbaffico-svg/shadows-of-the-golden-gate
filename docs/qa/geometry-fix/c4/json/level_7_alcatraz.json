@@ -1,0 +1,1182 @@
+{
+ "levelId": "level_7_alcatraz",
+ "counts": {
+  "d2-support": 21,
+  "d5-uv-scale": 18,
+  "d7-open-floor": 3,
+  "d8-collision-parity": 3,
+  "d11-foliage": 113,
+  "d12-lamp-parity": 9
+ },
+ "warnings": [
+  {
+   "check": "d2-support",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_castIron_454c4e",
+   "message": "bar 8.9 m long at (11.34, 8.14, -8.80) has a 6.1 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_castIron_454c4e",
+   "message": "bar 13.6 m long at (-6.22, 4.48, -21.13) has a 8.9 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_castIron_454c4e",
+   "message": "bar 13.6 m long at (-5.82, 4.48, -21.13) has a 8.9 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_varnishedWood_6a4a30",
+   "message": "bar 5.1 m long at (7.16, -0.08, 12.30) has a 4.8 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_varnishedWood_6a4a30",
+   "message": "floating island at (-12.35, -2.90, 19.02), 0.31 x 3.02 x 0.36 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_varnishedWood_6a4a30",
+   "message": "floating island at (-12.35, -2.90, 16.22), 0.31 x 3.02 x 0.36 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_varnishedWood_6a4a30",
+   "message": "floating island at (-12.35, -2.90, 13.42), 0.31 x 3.02 x 0.36 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_varnishedWood_6a4a30",
+   "message": "floating island at (-7.95, -2.90, 19.02), 0.31 x 3.02 x 0.36 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_varnishedWood_6a4a30",
+   "message": "floating island at (-7.95, -2.90, 16.22), 0.31 x 3.02 x 0.36 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_varnishedWood_6a4a30",
+   "message": "floating island at (-7.95, -2.90, 13.42), 0.31 x 3.02 x 0.36 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "DOOR_cellhouse_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "DOOR_cellhouse_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "DOOR_cellhouse_door",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7b_cellhouse_broadway",
+   "object": "DOOR_citadel_hatch",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7b_cellhouse_broadway",
+   "object": "DOOR_citadel_hatch",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7b_cellhouse_broadway",
+   "object": "DOOR_citadel_hatch",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7b_cellhouse_broadway",
+   "object": "DOOR_citadel_hatch",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7b_cellhouse_broadway",
+   "object": "DOOR_citadel_hatch",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7b_cellhouse_broadway",
+   "object": "DOOR_citadel_hatch",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7b_cellhouse_broadway",
+   "object": "DOOR_citadel_hatch",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7b_cellhouse_broadway",
+   "object": "DOOR_citadel_hatch",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_7_alcatraz",
+   "zone": "-",
+   "object": "STATIC_cellhouse_mobile_pbr_paintedTimber_5f7468",
+   "message": "39% of 8 m2 of pbr:paintedTimber:5f7468 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_7_alcatraz",
+   "zone": "-",
+   "object": "STATIC_island_laptop_pbr_paintedTimber_7a2a22",
+   "message": "17% of 2 m2 of pbr:paintedTimber:7a2a22 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_7_alcatraz",
+   "zone": "-",
+   "object": "STATIC_island_laptop_pbr_paintedTimber_d8d2c0",
+   "message": "53% of 2 m2 of pbr:paintedTimber:d8d2c0 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_7_alcatraz",
+   "zone": "-",
+   "object": "STATIC_island_laptop_pbr_rock_6a665e",
+   "message": "57% of 814 m2 of pbr:rock:6a665e has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_7_alcatraz",
+   "zone": "-",
+   "object": "STATIC_island_laptop_pbr_rock_7e766a",
+   "message": "52% of 470 m2 of pbr:rock:7e766a has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_7_alcatraz",
+   "zone": "-",
+   "object": "STATIC_island_laptop_pbr_stucco_dcd8cc",
+   "message": "11% of 219 m2 of pbr:stucco:dcd8cc has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_7_alcatraz",
+   "zone": "-",
+   "object": "STATIC_island_mobile_pbr_grass_6e7a4a",
+   "message": "20% of 2194 m2 of pbr:grass:6e7a4a has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_7_alcatraz",
+   "zone": "-",
+   "object": "STATIC_island_mobile_pbr_paintedTimber_2e3c4c",
+   "message": "30% of 50 m2 of pbr:paintedTimber:2e3c4c has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_7_alcatraz",
+   "zone": "-",
+   "object": "STATIC_island_mobile_pbr_paintedTimber_5f7468",
+   "message": "12% of 204 m2 of pbr:paintedTimber:5f7468 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_7_alcatraz",
+   "zone": "-",
+   "object": "STATIC_island_mobile_pbr_paintedTimber_d8d2c0",
+   "message": "19% of 285 m2 of pbr:paintedTimber:d8d2c0 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_7_alcatraz",
+   "zone": "-",
+   "object": "STATIC_island_mobile_pbr_redBrick_7a4a3c",
+   "message": "8% of 1562 m2 of pbr:redBrick:7a4a3c has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_7_alcatraz",
+   "zone": "-",
+   "object": "STATIC_island_mobile_pbr_rock_6a665e",
+   "message": "81% of 5294 m2 of pbr:rock:6a665e has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_7_alcatraz",
+   "zone": "-",
+   "object": "STATIC_island_mobile_pbr_rock_7e766a",
+   "message": "89% of 2181 m2 of pbr:rock:7e766a has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_7_alcatraz",
+   "zone": "-",
+   "object": "STATIC_island_mobile_pbr_rustedSteel_6b4a38",
+   "message": "7% of 306 m2 of pbr:rustedSteel:6b4a38 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_7_alcatraz",
+   "zone": "-",
+   "object": "STATIC_island_mobile_pbr_stucco_dcd8cc",
+   "message": "19% of 512 m2 of pbr:stucco:dcd8cc has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_7_alcatraz",
+   "zone": "-",
+   "object": "STATIC_shaft_laptop_pbr_concrete_5e5f5c",
+   "message": "29% of 3 m2 of pbr:concrete:5e5f5c has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_7_alcatraz",
+   "zone": "-",
+   "object": "STATIC_vault_mobile_pbr_redBrick_5e3428",
+   "message": "13% of 1573 m2 of pbr:redBrick:5e3428 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_7_alcatraz",
+   "zone": "-",
+   "object": "STATIC_vault_mobile_pbr_sootBrick_3a3430",
+   "message": "32% of 154 m2 of pbr:sootBrick:3a3430 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d7-open-floor",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "zone_7a_alcatraz_powerhouse",
+   "message": "open floor circle of radius 7.1 m at (-49.4, -58.1) (limit 3.0 m)"
+  },
+  {
+   "check": "d7-open-floor",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7b_cellhouse_broadway",
+   "object": "zone_7b_cellhouse_broadway",
+   "message": "open floor circle of radius 3.1 m at (-32.0, -54.8) (limit 3.0 m)"
+  },
+  {
+   "check": "d7-open-floor",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7c_brick_citadel_vault",
+   "object": "zone_7c_brick_citadel_vault",
+   "message": "open floor circle of radius 3.1 m at (-31.7, -87.3) (limit 3.0 m)"
+  },
+  {
+   "check": "d8-collision-parity",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_rustedSteel_6b4a38",
+   "message": "0.57 x 0.90 x 0.60 m prop at (-18.89, -0.02, 1.90) has no solid"
+  },
+  {
+   "check": "d8-collision-parity",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_rustedSteel_6b4a38",
+   "message": "0.57 x 0.90 x 0.60 m prop at (-18.19, -0.02, 2.10) has no solid"
+  },
+  {
+   "check": "d8-collision-parity",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_rustedSteel_6b4a38",
+   "message": "0.57 x 0.90 x 0.60 m prop at (23.71, -0.02, 4.70) has no solid"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 0.96 m wide at (-51.9, 7.1, -37.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.04 m wide at (-47.0, 6.9, -37.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.50 m wide at (-49.6, 8.6, -37.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.15 m wide at (-46.5, 8.5, -37.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.00 m wide at (-48.5, 8.3, -38.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 0.93 m wide at (-44.9, 8.3, -35.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.40 m wide at (-45.7, 7.8, -37.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.40 m wide at (-45.0, 7.5, -35.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 0.95 m wide at (-47.6, 7.6, -37.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.09 m wide at (-38.7, 8.0, -29.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.04 m wide at (-36.6, 7.9, -29.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.21 m wide at (-37.4, 7.6, -30.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 0.95 m wide at (-37.1, 7.5, -31.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 0.90 m wide at (-38.2, 7.2, -31.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 0.99 m wide at (-34.8, 7.0, -29.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 0.91 m wide at (-38.6, 6.9, -25.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.17 m wide at (-33.9, 6.6, -28.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.01 m wide at (-39.9, 7.0, -29.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.20 m wide at (-37.4, 6.8, -30.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 0.92 m wide at (-34.9, 6.8, -27.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.02 m wide at (-37.5, 6.9, -30.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.20 m wide at (-35.5, 6.7, -28.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.06 m wide at (-38.2, 7.6, -28.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.18 m wide at (-36.3, 7.7, -29.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.13 m wide at (-38.9, 6.9, -29.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.00 m wide at (-37.7, 6.7, -30.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.31 m wide at (-37.6, 9.0, -30.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.01 m wide at (-40.2, 9.0, -29.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.01 m wide at (-39.0, 8.8, -31.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 0.97 m wide at (-40.4, 8.9, -28.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 0.95 m wide at (-36.2, 8.7, -29.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.02 m wide at (-40.4, 8.4, -29.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.03 m wide at (-35.7, 8.0, -30.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 0.96 m wide at (-40.3, 7.9, -30.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 0.98 m wide at (-38.0, 8.0, -31.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.01 m wide at (-36.3, 8.1, -30.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.14 m wide at (-40.2, 8.0, -30.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 0.96 m wide at (-37.3, 8.0, -30.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.25 m wide at (-40.0, 8.0, -29.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.04 m wide at (-38.2, 8.4, -30.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.01 m wide at (-39.7, 8.2, -29.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.06 m wide at (-38.9, 8.1, -30.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.05 m wide at (-36.6, 8.0, -29.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 0.93 m wide at (-37.8, 8.0, -30.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 0.90 m wide at (-36.8, 6.9, -27.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.04 m wide at (-38.2, 6.6, -29.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 0.92 m wide at (-37.9, 6.4, -25.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 0.93 m wide at (-35.9, 6.2, -26.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.12 m wide at (-38.3, 6.0, -28.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 0.99 m wide at (-36.6, 6.1, -28.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.15 m wide at (-36.2, 6.0, -26.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.07 m wide at (-38.3, 5.9, -28.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 0.94 m wide at (-38.6, 5.9, -26.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.13 m wide at (-36.1, 5.7, -27.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.01 m wide at (-37.9, 6.3, -27.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 0.93 m wide at (-38.2, 6.3, -27.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 0.92 m wide at (-37.3, 6.3, -26.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 0.97 m wide at (-38.7, 6.0, -26.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 0.97 m wide at (-36.2, 5.9, -26.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.12 m wide at (-37.0, 6.0, -28.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.10 m wide at (-38.4, 6.0, -27.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 0.96 m wide at (-35.7, 8.8, -29.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.20 m wide at (-38.0, 8.6, -30.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 0.93 m wide at (-35.6, 8.9, -29.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.28 m wide at (-37.7, 8.8, -31.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.17 m wide at (-36.7, 8.8, -29.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.16 m wide at (-36.4, 8.8, -31.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.17 m wide at (-35.8, 8.9, -30.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 0.93 m wide at (-37.2, 8.6, -30.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.11 m wide at (-37.7, 8.8, -29.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.09 m wide at (-36.2, 8.6, -30.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.00 m wide at (-9.3, 9.1, -42.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.00 m wide at (-10.4, 8.7, -43.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.23 m wide at (-11.2, 6.1, -36.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 0.95 m wide at (-11.2, 5.7, -35.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_laptop_pbr_foliageCard_506839",
+   "message": "leaf card 1.00 m wide at (-9.7, 5.5, -36.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 1.30 m wide at (-49.7, 7.8, -38.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 1.26 m wide at (-50.4, 7.3, -37.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 1.15 m wide at (-38.9, 7.9, -28.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 1.08 m wide at (-35.9, 7.9, -29.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 1.15 m wide at (-38.8, 7.6, -30.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 1.11 m wide at (-34.7, 7.3, -29.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 0.92 m wide at (-40.0, 7.2, -29.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 1.16 m wide at (-35.4, 6.9, -30.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 1.11 m wide at (-38.1, 7.0, -30.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 1.17 m wide at (-35.6, 6.9, -29.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 1.13 m wide at (-39.1, 8.9, -30.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 1.13 m wide at (-38.9, 8.9, -28.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 1.12 m wide at (-36.9, 9.0, -30.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 0.97 m wide at (-39.8, 8.7, -29.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 0.94 m wide at (-36.3, 8.6, -28.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 1.25 m wide at (-39.3, 8.5, -31.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 1.02 m wide at (-36.0, 8.3, -29.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 1.01 m wide at (-39.7, 8.2, -30.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 1.07 m wide at (-36.7, 8.1, -29.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 1.07 m wide at (-38.6, 8.1, -30.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 1.07 m wide at (-36.5, 6.8, -27.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 1.26 m wide at (-39.0, 6.8, -28.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 1.17 m wide at (-36.5, 6.7, -26.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 1.07 m wide at (-36.8, 6.5, -28.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 1.01 m wide at (-35.9, 6.4, -26.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 1.12 m wide at (-38.6, 6.1, -28.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 1.00 m wide at (-37.9, 6.0, -25.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 1.16 m wide at (-36.3, 5.8, -28.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 1.11 m wide at (-36.9, 5.8, -25.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 1.10 m wide at (-38.4, 5.8, -28.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 1.11 m wide at (-38.4, 5.9, -26.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 0.98 m wide at (-37.6, 8.8, -29.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 1.11 m wide at (-35.5, 9.0, -30.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 0.93 m wide at (-37.9, 8.8, -30.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "STATIC_island_mobile_pbr_foliageCard_506839",
+   "message": "leaf card 1.29 m wide at (-36.6, 8.8, -29.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "-",
+   "object": "STATIC_island_laptop_pbr_foliage_4a5a36",
+   "message": "14 crown-shell piece(s) on a laptop node (no crown shells above Mobile)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_7_alcatraz",
+   "zone": "-",
+   "object": "STATIC_island_laptop_pbr_foliage_6a6a34",
+   "message": "17 crown-shell piece(s) on a laptop node (no crown shells above Mobile)"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7c_brick_citadel_vault",
+   "object": "alcove_glow",
+   "message": "light at (-32.00, 5.70, -92.40) has no lamp or emissive mesh within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7b_cellhouse_broadway",
+   "object": "broadway_hatch_glow",
+   "message": "light at (-32.00, 11.20, -66.00) has no lamp or emissive mesh within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7c_brick_citadel_vault",
+   "object": "cistern_glint",
+   "message": "light at (-25.40, 5.10, -83.30) has no lamp or emissive mesh within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7b_cellhouse_broadway",
+   "object": "dining_lamp",
+   "message": "light at (-32.00, 12.30, -86.00) has no lamp or emissive mesh within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "dock_launch_glow",
+   "message": "light at (4.60, 2.40, 11.20) has no lamp or emissive mesh within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "guardhouse_passage",
+   "message": "light at (-38.50, 12.00, -42.50) has no lamp or emissive mesh within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7b_cellhouse_broadway",
+   "object": "gun_gallery",
+   "message": "light at (-26.00, 14.00, -52.30) has no lamp or emissive mesh within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "lighthouse_door",
+   "message": "light at (-52.00, 11.60, -42.70) has no lamp or emissive mesh within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_7_alcatraz",
+   "zone": "zone_7a_alcatraz_powerhouse",
+   "object": "ph_switchboard_glow",
+   "message": "light at (0.00, 2.40, -4.00) has no lamp or emissive mesh within 0.5 m"
+  }
+ ]
+}

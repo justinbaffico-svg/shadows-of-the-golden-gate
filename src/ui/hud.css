@@ -1,0 +1,3155 @@
+/**
+ * Shadows of the Golden Gate — Detective HUD layout (`src/ui/hud.css`).
+ *
+ * Colour, type and bevel tokens come from `src/ui/theme/era-hud.css` (`--hud-*`), so every
+ * rule here re-skins itself for 2026 mahogany/brass, 1907 amber/copper and LiDAR forensics.
+ * Everything is scoped under `.nd-hud-root`. Landscape phone first: all controls are >= 44px,
+ * and every edge-hugging element pads itself by the device safe area (`--nd-safe-*`).
+ *
+ * Motion rules: animate only `opacity`, `transform` and (briefly) `filter`; never anything on
+ * the 3D canvas. All of it is switched off under `prefers-reduced-motion`.
+ */
+
+.nd-game-root {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  background: var(--hud-bg-canvas, #121920);
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  overscroll-behavior: none;
+}
+
+.nd-hud-root {
+  --nd-ui-scale: 1;
+  /* An engraved hairline: brass at the ends, a bright glint in the middle. */
+  --hud-rule: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--hud-border-outer-metal) 14%,
+    var(--hud-border-inner-highlight) 50%,
+    var(--hud-border-outer-metal) 86%,
+    transparent 100%
+  );
+  scrollbar-color: var(--hud-border-outer-metal) transparent;
+}
+
+/* Zooms all 2D HUD, subtitles, dialogue, menus, and close-ups without scaling the 3D canvas. */
+.nd-ui-scale {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  zoom: var(--nd-ui-scale, 1);
+}
+
+/* The HUD's own boxes size by their border edge, so `width: 100%` plus padding and a metal rim
+   can never push a card past a narrow phone screen. (Buttons already do this natively.) Listed
+   by class rather than `*` so puzzle sub-trees keep whatever box model they were built with. */
+.nd-hud-frame,
+.nd-card,
+.nd-slot,
+.nd-marker,
+.nd-glyph,
+.nd-check__box,
+.nd-portrait,
+.nd-document__plate,
+.nd-dialogue__portrait,
+.nd-contact img,
+.nd-sms,
+.nd-stick,
+.nd-stick-hint,
+.nd-stereo-lens,
+.nd-clock-face,
+.nd-panel__header,
+.nd-panel__body,
+.nd-tabs,
+.nd-scrim,
+.nd-title,
+.nd-second-chance,
+.nd-hud-layer {
+  box-sizing: border-box;
+}
+
+.nd-viewport {
+  position: absolute;
+  inset: 0;
+  touch-action: none;
+}
+
+.nd-viewport canvas {
+  display: block;
+  outline: none;
+}
+
+.nd-hud-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  padding:
+    max(10px, var(--nd-safe-top, 0px))
+    max(12px, var(--nd-safe-right, 0px))
+    max(10px, var(--nd-safe-bottom, 0px))
+    max(12px, var(--nd-safe-left, 0px));
+  display: grid;
+  /* The toolbar keeps its natural width; the location plaque and lead share what is left. */
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) auto;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: 8px;
+}
+
+.nd-hud-layer .nd-hud-interactive,
+.nd-hud-layer .nd-inventory {
+  pointer-events: auto;
+}
+
+/* Era vignette (fog shadow / gaslight falloff / scanlines). One static quad above the canvas
+   and below every plaque; in 1907 only its opacity flickers. */
+.nd-hud-layer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--hud-vignette, none);
+  pointer-events: none;
+}
+
+/* ---------- Shared engraved-label voice ---------- */
+
+.nd-location__meta,
+.nd-objective strong,
+.nd-toast__tone,
+.nd-dialogue__speaker,
+.nd-title__series,
+.nd-stick-hint,
+.nd-toolbar .nd-btn,
+.nd-transition__caption {
+  text-transform: uppercase;
+  letter-spacing: var(--hud-label-tracking, 0.14em);
+  font-variant-numeric: lining-nums;
+}
+
+/* ---------- Hotspot markers (DOM rings: zero triangles, draw calls or lights) ---------- */
+
+.nd-markers {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.nd-marker {
+  --nd-marker-size: calc(2.875rem * var(--nd-marker-distance-scale, 1) * var(--nd-ui-scale, 1));
+  --nd-marker-ring: color-mix(in srgb, var(--hud-accent-secondary) 55%, white);
+  --nd-marker-halo: var(--hud-bg-canvas);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: var(--nd-marker-size);
+  height: var(--nd-marker-size);
+  margin: calc(var(--nd-marker-size) / -2) 0 0 calc(var(--nd-marker-size) / -2);
+  border-radius: 50%;
+  border: 2px solid var(--nd-marker-ring);
+  box-shadow:
+    0 0 0 3px var(--nd-marker-halo),
+    inset 0 0 0 1px var(--nd-marker-halo);
+  opacity: 0.92;
+  animation: nd-marker-breathe 3.4s ease-in-out infinite;
+  will-change: transform;
+}
+
+.nd-marker::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: calc(0.3125rem * var(--nd-ui-scale, 1));
+  height: calc(0.3125rem * var(--nd-ui-scale, 1));
+  border-radius: 50%;
+  background: var(--nd-marker-ring);
+  box-shadow: 0 0 0 2px var(--nd-marker-halo);
+}
+
+.nd-marker[data-kind="focus"],
+.nd-marker[data-kind="objective"] {
+  --nd-marker-ring: var(--hud-accent-primary);
+  border-width: 3px;
+}
+
+.nd-marker[data-kind="focus"] {
+  z-index: 1;
+  opacity: 1;
+  animation: none;
+}
+
+.nd-marker[data-kind="focus"]::after {
+  content: "";
+  position: absolute;
+  inset: calc(4px * var(--nd-ui-scale, 1));
+  border: 1px solid var(--nd-marker-ring);
+  border-radius: 50%;
+}
+
+.nd-marker[data-kind="shimmer"],
+.nd-marker[data-kind="objective"] {
+  opacity: 1;
+  animation-duration: 2.6s;
+}
+
+.nd-markers[data-reduce-motion="true"] .nd-marker {
+  animation: none;
+}
+
+@keyframes nd-marker-breathe {
+  0%, 100% { opacity: 0.77; }
+  50% { opacity: 1; }
+}
+
+.nd-viewport__notice {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  text-align: center;
+  color: var(--hud-text-secondary);
+}
+
+/* ---------- Buttons ---------- */
+
+.nd-btn {
+  --nd-btn-sheen: var(--hud-btn-sheen, none);
+  --nd-btn-fill: linear-gradient(180deg, var(--hud-bg-panel-secondary), var(--hud-bg-panel-primary));
+  appearance: none;
+  font: inherit;
+  color: var(--hud-text-primary);
+  /* Polished sheen and panel colour inside the padding box; the metal only shows through the
+     transparent border. Hover / pressed simply paint the border in the accent colour. */
+  border: 1.5px solid transparent;
+  border-radius: var(--hud-corner-radius, 8px);
+  background-color: var(--hud-bg-panel-primary);
+  background-image:
+    var(--nd-btn-sheen),
+    var(--nd-btn-fill),
+    var(--hud-metal, linear-gradient(var(--hud-border-outer-metal), var(--hud-border-outer-metal)));
+  background-origin: border-box;
+  background-clip: padding-box, padding-box, border-box;
+  box-shadow:
+    var(--hud-bevel-inset-shadow),
+    0 1px 2px rgba(0, 0, 0, 0.4);
+  padding: 0 14px;
+  gap: 8px;
+  cursor: pointer;
+  line-height: 1.15;
+  transition:
+    transform 90ms ease,
+    box-shadow 160ms ease,
+    border-color 160ms ease,
+    filter 160ms ease;
+}
+
+/* Hover is for real pointers only, so it never sticks after a tap. */
+@media (hover: hover) {
+  .nd-btn:hover:not(:disabled) {
+    border-color: var(--hud-accent-primary);
+    box-shadow:
+      var(--hud-bevel-inset-shadow),
+      0 0 14px var(--hud-accent-glow);
+    filter: brightness(1.06);
+  }
+
+  /* Nudge the number, not the button: moving the button would add scroll width to the list. */
+  .nd-choice:hover:not(:disabled) .nd-glyph {
+    transform: translateX(2px) scale(1.1);
+  }
+}
+
+.nd-btn:active:not(:disabled) {
+  transform: translateY(1px) scale(0.985);
+  box-shadow:
+    inset 0 2px 5px rgba(0, 0, 0, 0.5),
+    0 0 10px var(--hud-accent-glow);
+  filter: brightness(0.96);
+}
+
+.nd-btn:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+/* Latched: the key stays down and a lamp lights along its lower edge. */
+.nd-btn[aria-pressed="true"],
+.nd-btn[aria-selected="true"],
+.nd-btn[aria-current="true"] {
+  --nd-btn-sheen: linear-gradient(180deg, var(--hud-accent-glow), transparent 92%);
+  border-color: var(--hud-accent-primary);
+  box-shadow:
+    inset 0 2px 5px rgba(0, 0, 0, 0.42),
+    inset 0 -2px 0 var(--hud-accent-primary),
+    0 0 12px var(--hud-accent-glow);
+}
+
+/* Solid brushed metal with engraved lettering. */
+.nd-btn--primary {
+  --nd-btn-sheen: repeating-linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.055) 0 1px,
+    rgba(0, 0, 0, 0.03) 1px 3px
+  );
+  --nd-btn-fill: var(
+    --hud-metal-face,
+    linear-gradient(180deg, var(--hud-accent-primary), var(--hud-border-outer-metal))
+  );
+  color: var(--hud-metal-ink, var(--hud-bg-panel-primary));
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-shadow: 0 1px 0 var(--hud-metal-ink-highlight, transparent);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.55),
+    inset 0 -2px 3px rgba(0, 0, 0, 0.28),
+    0 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.nd-btn--quiet {
+  background: none;
+  box-shadow: none;
+  border-color: var(--hud-border-inner-highlight);
+}
+
+.nd-btn--icon {
+  padding: 0;
+  width: 48px;
+  height: 48px;
+  font-size: 1.25rem;
+}
+
+/* Key-cap: a little brass-rimmed well with the device glyph stamped in it. */
+.nd-glyph {
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.75em;
+  height: 1.75em;
+  padding: 0 0.4em;
+  border-radius: 999px;
+  border: 1px solid var(--hud-border-outer-metal);
+  background: var(--hud-well-bg, var(--hud-bg-panel-primary));
+  box-shadow:
+    inset 0 1px 2px rgba(0, 0, 0, 0.4),
+    0 1px 0 rgba(255, 255, 255, 0.08);
+  color: var(--hud-accent-ink, var(--hud-accent-primary));
+  font-family: var(--hud-font-mono);
+  font-size: 0.76em;
+  font-weight: 700;
+  font-variant-numeric: lining-nums tabular-nums;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+
+/* ---------- Top bar ---------- */
+
+.nd-location,
+.nd-objective,
+.nd-toolbar {
+  --nd-plaque-shift: -6px;
+}
+
+.nd-location {
+  grid-column: 1;
+  grid-row: 1;
+  justify-self: start;
+  align-self: start;
+  padding: 7px 16px 8px;
+  min-width: 0;
+  max-width: min(100%, 30rem);
+}
+
+.nd-location__title {
+  margin: 0;
+  font-size: clamp(0.9rem, calc(1.5vw / var(--nd-ui-scale, 1)), 1.08rem);
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-wrap: nowrap;
+  /* Re-keyed per zone, so each arrival writes the new room in. */
+  animation: nd-ink-in 520ms var(--hud-ease-out) backwards;
+}
+
+.nd-location__meta {
+  margin: 3px 0 0;
+  font-size: 0.7rem;
+  line-height: 1.25;
+  color: var(--hud-text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.nd-location__meta::before {
+  content: "";
+  display: inline-block;
+  width: 0.5em;
+  height: 0.5em;
+  margin-right: 0.7em;
+  transform: translateY(-0.08em) rotate(45deg);
+  background: var(--hud-accent-ink, var(--hud-accent-primary));
+}
+
+.nd-objective {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: start;
+  padding: 6px 16px 7px;
+  min-width: 0;
+  max-width: min(100%, 26rem);
+  justify-self: center;
+  font-size: 0.86rem;
+  line-height: 1.3;
+  color: var(--hud-text-secondary);
+  text-align: center;
+  text-wrap: balance;
+}
+
+.nd-objective strong {
+  display: block;
+  margin-bottom: 1px;
+  color: var(--hud-accent-ink, var(--hud-accent-primary));
+  font-size: 0.68rem;
+  font-weight: 600;
+}
+
+.nd-toolbar {
+  grid-column: 3;
+  grid-row: 1;
+  justify-self: end;
+  align-self: start;
+  display: flex;
+  gap: 8px;
+  flex-wrap: nowrap;
+  justify-content: flex-end;
+}
+
+.nd-toolbar .nd-btn {
+  flex-direction: column;
+  min-width: 54px;
+  height: 54px;
+  padding: 3px 8px 2px;
+  font-size: 0.66rem;
+  font-weight: 600;
+  gap: 2px;
+  letter-spacing: 0.08em;
+}
+
+.nd-toolbar .nd-btn > span[aria-hidden] {
+  font-size: 1.2rem;
+  line-height: 1;
+  letter-spacing: 0;
+  color: var(--hud-accent-ink, var(--hud-accent-primary));
+  transition: transform 220ms var(--hud-ease-settle, ease);
+}
+
+.nd-toolbar .nd-btn[aria-pressed="true"] > span[aria-hidden] {
+  transform: translateY(1px) scale(1.08);
+}
+
+.nd-toolbar__btn {
+  position: relative;
+}
+
+.nd-toolbar__badge {
+  position: absolute;
+  top: 4px;
+  right: 5px;
+  font-size: 0.65rem;
+  line-height: 1;
+  color: var(--hud-accent-primary);
+  text-shadow: 0 0 6px var(--hud-accent-glow);
+}
+
+/* ---------- HUD density (Standard / Minimal / Clean-Screen) ---------- */
+
+.nd-location,
+.nd-objective,
+.nd-toolbar,
+.nd-inventory,
+.nd-prompts {
+  transition: opacity 420ms ease;
+}
+
+.nd-hud-layer[data-hud-density="minimal"] .nd-objective[data-hud-vis="dimmed"],
+.nd-hud-layer[data-hud-density="minimal"] .nd-toolbar[data-hud-vis="dimmed"] {
+  opacity: 0.28;
+  pointer-events: auto;
+}
+
+.nd-hud-layer[data-hud-density="minimal"] .nd-objective[data-hud-vis="visible"],
+.nd-hud-layer[data-hud-density="minimal"] .nd-toolbar[data-hud-vis="visible"] {
+  opacity: 1;
+  pointer-events: auto;
+  transition-duration: 180ms;
+}
+
+.nd-hud-layer[data-hud-density="minimal"] .nd-objective[data-hud-vis="dimmed"]:hover,
+.nd-hud-layer[data-hud-density="minimal"] .nd-objective[data-hud-vis="dimmed"]:focus-within,
+.nd-hud-layer[data-hud-density="minimal"] .nd-toolbar[data-hud-vis="dimmed"]:hover,
+.nd-hud-layer[data-hud-density="minimal"] .nd-toolbar[data-hud-vis="dimmed"]:focus-within {
+  opacity: 1;
+  transition-duration: 150ms;
+}
+
+.nd-location[data-hud-vis="hidden"],
+.nd-objective[data-hud-vis="hidden"],
+.nd-toolbar[data-hud-vis="hidden"],
+.nd-inventory[data-hud-vis="hidden"],
+.nd-prompts[data-hud-vis="hidden"] {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.nd-toolbar[data-hud-vis="hidden"] .nd-hud-interactive,
+.nd-inventory[data-hud-vis="hidden"] .nd-hud-interactive {
+  pointer-events: none;
+}
+
+.nd-hud-layer[data-reduce-motion="true"] .nd-location,
+.nd-hud-layer[data-reduce-motion="true"] .nd-location__title,
+.nd-hud-layer[data-reduce-motion="true"] .nd-objective,
+.nd-hud-layer[data-reduce-motion="true"] .nd-toolbar,
+.nd-hud-layer[data-reduce-motion="true"] .nd-inventory,
+.nd-hud-layer[data-reduce-motion="true"] .nd-prompts {
+  transition: none !important;
+  animation: none !important;
+}
+
+/* ---------- Toasts ---------- */
+
+.nd-toasts {
+  grid-column: 3;
+  grid-row: 2;
+  justify-self: end;
+  align-self: start;
+  position: relative;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: min(22rem, calc(44vw / var(--nd-ui-scale, 1)));
+  pointer-events: none;
+}
+
+.nd-toasts--floating {
+  position: absolute;
+  top: max(12px, var(--nd-safe-top, 0px));
+  right: max(12px, var(--nd-safe-right, 0px));
+  z-index: 60;
+  margin: 0;
+  padding: 0;
+  width: min(22rem, calc(44vw / var(--nd-ui-scale, 1)));
+}
+
+.nd-toast {
+  padding: 8px 12px 9px;
+  font-size: 0.88rem;
+  line-height: 1.35;
+  overflow: hidden;
+  border-left: 4px solid var(--hud-accent-primary);
+  /* Slides in, then bows out just before the store retires it (`--nd-toast-life`). */
+  animation:
+    nd-toast-in 320ms var(--hud-ease-settle, ease-out) backwards,
+    nd-toast-out 360ms ease-in calc(var(--nd-toast-life, 4200ms) - 380ms) forwards;
+}
+
+/* One pass of light across the plaque as it lands. */
+.nd-toast::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, transparent 36%, rgba(255, 240, 200, 0.24) 50%, transparent 64%);
+  transform: translateX(-100%);
+  animation: nd-sheen-sweep 900ms ease-out 200ms;
+  pointer-events: none;
+}
+
+.nd-toast[data-tone="locked"] {
+  border-left-color: var(--hud-accent-danger);
+}
+
+.nd-toast[data-tone="clue"] {
+  border-left-color: var(--hud-accent-secondary);
+}
+
+.nd-toast__tone {
+  display: block;
+  margin-bottom: 1px;
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--hud-text-muted);
+}
+
+@keyframes nd-toast-in {
+  from {
+    opacity: 0;
+    transform: translateX(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes nd-toast-out {
+  to {
+    opacity: 0;
+    transform: translateX(8px);
+  }
+}
+
+@keyframes nd-sheen-sweep {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(100%);
+  }
+}
+
+/* ---------- Bottom row: inventory, prompts ---------- */
+
+.nd-inventory {
+  grid-column: 1 / span 2;
+  grid-row: 3;
+  justify-self: start;
+  align-self: end;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px;
+  max-width: min(calc(70vw / var(--nd-ui-scale, 1)), 46rem);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  scrollbar-width: thin;
+  touch-action: pan-x;
+}
+
+.nd-slot {
+  flex: 0 0 auto;
+  width: 58px;
+  height: 58px;
+  padding: 3px 2px 2px;
+  font-size: 0.62rem;
+  line-height: 1.08;
+  text-align: center;
+  overflow: hidden;
+  flex-direction: column;
+  gap: 1px;
+  scroll-snap-align: start;
+}
+
+.nd-slot > span:last-child {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+
+.nd-slot[aria-pressed="true"] {
+  transform: translateY(-2px);
+}
+
+.nd-slot__sigil {
+  font-family: var(--hud-font-display);
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  color: var(--hud-accent-ink, var(--hud-accent-primary));
+}
+
+.nd-slot--empty {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--hud-well-bg, transparent);
+  border: 1.5px dashed var(--hud-border-inner-highlight);
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.35);
+  color: var(--hud-text-muted);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: default;
+}
+
+.nd-prompts {
+  grid-column: 3;
+  grid-row: 3;
+  justify-self: end;
+  align-self: end;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 4px 14px;
+  padding: 6px 14px;
+  font-size: 0.8rem;
+  max-width: min(calc(46vw / var(--nd-ui-scale, 1)), 30rem);
+}
+
+.nd-prompt {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.nd-focus-prompt {
+  /* Spans the full row (it ignores the pointer), so a long room name is not squeezed into
+     the narrow middle column; capped so it stays clear of the thumb controls either side. */
+  grid-column: 1 / -1;
+  grid-row: 2;
+  align-self: end;
+  justify-self: center;
+  max-width: min(30rem, calc(56vw / var(--nd-ui-scale, 1)));
+  padding: 8px 18px 8px 12px;
+  font-size: 0.98rem;
+  line-height: 1.3;
+  text-wrap: balance;
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  pointer-events: none;
+  animation: nd-pop-in 200ms var(--hud-ease-settle, ease-out) backwards;
+}
+
+@keyframes nd-pop-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px) scale(0.95);
+  }
+}
+
+@keyframes nd-ink-in {
+  from {
+    opacity: 0;
+    transform: translateX(-8px);
+  }
+}
+
+/* ---------- Free-Roam centre reticle (mouse & keyboard) ----------
+   A brass pin-prick at the viewport centre. When an interactable is under it the dot shrinks
+   and a ring opens around it (the magnifier closing on a detail, like the focus marker). Fixed
+   to client coordinates published by the engine, so it never shifts with the HUD grid. */
+.nd-reticle {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.nd-reticle__dot,
+.nd-reticle__ring {
+  position: absolute;
+  left: 0;
+  top: 0;
+  border-radius: 50%;
+  transition:
+    transform 120ms var(--hud-ease-settle, ease-out),
+    opacity 120ms ease;
+}
+
+.nd-reticle__dot {
+  width: 6px;
+  height: 6px;
+  margin: -3px 0 0 -3px;
+  background: var(--hud-accent-primary);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.55);
+  opacity: 0.8;
+}
+
+.nd-reticle__ring {
+  width: 26px;
+  height: 26px;
+  margin: -13px 0 0 -13px;
+  border: 2px solid var(--hud-accent-primary);
+  box-shadow:
+    0 0 0 1px rgba(0, 0, 0, 0.4),
+    0 0 12px var(--hud-accent-glow);
+  opacity: 0;
+  transform: scale(0.35);
+}
+
+/* Unlocked (click-and-drag fallback): the dot is a quieter aim hint. */
+.nd-reticle[data-locked="false"] .nd-reticle__dot {
+  opacity: 0.45;
+}
+
+.nd-reticle[data-targeted="true"] .nd-reticle__dot {
+  opacity: 1;
+  transform: scale(0.7);
+}
+
+.nd-reticle[data-targeted="true"] .nd-reticle__ring {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* The focus prompt hangs just below the reticle while aiming picks the target. */
+.nd-reticle-prompt {
+  position: fixed;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.nd-reticle-prompt .nd-focus-prompt--reticle {
+  position: absolute;
+  top: 26px;
+  left: 0;
+  width: max-content;
+  max-width: min(26rem, calc(80vw / var(--nd-ui-scale, 1)));
+  translate: -50% 0;
+  font-size: 0.92rem;
+  padding: 6px 14px 6px 10px;
+}
+
+/* ---------- Panels (notebook, phone, map, settings) ---------- */
+
+.nd-scrim {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding:
+    max(12px, var(--nd-safe-top, 0px))
+    max(12px, var(--nd-safe-right, 0px))
+    max(12px, var(--nd-safe-bottom, 0px))
+    max(12px, var(--nd-safe-left, 0px));
+  background: var(--hud-scrim, radial-gradient(ellipse at center, rgba(4, 7, 10, 0.55), rgba(4, 7, 10, 0.86)));
+  z-index: 20;
+  pointer-events: auto;
+  animation: nd-scrim-in 220ms ease-out backwards;
+}
+
+.nd-scrim > * {
+  animation: nd-panel-in 320ms var(--hud-ease-out, ease-out) backwards;
+}
+
+@keyframes nd-scrim-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes nd-panel-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+}
+
+.nd-panel {
+  width: min(64rem, 100%);
+  max-height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.nd-panel--narrow {
+  width: min(30rem, 100%);
+}
+
+.nd-panel__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 10px 9px 16px;
+  background:
+    var(--hud-rule) bottom / 100% 1px no-repeat,
+    linear-gradient(180deg, rgba(0, 0, 0, 0.14), rgba(0, 0, 0, 0));
+}
+
+.nd-panel__title {
+  margin: 0;
+  min-width: 0;
+  font-size: clamp(1.05rem, calc(2.2vw / var(--nd-ui-scale, 1)), 1.4rem);
+  line-height: 1.15;
+}
+
+.nd-panel__title::before {
+  content: "";
+  display: inline-block;
+  width: 0.42em;
+  height: 0.42em;
+  margin-right: 0.6em;
+  transform: translateY(-0.18em) rotate(45deg);
+  background: var(--hud-accent-ink, var(--hud-accent-primary));
+}
+
+.nd-panel__body {
+  flex: 1 1 auto;
+  min-height: 0;
+  padding: 14px 16px 16px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+.nd-panel__body summary {
+  padding-block: 14px;
+  cursor: pointer;
+}
+
+.nd-transit__details {
+  display: grid;
+  gap: 10px;
+  margin-top: 10px;
+  min-width: 0;
+}
+
+/* Every open place gets a button, so pair them up wherever the panel is wide enough. */
+.nd-transit__routes {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr));
+}
+
+.nd-transit__route {
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 2px;
+  text-align: left;
+}
+
+.nd-tabs {
+  display: flex;
+  gap: 6px;
+  padding: 10px 16px 0;
+  flex-wrap: wrap;
+}
+
+.nd-tabs .nd-btn {
+  height: 44px;
+  padding: 0 16px;
+  font-size: 0.88rem;
+  letter-spacing: 0.03em;
+}
+
+.nd-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+/* A shut place: listed so the city stays whole, but plainly not a button. */
+.nd-transit__locked {
+  display: flex;
+  box-sizing: border-box;
+  min-height: 44px;
+  flex-direction: column;
+  justify-content: center;
+  padding: 3px 12px;
+  border: 1.5px dashed var(--hud-border-inner-highlight);
+  border-radius: var(--hud-corner-radius, 8px);
+  color: var(--hud-text-muted);
+  font-size: 0.82rem;
+  line-height: 1.3;
+  cursor: default;
+}
+
+/* The phone's case clock sits above the contacts. */
+.nd-daynight {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+/* Inset blotter / inlaid paper: sits a hair below the panel face. */
+.nd-card {
+  padding: 10px 12px;
+  border: 1px solid var(--hud-border-inner-highlight);
+  border-radius: var(--hud-corner-radius, 8px);
+  background: var(--hud-card-bg, var(--hud-bg-glass-surface));
+  box-shadow: var(--hud-card-shadow, none);
+}
+
+.nd-card h3,
+.nd-card h4 {
+  margin: 0 0 4px;
+  font-size: 1rem;
+  line-height: 1.25;
+}
+
+.nd-card > h3 {
+  margin-bottom: 8px;
+  padding-bottom: 7px;
+  font-size: 1.06rem;
+  background: var(--hud-rule) bottom / 100% 1px no-repeat;
+}
+
+.nd-card p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--hud-text-secondary);
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+.nd-card p + p {
+  margin-top: 4px;
+}
+
+.nd-muted {
+  color: var(--hud-text-muted);
+  font-size: 0.8rem;
+}
+
+.nd-check {
+  display: grid;
+  grid-template-columns: 1.6rem 1fr;
+  gap: 8px;
+  align-items: start;
+}
+
+.nd-check__box {
+  width: 1.25rem;
+  height: 1.25rem;
+  border: 1.5px solid var(--hud-border-outer-metal);
+  border-radius: 3px;
+  background: var(--hud-well-bg, transparent);
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.35);
+  display: grid;
+  place-items: center;
+  color: var(--hud-accent-ink, var(--hud-accent-primary));
+  font-size: 0.9rem;
+  line-height: 1;
+  margin-top: 2px;
+}
+
+.nd-check[data-done="true"] p,
+.nd-check[data-done="true"] h4 {
+  text-decoration: line-through;
+  text-decoration-thickness: 1px;
+  opacity: 0.6;
+}
+
+.nd-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr));
+  gap: 10px;
+}
+
+/* Settings rows carry a label, a slider and a button; they need wider cards than clue notes. */
+.nd-settings-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(21rem, 100%), 1fr));
+}
+
+.nd-dossier {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: 12px;
+}
+
+/* Portraits and plates sit in a metal frame: the image covers the padding box, the metal
+   shows through the transparent border. */
+.nd-portrait,
+.nd-document__plate,
+.nd-dialogue__portrait,
+.nd-contact img {
+  border: 2px solid transparent;
+  background:
+    linear-gradient(var(--hud-bg-panel-primary), var(--hud-bg-panel-primary)) padding-box,
+    var(--hud-metal, linear-gradient(var(--hud-border-outer-metal), var(--hud-border-outer-metal))) border-box;
+  box-shadow:
+    0 0 0 1px rgba(0, 0, 0, 0.55),
+    0 3px 10px rgba(0, 0, 0, 0.45);
+}
+
+.nd-portrait {
+  width: 96px;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.nd-document {
+  display: grid;
+  grid-template-columns: minmax(0, 18rem) minmax(0, 1fr);
+  gap: 18px;
+}
+
+.nd-document figcaption {
+  margin-top: 6px;
+  font-style: italic;
+  text-align: center;
+}
+
+.nd-document h3 {
+  margin: 0 0 10px;
+  padding-bottom: 8px;
+  font-size: clamp(1.1rem, calc(2.2vw / var(--nd-ui-scale, 1)), 1.4rem);
+  line-height: 1.2;
+  background: var(--hud-rule) bottom / 100% 1px no-repeat;
+}
+
+.nd-document__plate {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.nd-document__body {
+  min-width: 0;
+  max-width: 68ch;
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: var(--hud-text-primary);
+  text-wrap: pretty;
+  hanging-punctuation: first;
+}
+
+.nd-document__body > :first-child {
+  margin-top: 0;
+}
+
+.nd-document__body p,
+.nd-document__body li {
+  white-space: pre-line;
+}
+
+.nd-document__body :is(h4, h5) {
+  font-size: 1em;
+}
+
+.nd-document__table {
+  overflow-x: auto;
+}
+
+.nd-document__table table {
+  border-collapse: collapse;
+}
+
+.nd-document__table :is(th, td) {
+  border-bottom: 1px solid var(--hud-border-inner-highlight);
+  padding: 4px 8px;
+  text-align: start;
+}
+
+@media (max-width: 700px) {
+  .nd-document,
+  .nd-dossier {
+    grid-template-columns: 1fr;
+  }
+}
+
+[data-ui-medium-narrow="true"] .nd-document,
+[data-ui-medium-narrow="true"] .nd-dossier {
+  grid-template-columns: 1fr;
+}
+
+/* ---------- Phone ---------- */
+
+.nd-phone {
+  width: min(24rem, 100%);
+  max-height: 100%;
+  border-radius: 28px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.nd-phone .nd-panel__header {
+  padding-left: 20px;
+}
+
+.nd-contact {
+  display: grid;
+  grid-template-columns: 56px 1fr auto;
+  gap: 10px;
+  align-items: center;
+  width: 100%;
+  min-height: 64px;
+  text-align: left;
+  padding: 6px 12px 6px 6px;
+}
+
+.nd-contact img {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.nd-contact > span[aria-hidden] {
+  color: var(--hud-accent-ink, var(--hud-accent-primary));
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+
+.nd-sms {
+  margin: 6px 0 0;
+  padding: 8px 11px;
+  border-radius: 12px 12px 12px 2px;
+  background: var(--hud-card-bg, var(--hud-bg-glass-surface));
+  border: 1px solid var(--hud-border-inner-highlight);
+  font-size: 0.86rem;
+  line-height: 1.45;
+  animation: nd-pop-in 240ms var(--hud-ease-settle, ease-out) backwards;
+  transform-origin: 0 100%;
+}
+
+/* ---------- Dialogue ---------- */
+
+.nd-dialogue {
+  position: absolute;
+  left: max(12px, var(--nd-safe-left, 0px));
+  right: max(12px, var(--nd-safe-right, 0px));
+  bottom: max(10px, var(--nd-safe-bottom, 0px));
+  margin: 0 auto;
+  max-width: 62rem;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+  gap: 16px;
+  padding: 12px 16px 12px 14px;
+  z-index: 15;
+  pointer-events: auto;
+  max-height: 72%;
+  animation: nd-dialogue-in 300ms var(--hud-ease-out, ease-out) backwards;
+}
+
+@keyframes nd-dialogue-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}
+
+.nd-dialogue__portrait {
+  width: clamp(72px, calc(14vw / var(--nd-ui-scale, 1)), 132px);
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 6px;
+  align-self: start;
+  transform-origin: 50% 100%;
+  /* Smooths the per-frame lip-sync scale the panel writes inline. */
+  transition: transform 70ms linear;
+}
+
+.nd-dialogue__main {
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+
+/* Nameplate: the name, then a hairline running off to the right. */
+.nd-dialogue__speaker {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.82rem;
+  line-height: 1.2;
+  color: var(--hud-accent-ink, var(--hud-accent-primary));
+}
+
+.nd-dialogue__speaker::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, var(--hud-border-outer-metal), transparent);
+  opacity: 0.7;
+}
+
+.nd-dialogue__line {
+  margin: 0;
+  max-width: 70ch;
+  font-size: clamp(1rem, calc(2vw / var(--nd-ui-scale, 1)), 1.18rem);
+  line-height: 1.55;
+  min-height: 3em;
+  text-wrap: pretty;
+}
+
+.nd-dialogue__line span {
+  transition: color 180ms ease-out;
+}
+
+.nd-dialogue__line .nd-word--spoken {
+  color: var(--hud-text-primary);
+}
+
+.nd-dialogue__line .nd-word--pending {
+  color: var(--hud-text-muted);
+}
+
+.nd-choices {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+}
+
+/* Responses are dealt onto the table one after another. */
+.nd-choices > li {
+  animation: nd-choice-in 280ms var(--hud-ease-out, ease-out) backwards;
+}
+
+.nd-choices > li:nth-child(2) {
+  animation-delay: 45ms;
+}
+
+.nd-choices > li:nth-child(3) {
+  animation-delay: 90ms;
+}
+
+.nd-choices > li:nth-child(4) {
+  animation-delay: 135ms;
+}
+
+.nd-choices > li:nth-child(5) {
+  animation-delay: 180ms;
+}
+
+.nd-choices > li:nth-child(n + 6) {
+  animation-delay: 225ms;
+}
+
+@keyframes nd-choice-in {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+}
+
+.nd-choice {
+  /* Keep the gamepad ring inside the edge of the scrolling response list. */
+  --nd-pad-focus-offset: -3px;
+  width: 100%;
+  justify-content: flex-start;
+  text-align: left;
+  padding: 8px 14px 8px 10px;
+  min-height: 46px;
+  font-size: 0.96rem;
+  line-height: 1.3;
+  gap: 10px;
+}
+
+.nd-choice .nd-glyph {
+  flex: 0 0 auto;
+  transition: transform 160ms var(--hud-ease-settle, ease);
+}
+
+.nd-choice[data-seen="true"] {
+  color: var(--hud-text-muted);
+  font-style: italic;
+}
+
+.nd-dialogue__footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* The default action's key-cap breathes, so the next press is never in doubt. */
+.nd-dialogue__footer [data-hud-default] .nd-glyph {
+  animation: nd-breathe 2.4s ease-in-out infinite;
+}
+
+@keyframes nd-breathe {
+  0%,
+  100% {
+    box-shadow:
+      inset 0 1px 2px rgba(0, 0, 0, 0.4),
+      0 0 0 0 var(--hud-accent-glow);
+  }
+  50% {
+    box-shadow:
+      inset 0 1px 2px rgba(0, 0, 0, 0.4),
+      0 0 0 5px transparent;
+  }
+}
+
+.nd-bark {
+  position: absolute;
+  left: max(12px, var(--nd-safe-left, 0px));
+  right: max(12px, var(--nd-safe-right, 0px));
+  bottom: calc(max(10px, var(--nd-safe-bottom, 0px)) + 76px);
+  margin: 0 auto;
+  max-width: 46rem;
+  min-height: 44px;
+  padding: 10px 18px;
+  text-align: center;
+  font-size: clamp(0.94rem, calc(1.9vw / var(--nd-ui-scale, 1)), 1.1rem);
+  line-height: 1.45;
+  text-wrap: balance;
+  z-index: 12;
+  pointer-events: auto;
+  cursor: pointer;
+  touch-action: manipulation;
+  animation: nd-dialogue-in 240ms var(--hud-ease-out, ease-out) backwards;
+}
+
+.nd-bark strong {
+  color: var(--hud-accent-ink, var(--hud-accent-primary));
+}
+
+/* ---------- Touch controls ---------- */
+
+.nd-touch {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 11;
+}
+
+.nd-touch > button {
+  pointer-events: auto;
+}
+
+/* Walk stick: an engraved brass compass ring with a domed knob. The base stays see-through
+   so it never hides the floor in front of the sleuth. */
+.nd-stick {
+  position: absolute;
+  width: 132px;
+  height: 132px;
+  margin: -66px 0 0 -66px;
+  border-radius: 50%;
+  border: 2px solid var(--hud-border-outer-metal);
+  background: radial-gradient(circle, transparent 44%, var(--hud-accent-glow) 100%);
+  box-shadow:
+    0 0 0 1px rgba(0, 0, 0, 0.5),
+    inset 0 0 0 1px rgba(0, 0, 0, 0.35),
+    inset 0 0 18px rgba(0, 0, 0, 0.35);
+  pointer-events: none;
+  animation: nd-stick-in 140ms ease-out backwards;
+}
+
+.nd-stick::before {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  border-radius: 50%;
+  background: repeating-conic-gradient(
+    from -1.5deg,
+    var(--hud-border-inner-highlight) 0 3deg,
+    transparent 3deg 45deg
+  );
+  -webkit-mask: radial-gradient(circle, transparent 0 62%, #000 63%);
+  mask: radial-gradient(circle, transparent 0 62%, #000 63%);
+}
+
+.nd-stick__knob {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 56px;
+  height: 56px;
+  margin: -28px 0 0 -28px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 36% 30%,
+    rgba(255, 255, 255, 0.85) 0%,
+    var(--hud-accent-primary) 34%,
+    var(--hud-border-outer-metal) 76%,
+    rgba(0, 0, 0, 0.55) 100%
+  );
+  box-shadow:
+    0 0 0 1px rgba(0, 0, 0, 0.5),
+    0 3px 8px rgba(0, 0, 0, 0.5),
+    0 0 18px var(--hud-accent-glow);
+}
+
+@keyframes nd-stick-in {
+  from {
+    opacity: 0;
+  }
+}
+
+.nd-stick-hint {
+  position: absolute;
+  left: max(28px, var(--nd-safe-left, 0px));
+  bottom: calc(max(20px, var(--nd-safe-bottom, 0px)) + 84px);
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  border: 2px dashed var(--hud-border-inner-highlight);
+  background: radial-gradient(circle, rgba(0, 0, 0, 0.28) 0%, transparent 70%);
+  display: grid;
+  place-items: center;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--hud-text-secondary);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+  pointer-events: none;
+  animation: nd-hint-breathe 3.2s ease-in-out infinite;
+}
+
+/* The walk hint floats over the 3D view, not a panel, so in 1907 it keeps light lettering. */
+.nd-hud-root[data-era-theme="1907"] .nd-stick-hint {
+  color: #f3e5c8;
+}
+
+@keyframes nd-hint-breathe {
+  0%,
+  100% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.nd-inspect {
+  position: absolute;
+  right: max(22px, var(--nd-safe-right, 0px));
+  bottom: calc(max(20px, var(--nd-safe-bottom, 0px)) + 76px);
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  flex-direction: column;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  gap: 2px;
+  padding: 0;
+  animation: nd-pop-in 200ms var(--hud-ease-settle, ease-out) backwards;
+}
+
+.nd-inspect > span[aria-hidden] {
+  font-size: 1.6rem;
+  line-height: 1;
+}
+
+.nd-shimmer {
+  position: absolute;
+  right: max(22px, var(--nd-safe-right, 0px));
+  bottom: calc(max(20px, var(--nd-safe-bottom, 0px)) + 172px);
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  padding: 0;
+  font-size: 1.3rem;
+  color: var(--hud-accent-ink, var(--hud-accent-primary));
+}
+
+/* Classic mode puts a step chevron and a turn button on the right edge. Inspect and Shimmer
+   move one column inward there, so the right thumb never has two targets under it. */
+.nd-touch[data-nav="classic"] .nd-inspect,
+.nd-touch[data-nav="classic"] .nd-shimmer {
+  right: calc(max(22px, var(--nd-safe-right, 0px)) + 78px);
+}
+
+.nd-chevron {
+  --nd-nudge: 0 0;
+  position: absolute;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  padding: 0;
+  font-size: 1.5rem;
+  color: var(--hud-accent-ink, var(--hud-accent-primary));
+  animation: nd-chevron-pulse 1.8s ease-in-out infinite;
+}
+
+/* The arrow itself leans the way it will take you. */
+.nd-chevron > span {
+  animation: nd-chevron-nudge 1.8s ease-in-out infinite;
+}
+
+.nd-chevron[data-dir="forward"] {
+  --nd-nudge: 0 -3px;
+  left: 50%;
+  top: 22%;
+  margin-left: -32px;
+}
+
+.nd-chevron[data-dir="back"] {
+  --nd-nudge: 0 3px;
+  left: 50%;
+  bottom: calc(max(20px, var(--nd-safe-bottom, 0px)) + 84px);
+  margin-left: -32px;
+}
+
+.nd-chevron[data-dir="left"] {
+  --nd-nudge: -3px 0;
+  left: max(18px, var(--nd-safe-left, 0px));
+  top: 50%;
+  margin-top: -32px;
+}
+
+.nd-chevron[data-dir="right"] {
+  --nd-nudge: 3px 0;
+  right: max(18px, var(--nd-safe-right, 0px));
+  top: 50%;
+  margin-top: -32px;
+}
+
+.nd-turn {
+  position: absolute;
+  top: 72%;
+  width: 52px;
+  height: 52px;
+  margin-top: -26px;
+  border-radius: 50%;
+  padding: 0;
+  font-size: 1.4rem;
+  color: var(--hud-accent-ink, var(--hud-accent-primary));
+}
+
+.nd-turn[data-turn="left"] {
+  left: max(18px, var(--nd-safe-left, 0px));
+}
+
+.nd-turn[data-turn="right"] {
+  right: max(18px, var(--nd-safe-right, 0px));
+}
+
+@keyframes nd-chevron-pulse {
+  0%,
+  100% {
+    box-shadow: var(--hud-bevel-inset-shadow), 0 0 0 0 var(--hud-accent-glow);
+  }
+  50% {
+    box-shadow: var(--hud-bevel-inset-shadow), 0 0 0 10px transparent;
+  }
+}
+
+@keyframes nd-chevron-nudge {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: var(--nd-nudge);
+  }
+}
+
+/* ---------- Title screen ---------- */
+
+.nd-title {
+  pointer-events: auto;
+  position: absolute;
+  inset: 0;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  align-items: safe center;
+  padding:
+    max(16px, var(--nd-safe-top, 0px))
+    max(16px, var(--nd-safe-right, 0px))
+    max(16px, var(--nd-safe-bottom, 0px))
+    max(16px, var(--nd-safe-left, 0px));
+  overflow: auto;
+  background:
+    radial-gradient(ellipse at 50% 120%, var(--hud-fog-tint, rgba(143, 176, 196, 0.25)), transparent 60%),
+    radial-gradient(ellipse 70% 50% at 50% 0%, rgba(222, 179, 104, 0.07), transparent 70%),
+    linear-gradient(180deg, #0b1116 0%, var(--hud-bg-canvas) 100%);
+}
+
+/* The bridge, far off in the fog: two towers, the main cables, the deck. A CSS mask over an
+   International-Orange wash, so it costs one composited quad and no image request. */
+.nd-title::before {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: min(58%, calc(34vw / var(--nd-ui-scale, 1)));
+  z-index: -1;
+  background: linear-gradient(180deg, #d8674a 0%, #7a2f20 100%);
+  opacity: 0.2;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='320' viewBox='0 0 1200 320'%3E%3Cdefs%3E%3Cpattern id='s' width='20' height='8' patternUnits='userSpaceOnUse'%3E%3Crect width='1.3' height='8'/%3E%3C/pattern%3E%3C/defs%3E%3Cpath d='M-20 236Q190 214 330 62Q600 322 870 62Q1010 214 1220 236Z' fill='url(%23s)'/%3E%3Cpath d='M-20 236Q190 214 330 62Q600 322 870 62Q1010 214 1220 236' fill='none' stroke='%23000' stroke-width='3.5'/%3E%3Cpath d='M0 236h1200v8H0zM316 44h9v276h-9zm21 0h9v276h-9zm-21 0h30v9h-30zm0 56h30v7h-30zm0 58h30v7h-30zm0 56h30v7h-30zM856 44h9v276h-9zm21 0h9v276h-9zm-21 0h30v9h-30zm0 56h30v7h-30zm0 58h30v7h-30zm0 56h30v7h-30z'/%3E%3C/svg%3E")
+    center bottom / max(100%, 760px) auto no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='320' viewBox='0 0 1200 320'%3E%3Cdefs%3E%3Cpattern id='s' width='20' height='8' patternUnits='userSpaceOnUse'%3E%3Crect width='1.3' height='8'/%3E%3C/pattern%3E%3C/defs%3E%3Cpath d='M-20 236Q190 214 330 62Q600 322 870 62Q1010 214 1220 236Z' fill='url(%23s)'/%3E%3Cpath d='M-20 236Q190 214 330 62Q600 322 870 62Q1010 214 1220 236' fill='none' stroke='%23000' stroke-width='3.5'/%3E%3Cpath d='M0 236h1200v8H0zM316 44h9v276h-9zm21 0h9v276h-9zm-21 0h30v9h-30zm0 56h30v7h-30zm0 58h30v7h-30zm0 56h30v7h-30zM856 44h9v276h-9zm21 0h9v276h-9zm-21 0h30v9h-30zm0 56h30v7h-30zm0 58h30v7h-30zm0 56h30v7h-30z'/%3E%3C/svg%3E")
+    center bottom / max(100%, 760px) auto no-repeat;
+  pointer-events: none;
+}
+
+/* Fog bank rolling in off the bay. Extends left only (never adds scroll width) and drifts by
+   transform alone. */
+.nd-title::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 0 -40%;
+  z-index: -1;
+  background:
+    radial-gradient(ellipse 34% 26% at 22% 78%, var(--hud-fog-tint, rgba(159, 182, 198, 0.2)), transparent 70%),
+    radial-gradient(ellipse 40% 22% at 58% 88%, var(--hud-fog-tint, rgba(159, 182, 198, 0.2)), transparent 72%),
+    radial-gradient(ellipse 30% 20% at 86% 70%, var(--hud-fog-tint, rgba(159, 182, 198, 0.2)), transparent 70%);
+  animation: nd-fog-drift 46s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+@keyframes nd-fog-drift {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-20%);
+  }
+}
+
+.nd-title__card {
+  margin-block: auto;
+  width: min(44rem, 100%);
+  padding: clamp(20px, calc(4vw / var(--nd-ui-scale, 1)), 38px);
+  display: grid;
+  gap: 18px;
+  /* Engraved inlay line just inside the rim. */
+  outline: 1px solid var(--hud-border-inner-highlight);
+  outline-offset: -9px;
+  animation: nd-panel-in 600ms var(--hud-ease-out, ease-out) backwards;
+}
+
+.nd-title__card > header::after {
+  content: "";
+  display: block;
+  height: 7px;
+  margin-top: 16px;
+  background:
+    radial-gradient(circle at 3.5px 50%, var(--hud-accent-primary) 0 2.6px, transparent 3.2px),
+    linear-gradient(90deg, var(--hud-border-outer-metal), transparent) 0 50% / 100% 1px no-repeat;
+}
+
+.nd-title__series {
+  margin: 0 0 6px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.32em;
+  color: var(--hud-accent-secondary);
+  animation: nd-track-in 900ms var(--hud-ease-out, ease-out) 120ms backwards;
+}
+
+.nd-title__name {
+  margin: 0;
+  font-size: clamp(1.9rem, calc(6vw / var(--nd-ui-scale, 1)), 3.4rem);
+  line-height: 1.04;
+  letter-spacing: 0.01em;
+  color: var(--hud-accent-primary);
+  text-wrap: balance;
+}
+
+/* Gilt lettering: a vertical gold-leaf gradient clipped to the glyphs. */
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .nd-title__name {
+    background: var(
+      --hud-gilt-text,
+      linear-gradient(var(--hud-accent-primary), var(--hud-accent-primary))
+    );
+    /* One gradient pass per line box (line-height 1.04), so a wrapped title is gilded evenly. */
+    background-size: 100% 1.04em;
+    background-repeat: repeat-y;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 2px 1px rgba(0, 0, 0, 0.55));
+  }
+}
+
+.nd-title__subtitle {
+  margin: 8px 0 0;
+  font-size: 1.06rem;
+  font-style: italic;
+  color: var(--hud-text-secondary);
+}
+
+@keyframes nd-track-in {
+  from {
+    opacity: 0;
+    letter-spacing: 0.6em;
+  }
+}
+
+.nd-title__menu {
+  display: grid;
+  gap: 8px;
+}
+
+.nd-title__menu .nd-btn {
+  min-height: 52px;
+  padding: 0 18px;
+  justify-content: space-between;
+  font-size: 1.04rem;
+  text-align: left;
+}
+
+.nd-title__menu .nd-btn > span[aria-hidden] {
+  font-size: 1.3em;
+  line-height: 1;
+  transition: transform 200ms var(--hud-ease-out, ease-out);
+}
+
+@media (hover: hover) {
+  .nd-title__menu .nd-btn:hover:not(:disabled) > span[aria-hidden] {
+    transform: translateX(4px);
+  }
+}
+
+.nd-title__card > section {
+  display: grid;
+  gap: 12px;
+  justify-items: start;
+}
+
+.nd-title__card > section > :is(.nd-mode-pick, .nd-list) {
+  width: 100%;
+}
+
+.nd-mode-pick {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 10px;
+}
+
+.nd-mode-pick .nd-btn {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 12px 14px;
+  min-height: 96px;
+  text-align: left;
+  gap: 6px;
+}
+
+.nd-mode-pick .nd-btn strong {
+  font-size: 1.08rem;
+  color: var(--hud-accent-ink, var(--hud-accent-primary));
+}
+
+.nd-mode-pick .nd-btn small {
+  font-size: 0.84rem;
+  color: var(--hud-text-secondary);
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.nd-mode-pick .nd-btn[aria-pressed="true"] {
+  border-color: var(--hud-accent-primary);
+  box-shadow: inset 0 0 0 2px var(--hud-accent-primary);
+}
+
+.nd-mode-pick .nd-btn small.nd-mode-pick__controls {
+  font-size: 0.78rem;
+  color: var(--hud-text-secondary);
+  opacity: 0.85;
+}
+
+.nd-title__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* ---------- Settings ---------- */
+
+.nd-case-tabs,
+.nd-case-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.nd-title__card[data-view="load"] .nd-title__name {
+  font-size: clamp(1.5rem, calc(4vw / var(--nd-ui-scale, 1)), 2.3rem);
+}
+
+.nd-title__card[data-view="load"] {
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+}
+
+.nd-case-tabs .nd-btn[aria-pressed="true"] {
+  border-color: var(--hud-accent-primary);
+  background: var(--hud-bg-panel-secondary);
+}
+
+.nd-case-options label {
+  display: grid;
+  gap: 4px;
+}
+
+.nd-case-options select {
+  min-height: 44px;
+  padding: 8px 12px;
+  color: var(--hud-text-primary);
+  background: var(--hud-bg-panel-primary);
+  border: 1px solid var(--hud-border-outer-metal);
+  border-radius: 4px;
+  font: inherit;
+}
+
+.nd-case-files { width: 100%; }
+
+.nd-checkpoint {
+  width: 100%;
+  min-height: 56px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  text-align: left;
+  white-space: normal;
+}
+
+.nd-field {
+  display: grid;
+  grid-template-columns: minmax(8rem, 12rem) minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: center;
+  min-height: 48px;
+  font-size: 0.92rem;
+}
+
+label.nd-field {
+  cursor: pointer;
+}
+
+/* A row whose control is a button group stacks: label above, full-width choices below. */
+.nd-field:has(> .nd-segmented) {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 6px;
+  padding-block: 6px;
+}
+
+.nd-field:has(> .nd-segmented) > span:empty {
+  display: none;
+}
+
+.nd-field > .nd-segmented > .nd-btn {
+  flex: 1 1 auto;
+}
+
+/* Sliders: a recessed channel with a domed metal thumb. The input itself stays 44px tall. */
+.nd-field input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 44px;
+  margin: 0;
+  background: transparent;
+  accent-color: var(--hud-accent-primary);
+  cursor: pointer;
+  touch-action: pan-y;
+}
+
+.nd-field input[type="range"]::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 3px;
+  background: var(--hud-well-bg, rgba(0, 0, 0, 0.5));
+  box-shadow:
+    inset 0 1px 2px rgba(0, 0, 0, 0.6),
+    0 0 0 1px var(--hud-border-inner-highlight);
+}
+
+.nd-field input[type="range"]::-moz-range-track {
+  height: 6px;
+  border-radius: 3px;
+  background: var(--hud-well-bg, rgba(0, 0, 0, 0.5));
+  box-shadow:
+    inset 0 1px 2px rgba(0, 0, 0, 0.6),
+    0 0 0 1px var(--hud-border-inner-highlight);
+}
+
+.nd-field input[type="range"]::-moz-range-progress {
+  height: 6px;
+  border-radius: 3px;
+  background: var(--hud-accent-primary);
+}
+
+.nd-field input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 26px;
+  height: 26px;
+  margin-top: -10px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.55);
+  background: radial-gradient(
+    circle at 36% 30%,
+    rgba(255, 255, 255, 0.9) 0%,
+    var(--hud-accent-primary) 36%,
+    var(--hud-border-outer-metal) 80%
+  );
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+.nd-field input[type="range"]::-moz-range-thumb {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.55);
+  background: radial-gradient(
+    circle at 36% 30%,
+    rgba(255, 255, 255, 0.9) 0%,
+    var(--hud-accent-primary) 36%,
+    var(--hud-border-outer-metal) 80%
+  );
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+.nd-field input[type="range"]:focus-visible {
+  outline: 2px solid var(--hud-accent-primary);
+  outline-offset: 0;
+  border-radius: 6px;
+}
+
+/* Checkboxes become toggle switches; the whole 48px label row is the touch target. */
+.nd-field input[type="checkbox"] {
+  -webkit-appearance: none;
+  appearance: none;
+  position: relative;
+  width: 52px;
+  height: 30px;
+  margin: 0;
+  border-radius: 999px;
+  border: 1.5px solid var(--hud-border-outer-metal);
+  background: var(--hud-well-bg, rgba(0, 0, 0, 0.5));
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.55);
+  cursor: pointer;
+  transition:
+    background-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.nd-field input[type="checkbox"]::before {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 23px;
+  height: 23px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 36% 30%,
+    rgba(255, 255, 255, 0.9) 0%,
+    var(--hud-text-muted) 40%,
+    var(--hud-border-outer-metal) 90%
+  );
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.55);
+  transition: transform 200ms var(--hud-ease-settle, ease);
+}
+
+.nd-field input[type="checkbox"]:checked {
+  background: var(--hud-accent-glow);
+  box-shadow:
+    inset 0 1px 3px rgba(0, 0, 0, 0.45),
+    0 0 10px var(--hud-accent-glow);
+}
+
+.nd-field input[type="checkbox"]:checked::before {
+  transform: translateX(22px);
+  background: radial-gradient(
+    circle at 36% 30%,
+    rgba(255, 255, 255, 0.9) 0%,
+    var(--hud-accent-primary) 36%,
+    var(--hud-border-outer-metal) 80%
+  );
+}
+
+.nd-field input[type="checkbox"]:focus-visible {
+  outline: 2px solid var(--hud-accent-primary);
+  outline-offset: 2px;
+}
+
+.nd-segmented {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.nd-segmented--wrap {
+  flex-wrap: wrap;
+}
+
+.nd-segmented .nd-btn {
+  height: 44px;
+  font-size: 0.86rem;
+}
+
+.nd-segmented .nd-scale-option {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  height: auto;
+  min-height: 46px;
+  min-width: 5.1rem;
+  padding: 5px 8px;
+  line-height: 1.1;
+}
+
+.nd-scale-option > small {
+  font-size: 0.72em;
+  letter-spacing: 0.04em;
+  opacity: 0.85;
+}
+
+.nd-readout {
+  font-family: var(--hud-font-mono);
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--hud-text-secondary);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+/* ---------- Puzzle host ---------- */
+
+.nd-puzzle {
+  width: min(72rem, 100%);
+  height: min(100%, 48rem);
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+}
+
+.nd-puzzle__stage {
+  position: relative;
+  overflow: auto;
+  display: grid;
+  /* A definite first row: a mechanism can use height: 100% and fit the stage instead of scrolling it.
+     Cards added after the mechanism (hints) take their own auto rows and the mechanism gives way. */
+  grid-template-rows: minmax(0, 1fr);
+  place-items: center;
+  padding: 14px;
+  background: var(--hud-bg-glass-surface);
+  box-shadow: inset 0 2px 10px rgba(0, 0, 0, 0.45);
+}
+
+@media (max-width: 640px), (max-height: 500px) {
+  /* Short or narrow stages start oversized mechanisms inside the scroll origin. */
+  .nd-puzzle__stage {
+    grid-template-rows: none;
+    place-items: safe center;
+  }
+}
+
+@media (max-height: 500px) {
+  .nd-puzzle__stage {
+    padding: 6px 10px;
+  }
+  .nd-puzzle__footer {
+    padding-block: 5px;
+  }
+}
+
+.nd-puzzle__footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  background: var(--hud-rule) top / 100% 1px no-repeat;
+}
+
+.nd-dev {
+  background-image: none;
+  border-style: dashed;
+  border-color: var(--hud-accent-danger);
+  color: var(--hud-accent-danger);
+}
+
+/* ---------- Full-screen transitions ---------- */
+
+.nd-transition {
+  position: absolute;
+  inset: 0;
+  z-index: 40;
+  display: grid;
+  place-items: center;
+  pointer-events: auto;
+  /* Era-tinted dip: fog-ink in 2026, gaslit sepia in 1907. */
+  background: var(--hud-transition-bg, #05080b);
+  animation: nd-fade-through var(--nd-transition-ms, 900ms) ease-in-out forwards;
+}
+
+.nd-transition__caption {
+  margin: 0;
+  /* An intertitle card: a short hairline above and below, however the room name wraps. */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.7em;
+  box-sizing: border-box;
+  max-width: min(48rem, 100%);
+  font-family: var(--hud-font-display);
+  font-size: clamp(0.86rem, calc(2.2vw / var(--nd-ui-scale, 1)), 1.16rem);
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.24em;
+  /* Always lit lettering: the overlay is dark in every era. */
+  color: #f1d9a4;
+  text-align: center;
+  text-wrap: balance;
+  text-shadow: 0 0 18px rgba(255, 184, 77, 0.45);
+  padding:
+    0
+    max(16px, var(--nd-safe-right, 0px))
+    0
+    max(16px, var(--nd-safe-left, 0px));
+  animation: nd-caption-through var(--nd-transition-ms, 1400ms) ease-in-out both;
+}
+
+.nd-transition__caption::before,
+.nd-transition__caption::after {
+  content: "";
+  flex: 0 0 1px;
+  width: clamp(3em, calc(14vw / var(--nd-ui-scale, 1)), 7em);
+  background: linear-gradient(90deg, transparent, currentColor 30%, currentColor 70%, transparent);
+  opacity: 0.6;
+}
+
+@keyframes nd-caption-through {
+  0%,
+  18% {
+    opacity: 0;
+    letter-spacing: 0.5em;
+  }
+  34%,
+  64% {
+    opacity: 1;
+    letter-spacing: 0.24em;
+  }
+  78%,
+  100% {
+    opacity: 0;
+    letter-spacing: 0.22em;
+  }
+}
+
+/* 1907 Stereoscope Flashback: two brass-rimmed lenses slide together until the twin views of
+   the stereograph fuse, the gaslight flares, and the sleuth falls through the picture. */
+.nd-transition--stereoscope {
+  --nd-lens-gap: clamp(8px, calc(3vw / var(--nd-ui-scale, 1)), 36px);
+  overflow: hidden;
+  background: radial-gradient(ellipse at center, #2f1a09 0%, #0a0502 78%);
+  animation-name: nd-stereo-through;
+}
+
+/* Plate grain and the dark corners of a hand-held viewer. */
+.nd-transition--stereoscope::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at center, transparent 42%, rgba(0, 0, 0, 0.72) 100%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' seed='8' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.9 0 0 0 0 0.75 0 0 0 0 0.5 -1.1 0 0 0 0.62'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+/* The gas mantle flaring as the two views lock together. */
+.nd-transition--stereoscope::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at 50% 46%,
+    rgba(255, 240, 205, 0.96) 0%,
+    rgba(255, 190, 96, 0.5) 28%,
+    transparent 64%
+  );
+  opacity: 0;
+  animation: nd-stereo-flash var(--nd-transition-ms, 2800ms) ease-out forwards;
+  pointer-events: none;
+}
+
+.nd-stereo-stage {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  justify-items: center;
+  gap: clamp(10px, calc(3vh / var(--nd-ui-scale, 1)), 26px);
+}
+
+.nd-stereo-lenses {
+  display: flex;
+  gap: var(--nd-lens-gap);
+  align-items: center;
+  justify-content: center;
+  animation: nd-stereo-converge var(--nd-transition-ms, 2600ms) ease-in-out forwards;
+}
+
+.nd-stereo-lens {
+  width: min(calc(38vw / var(--nd-ui-scale, 1)), calc(56vh / var(--nd-ui-scale, 1)));
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: clamp(4px, calc(1vw / var(--nd-ui-scale, 1)), 8px) solid transparent;
+  background-image:
+    var(--nd-stereo-plate, none),
+    linear-gradient(135deg, #5a2c16 0%, #b0733c 18%, #f4c98f 33%, #a8642f 50%, #6e3a17 64%, #e0a468 81%, #4f2612 100%);
+  background-origin: padding-box, border-box;
+  background-clip: padding-box, border-box;
+  background-size:
+    200% 100%,
+    100% 100%;
+  background-repeat: no-repeat;
+  box-shadow:
+    inset 0 0 60px rgba(0, 0, 0, 0.85),
+    0 0 0 1px rgba(0, 0, 0, 0.7),
+    0 0 40px rgba(255, 184, 77, 0.25);
+  filter: sepia(0.75) contrast(1.05);
+}
+
+.nd-stereo-lens:first-child {
+  background-position:
+    0% 50%,
+    0 0;
+  animation: nd-stereo-left var(--nd-transition-ms, 2800ms) ease-in-out forwards;
+}
+
+.nd-stereo-lens:last-child {
+  background-position:
+    100% 50%,
+    0 0;
+  animation: nd-stereo-right var(--nd-transition-ms, 2800ms) ease-in-out forwards;
+}
+
+@keyframes nd-fade-through {
+  0% {
+    opacity: 0;
+  }
+  35%,
+  65% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes nd-stereo-through {
+  0% {
+    opacity: 0;
+  }
+  16%,
+  82% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes nd-stereo-converge {
+  0% {
+    transform: scale(0.84);
+    filter: blur(2px) brightness(0.8);
+  }
+  18% {
+    transform: scale(0.9);
+    filter: blur(0) brightness(1);
+  }
+  58% {
+    transform: scale(1);
+    filter: blur(0) brightness(1.05);
+  }
+  68% {
+    transform: scale(1.05);
+    filter: blur(0) brightness(1.4);
+  }
+  100% {
+    transform: scale(2.8);
+    filter: blur(7px) brightness(1.9);
+  }
+}
+
+@keyframes nd-stereo-left {
+  0%,
+  16% {
+    transform: translateX(0);
+  }
+  56%,
+  100% {
+    transform: translateX(calc(50% + var(--nd-lens-gap) / 2));
+  }
+}
+
+@keyframes nd-stereo-right {
+  0%,
+  16% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  48% {
+    opacity: 0.6;
+  }
+  56% {
+    transform: translateX(calc(-50% - var(--nd-lens-gap) / 2));
+    opacity: 0.6;
+  }
+  66%,
+  100% {
+    transform: translateX(calc(-50% - var(--nd-lens-gap) / 2));
+    opacity: 1;
+  }
+}
+
+@keyframes nd-stereo-flash {
+  0%,
+  54% {
+    opacity: 0;
+  }
+  68% {
+    opacity: 0.8;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/* ---------- Second Chance ---------- */
+
+.nd-second-chance {
+  position: absolute;
+  inset: 0;
+  z-index: 45;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  padding:
+    max(16px, var(--nd-safe-top, 0px))
+    max(16px, var(--nd-safe-right, 0px))
+    max(16px, var(--nd-safe-bottom, 0px))
+    max(16px, var(--nd-safe-left, 0px));
+  overflow: auto;
+  pointer-events: auto;
+  background: radial-gradient(ellipse at center, rgba(70, 8, 8, 0.72), rgba(4, 2, 2, 0.96));
+  animation: nd-scrim-in 360ms ease-out backwards;
+}
+
+/* A slow pulse at the edges, like blood in the ears. */
+.nd-second-chance::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(ellipse at center, transparent 45%, rgba(150, 14, 14, 0.4) 100%);
+  animation: nd-heartbeat 1.7s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes nd-heartbeat {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  12% {
+    opacity: 1;
+  }
+  24% {
+    opacity: 0.55;
+  }
+  36% {
+    opacity: 0.9;
+  }
+}
+
+.nd-second-chance__card {
+  width: min(38rem, 100%);
+  padding: clamp(18px, calc(4vw / var(--nd-ui-scale, 1)), 30px);
+  display: grid;
+  gap: 14px;
+  text-align: center;
+  outline: 1px solid var(--hud-border-inner-highlight);
+  outline-offset: -9px;
+  animation: nd-panel-in 420ms var(--hud-ease-out, ease-out) 80ms backwards;
+}
+
+.nd-second-chance__card > p {
+  margin: 0;
+  text-wrap: balance;
+}
+
+.nd-second-chance__title {
+  margin: 0;
+  font-size: clamp(1.7rem, calc(5vw / var(--nd-ui-scale, 1)), 2.6rem);
+  line-height: 1.05;
+  color: var(--hud-accent-danger);
+  text-shadow: 0 2px 0 rgba(0, 0, 0, 0.35);
+  animation: nd-stamp 520ms var(--hud-ease-settle, ease-out) 200ms backwards;
+}
+
+/* Rubber-stamped onto the case file. */
+@keyframes nd-stamp {
+  from {
+    opacity: 0;
+    transform: scale(1.35) rotate(-3deg);
+  }
+}
+
+.nd-second-chance__actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.nd-second-chance__actions .nd-btn {
+  min-height: 52px;
+  min-width: 11rem;
+}
+
+/* ---------- Alarm clock ---------- */
+
+.nd-clock-face {
+  width: 132px;
+  height: 132px;
+  margin: 0 auto;
+  border-radius: 50%;
+  border: 6px solid transparent;
+  /* Hub, dial (hiding the inner part of the ticks), twelve hour ticks, enamel, metal bezel. */
+  background:
+    radial-gradient(circle, #2a1a12 0 4.5%, transparent 5.5%) padding-box,
+    radial-gradient(circle, #f6ebd4 0 56%, transparent 57%) padding-box,
+    repeating-conic-gradient(from -1.5deg, #3a2618 0 3deg, transparent 3deg 30deg) padding-box,
+    radial-gradient(circle, #f6ebd4 0%, #d8c7a2 100%) padding-box,
+    var(--hud-metal, linear-gradient(var(--hud-border-outer-metal), var(--hud-border-outer-metal))) border-box;
+  position: relative;
+  box-shadow:
+    var(--hud-panel-shadow),
+    0 0 0 1px rgba(0, 0, 0, 0.6),
+    inset 0 3px 8px rgba(60, 36, 14, 0.45);
+}
+
+.nd-clock-face::before,
+.nd-clock-face::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 50%;
+  width: 4px;
+  margin-left: -2px;
+  background: #2a1a12;
+  border-radius: 2px;
+  transform-origin: 50% 100%;
+}
+
+.nd-clock-face::before {
+  height: 30%;
+  transform: rotate(var(--nd-clock-hour, 300deg));
+  transition: transform 900ms var(--hud-ease-settle, ease);
+}
+
+.nd-clock-face::after {
+  height: 42%;
+  width: 3px;
+  margin-left: -1.5px;
+  transform: rotate(0deg);
+}
+
+/* ---------- Landscape phone & reduced motion ---------- */
+
+@media (max-height: 460px) and (min-width: 720px) {
+  .nd-transit .nd-panel__body:has(> .nd-sf-transit-map) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(14rem, 0.58fr);
+    align-items: start;
+    gap: 12px;
+  }
+
+  .nd-transit__details {
+    margin-top: 0;
+  }
+}
+
+@media (max-height: 460px) {
+  .nd-hud-layer {
+    gap: 6px;
+    padding:
+      max(6px, var(--nd-safe-top, 0px))
+      max(10px, var(--nd-safe-right, 0px))
+      max(6px, var(--nd-safe-bottom, 0px))
+      max(10px, var(--nd-safe-left, 0px));
+  }
+  /* The lead ticker is hidden at this height, so the room plaque takes its column too. */
+  .nd-location {
+    grid-column: 1 / span 2;
+    padding: 5px 13px 6px;
+  }
+  .nd-location__title {
+    font-size: 0.88rem;
+  }
+  .nd-toolbar {
+    gap: 6px;
+  }
+  .nd-toolbar .nd-btn {
+    height: 46px;
+    min-width: 46px;
+    padding: 2px 6px 1px;
+    font-size: 0.62rem;
+    letter-spacing: 0.05em;
+  }
+  .nd-objective {
+    display: none;
+  }
+  .nd-slot {
+    width: 48px;
+    height: 48px;
+  }
+  .nd-slot__sigil {
+    font-size: 0.98rem;
+  }
+  .nd-slot > span:last-child {
+    -webkit-line-clamp: 1;
+    line-clamp: 1;
+  }
+
+  .nd-dialogue {
+    max-height: 86%;
+    bottom: max(6px, var(--nd-safe-bottom, 0px));
+    gap: 12px;
+    padding: 8px 12px;
+  }
+  .nd-dialogue__portrait {
+    width: clamp(64px, 11vw, 100px);
+  }
+  .nd-dialogue__main {
+    gap: 6px;
+  }
+  .nd-dialogue__line {
+    min-height: 2.6em;
+    line-height: 1.45;
+  }
+  .nd-bark {
+    bottom: calc(max(6px, var(--nd-safe-bottom, 0px)) + 66px);
+  }
+
+  .nd-scrim {
+    padding:
+      max(6px, var(--nd-safe-top, 0px))
+      max(8px, var(--nd-safe-right, 0px))
+      max(6px, var(--nd-safe-bottom, 0px))
+      max(8px, var(--nd-safe-left, 0px));
+  }
+  .nd-panel__header {
+    padding: 3px 6px 4px 14px;
+  }
+  .nd-panel__body {
+    padding: 10px 12px 12px;
+  }
+  .nd-tabs {
+    padding: 6px 12px 0;
+  }
+
+  .nd-phone {
+    width: min(44rem, 100%);
+    border-radius: 22px;
+  }
+  .nd-phone .nd-panel__body > .nd-list {
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    align-items: start;
+  }
+
+  .nd-stick-hint {
+    bottom: calc(max(10px, var(--nd-safe-bottom, 0px)) + 68px);
+    width: 84px;
+    height: 84px;
+  }
+  .nd-inspect {
+    bottom: calc(max(10px, var(--nd-safe-bottom, 0px)) + 60px);
+    width: 76px;
+    height: 76px;
+  }
+  .nd-shimmer {
+    bottom: calc(max(10px, var(--nd-safe-bottom, 0px)) + 146px);
+    width: 50px;
+    height: 50px;
+  }
+  .nd-chevron {
+    width: 56px;
+    height: 56px;
+  }
+  .nd-chevron[data-dir="forward"],
+  .nd-chevron[data-dir="back"] {
+    margin-left: -28px;
+  }
+  .nd-chevron[data-dir="left"],
+  .nd-chevron[data-dir="right"] {
+    top: 46%;
+    margin-top: -28px;
+  }
+  .nd-chevron[data-dir="back"] {
+    bottom: calc(max(10px, var(--nd-safe-bottom, 0px)) + 68px);
+  }
+  .nd-turn {
+    top: 70%;
+    width: 48px;
+    height: 48px;
+    margin-top: -24px;
+  }
+  .nd-touch[data-nav="classic"] .nd-inspect,
+  .nd-touch[data-nav="classic"] .nd-shimmer {
+    right: calc(max(22px, var(--nd-safe-right, 0px)) + 68px);
+  }
+
+  .nd-title {
+    padding:
+      max(8px, var(--nd-safe-top, 0px))
+      max(12px, var(--nd-safe-right, 0px))
+      max(8px, var(--nd-safe-bottom, 0px))
+      max(12px, var(--nd-safe-left, 0px));
+  }
+  .nd-title__card {
+    padding: 16px 20px;
+    gap: 12px;
+  }
+  .nd-title__name {
+    font-size: clamp(1.5rem, min(5vw, 10vh), 2.4rem);
+  }
+  .nd-title__subtitle {
+    font-size: 0.94rem;
+    margin-top: 4px;
+  }
+  .nd-title__card > header::after {
+    margin-top: 10px;
+  }
+  .nd-title__menu .nd-btn {
+    min-height: 46px;
+  }
+  .nd-mode-pick .nd-btn {
+    min-height: 76px;
+    padding: 8px 12px;
+  }
+
+  .nd-second-chance__card {
+    padding: 14px 20px;
+    gap: 8px;
+  }
+  .nd-second-chance__title {
+    font-size: clamp(1.4rem, 8vh, 2rem);
+  }
+  .nd-second-chance__actions .nd-btn {
+    min-height: 46px;
+  }
+  .nd-clock-face {
+    width: 88px;
+    height: 88px;
+    border-width: 5px;
+  }
+}
+
+/* Short and wide (a phone on its side): spend the width instead of the height. */
+@media (max-height: 460px) and (min-width: 600px) {
+  /* Title: masthead on the left, menu under the right thumb. */
+  .nd-title__card {
+    width: min(52rem, 100%);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    align-items: center;
+    column-gap: 22px;
+  }
+
+  /* Tabbed panels: the tabs become a rail down the left edge, so the page keeps its height. */
+  .nd-panel:has(> .nd-tabs) {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+  .nd-panel:has(> .nd-tabs) > .nd-panel__header {
+    grid-column: 1 / -1;
+  }
+  .nd-panel:has(> .nd-tabs) > .nd-tabs {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    padding: 8px 0 8px 10px;
+    overflow-y: auto;
+    scrollbar-width: none;
+  }
+  .nd-panel:has(> .nd-tabs) > .nd-tabs .nd-btn {
+    flex: 0 0 auto;
+    justify-content: flex-start;
+    min-width: 7.5rem;
+  }
+}
+
+@media (orientation: portrait) and (max-width: 640px) {
+  /* Portrait is a fallback: keep the essentials and ask for landscape. */
+  .nd-objective,
+  .nd-prompts {
+    display: none;
+  }
+  .nd-hud-layer {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto minmax(0, 1fr) auto;
+  }
+  .nd-location {
+    max-width: 100%;
+  }
+  .nd-location__title,
+  .nd-location__meta {
+    white-space: normal;
+    text-wrap: pretty;
+  }
+  .nd-toolbar {
+    grid-area: 2 / 1;
+    justify-self: end;
+    gap: 4px;
+  }
+  .nd-toasts,
+  .nd-focus-prompt {
+    grid-area: 3 / 1;
+  }
+  .nd-inventory {
+    grid-area: 4 / 1;
+    margin-bottom: 44px;
+  }
+  .nd-toolbar .nd-btn {
+    min-width: 44px;
+    padding: 2px 4px;
+    letter-spacing: 0.02em;
+  }
+  .nd-rotate-hint {
+    position: absolute;
+    inset: auto max(12px, var(--nd-safe-right, 0px)) max(12px, var(--nd-safe-bottom, 0px))
+      max(12px, var(--nd-safe-left, 0px));
+    z-index: 30;
+    margin: 0;
+    padding: 8px 12px;
+    font-size: 0.82rem;
+    line-height: 1.2;
+    text-align: center;
+    pointer-events: none;
+  }
+  .nd-dialogue ~ .nd-rotate-hint,
+  .nd-scrim:not([data-puzzle-id]) ~ .nd-rotate-hint {
+    display: none;
+  }
+  /* The rotate hint keeps the bottom line; an open puzzle (the tier B strip or the flat panel)
+     stands above it, so neither covers the other. 52 px = the hint, its 12 px inset and a gap. */
+  .nd-world-strip {
+    --nd-bottom-reserve: 52px;
+  }
+  .nd-scrim[data-puzzle-id] {
+    padding-bottom: calc(max(6px, var(--nd-safe-bottom, 0px)) + 52px);
+  }
+}
+
+@media not ((orientation: portrait) and (max-width: 640px)) {
+  .nd-rotate-hint {
+    display: none;
+  }
+}
+
+/* ---------- Scaled viewport layout adapters (post-zoom CSS pixels) ---------- */
+
+[data-ui-compact="true"] .nd-puzzle__stage {
+  grid-template-rows: none;
+  place-items: safe center;
+}
+
+[data-ui-short="true"] .nd-puzzle__stage {
+  padding: 6px 10px;
+}
+
+[data-ui-short="true"] .nd-puzzle__footer {
+  padding-block: 5px;
+}
+
+[data-ui-short="true"] .nd-scrim {
+  padding:
+    max(6px, var(--nd-safe-top, 0px))
+    max(8px, var(--nd-safe-right, 0px))
+    max(6px, var(--nd-safe-bottom, 0px))
+    max(8px, var(--nd-safe-left, 0px));
+}
+
+[data-ui-short="true"] .nd-panel__header {
+  padding: 4px 8px 5px 14px;
+}
+
+[data-ui-short="true"] .nd-panel__body {
+  padding: 10px 12px 12px;
+}
+
+[data-ui-short="true"] .nd-tabs {
+  padding: 6px 12px 0;
+}
+
+[data-ui-short="true"] .nd-phone {
+  width: min(44rem, 100%);
+  border-radius: 22px;
+}
+
+[data-ui-short="true"] .nd-phone .nd-panel__body > .nd-list {
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  align-items: start;
+}
+
+[data-ui-short="true"] .nd-dialogue {
+  max-height: calc(100% - 12px);
+  bottom: max(6px, var(--nd-safe-bottom, 0px));
+  gap: 12px;
+  padding: 8px 12px;
+}
+
+[data-ui-short="true"] .nd-dialogue__portrait {
+  width: clamp(64px, calc(11vw / var(--nd-ui-scale, 1)), 100px);
+}
+
+[data-ui-short="true"] .nd-dialogue__main {
+  gap: 6px;
+}
+
+[data-ui-short="true"] .nd-dialogue__line {
+  min-height: 2.2em;
+  line-height: 1.45;
+}
+
+[data-ui-short="true"] .nd-bark {
+  bottom: calc(max(6px, var(--nd-safe-bottom, 0px)) + 66px);
+}
+
+[data-ui-short="true"] .nd-title {
+  padding:
+    max(8px, var(--nd-safe-top, 0px))
+    max(12px, var(--nd-safe-right, 0px))
+    max(8px, var(--nd-safe-bottom, 0px))
+    max(12px, var(--nd-safe-left, 0px));
+}
+
+[data-ui-short="true"] .nd-title__card {
+  padding: 12px 16px;
+  gap: 10px;
+}
+
+[data-ui-short="true"] .nd-title__name {
+  font-size: clamp(1.45rem, min(calc(5vw / var(--nd-ui-scale, 1)), calc(10vh / var(--nd-ui-scale, 1))), 2.25rem);
+}
+
+[data-ui-short="true"] .nd-title__subtitle {
+  font-size: 0.92rem;
+  margin-top: 4px;
+}
+
+[data-ui-short="true"] .nd-title__card > header::after {
+  margin-top: 8px;
+}
+
+[data-ui-short="true"] .nd-title__menu {
+  gap: 6px;
+}
+
+[data-ui-short="true"] .nd-title__menu .nd-btn {
+  min-height: 44px;
+}
+
+[data-ui-short="true"] .nd-mode-pick .nd-btn {
+  min-height: 70px;
+  padding: 8px 12px;
+}
+
+[data-ui-short="true"] .nd-second-chance__card {
+  padding: 14px 20px;
+  gap: 8px;
+}
+
+[data-ui-short="true"] .nd-second-chance__title {
+  font-size: clamp(1.4rem, calc(8vh / var(--nd-ui-scale, 1)), 2rem);
+}
+
+[data-ui-short="true"] .nd-second-chance__actions .nd-btn {
+  min-height: 44px;
+}
+
+[data-ui-short="true"] .nd-clock-face {
+  width: 88px;
+  height: 88px;
+  border-width: 5px;
+}
+
+[data-ui-wide-short="true"] .nd-title__card:not([data-view="load"]) {
+  width: min(52rem, 100%);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  align-items: center;
+  column-gap: 20px;
+}
+
+[data-ui-wide-short="true"] .nd-panel:has(> .nd-tabs) {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr);
+}
+
+[data-ui-wide-short="true"] .nd-panel:has(> .nd-tabs) > .nd-panel__header {
+  grid-column: 1 / -1;
+}
+
+[data-ui-wide-short="true"] .nd-panel:has(> .nd-tabs) > .nd-tabs {
+  flex-direction: column;
+  flex-wrap: nowrap;
+  padding: 8px 0 8px 10px;
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+
+[data-ui-wide-short="true"] .nd-panel:has(> .nd-tabs) > .nd-tabs .nd-btn {
+  flex: 0 0 auto;
+  justify-content: flex-start;
+  min-width: 7.5rem;
+}
+
+@media (min-width: 641px) {
+  [data-ui-scaled-narrow="true"] .nd-hud-layer {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-rows: auto auto minmax(0, 1fr) auto;
+    gap: 6px;
+    padding:
+      max(6px, var(--nd-safe-top, 0px))
+      max(8px, var(--nd-safe-right, 0px))
+      max(6px, var(--nd-safe-bottom, 0px))
+      max(8px, var(--nd-safe-left, 0px));
+  }
+
+  [data-ui-scaled-narrow="true"] .nd-location {
+    grid-column: 1 / span 2;
+    grid-row: 1;
+    max-width: 100%;
+    padding: 5px 12px 6px;
+  }
+
+  [data-ui-scaled-narrow="true"] .nd-location__title {
+    font-size: 0.88rem;
+  }
+
+  [data-ui-scaled-narrow="true"] .nd-toolbar {
+    grid-column: 3;
+    grid-row: 1;
+    gap: 5px;
+  }
+
+  [data-ui-scaled-narrow="true"] .nd-toolbar .nd-btn {
+    height: 44px;
+    min-width: 44px;
+    padding: 2px 6px 1px;
+    font-size: 0.6rem;
+    letter-spacing: 0.04em;
+  }
+
+  [data-ui-scaled-narrow="true"] .nd-objective {
+    display: block;
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-self: start;
+    max-width: min(100%, 34rem);
+    padding: 4px 12px 5px;
+    font-size: 0.78rem;
+    text-align: start;
+  }
+
+  [data-ui-scaled-narrow="true"] .nd-objective strong {
+    display: inline;
+    margin: 0 6px 0 0;
+  }
+
+  [data-ui-scaled-narrow="true"] .nd-toasts {
+    grid-column: 2 / -1;
+    grid-row: 3;
+    justify-self: end;
+    align-self: start;
+  }
+
+  [data-ui-scaled-narrow="true"] .nd-focus-prompt {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    max-width: calc(100% - 16px);
+  }
+
+  [data-ui-scaled-narrow="true"] .nd-inventory {
+    grid-column: 1;
+    grid-row: 4;
+    max-width: min(calc(46vw / var(--nd-ui-scale, 1)), 22rem);
+  }
+
+  [data-ui-scaled-narrow="true"] .nd-slot {
+    width: 48px;
+    height: 48px;
+  }
+
+  [data-ui-scaled-narrow="true"] .nd-slot__sigil {
+    font-size: 0.98rem;
+  }
+
+  [data-ui-scaled-narrow="true"] .nd-slot > span:last-child {
+    -webkit-line-clamp: 1;
+    line-clamp: 1;
+  }
+
+  [data-ui-scaled-narrow="true"] .nd-prompts {
+    grid-column: 2 / -1;
+    grid-row: 4;
+    max-width: 100%;
+    padding: 4px 10px;
+    gap: 4px 10px;
+    font-size: 0.74rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nd-toast,
+  .nd-toast::after,
+  .nd-chevron,
+  .nd-chevron > span,
+  .nd-marker,
+  .nd-marker::after,
+  .nd-second-chance,
+  .nd-second-chance::before,
+  .nd-second-chance__card,
+  .nd-second-chance__title,
+  .nd-scrim,
+  .nd-scrim > *,
+  .nd-dialogue,
+  .nd-bark,
+  .nd-choices > li,
+  .nd-focus-prompt,
+  .nd-location__title,
+  .nd-sms,
+  .nd-stick,
+  .nd-stick-hint,
+  .nd-inspect,
+  .nd-title::after,
+  .nd-title__card,
+  .nd-title__series,
+  .nd-dialogue__footer [data-hud-default] .nd-glyph {
+    animation: none !important;
+  }
+  .nd-btn,
+  .nd-toolbar .nd-btn > span[aria-hidden],
+  .nd-title__menu .nd-btn > span[aria-hidden],
+  .nd-dialogue__portrait,
+  .nd-dialogue__line span,
+  .nd-choice .nd-glyph,
+  .nd-clock-face::before,
+  .nd-field input[type="checkbox"],
+  .nd-field input[type="checkbox"]::before,
+  .nd-reticle__dot,
+  .nd-reticle__ring,
+  .nd-location,
+  .nd-objective,
+  .nd-toolbar,
+  .nd-inventory,
+  .nd-prompts {
+    transition: none !important;
+  }
+  /* Era and room changes keep a plain cross-fade; the zoom, slide and flare are dropped. */
+  .nd-stereo-lenses,
+  .nd-stereo-lens,
+  .nd-transition--stereoscope::after,
+  .nd-transition__caption {
+    animation: none !important;
+  }
+}

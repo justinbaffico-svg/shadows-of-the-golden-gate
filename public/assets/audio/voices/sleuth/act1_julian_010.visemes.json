@@ -1,0 +1,108 @@
+{
+  "lineId": "act1_julian_010",
+  "speakerId": "sleuth",
+  "ttsContentHash": "b38240f19c225dc7881ee770437bc593be9b1c6ddfa923d10d6bc9373c89e351",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "2657b8ab128ef8fa1866abfd3c3351c3a946ef956d54886472c059a78a645ebb",
+    "listCostUsd": 0.0022125,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-11-16T06:41:03.998Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Did",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 225,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 668,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 921,
+      "word": "any",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1111,
+      "word": "visitors",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1617,
+      "word": "wearing",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2060,
+      "word": "silver",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2440,
+      "word": "sea-serpent—or",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3199,
+      "word": "twin-trident—cufflinks?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4464,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4591,
+      "word": "found",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4907,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5160,
+      "word": "wedged",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5540,
+      "word": "beside",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5920,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6110,
+      "word": "shattered",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6679,
+      "word": "glass.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7035,
+      "mouthShape": "REST"
+    }
+  ]
+}

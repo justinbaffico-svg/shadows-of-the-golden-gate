@@ -1,0 +1,93 @@
+{
+  "lineId": "act5_epilogue_007",
+  "speakerId": "sleuth",
+  "ttsContentHash": "0ab70dfc5c324889cd22c510e2583378d1a01d5448e4962a5acae53ae41f8f56",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "262c33b6830b83db49a44d2b31774b4194667673ed168a19235c99465a277100",
+    "listCostUsd": 0.000681,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:03:48.759Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "That",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 276,
+      "word": "vintage",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 697,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 998,
+      "word": "ringer",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1359,
+      "word": "hasn't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1720,
+      "word": "stopped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2141,
+      "word": "chiming—let's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2863,
+      "word": "put",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3044,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3225,
+      "word": "whole",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3526,
+      "word": "home",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3767,
+      "word": "team",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4008,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4128,
+      "word": "speaker!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4589,
+      "mouthShape": "REST"
+    }
+  ]
+}

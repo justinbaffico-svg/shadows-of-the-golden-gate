@@ -1,0 +1,178 @@
+{
+  "lineId": "act1_battery_007",
+  "speakerId": "sleuth",
+  "ttsContentHash": "112fde73c83918c4e5e0a5fb02d774d9563b16600d40a1e2a6b322a37a8ed11d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "24c03f0324382c8157b41173642bee105d3e1dcac88407eb24b590f149a9ef1f",
+    "listCostUsd": 0.003208,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T06:15:41.282Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "It's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 288,
+      "word": "locked.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 668,
+      "word": "Heavy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 984,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1174,
+      "word": "Department",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1807,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2123,
+      "word": "pin-tumbler",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2756,
+      "word": "keyway—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3325,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3578,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3705,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3895,
+      "word": "fresh",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4211,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4527,
+      "word": "filings",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4970,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5097,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5287,
+      "word": "sill.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5540,
+      "word": "Somebody",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6046,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6299,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6489,
+      "word": "archive",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6932,
+      "word": "has",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7122,
+      "word": "been",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7375,
+      "word": "unlocking",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7944,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8197,
+      "word": "Signal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8577,
+      "word": "Corps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8893,
+      "word": "Plotting",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9399,
+      "word": "Bunker",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9779,
+      "word": "very",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10032,
+      "word": "recently.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10578,
+      "mouthShape": "REST"
+    }
+  ]
+}

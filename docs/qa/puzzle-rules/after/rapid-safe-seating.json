@@ -1,0 +1,12 @@
+[
+  {
+    "mode": "amateur",
+    "awardWithOriginalLeverDelay": false,
+    "awardWithFixedLever": true
+  },
+  {
+    "mode": "master",
+    "awardWithOriginalLeverDelay": false,
+    "awardWithFixedLever": true
+  }
+]

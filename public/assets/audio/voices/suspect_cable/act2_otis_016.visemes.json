@@ -1,0 +1,218 @@
+{
+  "lineId": "act2_otis_016",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "3d3454e231e620251662ca9b936e852607822168ab54d76d94e4d3e46c65fad9",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "bf15916bcf2dda498f6ae57e933d1f5f7ad4ccc911518fe551469efe404af8c3",
+    "listCostUsd": 0.0025005,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:59:16.352Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Son",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 212,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 330,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 448,
+      "word": "sea",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 625,
+      "word": "biscuit—spliced",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1452,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1924,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2160,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2278,
+      "word": "#402-DC",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2573,
+      "word": "traction",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3045,
+      "word": "bus!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3222,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3458,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3576,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3753,
+      "word": "stencil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4166,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4284,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4461,
+      "word": "heat-sink:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4933,
+      "word": "915-megahertz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5642,
+      "word": "LoRa",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5878,
+      "word": "mesh",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6114,
+      "word": "relay,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6409,
+      "word": "encrypted",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6940,
+      "word": "uplink.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7294,
+      "word": "Somebody",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7766,
+      "word": "turned",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8120,
+      "word": "city",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8356,
+      "word": "cable-car",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8828,
+      "word": "power",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9123,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9359,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9477,
+      "word": "pirate",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9831,
+      "word": "cell",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10067,
+      "word": "tower",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10362,
+      "word": "feeding",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10775,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11070,
+      "word": "Penny",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11365,
+      "word": "Arcade",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11719,
+      "word": "automatons!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12349,
+      "mouthShape": "REST"
+    }
+  ]
+}

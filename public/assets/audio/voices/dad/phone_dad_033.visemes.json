@@ -1,0 +1,198 @@
+{
+  "lineId": "phone_dad_033",
+  "speakerId": "dad",
+  "ttsContentHash": "955fe7c940f3112da1fb19881faf44cc769ce0208553a51dc409d88bacef668f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "393ade158b121a6f88c9172350941e89ec686df0dd189f7ef4216d2527d3828b",
+    "listCostUsd": 0.002281,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:12:34.902Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 345,
+      "word": "penny!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 655,
+      "word": "'Pacific",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1151,
+      "word": "Rim",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "Brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "Conservation'",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2701,
+      "word": "Delaware",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "shell",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "controlled",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4685,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "cover",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "$412,800",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5987,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "looted",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "endowment",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7537,
+      "word": "funds,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7847,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8033,
+      "word": "she",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8219,
+      "word": "already",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8653,
+      "word": "opened",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9025,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9149,
+      "word": "Geneva",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9521,
+      "word": "bullion",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9955,
+      "word": "escrow",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10327,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10699,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10947,
+      "word": "Bellamy's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11505,
+      "word": "back.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11793,
+      "mouthShape": "REST"
+    }
+  ]
+}

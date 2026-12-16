@@ -1,0 +1,338 @@
+{
+  "lineId": "act2_oracle_019",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "a48e465abaa2f8c4a6c53f281642894d95ec7c24bdbd160864b763de509b5fee",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "8c0c7bd76a5086f178dcd821d194db77a06d46aa63c2b4b98130fd16eba621bb",
+    "listCostUsd": 0.0037285,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T06:59:00.107Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 358,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 681,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 875,
+      "word": "closed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1457,
+      "word": "rewiring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1974,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2232,
+      "word": "first",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2555,
+      "word": "week",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2813,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2942,
+      "word": "September",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3523,
+      "word": "1907.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3781,
+      "word": "Dawn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4039,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4168,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4362,
+      "word": "seventh,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4814,
+      "word": "dray",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5072,
+      "word": "movers",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5460,
+      "word": "carted",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5848,
+      "word": "six",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6042,
+      "word": "arcade",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6430,
+      "word": "cabinets",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6947,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7076,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7399,
+      "word": "Lobos",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7722,
+      "word": "Road",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7980,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8174,
+      "word": "hours",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8497,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8885,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9079,
+      "word": "flue",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9337,
+      "word": "fire",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9595,
+      "word": "took",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9853,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10047,
+      "word": "eight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10370,
+      "word": "gingerbread",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11080,
+      "word": "stories",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11532,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11790,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12048,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12242,
+      "word": "surf.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12500,
+      "word": "This",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12758,
+      "word": "Oracle",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 13146,
+      "word": "bounced",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13598,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 13856,
+      "word": "Playland-at-the-Beach",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 15019,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 15277,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15406,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15600,
+      "word": "1970s",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15923,
+      "word": "Musee",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 16246,
+      "word": "Mecanique",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 16827,
+      "word": "basement,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 17344,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 17538,
+      "word": "nobody",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 17926,
+      "word": "ever",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 18184,
+      "word": "cracked",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 18636,
+      "word": "Ada's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 18959,
+      "word": "inner",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 19282,
+      "word": "5-cam",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 19540,
+      "word": "housing.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 19992,
+      "word": "Still",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 20315,
+      "word": "haven't.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 20807,
+      "mouthShape": "REST"
+    }
+  ]
+}

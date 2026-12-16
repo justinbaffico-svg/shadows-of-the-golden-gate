@@ -1,0 +1,148 @@
+{
+  "lineId": "doc_1854_manifest_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "682d24575ded38e9e33e35f1a38141302989de62e87c837e6c15cc2145809739",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b68dffb1ed5269a0a2c1149771a95aaca503fa3485667fe7c8cd1ed1332efeea",
+    "listCostUsd": 0.0016565,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-11-16T07:06:44.807Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "An",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 160,
+      "word": "1854",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 411,
+      "word": "White",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 724,
+      "word": "Squirrel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1225,
+      "word": "Maritime",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1726,
+      "word": "Co.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1851,
+      "word": "manifest—eight",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2665,
+      "word": "octagonal",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3229,
+      "word": "fifty-dollar",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3918,
+      "word": "gold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4169,
+      "word": "slugs",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4482,
+      "word": "went",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4733,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5234,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5485,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5673,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5861,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6425,
+      "word": "Assay",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6738,
+      "word": "Office",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7114,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7239,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7552,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8116,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8241,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8492,
+      "word": "Alcatraz.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9033,
+      "mouthShape": "REST"
+    }
+  ]
+}

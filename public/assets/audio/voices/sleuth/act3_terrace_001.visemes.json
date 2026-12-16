@@ -1,0 +1,218 @@
+{
+  "lineId": "act3_terrace_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "7d2aece22f8063c12e5ab04de464ee3527ca497e72ff65261ec22d1d43745ff6",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "6b3eee5e27ddb593d62b4d76ff917d39c0312e33caa06da0dd859d0addb86b23",
+    "listCostUsd": 0.002297,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:02:25.220Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "So",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 157,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 400,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 522,
+      "word": "Lands",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 826,
+      "word": "End.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1008,
+      "word": "Inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1373,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1555,
+      "word": "Bastion",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1980,
+      "word": "Ring's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2345,
+      "word": "bevel,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2649,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3074,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3378,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4047,
+      "word": "micro-engraving",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4898,
+      "word": "says",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5141,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5323,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5627,
+      "word": "Lobos",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5931,
+      "word": "sea-cave",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6356,
+      "word": "sill",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6599,
+      "word": "only",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6842,
+      "word": "opens",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7146,
+      "word": "below",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7450,
+      "word": "one-point-five",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8179,
+      "word": "feet—hold",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8665,
+      "word": "on,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8787,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8909,
+      "word": "phone",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9213,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9456,
+      "word": "caught",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9821,
+      "word": "coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10246,
+      "word": "signal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10611,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10793,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10915,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11219,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11705,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11827,
+      "word": "calling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12252,
+      "word": "live.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12535,
+      "mouthShape": "REST"
+    }
+  ]
+}

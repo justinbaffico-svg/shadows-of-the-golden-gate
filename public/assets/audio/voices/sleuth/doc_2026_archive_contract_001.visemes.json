@@ -1,0 +1,203 @@
+{
+  "lineId": "doc_2026_archive_contract_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "96ad1cf2f8633b5e9fe52078b2e891826a3ddc86d9970563c2d0f1a8f556c8ad",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "55a0e9621f1be0f97ec55f0fc8a3b5127b1b225d9ea8c705b974cd8b228ad6d0",
+    "listCostUsd": 0.001931,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:06:51.343Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 281,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 404,
+      "word": "Clause",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 772,
+      "word": "4B",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 895,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1018,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1264,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1632,
+      "word": "AI",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1755,
+      "word": "contract—not",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2430,
+      "word": "only",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2676,
+      "word": "did",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2860,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3106,
+      "word": "Bellamy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3536,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3720,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3843,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4150,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4641,
+      "word": "scan",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4887,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5071,
+      "word": "burned",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5439,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5685,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5992,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6299,
+      "word": "files,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6606,
+      "word": "they",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6852,
+      "word": "recorded",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7343,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7650,
+      "word": "hours",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7957,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8080,
+      "word": "Prof.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8326,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8756,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9431,
+      "word": "voice",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9738,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9861,
+      "word": "forty-eight",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10475,
+      "word": "kilohertz!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11067,
+      "mouthShape": "REST"
+    }
+  ]
+}

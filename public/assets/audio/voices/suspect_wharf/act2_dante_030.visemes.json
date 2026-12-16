@@ -1,0 +1,93 @@
+{
+  "lineId": "act2_dante_030",
+  "speakerId": "suspect_wharf",
+  "ttsContentHash": "b576617de8e8416d84c84433a2f6894ab7815f81d68f552cafa77bd979f37eb8",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5e19266191c81ce6e23965d6aa57972e97e881dc6f86403ea1b17fb3d3f92fe4",
+    "listCostUsd": 0.00102825,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T06:58:24.391Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "...Hold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 305,
+      "word": "up.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 440,
+      "word": "Say",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 642,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 912,
+      "word": "again.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1249,
+      "word": "That",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1519,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1789,
+      "word": "fortune-teller",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2665,
+      "word": "cabinet",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3137,
+      "word": "imitated",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3676,
+      "word": "Professor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4283,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5024,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5361,
+      "word": "voice?",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5738,
+      "mouthShape": "REST"
+    }
+  ]
+}

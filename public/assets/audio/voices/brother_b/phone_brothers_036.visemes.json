@@ -1,0 +1,173 @@
+{
+  "lineId": "phone_brothers_036",
+  "speakerId": "brother_b",
+  "ttsContentHash": "76edfe46204ed0064492866c53ec600b7204751d9e9324ca066a450b1abedd5d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a4c4878174d771a63541a45928cdfa54111709780ece99e15085014c23b6e6b0",
+    "listCostUsd": 0.00274,
+    "truePeakDbtp": -2.8,
+    "synthesizedAtIso": "2026-12-14T17:03:03.622Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Fifty-two-degree",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 894,
+      "word": "water",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1201,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1385,
+      "word": "strong",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1753,
+      "word": "currents",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2244,
+      "word": "kept",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2490,
+      "word": "prisoners",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3042,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3165,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3349,
+      "word": "Rock",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3595,
+      "word": "about",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3902,
+      "word": "as",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4025,
+      "word": "well",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4271,
+      "word": "as",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4394,
+      "word": "steel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4701,
+      "word": "bars.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4947,
+      "word": "Tonight",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5377,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5561,
+      "word": "scope",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5868,
+      "word": "reads",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6175,
+      "word": "EAST",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "SET.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6605,
+      "word": "Trust",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6912,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7158,
+      "word": "radar",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7465,
+      "word": "pings",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7772,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7956,
+      "word": "Dante's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8386,
+      "word": "bell-buoy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8877,
+      "word": "chart.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9224,
+      "mouthShape": "REST"
+    }
+  ]
+}

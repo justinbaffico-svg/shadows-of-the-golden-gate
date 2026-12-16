@@ -1,0 +1,148 @@
+{
+  "lineId": "phone_cousins_early_025",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "dbf16fec0de84edce2043c1fac70338b77529cb2296c3b4cdaf4f07b98f3b432",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "355f4bd7f059e325b1dfe1b0bb9f613682a5d32a4f1d3aba49ada747998793b9",
+    "listCostUsd": 0.001789,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:08:30.431Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Now",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 219,
+      "word": "translate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 771,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 955,
+      "word": "reassembled",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1630,
+      "word": "three-strip",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2244,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2551,
+      "word": "Lobos",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2858,
+      "word": "tape",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3104,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3472,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3718,
+      "word": "+6",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3841,
+      "word": "ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4087,
+      "word": "offset—it",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4578,
+      "word": "decodes",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5008,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5499,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5745,
+      "word": "'BASTION-SOUTH-TIER',",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6850,
+      "word": "pointing",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7341,
+      "word": "directly",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7832,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7955,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8201,
+      "word": "Point's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8631,
+      "word": "upper",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8938,
+      "word": "cannon",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9306,
+      "word": "tier!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9592,
+      "mouthShape": "REST"
+    }
+  ]
+}

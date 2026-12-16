@@ -1,0 +1,108 @@
+{
+  "lineId": "act1_opening_008",
+  "speakerId": "sleuth",
+  "ttsContentHash": "a5c045339b5cfec1541e5cf9f4c1bb7729c67eb7795472e4d1497b9f5b089faf",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "324c1bb69145ca96f0b5617b545d792404d33061faebfed07ac8ac4f05043b7d",
+    "listCostUsd": 0.0018045,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T06:44:03.215Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Someone's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 582,
+      "word": "already",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1007,
+      "word": "kneeling",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1493,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1615,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1858,
+      "word": "pocket",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2223,
+      "word": "door",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2466,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2709,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2831,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "spirit",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3500,
+      "word": "level—must",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4047,
+      "word": "be",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4169,
+      "word": "Eleanor's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4716,
+      "word": "live-in",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5081,
+      "word": "restoration",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5750,
+      "word": "contractor.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6398,
+      "mouthShape": "REST"
+    }
+  ]
+}

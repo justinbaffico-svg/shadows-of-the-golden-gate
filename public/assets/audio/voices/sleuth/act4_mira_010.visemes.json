@@ -1,0 +1,173 @@
+{
+  "lineId": "act4_mira_010",
+  "speakerId": "sleuth",
+  "ttsContentHash": "afbecfaeee43a8b82cab45e41bf1611a3ba6dfd009755d899032fb82777a5b7b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e0ccfe7fbf9a8a39e098f5da06ae0edc1e9b84f0d609e9b17964002436d0fa4a",
+    "listCostUsd": 0.003804,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T17:56:48.969Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 158,
+      "word": "905-nanometer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 895,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1386,
+      "word": "Autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2000,
+      "word": "LiDAR",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2307,
+      "word": "scan",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2553,
+      "word": "proved",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2921,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "Castellano",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3719,
+      "word": "cufflink",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4210,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4333,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4885,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5192,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5376,
+      "word": "planted—and",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5990,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6174,
+      "word": "rogue",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6481,
+      "word": "radio",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6788,
+      "word": "spoofing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7279,
+      "word": "Dante's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7709,
+      "word": "boats",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8016,
+      "word": "broadcasts",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8630,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9121,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9367,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9613,
+      "word": "lagoon.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9981,
+      "word": "Old",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10165,
+      "word": "Bellamy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10595,
+      "word": "family",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10963,
+      "word": "grudge?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11371,
+      "mouthShape": "REST"
+    }
+  ]
+}

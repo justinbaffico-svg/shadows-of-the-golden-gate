@@ -1,0 +1,218 @@
+{
+  "lineId": "act5_alliance_006",
+  "speakerId": "suspect_wharf",
+  "ttsContentHash": "a125532375633df77b6b1f666163b863313ec8dc3acb781a51fe7671426c4183",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "49b070ee19eb40577d66e1e04756661c976d2d73b4d2dab132a7d0208e215667",
+    "listCostUsd": 0.0037195,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T06:44:42.548Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "...A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 164,
+      "word": "Bellamy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 616,
+      "word": "heiress",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1068,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1262,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1456,
+      "word": "Presidio's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2102,
+      "word": "own",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2296,
+      "word": "chief",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2619,
+      "word": "curator.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3071,
+      "word": "They",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3329,
+      "word": "faked",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3652,
+      "word": "Prof.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3910,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4362,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5072,
+      "word": "voice",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5395,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5524,
+      "word": "set",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5718,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5847,
+      "word": "kid",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6041,
+      "word": "sister's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6558,
+      "word": "crew",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6816,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6945,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7139,
+      "word": "M/V",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7268,
+      "word": "Rosa",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7526,
+      "word": "del",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7720,
+      "word": "Mar",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7914,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8043,
+      "word": "as",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8172,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8366,
+      "word": "fall",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8624,
+      "word": "guy—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9012,
+      "word": "planted",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9464,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9593,
+      "word": "family's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10110,
+      "word": "crest",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10433,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10562,
+      "word": "Alamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10885,
+      "word": "Square?",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11313,
+      "mouthShape": "REST"
+    }
+  ]
+}

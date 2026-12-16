@@ -1,0 +1,63 @@
+{
+  "lineId": "act2_oracle_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "ffc4c65d12a440e3c5cd21528058816365eeadfb64bfcf5af0165f5aad982f44",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "91959a3ab44f055088d6b2107e9d95ed50a54238b1196238cfaf70aa183d9ff1",
+    "listCostUsd": 0.000354,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T06:58:48.205Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Otis,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 283,
+      "word": "got",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 469,
+      "word": "another",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 903,
+      "word": "minute",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "Oracle",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "cabinet?",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2431,
+      "mouthShape": "REST"
+    }
+  ]
+}

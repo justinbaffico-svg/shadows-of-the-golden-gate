@@ -1,0 +1,123 @@
+{
+  "lineId": "act5_fail_wharfsnoop_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "d83a6b4710e3fd4fe91caa02ccb18bef301aae524bc338323679e0d47a9c9526",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5403e1ed34140f2bb7d2bcb8c32ae8a1d1fc55b13d496524f6a06bb281c4b5ef",
+    "listCostUsd": 0.00104075,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:04:00.489Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Note",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 271,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 389,
+      "word": "self:",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 625,
+      "word": "close",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 920,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1097,
+      "word": "safe",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1333,
+      "word": "AND",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1510,
+      "word": "swing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1805,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1982,
+      "word": "Flying",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2336,
+      "word": "Cloud",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2631,
+      "word": "painting",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3103,
+      "word": "flat",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3339,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "Dante",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3988,
+      "word": "walks",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4283,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4519,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4696,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4873,
+      "word": "pier!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5149,
+      "mouthShape": "REST"
+    }
+  ]
+}

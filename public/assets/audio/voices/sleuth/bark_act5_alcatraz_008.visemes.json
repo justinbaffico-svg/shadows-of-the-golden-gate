@@ -1,0 +1,98 @@
+{
+  "lineId": "bark_act5_alcatraz_008",
+  "speakerId": "sleuth",
+  "ttsContentHash": "0d81f0de3f46b992e295c84c6dbc4c9190c4bf9fed40130651d1ae8bf272bfa0",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0394784b9021d57d2be09828dd316acb20c63a49cb739ca85fcc68a6a8dc723d",
+    "listCostUsd": 0.00102325,
+    "truePeakDbtp": -3.2,
+    "synthesizedAtIso": "2026-11-16T07:06:37.787Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Faded",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 351,
+      "word": "stencil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 794,
+      "word": "paint",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1110,
+      "word": "where",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1426,
+      "word": "Broadway",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1932,
+      "word": "meets",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2248,
+      "word": "'Times",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2628,
+      "word": "Square'—right",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3387,
+      "word": "above",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3703,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3893,
+      "word": "original",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4399,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4715,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4905,
+      "word": "sally-port",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5474,
+      "word": "stairs.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5894,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "lineId": "act2_oracle_012",
+  "speakerId": "sleuth",
+  "ttsContentHash": "6801f97ffe465a78c4c57b9a0ea575b57ae25dbef9bb3ae056fb3d7427ac42be",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e9a1321e87555c068e6f13a5f1ac4fcd4d6eeb7e9296d27ff4547d64dd139c6c",
+    "listCostUsd": 0.000704,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:58:51.949Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 345,
+      "word": "crack",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 655,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 841,
+      "word": "lower",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1151,
+      "word": "maintenance",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1833,
+      "word": "apron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "quarter-inch",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "hex",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "key",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4003,
+      "word": "see",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "what",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "we're",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4871,
+      "word": "against.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5345,
+      "mouthShape": "REST"
+    }
+  ]
+}

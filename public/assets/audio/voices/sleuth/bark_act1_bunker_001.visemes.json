@@ -1,0 +1,168 @@
+{
+  "lineId": "bark_act1_bunker_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "911875e7866baeabc524a05c796a458873f4d9d1018ac2b348e14c3f6013c6e0",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "052e01df615f39694ccce9e8d56785f9026b421a5151847a626a29f647f8d0c4",
+    "listCostUsd": 0.0015415,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:04:05.761Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "It's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 288,
+      "word": "locked.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 668,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 795,
+      "word": "need",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1048,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1238,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1554,
+      "word": "key—or",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1870,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1997,
+      "word": "very",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2250,
+      "word": "clever",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2630,
+      "word": "mechanism—to",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3326,
+      "word": "open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3579,
+      "word": "this.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3832,
+      "word": "That's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4212,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4339,
+      "word": "heavy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4655,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4845,
+      "word": "Department",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5478,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5794,
+      "word": "keyway—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6363,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6553,
+      "word": "grease",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6933,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7060,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7250,
+      "word": "hinges",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7630,
+      "word": "isn't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7946,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8073,
+      "word": "week",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8326,
+      "word": "old.",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8556,
+      "mouthShape": "REST"
+    }
+  ]
+}

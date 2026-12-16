@@ -1,0 +1,233 @@
+{
+  "lineId": "act2_dante_027",
+  "speakerId": "suspect_wharf",
+  "ttsContentHash": "ec3111cf8b9a81e94304b07280a54053001e8cd07ca87d43c8dbd76d23f8c8a6",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "762122bdbe29a5f579c68a00e62547ccaf4b3039735933823924c6b11ee0895c",
+    "listCostUsd": 0.00143075,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T06:58:23.431Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hollow",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 396,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 577,
+      "word": "toast",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 878,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1059,
+      "word": "sourdough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1601,
+      "word": "boules",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1962,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2323,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2504,
+      "word": "ladle,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2805,
+      "word": "keep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3046,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3227,
+      "word": "startup",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3648,
+      "word": "modifiers",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4190,
+      "word": "straight,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4672,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4853,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5034,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5215,
+      "word": "keep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5456,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5576,
+      "word": "roll",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5817,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5937,
+      "word": "vintage",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6358,
+      "word": "Wharf",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6659,
+      "word": "silver",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7020,
+      "word": "quarters",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7502,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7683,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7803,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7984,
+      "word": "tip",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8165,
+      "word": "jar—handy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8647,
+      "word": "if",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8767,
+      "word": "you're",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9128,
+      "word": "heading",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9549,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9790,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9971,
+      "word": "Penny",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10272,
+      "word": "Arcade",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10633,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10753,
+      "word": "using",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11054,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11235,
+      "word": "coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11656,
+      "word": "binoculars.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12298,
+      "mouthShape": "REST"
+    }
+  ]
+}

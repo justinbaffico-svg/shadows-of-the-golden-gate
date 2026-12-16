@@ -1,0 +1,35 @@
+{
+  "id": "S7",
+  "treeId": "tree_act5_fail_wharf_snoop_caught",
+  "startNodeId": "fail_wharf_snoop",
+  "nodeIds": [
+    "fail_wharf_snoop"
+  ],
+  "shots": [
+    {
+      "id": "hazard",
+      "kind": "ENGINE",
+      "syncLineIds": [
+        "act5_fail_wharfsnoop_001",
+        "act5_fail_wharfsnoop_002"
+      ],
+      "durationMs": "line",
+      "zoneId": "zone_3d_chandlery_office",
+      "cameraNode": "node_3d_office_threshold",
+      "move": "hold",
+      "letterbox": false,
+      "standees": [
+        {
+          "characterId": "suspect_wharf",
+          "pose": "dante_coiling_rope",
+          "at": "node_3d_office_threshold"
+        }
+      ],
+      "nodeId": "fail_wharf_snoop"
+    }
+  ],
+  "handoff": {
+    "mode": "secondChance"
+  },
+  "maxDurationMs": 6000
+}

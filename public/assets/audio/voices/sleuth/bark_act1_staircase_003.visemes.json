@@ -1,0 +1,158 @@
+{
+  "lineId": "bark_act1_staircase_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "3de673cc350e04e94dda4dfbaa3db0eca41ad5e8e74b3eb4379fb1e34c2ad3b1",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "da66a4c0057b77756ca7cce90645584f3f000f53c70df5d9863b9b3d1ae14bba",
+    "listCostUsd": 0.0012055,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:06:08.621Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "An",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 159,
+      "word": "antique",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 593,
+      "word": "mechanical",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "call-bell",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1709,
+      "word": "wire",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "running",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "dumbwaiter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "shaft",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4561,
+      "word": "cellar.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4933,
+      "word": "One",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "tug",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "rings",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "loud",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5863,
+      "word": "enough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6359,
+      "word": "pull",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6607,
+      "word": "anyone",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7165,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7289,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7475,
+      "word": "front",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7785,
+      "word": "hall.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8073,
+      "mouthShape": "REST"
+    }
+  ]
+}

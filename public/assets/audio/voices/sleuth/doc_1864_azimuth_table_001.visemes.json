@@ -1,0 +1,193 @@
+{
+  "lineId": "doc_1864_azimuth_table_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "e26fda1653c5285a6aefa1b92572e40a2ad781e29853d258d8342e553d17f708",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "68d5d56ee1746e3217def2d1e7281d248e0c154d27a00642714f92ccd75d29b0",
+    "listCostUsd": 0.00200775,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:06:44.595Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 345,
+      "word": "foghorn",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 779,
+      "word": "around",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1151,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1709,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "sings",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "different",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "musical",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "note—South",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "Tower",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "booms",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4561,
+      "word": "low",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "B-flat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "fifty-eight",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "hertz,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "Mid-Span",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6545,
+      "word": "blasts",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6917,
+      "word": "twice",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7227,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7351,
+      "word": "E-flat,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7661,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7847,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8033,
+      "word": "Columbiad",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8591,
+      "word": "sights",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8963,
+      "word": "312",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9149,
+      "word": "degrees",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9583,
+      "word": "northwest",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10141,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10265,
+      "word": "plus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10513,
+      "word": "7.5",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10637,
+      "word": "degrees.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11111,
+      "mouthShape": "REST"
+    }
+  ]
+}

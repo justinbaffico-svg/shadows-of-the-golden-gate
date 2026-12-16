@@ -1,0 +1,188 @@
+{
+  "lineId": "act4_deepfake_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "ad34297c61202e168cfbaf78ec9bf6b1f5f3a3f3a84336937bef5df3f793c418",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "05a9ceed85a5e114a4b6ed2b11fb666fadd2085f665da439e88bfa8eed39f377",
+    "listCostUsd": 0.0014465,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T07:02:47.617Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Dante",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 339,
+      "word": "wasn't",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 704,
+      "word": "lying!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1008,
+      "word": "His",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1190,
+      "word": "charter",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1615,
+      "word": "boat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1858,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2040,
+      "word": "moored",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2405,
+      "word": "dead-still",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2952,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3074,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3256,
+      "word": "wake",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3499,
+      "word": "sensor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3864,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4168,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4290,
+      "word": "software-defined",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5202,
+      "word": "radio",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5506,
+      "word": "transmitter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6175,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6479,
+      "word": "Palace",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6844,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6966,
+      "word": "Fine",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7209,
+      "word": "Arts",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7452,
+      "word": "lagoon",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7817,
+      "word": "spoofed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8242,
+      "word": "his",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8424,
+      "word": "AIS",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8606,
+      "word": "track",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8910,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9275,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9457,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9822,
+      "word": "Gate.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10105,
+      "mouthShape": "REST"
+    }
+  ]
+}

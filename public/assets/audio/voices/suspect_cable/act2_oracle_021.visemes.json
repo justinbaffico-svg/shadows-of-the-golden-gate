@@ -1,0 +1,183 @@
+{
+  "lineId": "act2_oracle_021",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "053ed450f4374519aeac435fea7276db06fcca1619899a95e7e59387db60528f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "4a95803143fcc6cbcf899f0811b93a553083689e77d122adb88bb43215de4803",
+    "listCostUsd": 0.00184225,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:59:01.708Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 217,
+      "word": "see",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 399,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 642,
+      "word": "braided",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1067,
+      "word": "coaxial",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1492,
+      "word": "antenna",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1917,
+      "word": "lead",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2160,
+      "word": "snaking",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2585,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2828,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3253,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3435,
+      "word": "pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3678,
+      "word": "floorboards?",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4347,
+      "word": "That",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4590,
+      "word": "thing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4894,
+      "word": "isn't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5198,
+      "word": "running",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5623,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5745,
+      "word": "wall",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5988,
+      "word": "quarters—it's",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6717,
+      "word": "talking",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7142,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7264,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7386,
+      "word": "hidden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7751,
+      "word": "radio",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8055,
+      "word": "relay",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8359,
+      "word": "somewhere",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8906,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9210,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9332,
+      "word": "cable",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9636,
+      "word": "car",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9818,
+      "word": "turnaround!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10466,
+      "mouthShape": "REST"
+    }
+  ]
+}

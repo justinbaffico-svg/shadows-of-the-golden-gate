@@ -1,0 +1,123 @@
+{
+  "lineId": "act4_terminal_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "6c608e83dc080997b6c613fd281dcc7248a45791122e9db8c316a7ee547e5933",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a7f07b2e78c50822d5a05b39ce6e6c33628b4609a1c5bd7932a31b28d02eca05",
+    "listCostUsd": 0.001105,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T07:03:35.036Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Mira's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 400,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 582,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 704,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 886,
+      "word": "lagoon",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1251,
+      "word": "stage",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1555,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1798,
+      "word": "blinding",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2284,
+      "word": "searchlights",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3013,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3317,
+      "word": "eyes—which",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3864,
+      "word": "leaves",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4229,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4411,
+      "word": "VIP",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4593,
+      "word": "Pavilion",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5079,
+      "word": "compute",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5504,
+      "word": "rack",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5747,
+      "word": "completely",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6355,
+      "word": "unguarded.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6942,
+      "mouthShape": "REST"
+    }
+  ]
+}

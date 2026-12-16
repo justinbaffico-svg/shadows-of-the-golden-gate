@@ -1,0 +1,50 @@
+{
+  "summary": {
+    "runs": 0,
+    "quickRuns": 1,
+    "errors": [],
+    "openedWithinLimit": "0/0",
+    "a5": {
+      "rule": "deviceRect extent along the view's narrow axis (height on landscape, width on portrait) >= 35 %, centre within 10 % of the view centre on both axes (Free Roam runs)",
+      "pass": "1/1",
+      "passAmongPlannedDollies": "1/1",
+      "failing": []
+    },
+    "a6": {
+      "pass": "0/0"
+    },
+    "a7": {
+      "pass": "0/0",
+      "failing": []
+    },
+    "openedWithinLimitQuick": "1/1"
+  },
+  "results": [
+    {
+      "puzzleId": "puzzle_24_midnight_bay_radar_navigation",
+      "hotspotId": "hotspot_3b_puzzle_midnight_radar_launch",
+      "zoneId": "zone_3b_pier43_boardwalk",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 373.90000000596046,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 451.0800119679109,
+        "top": 166.39425224546292,
+        "width": 362.7126768022922,
+        "height": 400.22072959934917
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.5558621244435406,
+        "heightFraction": 0.5558621244435406,
+        "widthFraction": 0.2833692787517908,
+        "centreOffsetX": 0.005909101274174234,
+        "centreOffsetY": 0.009034190340468722,
+        "pass": true
+      }
+    }
+  ]
+}

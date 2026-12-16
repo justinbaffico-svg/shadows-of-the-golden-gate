@@ -1,0 +1,78 @@
+{
+  "lineId": "act1_julian_008",
+  "speakerId": "sleuth",
+  "ttsContentHash": "bcf541995e705b272c0946c5bbdf6c6b1db5cefae56c1ed164004a5bbb5d6ddb",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "23d57a7351b96f6d2f5961bb3a72a4f901dc0013de96f35dcd28262a90ffe762",
+    "listCostUsd": 0.0008795,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T06:41:02.713Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Walk",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 283,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 407,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 841,
+      "word": "last",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "night",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1833,
+      "word": "moment",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "locked",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "up.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2927,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "lineId": "act1_opening_007",
+  "speakerId": "sleuth",
+  "ttsContentHash": "1628bdf722c6dee321692f86200980cae13c6d208f64e6481ec6b2008afc1c44",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "00ff4a87ab5ff059fb92fa343dbb6ea053e259611cb7ecdad733f56149f076d6",
+    "listCostUsd": 0.001479,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T06:43:09.874Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "First",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 336,
+      "word": "rule",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 577,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 697,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 817,
+      "word": "fresh",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1118,
+      "word": "break-in:",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1539,
+      "word": "read",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1780,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1961,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2262,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2443,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2624,
+      "word": "latch",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2925,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3286,
+      "word": "someone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3707,
+      "word": "tidies",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4068,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4188,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4369,
+      "word": "evidence.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4891,
+      "mouthShape": "REST"
+    }
+  ]
+}

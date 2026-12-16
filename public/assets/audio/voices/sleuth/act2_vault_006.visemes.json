@@ -1,0 +1,178 @@
+{
+  "lineId": "act2_vault_006",
+  "speakerId": "sleuth",
+  "ttsContentHash": "5366c8f499a93286415d58a7e15b6937d46527b87ca4a6b124c8ae0d6a8f0889",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a3cf675eab79ea6c3a2bce5a5b9bc2cb5d69948c365435d63c734e2c05380beb",
+    "listCostUsd": 0.0018655,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T06:59:33.558Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 223,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 536,
+      "word": "beside",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 912,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1163,
+      "word": "Gold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1414,
+      "word": "Rush",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1665,
+      "word": "rowboat",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2103,
+      "word": "mooring",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2541,
+      "word": "sits",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2792,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2917,
+      "word": "leather-wrapped",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3794,
+      "word": "bronze",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4170,
+      "word": "fog-bell",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4608,
+      "word": "striker—directly",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5547,
+      "word": "beneath",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5985,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6110,
+      "word": "bolted",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6486,
+      "word": "trapdoor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6987,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7300,
+      "word": "Castellano's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8052,
+      "word": "chandlery",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8616,
+      "word": "office.",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8992,
+      "word": "That",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9243,
+      "word": "mallet",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9619,
+      "word": "could",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9932,
+      "word": "come",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10183,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10308,
+      "word": "very",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10559,
+      "word": "handy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10872,
+      "word": "after",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11185,
+      "word": "dark.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11476,
+      "mouthShape": "REST"
+    }
+  ]
+}

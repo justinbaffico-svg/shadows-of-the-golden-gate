@@ -1,0 +1,153 @@
+{
+  "lineId": "bark_act4_palace_012",
+  "speakerId": "sleuth",
+  "ttsContentHash": "89284295490ead9fddfac61bbe2db173a54417f28a6e779d9fbeedfc0334c712",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5de4f927e594e95beae84e88795afa2f8ab344e9ac4051d9bffdc43bfddc2329",
+    "listCostUsd": 0.0015125,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T07:06:33.491Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "It's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 283,
+      "word": "locked.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 655,
+      "word": "Hairline",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1151,
+      "word": "scrape",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1523,
+      "word": "marks",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1833,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "travertine",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "base",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "show",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "urn",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "pedestal",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "slides",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4561,
+      "word": "sideways,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "but",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5243,
+      "word": "there's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5677,
+      "word": "no",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "external",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "keyhole—only",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "acoustic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7599,
+      "word": "reed",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7847,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8219,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8405,
+      "word": "seam.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8693,
+      "mouthShape": "REST"
+    }
+  ]
+}

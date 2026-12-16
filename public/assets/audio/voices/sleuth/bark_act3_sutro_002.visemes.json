@@ -1,0 +1,93 @@
+{
+  "lineId": "bark_act3_sutro_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "c112c72864287c537a82c2eae7873970ff001a61219b5e364fd684b753ebd258",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b6eb9f2230e812d89987b885857f39612c326ea20bbeba9a2e8bcecb527a47ff",
+    "listCostUsd": 0.000816,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:06:23.769Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Heavy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 339,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 643,
+      "word": "coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1068,
+      "word": "binoculars—and",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1858,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2040,
+      "word": "shutter's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2587,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2830,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3134,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3256,
+      "word": "feed",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3499,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3621,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3743,
+      "word": "twenty-five-cent",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4594,
+      "word": "piece.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4938,
+      "mouthShape": "REST"
+    }
+  ]
+}

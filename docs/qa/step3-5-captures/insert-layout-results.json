@@ -1,0 +1,34 @@
+[
+  {
+    "name": "desktop",
+    "line": "002",
+    "subtitle": "act1_opening_002",
+    "background": "rgb(24, 33, 39)",
+    "highlight": "For forty years I thought my great-grandfather Colonel Silas Hawthorne's \"Triad of the Gate\" was nothing more than Civil War family folklore—until my live-in restoration contractor, Julian Croft, opened the Eastlake parlor wall during seismic retrofitting last Tuesday. Wedged behind the 1886 redwood lath was a sealed oilskin pouch linking my parlor centerpiece—Silas's 1864 Brass Columbiad Sight—to a vanished wartime reserve beneath San Francisco Bay.",
+    "scrollTop": 184,
+    "reduced": "false"
+  },
+  {
+    "name": "desktop",
+    "line": "003",
+    "subtitle": "act1_opening_003",
+    "highlight": "Keep your wits about you at Hawthorne House, Claire. San Francisco's fog hides a lot more than the Golden Gate.",
+    "scrollTop": 501
+  },
+  {
+    "name": "touch",
+    "line": "002",
+    "subtitle": "act1_opening_002",
+    "background": "rgb(24, 33, 39)",
+    "highlight": "For forty years I thought my great-grandfather Colonel Silas Hawthorne's \"Triad of the Gate\" was nothing more than Civil War family folklore—until my live-in restoration contractor, Julian Croft, opened the Eastlake parlor wall during seismic retrofitting last Tuesday. Wedged behind the 1886 redwood lath was a sealed oilskin pouch linking my parlor centerpiece—Silas's 1864 Brass Columbiad Sight—to a vanished wartime reserve beneath San Francisco Bay.",
+    "scrollTop": 150,
+    "reduced": "true"
+  },
+  {
+    "name": "touch",
+    "line": "003",
+    "subtitle": "act1_opening_003",
+    "highlight": "Keep your wits about you at Hawthorne House, Claire. San Francisco's fog hides a lot more than the Golden Gate.",
+    "scrollTop": 415
+  }
+]

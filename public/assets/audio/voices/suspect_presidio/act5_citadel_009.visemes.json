@@ -1,0 +1,313 @@
+{
+  "lineId": "act5_citadel_009",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "d5f0fbe79160d0d48d2f9e4a24e08359492e8931f0fe8f0ebddc07e283fc1b1b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "afbfe00b45bb8c4426ed17b17854ee2a6b8c65a1319d8fdb743dd8f8fac6c4da",
+    "listCostUsd": 0.0053115,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T17:51:56.317Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "When",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 258,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 593,
+      "word": "AI's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 816,
+      "word": "scan",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1039,
+      "word": "reconstructed",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1765,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1933,
+      "word": "Vance's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2324,
+      "word": "burned",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2659,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2882,
+      "word": "notes,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3161,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3273,
+      "word": "saw",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3441,
+      "word": "unminted",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3888,
+      "word": "1854",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4111,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4279,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4782,
+      "word": "Assay",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5061,
+      "word": "slugs",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5340,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5563,
+      "word": "weren't",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5954,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6066,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6178,
+      "word": "single",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6513,
+      "word": "government",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7072,
+      "word": "ledger!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7407,
+      "word": "Yes—I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7630,
+      "word": "took",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7853,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8021,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8468,
+      "word": "SUV",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8636,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8748,
+      "word": "Alamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9027,
+      "word": "Square,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9362,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9474,
+      "word": "recorded",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9921,
+      "word": "Mira's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10256,
+      "word": "voice-clone",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10815,
+      "word": "prompt",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11150,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11262,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11430,
+      "word": "Battery",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11821,
+      "word": "Overlook,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 12268,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12436,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12548,
+      "word": "wedged",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12883,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13106,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 13329,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13608,
+      "word": "magazine",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14055,
+      "word": "drop-bar",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14446,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14558,
+      "word": "buy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14726,
+      "word": "twelve",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15061,
+      "word": "hours!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15340,
+      "word": "Now",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 15508,
+      "word": "STOP",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15731,
+      "word": "THE",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15899,
+      "word": "WATER!",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 16218,
+      "mouthShape": "REST"
+    }
+  ]
+}

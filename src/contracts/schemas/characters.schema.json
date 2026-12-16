@@ -1,0 +1,471 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "meta": {
+      "type": "object",
+      "properties": {
+        "gameTitle": {
+          "type": "string",
+          "minLength": 1
+        },
+        "gameSubtitle": {
+          "type": "string",
+          "minLength": 1
+        },
+        "seriesLabel": {
+          "type": "string",
+          "minLength": 1
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "gameTitle",
+        "gameSubtitle",
+        "seriesLabel",
+        "note"
+      ],
+      "additionalProperties": false
+    },
+    "protagonist": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "const": "sleuth"
+        },
+        "firstName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lastName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fullName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "hometown": {
+          "type": "string",
+          "minLength": 1
+        },
+        "voiceProfile": {
+          "type": "string",
+          "minLength": 1
+        },
+        "catchphrases": {
+          "type": "object",
+          "properties": {
+            "locked": {
+              "type": "string",
+              "minLength": 1
+            },
+            "needKey": {
+              "type": "string",
+              "minLength": 1
+            },
+            "cantTouchYet": {
+              "type": "string",
+              "minLength": 1
+            },
+            "clueFound": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "locked",
+            "needKey",
+            "cantTouchYet",
+            "clueFound"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "id",
+        "firstName",
+        "lastName",
+        "fullName",
+        "hometown",
+        "voiceProfile",
+        "catchphrases"
+      ],
+      "additionalProperties": false
+    },
+    "throwbackProtagonist": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "const": "sleuth_1907"
+        },
+        "firstName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lastName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fullName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "era": {
+          "type": "string",
+          "minLength": 1
+        },
+        "role": {
+          "type": "string",
+          "minLength": 1
+        },
+        "voiceProfile": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "firstName",
+        "lastName",
+        "fullName",
+        "era",
+        "role",
+        "voiceProfile"
+      ],
+      "additionalProperties": false
+    },
+    "phoneFriends": {
+      "type": "object",
+      "properties": {
+        "dad": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "const": "dad"
+            },
+            "firstName": {
+              "type": "string",
+              "minLength": 1
+            },
+            "lastName": {
+              "type": "string",
+              "minLength": 1
+            },
+            "fullName": {
+              "type": "string",
+              "minLength": 1
+            },
+            "label": {
+              "type": "string",
+              "minLength": 1
+            },
+            "specialty": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "id",
+            "firstName",
+            "lastName",
+            "fullName",
+            "label",
+            "specialty"
+          ],
+          "additionalProperties": false
+        },
+        "partner": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "const": "partner"
+            },
+            "firstName": {
+              "type": "string",
+              "minLength": 1
+            },
+            "lastName": {
+              "type": "string",
+              "minLength": 1
+            },
+            "fullName": {
+              "type": "string",
+              "minLength": 1
+            },
+            "label": {
+              "type": "string",
+              "minLength": 1
+            },
+            "specialty": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "id",
+            "firstName",
+            "lastName",
+            "fullName",
+            "label",
+            "specialty"
+          ],
+          "additionalProperties": false
+        },
+        "bestFriends": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "const": "cousins"
+            },
+            "duoLabel": {
+              "type": "string",
+              "minLength": 1
+            },
+            "friendA": {
+              "type": "object",
+              "properties": {
+                "firstName": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "lastName": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "personality": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "firstName",
+                "lastName",
+                "personality"
+              ],
+              "additionalProperties": false
+            },
+            "friendB": {
+              "type": "object",
+              "properties": {
+                "firstName": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "lastName": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "personality": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "firstName",
+                "lastName",
+                "personality"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "id",
+            "duoLabel",
+            "friendA",
+            "friendB"
+          ],
+          "additionalProperties": false
+        },
+        "brotherDetectives": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "const": "brothers"
+            },
+            "duoLabel": {
+              "type": "string",
+              "minLength": 1
+            },
+            "brotherA": {
+              "type": "string",
+              "minLength": 1
+            },
+            "brotherB": {
+              "type": "string",
+              "minLength": 1
+            },
+            "specialty": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "id",
+            "duoLabel",
+            "brotherA",
+            "brotherB",
+            "specialty"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "dad",
+        "partner",
+        "bestFriends",
+        "brotherDetectives"
+      ],
+      "additionalProperties": false
+    },
+    "hostClient": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "const": "client"
+        },
+        "firstName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lastName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fullName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "role": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "firstName",
+        "lastName",
+        "fullName",
+        "role"
+      ],
+      "additionalProperties": false
+    },
+    "suspects": {
+      "minItems": 5,
+      "maxItems": 5,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "enum": [
+              "suspect_victorian",
+              "suspect_presidio",
+              "suspect_wharf",
+              "suspect_palace",
+              "suspect_cable"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "firstName": {
+            "type": "string",
+            "minLength": 1
+          },
+          "lastName": {
+            "type": "string",
+            "minLength": 1
+          },
+          "fullName": {
+            "type": "string",
+            "minLength": 1
+          },
+          "companyName": {
+            "type": "string",
+            "minLength": 1
+          },
+          "stationLocation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "role": {
+            "type": "string",
+            "minLength": 1
+          },
+          "publicPersona": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "firstName",
+          "lastName",
+          "fullName",
+          "stationLocation",
+          "role",
+          "publicPersona"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "seriesEasterEggs": {
+      "type": "object",
+      "properties": {
+        "eccentricTempName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "collectibleSnack": {
+          "type": "string",
+          "minLength": 1
+        },
+        "autonomousTaxiBrand": {
+          "type": "string",
+          "minLength": 1
+        },
+        "collectibleToken": {
+          "type": "string",
+          "minLength": 1
+        },
+        "shippingCompany": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "eccentricTempName",
+        "collectibleSnack",
+        "autonomousTaxiBrand",
+        "collectibleToken",
+        "shippingCompany"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "meta",
+    "protagonist",
+    "throwbackProtagonist",
+    "phoneFriends",
+    "hostClient",
+    "suspects",
+    "seriesEasterEggs"
+  ],
+  "additionalProperties": false,
+  "$id": "https://shadows-golden-gate.local/schemas/characters.schema.json",
+  "title": "CharactersConfig"
+}

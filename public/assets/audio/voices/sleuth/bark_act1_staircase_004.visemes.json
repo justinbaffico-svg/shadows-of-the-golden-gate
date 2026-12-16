@@ -1,0 +1,143 @@
+{
+  "lineId": "bark_act1_staircase_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "85cc0ea13dd70a4e2554cba40bad3ad2a3370bc54929d9c13c812f3aae505782",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f47806b5d821900779759102da86d3b2f34c055b3ffec268b4ef4a726450559d",
+    "listCostUsd": 0.001021,
+    "truePeakDbtp": -4.2,
+    "synthesizedAtIso": "2026-11-16T07:06:08.317Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Better",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 423,
+      "word": "not",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 617,
+      "word": "mess",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 875,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1133,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1391,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1714,
+      "word": "someone's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2295,
+      "word": "watching.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2812,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2941,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "see",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3329,
+      "word": "Julian's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3846,
+      "word": "boots",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4169,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4492,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4944,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5138,
+      "word": "hallway",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5590,
+      "word": "louvers—I",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6107,
+      "word": "need",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6365,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6494,
+      "word": "lure",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6752,
+      "word": "him",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6946,
+      "word": "downstairs",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7592,
+      "word": "first.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7955,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "lineId": "act1_tessa_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "ef358ee5128a8c540f613182480c4b58c42d13f65508a445c0ce7fb2c3b0e74e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b6fdb4207e9cd2e6baa408840bf0e59f9eccd3bb8a1daa2bbf6390a5e7844d1d",
+    "listCostUsd": 0.00133325,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T06:57:25.611Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "You",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 219,
+      "word": "must",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 465,
+      "word": "be",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 588,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 711,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1018,
+      "word": "Sterling.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1509,
+      "word": "I'm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1693,
+      "word": "Nancy",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2000,
+      "word": "Drew—tracking",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2737,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2860,
+      "word": "missing",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3290,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3536,
+      "word": "Union",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3843,
+      "word": "Signal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4211,
+      "word": "Corps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4518,
+      "word": "sight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4825,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5009,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5132,
+      "word": "set",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5316,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5439,
+      "word": "burned",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5807,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6053,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6360,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6667,
+      "word": "scans.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7014,
+      "mouthShape": "REST"
+    }
+  ]
+}

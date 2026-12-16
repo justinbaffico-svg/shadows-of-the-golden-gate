@@ -1,0 +1,248 @@
+{
+  "lineId": "act4_mira_015",
+  "speakerId": "suspect_palace",
+  "ttsContentHash": "ad346daab99fcb928f6f3cceb3d1b18475ad6317ccb7a610da1ecb28ff90f9eb",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "1fe48d80679511f3e218901ba072d8f02a685a4447c5ce015ac89abf90e48eca",
+    "listCostUsd": 0.00199325,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T07:03:24.650Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Here's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 393,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 572,
+      "word": "crate",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 870,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 989,
+      "word": "reproduction",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1704,
+      "word": "Red,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1883,
+      "word": "Amber,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2181,
+      "word": "Emerald,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2598,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2777,
+      "word": "Cobalt",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "carbon-arc",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3672,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3970,
+      "word": "gobos,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4268,
+      "word": "plus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4506,
+      "word": "Maybeck's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5043,
+      "word": "original",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5520,
+      "word": "Scintillator",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "color",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6533,
+      "word": "chart—Terra",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7129,
+      "word": "Cotta",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7427,
+      "word": "Dawn,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7665,
+      "word": "Lagoon",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8023,
+      "word": "Violet,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8381,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8560,
+      "word": "Gilded",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8918,
+      "word": "Ivory.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9216,
+      "word": "Lock",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9454,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9633,
+      "word": "six",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9812,
+      "word": "columns",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10229,
+      "word": "in,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10348,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10527,
+      "word": "I'll",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10765,
+      "word": "step",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11003,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11480,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11659,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11897,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12076,
+      "word": "lagoon",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12434,
+      "word": "stage",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12732,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 12911,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13030,
+      "word": "full",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 13268,
+      "word": "mic",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13447,
+      "word": "run.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 13666,
+      "mouthShape": "REST"
+    }
+  ]
+}

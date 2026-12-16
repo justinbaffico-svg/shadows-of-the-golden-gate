@@ -1,0 +1,163 @@
+{
+  "lineId": "bark_act1_bedroom_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "6f2f5f6c939e9b46637732e1df24db1cac3065e6c6fbfa40476f32d5bf1982bc",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "fde0a3b3e08658ff2abe771e2d671975aea202ae5ce2d2d204a1ed8ebc90c7f0",
+    "listCostUsd": 0.00110725,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:04:05.940Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I've",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 278,
+      "word": "got",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 460,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 582,
+      "word": "tablet",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 947,
+      "word": "dock",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1190,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1372,
+      "word": "audio-spectrum",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2162,
+      "word": "analyzer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2648,
+      "word": "set",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2830,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2952,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3256,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3378,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3560,
+      "word": "writing",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3985,
+      "word": "table—if",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4410,
+      "word": "we",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4532,
+      "word": "pull",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4775,
+      "word": "digital",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5200,
+      "word": "logs",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5443,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5565,
+      "word": "recordings",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "later,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6477,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6599,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6781,
+      "word": "dissect",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7206,
+      "word": "them",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7449,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7753,
+      "word": "here.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8036,
+      "mouthShape": "REST"
+    }
+  ]
+}

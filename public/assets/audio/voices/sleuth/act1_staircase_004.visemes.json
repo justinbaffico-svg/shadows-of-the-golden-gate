@@ -1,0 +1,118 @@
+{
+  "lineId": "act1_staircase_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "a6f1397fafa32f94c4205885716f91309d957e2dae95cf0b66cfb2eea11d14ac",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "bd9ccfef039c23dbce555a6953edb3e48950515414ab1e834711d3022ed55bb5",
+    "listCostUsd": 0.00093425,
+    "truePeakDbtp": -4.1,
+    "synthesizedAtIso": "2026-11-16T06:57:21.562Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Coast",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 330,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 448,
+      "word": "clear—his",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 920,
+      "word": "footsteps",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1451,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1687,
+      "word": "hit",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1864,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2041,
+      "word": "cellar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2395,
+      "word": "stairs.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2749,
+      "word": "Quick,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3044,
+      "word": "check",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3339,
+      "word": "both",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3575,
+      "word": "Eleanor's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4106,
+      "word": "study",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4401,
+      "word": "niche",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4696,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4873,
+      "word": "Julian's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5345,
+      "word": "blueprint",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5876,
+      "word": "tubes!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6211,
+      "mouthShape": "REST"
+    }
+  ]
+}

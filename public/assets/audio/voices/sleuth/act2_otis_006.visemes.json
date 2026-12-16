@@ -1,0 +1,138 @@
+{
+  "lineId": "act2_otis_006",
+  "speakerId": "sleuth",
+  "ttsContentHash": "4174b3025cf9b97681fb5344ba58414502d207b9ef3f5f68aeb720eb08c36aac",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "90bcfbfa4c8dac728f70e875dbdbbbb9ed959ff5bf06e1c16e51286d5d878538",
+    "listCostUsd": 0.00107,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:59:04.488Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "This",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 283,
+      "word": "Brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 593,
+      "word": "Cable",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 903,
+      "word": "Car",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "Bell",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "Charm",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1833,
+      "word": "handed",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "has",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "Roman",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2825,
+      "word": "numerals",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "ship's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "watch-bell",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "notches",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4871,
+      "word": "engraved",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5367,
+      "word": "around",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "rim.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "What's",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6669,
+      "word": "story?",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7019,
+      "mouthShape": "REST"
+    }
+  ]
+}

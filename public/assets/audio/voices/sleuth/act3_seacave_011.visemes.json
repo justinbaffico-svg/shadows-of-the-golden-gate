@@ -1,0 +1,198 @@
+{
+  "lineId": "act3_seacave_011",
+  "speakerId": "sleuth",
+  "ttsContentHash": "844514a50dd195254f3c13f3790447b2ce5dde173da07109fff40f12a4ae55b9",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "cbc22524e76597991ffee68e68295a6e6191c020d17058f3718b891e66f3d9be",
+    "listCostUsd": 0.00146075,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:02:21.148Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 157,
+      "word": "need",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 400,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 522,
+      "word": "get",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 704,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1190,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1433,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1555,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1737,
+      "word": "Wharf",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2041,
+      "word": "Penny",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2345,
+      "word": "Arcade,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2710,
+      "word": "talk",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2953,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3075,
+      "word": "Otis",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3318,
+      "word": "about",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3622,
+      "word": "his",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3804,
+      "word": "family's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4290,
+      "word": "link",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4533,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4655,
+      "word": "Ada,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4837,
+      "word": "blind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5141,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5384,
+      "word": "rogue",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5688,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6053,
+      "word": "AI",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6175,
+      "word": "camera",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6540,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6783,
+      "word": "Eleanor's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7330,
+      "word": "optical",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7755,
+      "word": "prism,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8059,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8241,
+      "word": "claim",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8545,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8727,
+      "word": "Sea-Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9213,
+      "word": "Ring.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9496,
+      "mouthShape": "REST"
+    }
+  ]
+}

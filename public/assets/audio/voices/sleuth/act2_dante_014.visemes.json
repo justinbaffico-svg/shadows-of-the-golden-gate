@@ -1,0 +1,78 @@
+{
+  "lineId": "act2_dante_014",
+  "speakerId": "sleuth",
+  "ttsContentHash": "ec2210a854801e792ca6927c49c9347fcb550c37ccd3183459bb9acf6b328d92",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b10c79db923f27c888bd39bb5478b97538b1d843a613fa167604583a81919ad6",
+    "listCostUsd": 0.00032825,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T06:58:14.185Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I'll",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 283,
+      "word": "let",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 469,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 655,
+      "word": "get",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 841,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "moorings",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "now,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "Dante.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2679,
+      "mouthShape": "REST"
+    }
+  ]
+}

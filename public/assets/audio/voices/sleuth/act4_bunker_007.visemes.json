@@ -1,0 +1,108 @@
+{
+  "lineId": "act4_bunker_007",
+  "speakerId": "sleuth",
+  "ttsContentHash": "f9ae144c9afd07e97cb8f6683ebd7b19b0e805546bfae3dd156dacc5edd4f4f7",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "782eca41d3b68c141a5cb6a946ca35ca3c5db6891cce9cd0fbb480bc6c295c16",
+    "listCostUsd": 0.00078375,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-11-16T07:02:36.398Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Interesting...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 731,
+      "word": "Her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 921,
+      "word": "left",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1174,
+      "word": "hand",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1427,
+      "word": "went",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1680,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2186,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2313,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2566,
+      "word": "locked",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2946,
+      "word": "center",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3326,
+      "word": "desk",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3579,
+      "word": "drawer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3959,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4149,
+      "word": "moment",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4529,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4656,
+      "word": "said",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4909,
+      "word": "'midnight.'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5582,
+      "mouthShape": "REST"
+    }
+  ]
+}

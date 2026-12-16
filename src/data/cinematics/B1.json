@@ -1,0 +1,43 @@
+{
+  "id": "B1",
+  "shots": [
+    {
+      "id": "transit",
+      "kind": "PANEL",
+      "syncLineIds": [],
+      "durationMs": 4000,
+      "panelId": "P05_cable_car_hyde_descent",
+      "kenBurns": {
+        "from": {
+          "x": 50,
+          "y": 50,
+          "scale": 1
+        },
+        "to": {
+          "x": 50,
+          "y": 50,
+          "scale": 1.08
+        }
+      }
+    }
+  ],
+  "handoff": {
+    "mode": "gameplay"
+  },
+  "trigger": {
+    "kind": "transit"
+  },
+  "repeatable": true,
+  "variants": {
+    "powell_hyde_cable_car": "P05_cable_car_hyde_descent",
+    "wayfarer_autonomous_ev": "P06_wayfarer_backseat_fog",
+    "coastal_trail": "P07_coastal_trail_eucalyptus",
+    "midnight_harbor_launch": "P21_launch_into_fog"
+  },
+  "variantAudioCues": {
+    "powell_hyde_cable_car": "sfx_cable_car_bell_double",
+    "wayfarer_autonomous_ev": "sfx_wayfarer_ev_glide",
+    "coastal_trail": "sfx_coastal_trail_footsteps",
+    "midnight_harbor_launch": "sfx_radar_crt_ping"
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "lineId": "act2_otis_010",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "2e835570abb23dee61f18c05268d8d628e14790583453759da7007625f4bf2d4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a168a846808b3a462aa167eddc22c9cd678e1ef43b3d149f8f43ce8782fefdc6",
+    "listCostUsd": 0.00204725,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T06:59:10.571Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Bingo.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 351,
+      "word": "Twelve",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 731,
+      "word": "feet",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 984,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1300,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1490,
+      "word": "boots",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1806,
+      "word": "sits",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2059,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2186,
+      "word": "pair",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2439,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2566,
+      "word": "cast-iron",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3072,
+      "word": "deflection",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3705,
+      "word": "sheaves",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4148,
+      "word": "hauling",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4591,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4718,
+      "word": "endless",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5161,
+      "word": "inch-and-a-quarter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6110,
+      "word": "steel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6426,
+      "word": "cable",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6742,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6869,
+      "word": "14,500",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7185,
+      "word": "pounds",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7565,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7692,
+      "word": "tension,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8135,
+      "word": "alongside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8704,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8831,
+      "word": "600-volt",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9274,
+      "word": "DC",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9401,
+      "word": "traction",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9907,
+      "word": "feeder.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10327,
+      "mouthShape": "REST"
+    }
+  ]
+}

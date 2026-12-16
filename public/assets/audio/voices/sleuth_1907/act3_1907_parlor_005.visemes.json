@@ -1,0 +1,133 @@
+{
+  "lineId": "act3_1907_parlor_005",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "b6c4e3abc7124190b1403abae36d228571f7edcf0d6b08769f080e7af92fb54b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "aabd90954cb6a0ca4c86e73ad67ec56bfd08ff33752e0f257c94563b4d7ed1c1",
+    "listCostUsd": 0.001051,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:59:48.615Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Let",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 223,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 348,
+      "word": "examine",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 786,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 974,
+      "word": "Sutro",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1287,
+      "word": "Mechanical",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1913,
+      "word": "Arcade",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2289,
+      "word": "Promenade",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2853,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3041,
+      "word": "make",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3292,
+      "word": "certain",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3730,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3918,
+      "word": "Oracle's",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4419,
+      "word": "mahogany",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4920,
+      "word": "cabinet",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5358,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5483,
+      "word": "tagged",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5859,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6047,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "first",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6548,
+      "word": "dray",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6799,
+      "word": "wagon.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7152,
+      "mouthShape": "REST"
+    }
+  ]
+}

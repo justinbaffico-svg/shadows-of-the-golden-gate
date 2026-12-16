@@ -1,0 +1,118 @@
+{
+  "lineId": "act5_fail_radar_001",
+  "speakerId": "suspect_wharf",
+  "ttsContentHash": "8f41368a56c552648af06fa1e83ba4ebd2c3362ab6ef834d951cfd259e14af41",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0575551a395034dc63d171e9224f718a5c7b4eebdd88b7ea86ae3fbdfb6ead60",
+    "listCostUsd": 0.000637,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-12-14T17:16:04.753Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Watch",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 312,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 533,
+      "word": "east",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 754,
+      "word": "set,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 920,
+      "word": "Nancy!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1197,
+      "word": "It'll",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1474,
+      "word": "shove",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1751,
+      "word": "us",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1862,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2139,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2305,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2416,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2582,
+      "word": "buoy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2803,
+      "word": "lane.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3024,
+      "word": "We've",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3301,
+      "word": "got",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3467,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3578,
+      "word": "turn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3799,
+      "word": "back!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4060,
+      "mouthShape": "REST"
+    }
+  ]
+}

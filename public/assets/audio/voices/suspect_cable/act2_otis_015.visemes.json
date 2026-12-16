@@ -1,0 +1,318 @@
+{
+  "lineId": "act2_otis_015",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "f73a3f9543cf2b83db6986d40cee9294a8ce87b8c837588470e4c0cf69925c85",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9c2a221283c915fba0dbd1ff078705d863c108ddde7896c08136ab0bb5a58237",
+    "listCostUsd": 0.00310875,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:59:14.975Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Old",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 227,
+      "word": "waterfront",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 866,
+      "word": "Gripman",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1313,
+      "word": "tradition!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1888,
+      "word": "Half",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2144,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2336,
+      "word": "original",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2847,
+      "word": "1880s",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3167,
+      "word": "cable-car",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3678,
+      "word": "gripmen",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4125,
+      "word": "were",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4381,
+      "word": "retired",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4828,
+      "word": "Gold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5084,
+      "word": "Rush",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5340,
+      "word": "clipper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5787,
+      "word": "sailors.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6234,
+      "word": "On",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6362,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6490,
+      "word": "four-hour",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7001,
+      "word": "ship's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7385,
+      "word": "watch,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7705,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8025,
+      "word": "half-hour",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8536,
+      "word": "strikes",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8983,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9175,
+      "word": "bell—so",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9559,
+      "word": "Six",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9751,
+      "word": "Bells",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10071,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10199,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10391,
+      "word": "Middle",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10775,
+      "word": "Watch",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11095,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11223,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11543,
+      "word": "AM,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11671,
+      "word": "Four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 11927,
+      "word": "Bells",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12247,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 12375,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12567,
+      "word": "Forenoon",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 13078,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13206,
+      "word": "ten",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13398,
+      "word": "AM.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13526,
+      "word": "Hang",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13782,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 14038,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14294,
+      "word": "Brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14614,
+      "word": "Cable",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14934,
+      "word": "Car",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15126,
+      "word": "Bell",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 15382,
+      "word": "Charm;",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15702,
+      "word": "nautical",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 16213,
+      "word": "locks",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 16533,
+      "word": "around",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16917,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 17173,
+      "word": "port",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 17429,
+      "word": "still",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 17749,
+      "word": "speak",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 18069,
+      "word": "bell-time.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 18620,
+      "mouthShape": "REST"
+    }
+  ]
+}

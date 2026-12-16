@@ -1,0 +1,108 @@
+{
+  "lineId": "act5_epilogue_017",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "4d989ac216fc905367bd863b890c13350eb1a13ba10e3cb9ceab7548e1bb17ff",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "14cff9256ff2e32119e802e83095d315350b5ecacb05ddd1d16f313620e228a0",
+    "listCostUsd": 0.0009345,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:03:50.834Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Speak",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 333,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 512,
+      "word": "yourself,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 989,
+      "word": "Bea—I",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1227,
+      "word": "framed",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1704,
+      "word": "screenshot",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2300,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2419,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2657,
+      "word": "905-nanometer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3372,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3849,
+      "word": "Autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4445,
+      "word": "LiDAR",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4743,
+      "word": "bust",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4981,
+      "word": "above",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5279,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5398,
+      "word": "router!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5796,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "lineId": "bark_act2_wharf_008",
+  "speakerId": "sleuth",
+  "ttsContentHash": "6daf8c266e1b1b2b469b8375865128281baafa1105ae7b4ef7495266d031b9d1",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f646868ccdaac367db3661db72d1aad97ce3893e4054c0e930e91c6eb465f6a9",
+    "listCostUsd": 0.0013775,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:05:38.906Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Weathered",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 593,
+      "word": "cedar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 903,
+      "word": "cargo",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "crate",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1523,
+      "word": "stenciled",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "'White",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "Squirrel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "Maritime",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "Co.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "—",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "43,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4065,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "Francisco.'",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4871,
+      "word": "That",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "charter",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5553,
+      "word": "mark",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "goes",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6049,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "way",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6607,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7165,
+      "word": "Clipper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7599,
+      "word": "Ship",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7847,
+      "word": "era.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8073,
+      "mouthShape": "REST"
+    }
+  ]
+}

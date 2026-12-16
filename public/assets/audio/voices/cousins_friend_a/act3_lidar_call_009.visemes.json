@@ -1,0 +1,268 @@
+{
+  "lineId": "act3_lidar_call_009",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "c587360f5f7565c1ea66509c61051ca72149f17c774dd13caffcd6e7b2cf1d2e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "145d8bf11dcf9176c53076432ae7e8cf8d5ea3170109a7bc37f759ce63f209f0",
+    "listCostUsd": 0.0019815,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T07:00:01.036Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Aha!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 207,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 322,
+      "word": "knew",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 552,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 782,
+      "word": "Bellamy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1184,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1356,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1471,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1586,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1758,
+      "word": "tailored",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2217,
+      "word": "blazer",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2561,
+      "word": "lapels",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2905,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3020,
+      "word": "this!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3250,
+      "word": "Her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3422,
+      "word": "'Pythia",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3824,
+      "word": "AI",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3939,
+      "word": "Living",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4283,
+      "word": "History'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4742,
+      "word": "night",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5029,
+      "word": "keynote",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5431,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5718,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5890,
+      "word": "Palace",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6234,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6349,
+      "word": "Fine",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6579,
+      "word": "Arts",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6809,
+      "word": "dome",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7039,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7154,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7326,
+      "word": "hottest",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7728,
+      "word": "ticket",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8072,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8187,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8359,
+      "word": "Marina",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8703,
+      "word": "tonight—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9277,
+      "word": "tech",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9507,
+      "word": "Twitter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9909,
+      "word": "says",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10139,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10311,
+      "word": "Series",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10655,
+      "word": "B",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10770,
+      "word": "backers",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11172,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11344,
+      "word": "demanding",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11861,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11976,
+      "word": "live",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12206,
+      "word": "miracle",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12608,
+      "word": "demo!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12878,
+      "mouthShape": "REST"
+    }
+  ]
+}

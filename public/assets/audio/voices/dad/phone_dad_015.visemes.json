@@ -1,0 +1,163 @@
+{
+  "lineId": "phone_dad_015",
+  "speakerId": "dad",
+  "ttsContentHash": "dd2ba3f46313f20590c51a04e85009d5d54cc85efbd4053dc696511ab72597c1",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "156c2275b64db855d714cf036016b17a07ce807066e74ecab8faf66e89354caf",
+    "listCostUsd": 0.0013455,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:12:28.873Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "An",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 164,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 422,
+      "word": "Corps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 745,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 874,
+      "word": "Engineers",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1455,
+      "word": "sight?",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1778,
+      "word": "That",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2036,
+      "word": "pulls",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2359,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2876,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3005,
+      "word": "old",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3199,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3393,
+      "word": "Department",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4039,
+      "word": "jurisdiction.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4814,
+      "word": "What",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5072,
+      "word": "angle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5395,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5524,
+      "word": "California",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6170,
+      "word": "law",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6364,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6558,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6687,
+      "word": "pull",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6945,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7203,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7397,
+      "word": "law",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7591,
+      "word": "library",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8043,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8237,
+      "word": "you?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8471,
+      "mouthShape": "REST"
+    }
+  ]
+}

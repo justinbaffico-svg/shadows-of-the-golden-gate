@@ -1,0 +1,143 @@
+{
+  "lineId": "phone_nate_022",
+  "speakerId": "sleuth",
+  "ttsContentHash": "f06191a409f695173f28002d9c960e8cfccbb0300a786c50785bab767b51a73e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "4e24d550120133c01aa999b6a08bf166339b26936f9a8a8c18f7442eabfe52ac",
+    "listCostUsd": 0.001134,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T07:12:43.178Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I'm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 219,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 465,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 588,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 772,
+      "word": "Sutro",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1079,
+      "word": "Baths",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1386,
+      "word": "ruins",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1693,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1816,
+      "word": "Lands",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2123,
+      "word": "End—how",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2491,
+      "word": "do",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2614,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2737,
+      "word": "drop",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2983,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3167,
+      "word": "sea-cave",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3597,
+      "word": "pool",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3843,
+      "word": "below",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4150,
+      "word": "1.5",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4273,
+      "word": "feet",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4519,
+      "word": "without",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4949,
+      "word": "flooding",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5440,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5624,
+      "word": "west",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5870,
+      "word": "wall?",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6156,
+      "mouthShape": "REST"
+    }
+  ]
+}

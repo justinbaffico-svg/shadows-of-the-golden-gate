@@ -1,0 +1,148 @@
+{
+  "lineId": "act4_mira_017",
+  "speakerId": "sleuth",
+  "ttsContentHash": "15bb1ce3a2763a004c573fb6dc7bd849e913deca5462b21f1c6ec125841913a7",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "54eb59943e7ed4b067b01d3b1b05df63fa81f0f95a0f223daaa195f5cb2e8031",
+    "listCostUsd": 0.00157575,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:03:24.131Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Except",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 407,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 717,
+      "word": "'charred",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "vellum'",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "pages",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "contained",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "cipher",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4499,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "buried",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4995,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5243,
+      "word": "Gold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5491,
+      "word": "Rush",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "treasury—pretty",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6607,
+      "word": "tempting",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "collateral",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7723,
+      "word": "when",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7971,
+      "word": "investors",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8529,
+      "word": "start",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8839,
+      "word": "auditing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9335,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9583,
+      "word": "demo.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9871,
+      "mouthShape": "REST"
+    }
+  ]
+}

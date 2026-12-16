@@ -1,0 +1,168 @@
+{
+  "lineId": "act5_epilogue_001",
+  "speakerId": "client",
+  "ttsContentHash": "22be409c7cbd890e957742ee3858cc900ccc85410a947f7910320fa84c66caf1",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "832a3cf8ea04b2114bbcbeef8c715d76fe3511618ff9edaecaea1042e07cea6a",
+    "listCostUsd": 0.00146275,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-11-16T07:03:43.948Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 288,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 415,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 605,
+      "word": "morning",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1048,
+      "word": "sun",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1238,
+      "word": "streaming",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1807,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2250,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2566,
+      "word": "stained-glass",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3325,
+      "word": "transoms,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3831,
+      "word": "Nancy!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4147,
+      "word": "For",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4337,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4527,
+      "word": "first",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4843,
+      "word": "time",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5096,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5286,
+      "word": "week,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5539,
+      "word": "Karl",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5792,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5982,
+      "word": "Fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6172,
+      "word": "has",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6362,
+      "word": "rolled",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6742,
+      "word": "clear",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7058,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7311,
+      "word": "past",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7564,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7754,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8134,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8387,
+      "word": "towers.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8807,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "lineId": "bark_act1_cellar_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "2d38da566ca4e39d912653ee8e5e2a4a3399cb15208079bba8e84276c585b40f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "68151aacbf35c5fdd46b0fc39e68f8e599595b0d9831191190b912898beb650e",
+    "listCostUsd": 0.001754,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:04:06.434Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "An",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 159,
+      "word": "1886",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 407,
+      "word": "servant",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 841,
+      "word": "dumbwaiter:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1833,
+      "word": "car",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "hemp",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "rope",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "cast-iron",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "pulley,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "balanced",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4499,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "heavy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4933,
+      "word": "counterweight.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "Load",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5987,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "shelf",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6731,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7165,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7475,
+      "word": "sash",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7723,
+      "word": "weights",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8157,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8343,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8529,
+      "word": "car",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8715,
+      "word": "should",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9087,
+      "word": "hang",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9335,
+      "word": "still",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9645,
+      "word": "between",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10079,
+      "word": "floors.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10491,
+      "mouthShape": "REST"
+    }
+  ]
+}

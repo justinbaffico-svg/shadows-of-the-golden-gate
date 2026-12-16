@@ -1,0 +1,93 @@
+{
+  "lineId": "act1_turret_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "59b799d93ca979b496ada24595348e26e10a85bc736195da00923f65e24ca02c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c72e48572aee0ff5adfb80e6e494521f49f4774ec7e9a82a9f70a2a53195e6d8",
+    "listCostUsd": 0.000752,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T06:57:53.242Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "This",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 281,
+      "word": "small",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 588,
+      "word": "Eastlake",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1079,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1386,
+      "word": "key",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1570,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1816,
+      "word": "Eleanor's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2368,
+      "word": "hidden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2736,
+      "word": "niche",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3043,
+      "word": "should",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3411,
+      "word": "fit",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3595,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3779,
+      "word": "rolltop",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4209,
+      "word": "cylinder.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4740,
+      "mouthShape": "REST"
+    }
+  ]
+}

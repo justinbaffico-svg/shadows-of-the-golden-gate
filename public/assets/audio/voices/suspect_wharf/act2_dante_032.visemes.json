@@ -1,0 +1,343 @@
+{
+  "lineId": "act2_dante_032",
+  "speakerId": "suspect_wharf",
+  "ttsContentHash": "48022d54e13ca694b01eb6959f70a81ce255d8c01f98deb4c752967a1d84596a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "024d3ff7ac10feb9393ac1e16e415d3d1a6f0a245b5359120fda81ab483de131",
+    "listCostUsd": 0.00255575,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T06:58:25.567Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Because",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 452,
+      "word": "night",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 750,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1108,
+      "word": "last",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1346,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1465,
+      "word": "1:30",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1644,
+      "word": "AM,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1763,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1882,
+      "word": "kid",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2061,
+      "word": "sister's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2538,
+      "word": "crew",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2776,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2895,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3074,
+      "word": "M/V",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3193,
+      "word": "Rosa",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3431,
+      "word": "del",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3610,
+      "word": "Mar",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3789,
+      "word": "got",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3968,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4087,
+      "word": "frantic",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4504,
+      "word": "call",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4742,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4980,
+      "word": "'Prof.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5278,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5695,
+      "word": "Hawthorne'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6291,
+      "word": "begging",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6708,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6887,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7006,
+      "word": "emergency",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7543,
+      "word": "pickup",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7901,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8080,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8318,
+      "word": "Point—the",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8795,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9093,
+      "word": "hour",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9331,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9748,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9927,
+      "word": "strapped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10404,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10523,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10642,
+      "word": "gurney",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11000,
+      "word": "heading",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11417,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11536,
+      "word": "St.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11655,
+      "word": "Mary's!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12013,
+      "word": "Say",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12192,
+      "word": "whatever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12669,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12848,
+      "word": "want",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 13086,
+      "word": "about",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13384,
+      "word": "me,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13503,
+      "word": "detective,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14040,
+      "word": "nobody",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 14398,
+      "word": "uses",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 14636,
+      "word": "fake",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 14874,
+      "word": "voices",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 15232,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15351,
+      "word": "drag",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15589,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 15708,
+      "word": "sister's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 16185,
+      "word": "launch",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 16543,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16781,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16900,
+      "word": "felony.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 17298,
+      "mouthShape": "REST"
+    }
+  ]
+}

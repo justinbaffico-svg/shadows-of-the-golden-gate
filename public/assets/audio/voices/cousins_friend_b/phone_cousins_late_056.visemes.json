@@ -1,0 +1,188 @@
+{
+  "lineId": "phone_cousins_late_056",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "883361a527db7ffba36ac8e3cbd15294696857fea363ad62d248af3c13f454b1",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0429a81ccb5594d1e8b8b9586dee2f13a1ffc12dcfd0b24f89c0221be09f80d9",
+    "listCostUsd": 0.003851,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-12-14T17:07:46.358Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Human",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 339,
+      "word": "vocal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 643,
+      "word": "cords",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 947,
+      "word": "produce",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1372,
+      "word": "continuous",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1980,
+      "word": "overtones",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2527,
+      "word": "above",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2831,
+      "word": "8.5",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2953,
+      "word": "kilohertz,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3500,
+      "word": "whereas",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3925,
+      "word": "fast",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4168,
+      "word": "streaming",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4715,
+      "word": "neural",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5080,
+      "word": "vocoders",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5566,
+      "word": "stitch",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5931,
+      "word": "audio",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "frames",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6600,
+      "word": "together",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7086,
+      "word": "along",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7390,
+      "word": "bright",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7755,
+      "word": "phase-discontinuity",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8849,
+      "word": "seams",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9153,
+      "word": "between",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9578,
+      "word": "9",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9700,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9882,
+      "word": "11",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10004,
+      "word": "kilohertz!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10551,
+      "word": "Scan",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10794,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10976,
+      "word": "upper",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11280,
+      "word": "spectrogram",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11949,
+      "word": "band",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12192,
+      "word": "first.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 12536,
+      "mouthShape": "REST"
+    }
+  ]
+}

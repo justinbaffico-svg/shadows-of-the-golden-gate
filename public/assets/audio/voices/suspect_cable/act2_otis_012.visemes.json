@@ -1,0 +1,168 @@
+{
+  "lineId": "act2_otis_012",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "27e3df0621cac40014e15eb175f1be3547ab883ba99f1fd838563cd0d37d7d63",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "58b3dafc5519b9cf0c9a4d4a5b982b90ced5429346f715d21254d4c9fe781637",
+    "listCostUsd": 0.00177475,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T06:59:12.044Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Well,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 281,
+      "word": "I'll",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 527,
+      "word": "be—a",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 711,
+      "word": "genuine",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1141,
+      "word": "Coco",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1387,
+      "word": "Fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1571,
+      "word": "Sourdough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2123,
+      "word": "Crisp",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2430,
+      "word": "Bar!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2614,
+      "word": "Sea-salt",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3044,
+      "word": "sourdough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3596,
+      "word": "crunch",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3964,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4148,
+      "word": "dark",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4394,
+      "word": "chocolate...",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4946,
+      "word": "kid,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5130,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5314,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5560,
+      "word": "moved",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5867,
+      "word": "ahead",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6174,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "ninety",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6665,
+      "word": "percent",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7095,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7218,
+      "word": "City",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7464,
+      "word": "Hall",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7710,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7833,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7956,
+      "word": "book.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8242,
+      "mouthShape": "REST"
+    }
+  ]
+}

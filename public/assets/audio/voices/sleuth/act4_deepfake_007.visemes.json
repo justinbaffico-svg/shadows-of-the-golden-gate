@@ -1,0 +1,188 @@
+{
+  "lineId": "act4_deepfake_007",
+  "speakerId": "sleuth",
+  "ttsContentHash": "0cbabafece97720cf1cd077ad28f5e78ea0003fa08db3f08a7b744734ce8026f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e5a9682ab9ae77495563eaaee558df12a5669ba3603a4c87f6469f352a0dfe87",
+    "listCostUsd": 0.00188725,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:02:49.236Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Chills...",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 403,
+      "word": "At",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 526,
+      "word": "1:30",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 710,
+      "word": "AM,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 833,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1017,
+      "word": "real",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "Prof.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1509,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1939,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2491,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2675,
+      "word": "sedated",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3228,
+      "word": "St.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3351,
+      "word": "Mary's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3719,
+      "word": "Hospital!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4210,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4456,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4579,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4763,
+      "word": "Mel-spectrogram",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5622,
+      "word": "above",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5929,
+      "word": "eight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6236,
+      "word": "kilohertz—three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7095,
+      "word": "vertical",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7586,
+      "word": "neural-vocoder",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8384,
+      "word": "phase",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8691,
+      "word": "seams",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8998,
+      "word": "identical",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9550,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9673,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10041,
+      "word": "AI's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10287,
+      "word": "voice",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10594,
+      "word": "synthesis",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11146,
+      "word": "model.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11493,
+      "mouthShape": "REST"
+    }
+  ]
+}

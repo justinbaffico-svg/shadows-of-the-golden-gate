@@ -1,0 +1,148 @@
+{
+  "lineId": "doc_1864_wigwag_telegram_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "fb41bb90109ac338e6a6b15c057918c8e892aef9b1e8dd54a7a69ae60af858b4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f3f59952eda3ae6746921bf6c697cb5e636c492214c9a6365809bdd5ab30ca1c",
+    "listCostUsd": 0.001364,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:06:45.412Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Aligning",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 521,
+      "word": "outer",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 825,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 947,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1069,
+      "word": "index",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1373,
+      "word": "key",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1555,
+      "word": "G",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1677,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1799,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1981,
+      "word": "Union",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2285,
+      "word": "Signal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2650,
+      "word": "Corps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2954,
+      "word": "disc",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "decodes",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3622,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3804,
+      "word": "torn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4047,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4351,
+      "word": "Lobos",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4655,
+      "word": "telegraph",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5202,
+      "word": "tape",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5445,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5749,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5992,
+      "word": "plain",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6296,
+      "word": "English:",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6721,
+      "word": "BASTION-SOUTH-TIER.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7734,
+      "mouthShape": "REST"
+    }
+  ]
+}

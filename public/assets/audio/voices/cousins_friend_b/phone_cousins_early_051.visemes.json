@@ -1,0 +1,213 @@
+{
+  "lineId": "phone_cousins_early_051",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "7ad4ce0be20b6e0d20c4c372557d1eb121c6040145c439008d04061a34488245",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d6bc810b738dac3f176e4fa6c843bcb4c346adaf7dc97e4c53ec5f090f3a2570",
+    "listCostUsd": 0.00541,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-12-14T17:04:35.844Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Tune",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 286,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 474,
+      "word": "Helmholtz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1038,
+      "word": "sleeve",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1414,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1539,
+      "word": "58.27",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1790,
+      "word": "Hz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1915,
+      "word": "(B-flat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2228,
+      "word": "1)",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2353,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2541,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2917,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3168,
+      "word": "South",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3481,
+      "word": "Tower",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3794,
+      "word": "(1.38-second",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4358,
+      "word": "delay),",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4671,
+      "word": "77.78",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4922,
+      "word": "Hz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5047,
+      "word": "(E-flat",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5360,
+      "word": "2)",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5485,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5673,
+      "word": "Mid-Span's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "double",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6613,
+      "word": "blast",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6926,
+      "word": "(2.98-second",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7490,
+      "word": "delay),",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7803,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7991,
+      "word": "98.00",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8242,
+      "word": "Hz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8367,
+      "word": "(G2)",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8492,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8680,
+      "word": "Lime",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8931,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9244,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9620,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9808,
+      "word": "strait",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10184,
+      "word": "(1.36-second",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10748,
+      "word": "delay).",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11101,
+      "mouthShape": "REST"
+    }
+  ]
+}

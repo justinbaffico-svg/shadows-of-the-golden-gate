@@ -1,0 +1,258 @@
+{
+  "lineId": "phone_cousins_early_030",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "5f3a9e95f270e82ccebe6d49f6cb3b5a825a67a7e845b708eb0ad9d473718a4f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e3a85bcb0fc434e83de515b5c4f52e5e1006113bf33b2177ee29339fd4a79239",
+    "listCostUsd": 0.0033765,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-12-14T17:03:15.822Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 216,
+      "word": "oven",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 457,
+      "word": "toasts",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 818,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 999,
+      "word": "sourdough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1541,
+      "word": "boule",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1842,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1962,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2082,
+      "word": "time,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2323,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2504,
+      "word": "each",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2745,
+      "word": "tray",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2986,
+      "word": "carries",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3407,
+      "word": "either",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3768,
+      "word": "chowder",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "OR",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4309,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4429,
+      "word": "café",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4610,
+      "word": "drink—never",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5212,
+      "word": "mix",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5393,
+      "word": "both!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5634,
+      "word": "For",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5815,
+      "word": "ceremonial",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6417,
+      "word": "matcha,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6778,
+      "word": "whisk",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7079,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7380,
+      "word": "strokes",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7801,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7921,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8102,
+      "word": "bamboo",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8463,
+      "word": "bowl",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8704,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9065,
+      "word": "adding",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9426,
+      "word": "oat",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9607,
+      "word": "milk",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9848,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9968,
+      "word": "sweet",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10269,
+      "word": "syrup;",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10570,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10751,
+      "word": "nitro",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11052,
+      "word": "cold",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11293,
+      "word": "brew,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11534,
+      "word": "pull",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11775,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12257,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 12498,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12679,
+      "word": "tap!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12900,
+      "mouthShape": "REST"
+    }
+  ]
+}

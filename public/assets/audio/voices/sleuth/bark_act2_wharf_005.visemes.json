@@ -1,0 +1,133 @@
+{
+  "lineId": "bark_act2_wharf_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "0dbc896b247ce1267327e773628fda16c1b3f14bdf20bce4a4d95de240f8378f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e5854cfd2bbd895cdd8060dcc2410fc42970c694bfa9a2b6cfbc680db8267531",
+    "listCostUsd": 0.00135925,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:06:20.450Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Pinned",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 393,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 751,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 930,
+      "word": "register:",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1407,
+      "word": "'Urgent—temp",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2063,
+      "word": "barista",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2480,
+      "word": "Sammy",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2778,
+      "word": "Moon",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3016,
+      "word": "quit",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3254,
+      "word": "mid-shift",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3731,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3850,
+      "word": "audition",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4327,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4446,
+      "word": "sea-lion",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4863,
+      "word": "jug",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5042,
+      "word": "band",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5280,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5399,
+      "word": "Ghirardelli",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6055,
+      "word": "Square.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6413,
+      "word": "Help",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6651,
+      "word": "wanted",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7009,
+      "word": "immediately!'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7764,
+      "mouthShape": "REST"
+    }
+  ]
+}

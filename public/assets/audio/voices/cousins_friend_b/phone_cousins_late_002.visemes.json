@@ -1,0 +1,238 @@
+{
+  "lineId": "phone_cousins_late_002",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "de6a3546f119b45ff0d9c179e9027b683f3be040a9caa983baaae0dc507bd5b0",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c09d8501836ea3f5919b9af01e7807cb0f7c3145a41bdae1aadc66826fd6b973",
+    "listCostUsd": 0.00180775,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:09:30.318Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Always",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 407,
+      "word": "seat",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 655,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 903,
+      "word": "valve",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "wheel",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1523,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1771,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "seaward",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "ocean",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2701,
+      "word": "outlet",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "first",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "drain",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "West",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4561,
+      "word": "Seawall",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4995,
+      "word": "Pool",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5243,
+      "word": "during",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "ebb",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5987,
+      "word": "trough",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6359,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6731,
+      "word": "opening",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7165,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7289,
+      "word": "inland",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7661,
+      "word": "transfer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8157,
+      "word": "gate!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8405,
+      "word": "That",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8653,
+      "word": "creates",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9087,
+      "word": "headroom",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9583,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9707,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9893,
+      "word": "Middle",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10265,
+      "word": "Pool",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10513,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10699,
+      "word": "Cave",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10947,
+      "word": "Threshold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11505,
+      "word": "Pool",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11753,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11939,
+      "word": "step",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12187,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12435,
+      "word": "safely.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12847,
+      "mouthShape": "REST"
+    }
+  ]
+}

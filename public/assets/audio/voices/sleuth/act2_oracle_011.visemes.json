@@ -1,0 +1,173 @@
+{
+  "lineId": "act2_oracle_011",
+  "speakerId": "sleuth",
+  "ttsContentHash": "5fe144dc90e85ee933bfeac744cba66a791958f33919919f66bb6eae726448ca",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "05cc28b6b4e5ca16d66aee386a78ed2d490db4b6e221b4864db0584215c39b35",
+    "listCostUsd": 0.00164875,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:58:51.592Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 536,
+      "word": "scans",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 849,
+      "word": "show",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1100,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1225,
+      "word": "electrical",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1851,
+      "word": "drafter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2289,
+      "word": "named",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2602,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2790,
+      "word": "Vance",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3103,
+      "word": "worked",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3479,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3604,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3855,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4168,
+      "word": "cabinet",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4606,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4731,
+      "word": "September",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5295,
+      "word": "6,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5420,
+      "word": "1907—the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5858,
+      "word": "night",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6171,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6547,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6735,
+      "word": "Victorian",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7299,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7612,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7925,
+      "word": "burned",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8301,
+      "word": "down.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8552,
+      "word": "How",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8740,
+      "word": "did",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8928,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9053,
+      "word": "survive?",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9531,
+      "mouthShape": "REST"
+    }
+  ]
+}

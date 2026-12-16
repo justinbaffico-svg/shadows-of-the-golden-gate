@@ -1,0 +1,143 @@
+{
+  "lineId": "act4_rotunda_006",
+  "speakerId": "sleuth",
+  "ttsContentHash": "4ed41aca2fe23909c9ac570ef1e356a57da394c0b2fc7948322ccade753e2114",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f30802a9e07987c9e83e929033b5d8ed20a00820114af8bd8a7d30c785c5e7c1",
+    "listCostUsd": 0.00141875,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:03:30.518Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Got",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 209,
+      "word": "it—Triad",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 615,
+      "word": "Artifact",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1079,
+      "word": "Number",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1427,
+      "word": "Three:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1717,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1891,
+      "word": "Sentinel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2355,
+      "word": "Ring!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2587,
+      "word": "All",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2761,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3051,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3283,
+      "word": "azimuth",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3689,
+      "word": "rings",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3979,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4153,
+      "word": "finally—wait...",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4790,
+      "word": "What",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5022,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5138,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5370,
+      "word": "high-pitched",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6007,
+      "word": "rotor",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "whine",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6587,
+      "word": "above",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6877,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7051,
+      "word": "stairwell?!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7612,
+      "mouthShape": "REST"
+    }
+  ]
+}

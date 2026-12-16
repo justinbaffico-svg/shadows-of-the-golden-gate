@@ -1,0 +1,158 @@
+{
+  "lineId": "phone_cousins_late_058",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "4ee82237f20739d499fbebb749230b79c0c3e48f1bcf784a02a9ef5201cb8090",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c3a1b8e64c4c00e3e2d23bfdf16960094ae12fe016d1e33475f3726ef8e46e56",
+    "listCostUsd": 0.004213,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-12-14T17:08:01.427Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Step",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 286,
+      "word": "one:",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 474,
+      "word": "move",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 725,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 913,
+      "word": "spectrogram",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1602,
+      "word": "cursor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1978,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2103,
+      "word": "tag",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2291,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2479,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2792,
+      "word": "synthetic",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3356,
+      "word": "vocoder",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3794,
+      "word": "seams",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4107,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4232,
+      "word": "1.2s",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4420,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4608,
+      "word": "9.0",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4733,
+      "word": "kHz,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4921,
+      "word": "2.8s",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5109,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5297,
+      "word": "10.0",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5485,
+      "word": "kHz,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5673,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5861,
+      "word": "4.4s",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6049,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "11.0",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6425,
+      "word": "kHz.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6653,
+      "mouthShape": "REST"
+    }
+  ]
+}

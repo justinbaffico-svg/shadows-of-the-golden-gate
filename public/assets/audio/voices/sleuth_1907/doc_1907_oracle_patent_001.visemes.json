@@ -1,0 +1,218 @@
+{
+  "lineId": "doc_1907_oracle_patent_001",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "1368935adf60213e86d5461ef4b19af77d3203deec3f86d9b2039bae109122a4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "abb36c62fc3c734b275a637884cdc561af9170e11165c3bdc8db9095f80a52ba",
+    "listCostUsd": 0.0020765,
+    "truePeakDbtp": -6.1,
+    "synthesizedAtIso": "2026-11-16T07:06:45.244Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Normal",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 415,
+      "word": "nickels",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 858,
+      "word": "only",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1111,
+      "word": "trigger",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1554,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1744,
+      "word": "fortune",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2187,
+      "word": "cards—unless",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2883,
+      "word": "someone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3326,
+      "word": "opens",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3642,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3832,
+      "word": "lower",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4148,
+      "word": "cabinet",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4591,
+      "word": "apron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4907,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5097,
+      "word": "meshes",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5477,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5667,
+      "word": "five",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5920,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6236,
+      "word": "cams",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6489,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6616,
+      "word": "17,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6743,
+      "word": "11,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6870,
+      "word": "23,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6997,
+      "word": "13,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7124,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7314,
+      "word": "19,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7441,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7631,
+      "word": "Sea-Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8137,
+      "word": "Ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8390,
+      "word": "will",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8643,
+      "word": "stay",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8896,
+      "word": "safe",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9149,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9529,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9719,
+      "word": "clockwork",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10288,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10478,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10605,
+      "word": "hundred",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11048,
+      "word": "years.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11404,
+      "mouthShape": "REST"
+    }
+  ]
+}

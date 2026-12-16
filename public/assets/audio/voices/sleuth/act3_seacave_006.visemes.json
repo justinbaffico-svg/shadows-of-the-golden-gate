@@ -1,0 +1,173 @@
+{
+  "lineId": "act3_seacave_006",
+  "speakerId": "sleuth",
+  "ttsContentHash": "6666d19a8f34462f32a281656dc4b242dfd996d94db2699f4a94881d4659edb2",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "3fa6a26ee73d4c1d497808c0e6797ff55a1e6fd74853e12c600ed1ef9f0ec4f7",
+    "listCostUsd": 0.0019475,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:02:14.604Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 415,
+      "word": "Cedar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 731,
+      "word": "wool",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 984,
+      "word": "padding:",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1427,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1554,
+      "word": "twin-lens",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2060,
+      "word": "Victorian",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2629,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2945,
+      "word": "stereoscope,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3641,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3768,
+      "word": "silvered",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4274,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4590,
+      "word": "plate",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4906,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5033,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5223,
+      "word": "eight-story",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5856,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6172,
+      "word": "House,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6488,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6678,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6805,
+      "word": "Morocco-leather",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7691,
+      "word": "engineering",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8387,
+      "word": "diary",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8703,
+      "word": "stamped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9146,
+      "word": "'Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9399,
+      "word": "Vance",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9715,
+      "word": "—",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9842,
+      "word": "September",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10411,
+      "word": "6,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10538,
+      "word": "1907.'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10894,
+      "mouthShape": "REST"
+    }
+  ]
+}

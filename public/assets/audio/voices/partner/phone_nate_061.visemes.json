@@ -1,0 +1,113 @@
+{
+  "lineId": "phone_nate_061",
+  "speakerId": "partner",
+  "ttsContentHash": "6a7eed123532d831e7b4f488078ba406d3070fc05ca9c48514c1ad8b992cbfd4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "667771639f2e82b07572bb3a06c545e94eaada5d9f5ce85426fb384ecb5132d7",
+    "listCostUsd": 0.00081125,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:12:54.102Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "That",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 276,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 637,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 878,
+      "word": "wind",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1119,
+      "word": "sounds",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1480,
+      "word": "wild",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1721,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2022,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2263,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2444,
+      "word": "line,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2685,
+      "word": "Nancy—what",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3227,
+      "word": "coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3648,
+      "word": "engineering",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4310,
+      "word": "puzzle",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4671,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4852,
+      "word": "we",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4972,
+      "word": "tackling",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5454,
+      "word": "next?",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5735,
+      "mouthShape": "REST"
+    }
+  ]
+}

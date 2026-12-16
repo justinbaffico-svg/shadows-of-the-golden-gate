@@ -1,0 +1,128 @@
+{
+  "lineId": "act2_otis_008",
+  "speakerId": "sleuth",
+  "ttsContentHash": "c1e46ef24b2c015ce0309f8900e122616ce15027a0b048b1ab418c903272beef",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c40bbca36b3c8c4bfe57210a832a5cf0e1c1fc8c1b6204c607f87a5822ca99f5",
+    "listCostUsd": 0.0010325,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T06:59:05.162Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "You",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 221,
+      "word": "spend",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 531,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 655,
+      "word": "lot",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 841,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 965,
+      "word": "late",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "nights",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "maintaining",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "track",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "slots.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "Do",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "Autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "cruisers",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4933,
+      "word": "really",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "see",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5491,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "heavy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "fog?",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6647,
+      "mouthShape": "REST"
+    }
+  ]
+}

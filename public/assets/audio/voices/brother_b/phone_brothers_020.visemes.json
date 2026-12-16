@@ -1,0 +1,148 @@
+{
+  "lineId": "phone_brothers_020",
+  "speakerId": "brother_b",
+  "ttsContentHash": "4dbe9f86edb5da5f3280e718ee4f6e0deba790b82ce7b6aa10ece3cc85ffc0a0",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "adbeae2d312831660f59c3f31f9bcac85fc955e8c7a8869cc0b74e808c722761",
+    "listCostUsd": 0.00121075,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-11-16T07:07:01.654Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Nancy!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 330,
+      "word": "Quick,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 625,
+      "word": "settle",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 979,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1097,
+      "word": "bet",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1274,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1628,
+      "word": "Grant",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1923,
+      "word": "Harper",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2277,
+      "word": "pulls",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2572,
+      "word": "rank—if",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2926,
+      "word": "we",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3044,
+      "word": "fly",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3221,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3398,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3516,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "Francisco,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4224,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4342,
+      "word": "Dungeness",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4873,
+      "word": "crab",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5109,
+      "word": "cioppino",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5581,
+      "word": "better",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5935,
+      "word": "than",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6171,
+      "word": "sourdough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6702,
+      "word": "clam",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6938,
+      "word": "chowder?",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7391,
+      "mouthShape": "REST"
+    }
+  ]
+}

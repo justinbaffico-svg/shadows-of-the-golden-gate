@@ -1,0 +1,248 @@
+{
+  "lineId": "phone_cousins_early_016",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "0c243688cfb74df4f57459625d18bcb865ae3f3df1daaa229a88854f65cecd9b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "8e81d16cfc1475952da79aa9015268ea81f5c61bc4c3fd547e8a29b5ba0c9674",
+    "listCostUsd": 0.004134,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-12-14T17:03:12.245Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Each",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 283,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 407,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 717,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "portraits",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "paints",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "gasolier",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "stopcock",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "turned",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "own",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "distinct",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "notch—set",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "real",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6049,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "sconces",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "match",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7289,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7475,
+      "word": "paintings",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8033,
+      "word": "left-to-right,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8715,
+      "word": "then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8963,
+      "word": "load",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9211,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9459,
+      "word": "sash",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9707,
+      "word": "weights",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10141,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10389,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10575,
+      "word": "cellar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10947,
+      "word": "dumbwaiter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11567,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11877,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12063,
+      "word": "carriage",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12559,
+      "word": "plus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12807,
+      "word": "weights",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 13241,
+      "word": "reach",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 13551,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13737,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14047,
+      "word": "balance",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14481,
+      "word": "mark!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14769,
+      "mouthShape": "REST"
+    }
+  ]
+}

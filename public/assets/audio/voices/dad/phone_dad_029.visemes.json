@@ -1,0 +1,178 @@
+{
+  "lineId": "phone_dad_029",
+  "speakerId": "dad",
+  "ttsContentHash": "44c6e3e664b6c4870f8e56a5251d5e856362e8a5babfc98e8e0b14cfed727ed0",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "8b379fe53814af0e1502a2cf56337a657cedb66b79363f0bfb22aa4611142a15",
+    "listCostUsd": 0.001608,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:12:34.676Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Frankie",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 487,
+      "word": "mirrored",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1004,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1198,
+      "word": "encrypted",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1779,
+      "word": "capture",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2231,
+      "word": "drive",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2554,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3071,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3200,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3458,
+      "word": "guest-room",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4039,
+      "word": "forensic",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4556,
+      "word": "workbench.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5137,
+      "word": "Go",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5266,
+      "word": "see",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5460,
+      "word": "who",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5654,
+      "word": "really",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6042,
+      "word": "walked",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6430,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6624,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6753,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7334,
+      "word": "House's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7786,
+      "word": "alley",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8109,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8238,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8496,
+      "word": "blackout—and",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9206,
+      "word": "Nancy?",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9529,
+      "word": "Lock",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9787,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10045,
+      "word": "bedroom",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10497,
+      "word": "door",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10755,
+      "word": "tonight.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11247,
+      "mouthShape": "REST"
+    }
+  ]
+}

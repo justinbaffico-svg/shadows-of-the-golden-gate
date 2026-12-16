@@ -1,0 +1,143 @@
+{
+  "lineId": "act2_oracle_014",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "ce1c213859ac2e54dd0cdea5d5bb90ba1642b58fdda9c7f80ca11458c33f35dd",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "192a3c44e488756a15551ea68aa84ffc9390cd166d8871e3163970997e0f17d5",
+    "listCostUsd": 0.003016,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T06:15:53.959Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Speak",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 333,
+      "word": "English,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 750,
+      "word": "kid!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 929,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1048,
+      "word": "know",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1286,
+      "word": "cast",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1524,
+      "word": "iron,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1762,
+      "word": "600-volt",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2179,
+      "word": "cable",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2477,
+      "word": "relays,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2835,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3014,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3312,
+      "word": "escapements—not",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4147,
+      "word": "whatever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4624,
+      "word": "haunted",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5041,
+      "word": "toaster",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5458,
+      "word": "code",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5696,
+      "word": "these",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5994,
+      "word": "Marina",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6352,
+      "word": "tech",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6590,
+      "word": "founders",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7067,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7246,
+      "word": "cooking",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7663,
+      "word": "up!",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7822,
+      "mouthShape": "REST"
+    }
+  ]
+}

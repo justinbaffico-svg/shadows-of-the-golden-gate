@@ -1,0 +1,148 @@
+{
+  "lineId": "act1_battery_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "6daccbcc75da9f9cbd35756777b8ef33be417caa523b4b39572f3dc550c4a694",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "03b2d62a86934112d4efc07a9c8e823bf6ccbb6c780edc98985b058265f0ed79",
+    "listCostUsd": 0.0028585,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T06:38:39.254Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Now",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 219,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 465,
+      "word": "'BASTION-SOUTH-TIER'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1570,
+      "word": "points",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1938,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2429,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2675,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2798,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3044,
+      "word": "Point's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3474,
+      "word": "Columbiad",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4026,
+      "word": "tier,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4272,
+      "word": "I'll",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4518,
+      "word": "need",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4764,
+      "word": "both",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5010,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5256,
+      "word": "312-degree",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5808,
+      "word": "ordnance",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6299,
+      "word": "bearing",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6729,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6913,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7159,
+      "word": "tunable",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7589,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7896,
+      "word": "Helmholtz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8448,
+      "word": "resonator",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9000,
+      "word": "cylinder.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9531,
+      "mouthShape": "REST"
+    }
+  ]
+}

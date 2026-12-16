@@ -1,0 +1,193 @@
+{
+  "lineId": "phone_cousins_early_086",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "de265116afa454ddeebacaa4322c32bef6a7ca87d52df6d546e02ba80fc0ad51",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c5086a62ae9864547aab360f51a4f2ad6970219cde2dd030ca662c9c06557731",
+    "listCostUsd": 0.0020925,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:09:30.023Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 217,
+      "word": "ten",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 399,
+      "word": "levels",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 764,
+      "word": "past",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1007,
+      "word": "ordinary",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1493,
+      "word": "dockside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1979,
+      "word": "crooks!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2344,
+      "word": "Real-time",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2830,
+      "word": "face",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "tracking",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3559,
+      "word": "plus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3802,
+      "word": "zero-shot",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4288,
+      "word": "neural",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4653,
+      "word": "voice",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4957,
+      "word": "synthesis",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5504,
+      "word": "stuffed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5929,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6294,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6537,
+      "word": "beveled",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6962,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7266,
+      "word": "takes",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7570,
+      "word": "custom",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7935,
+      "word": "edge-AI",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8300,
+      "word": "silicon—exactly",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9151,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9333,
+      "word": "kind",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9576,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9941,
+      "word": "AI",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10063,
+      "word": "brags",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10367,
+      "word": "about",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10671,
+      "word": "building",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11157,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 11339,
+      "word": "museum",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11704,
+      "word": "installations!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12534,
+      "mouthShape": "REST"
+    }
+  ]
+}

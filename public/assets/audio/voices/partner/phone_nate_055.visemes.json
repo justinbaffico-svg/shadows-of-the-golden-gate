@@ -1,0 +1,168 @@
+{
+  "lineId": "phone_nate_055",
+  "speakerId": "partner",
+  "ttsContentHash": "4abf2c3c6e104f298e87bb8ecc3238ba44f57f68fcb3aa93b41443befa7dca9b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "fe8b2774d23e2584707b0d6bbf7baa8bf7de7b4d629c4de7a465e0544e7fd3d5",
+    "listCostUsd": 0.001448,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:12:53.469Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hey,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 219,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 342,
+      "word": "favorite",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 833,
+      "word": "fog-city",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "detective!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1815,
+      "word": "Tell",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2061,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2184,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2368,
+      "word": "truth—have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2920,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3104,
+      "word": "ridden",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3472,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3595,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3779,
+      "word": "outside",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4209,
+      "word": "footboard",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4761,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4884,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5007,
+      "word": "Powell-Hyde",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5621,
+      "word": "cable",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5928,
+      "word": "car",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6112,
+      "word": "yet,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6296,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6419,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6603,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6787,
+      "word": "already",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7217,
+      "word": "knee-deep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7708,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7831,
+      "word": "19th-century",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8506,
+      "word": "cobwebs?",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8976,
+      "mouthShape": "REST"
+    }
+  ]
+}

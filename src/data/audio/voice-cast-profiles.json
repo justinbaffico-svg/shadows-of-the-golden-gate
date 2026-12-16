@@ -1,0 +1,446 @@
+{
+  "schemaVersion": "1.0.0",
+  "outputFormat": {
+    "sampleRateHz": 48000,
+    "channels": 1,
+    "channelLayout": "mono",
+    "primaryEncoding": {
+      "container": "ogg_opus",
+      "extension": ".opus",
+      "googleAudioEncoding": "OGG_OPUS",
+      "targetBitrateKbps": 28,
+      "estimatedBytesPerSpokenChar": 185
+    },
+    "fallbackEncoding": {
+      "container": "mp3",
+      "extension": ".mp3",
+      "googleAudioEncoding": "MP3_64_KBPS",
+      "targetBitrateKbps": 64
+    },
+    "loudnessTargetLufs": -16.0,
+    "truePeakCeilingDbtp": -1.5,
+    "drySignalPolicy": "Synthesize dry mono voice stems; apply zone RoomImpulseReverbId dynamically via Web Audio ConvolverNode at runtime."
+  },
+  "visemeAndWordTiming": {
+    "enabled": true,
+    "wordBoundaryTimepoints": true,
+    "phonemeVisemeTimepoints": true,
+    "portraitLipSyncFps": 30,
+    "subtitleLeadInMs": 35,
+    "subtitleHoldTailMs": 180,
+    "visemeSet": "PrestonBlair_9_MouthShapes",
+    "mouthShapes": [
+      "REST",
+      "AI",
+      "E",
+      "O",
+      "U",
+      "MBP",
+      "FV",
+      "L",
+      "WQ"
+    ]
+  },
+  "presets": [
+    {
+      "presetId": "nancy_sleuth_confident_alto",
+      "defaultSpeakerId": "sleuth",
+      "characterRoleToken": "{{protagonist.fullName}} — Present-Day Amateur Detective",
+      "era": "2026",
+      "vocalRegister": "alto",
+      "googleCloudTts": {
+        "provider": "google_chirp3_hd_and_gemini_tts",
+        "languageCode": "en-US",
+        "chirp3HdVoiceName": "en-US-Chirp3-HD-Kore",
+        "geminiTtsModel": "gemini-3.8-flash-tts",
+        "geminiPrebuiltVoice": "Kore",
+        "baseSpeakingRate": 1.0,
+        "basePitchSemitones": -0.5,
+        "volumeGainDb": 0.0,
+        "personaSystemInstruction": "Voice {{protagonist.fullName}}, a sharp, observant, warm-witted young detective from {{protagonist.hometown}}: grounded alto timbre, natural curiosity on environmental clues, calm resolve under pressure, never melodramatic.",
+        "dspPostProcessHint": "clean_dry_close_mic"
+      },
+      "webSpeechFallback": {
+        "lang": "en-US",
+        "preferredVoiceNames": ["Samantha", "Google US English", "Microsoft Aria Online"],
+        "pitch": 0.96,
+        "rate": 1.0
+      }
+    },
+    {
+      "presetId": "ada_1907_victorian_mezzo",
+      "defaultSpeakerId": "sleuth_1907",
+      "characterRoleToken": "{{throwbackProtagonist.fullName}} — {{throwbackProtagonist.era}} {{throwbackProtagonist.role}}",
+      "era": "1907",
+      "vocalRegister": "mezzo_soprano",
+      "googleCloudTts": {
+        "provider": "google_chirp3_hd_and_gemini_tts",
+        "languageCode": "en-US",
+        "chirp3HdVoiceName": "en-US-Chirp3-HD-Aoede",
+        "geminiTtsModel": "gemini-3.8-flash-tts",
+        "geminiPrebuiltVoice": "Aoede",
+        "baseSpeakingRate": 0.97,
+        "basePitchSemitones": 0.5,
+        "volumeGainDb": 0.0,
+        "personaSystemInstruction": "Voice {{throwbackProtagonist.fullName}} during the storm of {{throwbackProtagonist.era}}: poised turn-of-the-century San Francisco electrical drafter, crisp Mid-Atlantic diction, urgent intellectual precision.",
+        "dspPostProcessHint": "subtle_1907_ribbon_warmth"
+      },
+      "webSpeechFallback": {
+        "lang": "en-GB",
+        "preferredVoiceNames": ["Serena", "Martha", "Google UK English Female"],
+        "pitch": 1.04,
+        "rate": 0.96
+      }
+    },
+    {
+      "presetId": "carson_dad_warm_baritone",
+      "defaultSpeakerId": "dad",
+      "characterRoleToken": "{{phoneFriends.dad.fullName}} — {{phoneFriends.dad.label}}",
+      "era": "2026",
+      "vocalRegister": "baritone",
+      "googleCloudTts": {
+        "provider": "google_chirp3_hd_and_gemini_tts",
+        "languageCode": "en-US",
+        "chirp3HdVoiceName": "en-US-Chirp3-HD-Orus",
+        "geminiTtsModel": "gemini-3.8-flash-tts",
+        "geminiPrebuiltVoice": "Orus",
+        "baseSpeakingRate": 0.95,
+        "basePitchSemitones": -1.5,
+        "volumeGainDb": 0.5,
+        "personaSystemInstruction": "Voice {{phoneFriends.dad.fullName}}, a seasoned maritime and land-grant attorney and affectionate father to {{protagonist.firstName}}: reassuring oak-warm baritone, thoughtful legal cadence, gentle protective humor.",
+        "dspPostProcessHint": "phone_lifeline_bandlimit_optional"
+      },
+      "webSpeechFallback": {
+        "lang": "en-US",
+        "preferredVoiceNames": ["Alex", "Daniel", "Microsoft Guy Online"],
+        "pitch": 0.86,
+        "rate": 0.95
+      }
+    },
+    {
+      "presetId": "nate_partner_easygoing_tenor",
+      "defaultSpeakerId": "partner",
+      "characterRoleToken": "{{phoneFriends.partner.fullName}} — Engineering History Partner",
+      "era": "2026",
+      "vocalRegister": "tenor",
+      "googleCloudTts": {
+        "provider": "google_chirp3_hd_and_gemini_tts",
+        "languageCode": "en-US",
+        "chirp3HdVoiceName": "en-US-Chirp3-HD-Puck",
+        "geminiTtsModel": "gemini-3.8-flash-tts",
+        "geminiPrebuiltVoice": "Puck",
+        "baseSpeakingRate": 1.02,
+        "basePitchSemitones": 0.5,
+        "volumeGainDb": 0.0,
+        "personaSystemInstruction": "Voice {{phoneFriends.partner.fullName}}, {{protagonist.firstName}}'s easygoing partner with a knack for Civil War artillery and vintage DC switchgear: warm conversational tenor, affectionate grin in the voice.",
+        "dspPostProcessHint": "phone_lifeline_bandlimit_optional"
+      },
+      "webSpeechFallback": {
+        "lang": "en-US",
+        "preferredVoiceNames": ["Aaron", "Evan", "Google US English"],
+        "pitch": 1.04,
+        "rate": 1.02
+      }
+    },
+    {
+      "presetId": "bea_friend_bright_soprano",
+      "defaultSpeakerId": "cousins_friend_a",
+      "characterRoleToken": "{{phoneFriends.bestFriends.friendA.firstName}} {{phoneFriends.bestFriends.friendA.lastName}} — Phone Lifeline ({{phoneFriends.bestFriends.duoLabel}})",
+      "era": "2026",
+      "vocalRegister": "soprano",
+      "googleCloudTts": {
+        "provider": "google_chirp3_hd_and_gemini_tts",
+        "languageCode": "en-US",
+        "chirp3HdVoiceName": "en-US-Chirp3-HD-Zephyr",
+        "geminiTtsModel": "gemini-3.8-flash-tts",
+        "geminiPrebuiltVoice": "Zephyr",
+        "baseSpeakingRate": 1.06,
+        "basePitchSemitones": 1.5,
+        "volumeGainDb": 0.0,
+        "personaSystemInstruction": "Voice {{phoneFriends.bestFriends.friendA.firstName}} {{phoneFriends.bestFriends.friendA.lastName}}: bright, bubbly, socially plugged-in best friend who adores Fisherman's Wharf sourdough and society gala intrigue.",
+        "dspPostProcessHint": "phone_lifeline_bandlimit_optional"
+      },
+      "webSpeechFallback": {
+        "lang": "en-US",
+        "preferredVoiceNames": ["Victoria", "Nicky", "Microsoft Jenny Online"],
+        "pitch": 1.14,
+        "rate": 1.06
+      }
+    },
+    {
+      "presetId": "frankie_friend_crisp_contralto",
+      "defaultSpeakerId": "cousins_friend_b",
+      "characterRoleToken": "{{phoneFriends.bestFriends.friendB.firstName}} {{phoneFriends.bestFriends.friendB.lastName}} — Tech & Radio Lifeline ({{phoneFriends.bestFriends.duoLabel}})",
+      "era": "2026",
+      "vocalRegister": "contralto",
+      "googleCloudTts": {
+        "provider": "google_chirp3_hd_and_gemini_tts",
+        "languageCode": "en-US",
+        "chirp3HdVoiceName": "en-US-Chirp3-HD-Leda",
+        "geminiTtsModel": "gemini-3.8-flash-tts",
+        "geminiPrebuiltVoice": "Leda",
+        "baseSpeakingRate": 1.04,
+        "basePitchSemitones": -1.0,
+        "volumeGainDb": 0.0,
+        "personaSystemInstruction": "Voice {{phoneFriends.bestFriends.friendB.firstName}} {{phoneFriends.bestFriends.friendB.lastName}}: dry-witted, pragmatic, tech-savvy contralto who traces SDR radio spoofing, electrical schematics, and {{seriesEasterEggs.autonomousTaxiBrand}} 905nm LiDAR captures.",
+        "dspPostProcessHint": "phone_lifeline_bandlimit_optional"
+      },
+      "webSpeechFallback": {
+        "lang": "en-US",
+        "preferredVoiceNames": ["Allison", "Ava", "Google US English"],
+        "pitch": 0.9,
+        "rate": 1.04
+      }
+    },
+    {
+      "presetId": "grant_brother_earnest_tenor",
+      "defaultSpeakerId": "brother_a",
+      "characterRoleToken": "{{phoneFriends.brotherDetectives.brotherA}} — Brother Detective ({{phoneFriends.brotherDetectives.duoLabel}})",
+      "era": "2026",
+      "vocalRegister": "tenor",
+      "googleCloudTts": {
+        "provider": "google_chirp3_hd_and_gemini_tts",
+        "languageCode": "en-US",
+        "chirp3HdVoiceName": "en-US-Chirp3-HD-Fenrir",
+        "geminiTtsModel": "gemini-3.8-flash-tts",
+        "geminiPrebuiltVoice": "Fenrir",
+        "baseSpeakingRate": 1.05,
+        "basePitchSemitones": 0.8,
+        "volumeGainDb": 0.0,
+        "personaSystemInstruction": "Voice {{phoneFriends.brotherDetectives.brotherA}}: earnest, energetic young investigator tracking West Coast maritime smuggling with upbeat momentum and brotherly camaraderie.",
+        "dspPostProcessHint": "phone_lifeline_bandlimit_optional"
+      },
+      "webSpeechFallback": {
+        "lang": "en-US",
+        "preferredVoiceNames": ["Tom", "Nathan", "Microsoft Christopher Online"],
+        "pitch": 1.06,
+        "rate": 1.05
+      }
+    },
+    {
+      "presetId": "leo_brother_wry_baritone",
+      "defaultSpeakerId": "brother_b",
+      "characterRoleToken": "{{phoneFriends.brotherDetectives.brotherB}} — Brother Detective ({{phoneFriends.brotherDetectives.duoLabel}})",
+      "era": "2026",
+      "vocalRegister": "baritone",
+      "googleCloudTts": {
+        "provider": "google_chirp3_hd_and_gemini_tts",
+        "languageCode": "en-US",
+        "chirp3HdVoiceName": "en-US-Chirp3-HD-Iapetus",
+        "geminiTtsModel": "gemini-3.8-flash-tts",
+        "geminiPrebuiltVoice": "Iapetus",
+        "baseSpeakingRate": 0.98,
+        "basePitchSemitones": -0.8,
+        "volumeGainDb": 0.0,
+        "personaSystemInstruction": "Voice {{phoneFriends.brotherDetectives.brotherB}}: dry, analytical, slightly wry baritone foil to {{phoneFriends.brotherDetectives.brotherA}}, connecting syndicate shell companies and waterfront tips.",
+        "dspPostProcessHint": "phone_lifeline_bandlimit_optional"
+      },
+      "webSpeechFallback": {
+        "lang": "en-US",
+        "preferredVoiceNames": ["Evan", "Alex", "Microsoft Eric Online"],
+        "pitch": 0.93,
+        "rate": 0.98
+      }
+    },
+    {
+      "presetId": "eleanor_client_patrician_alto",
+      "defaultSpeakerId": "client",
+      "characterRoleToken": "{{hostClient.fullName}} — Alamo Square Heritage Historian",
+      "era": "2026",
+      "vocalRegister": "alto",
+      "googleCloudTts": {
+        "provider": "google_chirp3_hd_and_gemini_tts",
+        "languageCode": "en-US",
+        "chirp3HdVoiceName": "en-US-Chirp3-HD-Callirrhoe",
+        "geminiTtsModel": "gemini-3.8-flash-tts",
+        "geminiPrebuiltVoice": "Callirrhoe",
+        "baseSpeakingRate": 0.93,
+        "basePitchSemitones": -1.2,
+        "volumeGainDb": 0.0,
+        "personaSystemInstruction": "Voice {{hostClient.fullName}}, distinguished Bay Area architectural and Gold Rush historian: cultured patrician alto, scholarly gravitas, measured breath cadence.",
+        "dspPostProcessHint": "clean_dry_close_mic"
+      },
+      "webSpeechFallback": {
+        "lang": "en-GB",
+        "preferredVoiceNames": ["Moira", "Kate", "Google UK English Female"],
+        "pitch": 0.88,
+        "rate": 0.92
+      }
+    },
+    {
+      "presetId": "julian_baritone_theatrical",
+      "defaultSpeakerId": "suspect_victorian",
+      "characterRoleToken": "{{suspects.suspect_victorian.fullName}} — Victorian Preservationist",
+      "era": "2026",
+      "vocalRegister": "baritone",
+      "googleCloudTts": {
+        "provider": "google_chirp3_hd_and_gemini_tts",
+        "languageCode": "en-US",
+        "chirp3HdVoiceName": "en-US-Chirp3-HD-Charon",
+        "geminiTtsModel": "gemini-3.8-flash-tts",
+        "geminiPrebuiltVoice": "Charon",
+        "baseSpeakingRate": 1.03,
+        "basePitchSemitones": -0.6,
+        "volumeGainDb": 0.0,
+        "personaSystemInstruction": "Voice {{suspects.suspect_victorian.fullName}}, meticulous live-in Victorian restoration contractor: theatrical, slightly fussy baritone, fiercely protective of 1886 redwood millwork, brittle when pressed on debts.",
+        "dspPostProcessHint": "clean_dry_close_mic"
+      },
+      "webSpeechFallback": {
+        "lang": "en-GB",
+        "preferredVoiceNames": ["Daniel", "Oliver", "Google UK English Male"],
+        "pitch": 0.95,
+        "rate": 1.03
+      }
+    },
+    {
+      "presetId": "tessa_curator_clipped_mezzo",
+      "defaultSpeakerId": "suspect_presidio",
+      "characterRoleToken": "{{suspects.suspect_presidio.fullName}} — Presidio Antiquities Curator",
+      "era": "2026",
+      "vocalRegister": "mezzo_soprano",
+      "googleCloudTts": {
+        "provider": "google_chirp3_hd_and_gemini_tts",
+        "languageCode": "en-US",
+        "chirp3HdVoiceName": "en-US-Chirp3-HD-Autonoe",
+        "geminiTtsModel": "gemini-3.8-flash-tts",
+        "geminiPrebuiltVoice": "Autonoe",
+        "baseSpeakingRate": 1.04,
+        "basePitchSemitones": 0.0,
+        "volumeGainDb": 0.0,
+        "personaSystemInstruction": "Voice {{suspects.suspect_presidio.fullName}}, Chief Curator of Golden Gate Military Antiquities: clipped, razor-sharp academic mezzo, authoritative precision masking intense institutional pressure.",
+        "dspPostProcessHint": "clean_dry_close_mic"
+      },
+      "webSpeechFallback": {
+        "lang": "en-US",
+        "preferredVoiceNames": ["Karen", "Susan", "Microsoft Michelle Online"],
+        "pitch": 0.98,
+        "rate": 1.04
+      }
+    },
+    {
+      "presetId": "dante_wharf_husky_baritone",
+      "defaultSpeakerId": "suspect_wharf",
+      "characterRoleToken": "{{suspects.suspect_wharf.fullName}} — Pier 43 Charter Operator",
+      "era": "2026",
+      "vocalRegister": "baritone",
+      "googleCloudTts": {
+        "provider": "google_chirp3_hd_and_gemini_tts",
+        "languageCode": "en-US",
+        "chirp3HdVoiceName": "en-US-Chirp3-HD-Enceladus",
+        "geminiTtsModel": "gemini-3.8-flash-tts",
+        "geminiPrebuiltVoice": "Enceladus",
+        "baseSpeakingRate": 0.99,
+        "basePitchSemitones": -1.8,
+        "volumeGainDb": 0.5,
+        "personaSystemInstruction": "Voice {{suspects.suspect_wharf.fullName}}, North Beach and Fisherman's Wharf harbor boss: husky, street-smart San Francisco waterfront baritone, charming warmth shifting quickly to guarded pride.",
+        "dspPostProcessHint": "clean_dry_close_mic"
+      },
+      "webSpeechFallback": {
+        "lang": "en-US",
+        "preferredVoiceNames": ["Ralph", "Reed", "Microsoft Davis Online"],
+        "pitch": 0.85,
+        "rate": 0.99
+      }
+    },
+    {
+      "presetId": "mira_founder_polished_alto",
+      "defaultSpeakerId": "suspect_palace",
+      "characterRoleToken": "{{suspects.suspect_palace.fullName}} — Founder & CEO of {{suspects.suspect_palace.companyName}}",
+      "era": "2026",
+      "vocalRegister": "alto",
+      "googleCloudTts": {
+        "provider": "google_chirp3_hd_and_gemini_tts",
+        "languageCode": "en-US",
+        "chirp3HdVoiceName": "en-US-Chirp3-HD-Despina",
+        "geminiTtsModel": "gemini-3.8-flash-tts",
+        "geminiPrebuiltVoice": "Despina",
+        "baseSpeakingRate": 1.02,
+        "basePitchSemitones": -0.4,
+        "volumeGainDb": 0.0,
+        "personaSystemInstruction": "Voice {{suspects.suspect_palace.fullName}}, charismatic Cerebral Valley founder of {{suspects.suspect_palace.companyName}}: keynote-polished alto, effortless visionary confidence concealing high-stakes Series B panic.",
+        "dspPostProcessHint": "clean_dry_close_mic"
+      },
+      "webSpeechFallback": {
+        "lang": "en-US",
+        "preferredVoiceNames": ["Zoe", "Samantha", "Microsoft Steffan Online"],
+        "pitch": 0.96,
+        "rate": 1.02
+      }
+    },
+    {
+      "presetId": "otis_gripman_gravelly_bass",
+      "defaultSpeakerId": "suspect_cable",
+      "characterRoleToken": "{{suspects.suspect_cable.fullName}} — Retired Master Cable Car Gripman",
+      "era": "2026",
+      "vocalRegister": "bass",
+      "googleCloudTts": {
+        "provider": "google_chirp3_hd_and_gemini_tts",
+        "languageCode": "en-US",
+        "chirp3HdVoiceName": "en-US-Chirp3-HD-Algieba",
+        "geminiTtsModel": "gemini-3.8-flash-tts",
+        "geminiPrebuiltVoice": "Algieba",
+        "baseSpeakingRate": 0.91,
+        "basePitchSemitones": -3.2,
+        "volumeGainDb": 1.0,
+        "personaSystemInstruction": "Voice {{suspects.suspect_cable.fullName}}, fog-weathered retired Powell-Hyde cable car mechanic and 1900s automaton restorer: gravelly old-school San Francisco bass, gruff integrity, reverent toward brass clockwork.",
+        "dspPostProcessHint": "clean_dry_close_mic"
+      },
+      "webSpeechFallback": {
+        "lang": "en-US",
+        "preferredVoiceNames": ["Fred", "Bruce", "Microsoft Roger Online"],
+        "pitch": 0.72,
+        "rate": 0.9
+      }
+    },
+    {
+      "presetId": "oracle_automaton_cloned_eleanor",
+      "defaultSpeakerId": "automaton_oracle",
+      "characterRoleToken": "The Golden Gate Oracle — Hacked 1907 Automaton (Cloned {{hostClient.lastName}} Voice)",
+      "era": "2026",
+      "vocalRegister": "alto",
+      "googleCloudTts": {
+        "provider": "google_chirp3_hd_and_gemini_tts",
+        "languageCode": "en-US",
+        "chirp3HdVoiceName": "en-US-Chirp3-HD-Callirrhoe",
+        "geminiTtsModel": "gemini-3.8-flash-tts",
+        "geminiPrebuiltVoice": "Callirrhoe",
+        "baseSpeakingRate": 0.88,
+        "basePitchSemitones": -1.6,
+        "volumeGainDb": -0.5,
+        "personaSystemInstruction": "Deliver an uncanny {{suspects.suspect_palace.companyName}} neural voice-clone of {{hostClient.fullName}} speaking from inside a 1907 Victorian glass fortune-teller cabinet: eerily serene, unblinking cadence, metallic micro-pauses.",
+        "dspPostProcessHint": "vocoder_8khz_phase_seam_and_brass_horn_cabinet"
+      },
+      "webSpeechFallback": {
+        "lang": "en-GB",
+        "preferredVoiceNames": ["Moira", "Zarvox", "Google UK English Female"],
+        "pitch": 0.82,
+        "rate": 0.86
+      }
+    },
+    {
+      "presetId": "narrator_archival_neutral",
+      "defaultSpeakerId": "narrator",
+      "characterRoleToken": "Archival Document & Historical Ephemera Voiceover",
+      "era": "2026",
+      "vocalRegister": "baritone",
+      "googleCloudTts": {
+        "provider": "google_chirp3_hd_and_gemini_tts",
+        "languageCode": "en-US",
+        "chirp3HdVoiceName": "en-US-Chirp3-HD-Sadaltager",
+        "geminiTtsModel": "gemini-3.8-flash-tts",
+        "geminiPrebuiltVoice": "Sadaltager",
+        "baseSpeakingRate": 0.96,
+        "basePitchSemitones": -1.0,
+        "volumeGainDb": 0.0,
+        "personaSystemInstruction": "Read 1854 Gold Rush assay ledgers, 1864 Union Signal Corps telegrams, and archival San Francisco records with crisp documentary clarity and restrained period gravity.",
+        "dspPostProcessHint": "archival_warm_shelf"
+      },
+      "webSpeechFallback": {
+        "lang": "en-US",
+        "preferredVoiceNames": ["Daniel", "Alex", "Google US English"],
+        "pitch": 0.92,
+        "rate": 0.96
+      }
+    }
+  ]
+}

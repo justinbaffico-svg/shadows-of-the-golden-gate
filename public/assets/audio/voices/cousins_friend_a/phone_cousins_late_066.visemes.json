@@ -1,0 +1,193 @@
+{
+  "lineId": "phone_cousins_late_066",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "012d6135191b32d61219fdf8e50aa76a8d22f24f781025b36d4e5956818fc0d4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c41bf6c91d9d8ee6a2196a523c1cb3a4ea1623ec3374a65e563f3af5c076ce36",
+    "listCostUsd": 0.003454,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-12-14T17:08:28.623Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 276,
+      "word": "project",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 697,
+      "word": "Red",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 878,
+      "word": "plus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1119,
+      "word": "Cobalt",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1480,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1721,
+      "word": "Columns",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2142,
+      "word": "III",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2323,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2504,
+      "word": "V",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2624,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2805,
+      "word": "Lagoon",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3166,
+      "word": "Violet—gobo",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3768,
+      "word": "wheel",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4069,
+      "word": "detents",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4490,
+      "word": "Red",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4671,
+      "word": "4,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4791,
+      "word": "Amber",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5092,
+      "word": "1,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5212,
+      "word": "Emerald",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5633,
+      "word": "3,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5753,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5934,
+      "word": "Cobalt",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6295,
+      "word": "5—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6536,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6777,
+      "word": "will",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7018,
+      "word": "head",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7259,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7741,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7922,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8042,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8223,
+      "word": "center",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8584,
+      "word": "stage",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8885,
+      "word": "mic!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9106,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "lineId": "phone_dad_016",
+  "speakerId": "sleuth",
+  "ttsContentHash": "2c6f562369a61409ff227d1ed00b6c8f8129043a649ac48a171fae9704ddf474",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "98134811c5d4dbbf930579dce3e33dc8dec1f13b497e3c814e2ac8d164e9c9d9",
+    "listCostUsd": 0.00121425,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:12:28.833Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "How",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 219,
+      "word": "did",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 403,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 710,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1262,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1508,
+      "word": "legal",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1815,
+      "word": "access",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2183,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2306,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2552,
+      "word": "Point,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2859,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3166,
+      "word": "Lobos,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3473,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3657,
+      "word": "Presidio,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4148,
+      "word": "AND",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4332,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4823,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5007,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5130,
+      "word": "once",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5376,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5499,
+      "word": "1864?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5785,
+      "mouthShape": "REST"
+    }
+  ]
+}

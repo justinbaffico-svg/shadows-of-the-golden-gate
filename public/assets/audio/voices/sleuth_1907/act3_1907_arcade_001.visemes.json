@@ -1,0 +1,173 @@
+{
+  "lineId": "act3_1907_arcade_001",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "5a3b7a7edfb6d9e45d60ecef9138f795aacf888c0346fc17a04ab8b5bb103611",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "422fef8493ff3d9e25e862ecb7d8228a32f613cc8a6d90d6a028cdca2007b9c0",
+    "listCostUsd": 0.002486,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T06:16:03.266Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Heavy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 339,
+      "word": "boots",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 643,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 765,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 947,
+      "word": "grand",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1251,
+      "word": "gallery",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1676,
+      "word": "above—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2162,
+      "word": "outside",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2587,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2709,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3013,
+      "word": "Lobos",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3317,
+      "word": "Avenue,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3682,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3804,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3986,
+      "word": "already",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4411,
+      "word": "hear",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4654,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4836,
+      "word": "teamsters'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5444,
+      "word": "dray",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5687,
+      "word": "wagons",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6052,
+      "word": "rattling",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6538,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6660,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7085,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7267,
+      "word": "predawn",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7692,
+      "word": "mist",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7935,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8117,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8299,
+      "word": "arcade",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8664,
+      "word": "crates.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9069,
+      "mouthShape": "REST"
+    }
+  ]
+}

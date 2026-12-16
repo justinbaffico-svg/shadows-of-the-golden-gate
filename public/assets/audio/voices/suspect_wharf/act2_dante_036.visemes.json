@@ -1,0 +1,238 @@
+{
+  "lineId": "act2_dante_036",
+  "speakerId": "suspect_wharf",
+  "ttsContentHash": "7e1ca46803208fa29bcaeba1823bd21da4f63c1c759aa99f8f4179f23433fe53",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "3f979d361b5581f9095772b328b51ccbb6564e7316f75e806379a6f40fc65e62",
+    "listCostUsd": 0.00191225,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T06:58:27.797Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 281,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 404,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 588,
+      "word": "patch",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 895,
+      "word": "antenna",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1325,
+      "word": "orientation",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2000,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2123,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2369,
+      "word": "black",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2676,
+      "word": "LoRa",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2922,
+      "word": "module",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3290,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3474,
+      "word": "pulled.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3842,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4088,
+      "word": "45",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4211,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4334,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4702,
+      "word": "us—that",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5070,
+      "word": "directional",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5745,
+      "word": "gain",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5991,
+      "word": "lobe",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "aimed",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6728,
+      "word": "dead",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6974,
+      "word": "west",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7220,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7588,
+      "word": "Aquatic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8018,
+      "word": "Park",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8264,
+      "word": "toward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8632,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8816,
+      "word": "Marina",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9184,
+      "word": "lagoon,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9552,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9859,
+      "word": "where",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10166,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10412,
+      "word": "Bellamy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10842,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10965,
+      "word": "building",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11456,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11640,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12008,
+      "word": "AI",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12131,
+      "word": "keynote",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12561,
+      "word": "dome.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12847,
+      "mouthShape": "REST"
+    }
+  ]
+}

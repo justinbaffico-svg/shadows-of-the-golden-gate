@@ -1,0 +1,98 @@
+{
+  "lineId": "act2_oracle_013",
+  "speakerId": "sleuth",
+  "ttsContentHash": "bcc389f09a217d96be14722f8baadfb903aed180e7a1a03320ff8f8283f9fb07",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "78ae289de10d809673b8ea2ef12198984a38e0ecfc0822475db9d943e76e6094",
+    "listCostUsd": 0.0005635,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T06:58:56.382Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I'll",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 283,
+      "word": "leave",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 593,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 779,
+      "word": "clockwork",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "peace",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1771,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "now.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "Catch",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "turnaround,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "Otis.",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3981,
+      "mouthShape": "REST"
+    }
+  ]
+}

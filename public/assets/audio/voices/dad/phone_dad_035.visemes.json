@@ -1,0 +1,253 @@
+{
+  "lineId": "phone_dad_035",
+  "speakerId": "dad",
+  "ttsContentHash": "5686cd7559a9092eefde311bc6a0f9deadc2b8e59bfc34d452a7d7621dc59987",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a14b0e73adefb2f0af80a5ac46d47aaf88e3d112aa8f64d8e5e6a5b2671a60c0",
+    "listCostUsd": 0.0026135,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:12:38.549Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "When",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 291,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 483,
+      "word": "Army",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 739,
+      "word": "built",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1059,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1251,
+      "word": "concrete",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1762,
+      "word": "penitentiary",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2529,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2657,
+      "word": "1909,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2913,
+      "word": "tearing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3360,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3616,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3808,
+      "word": "1859",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4064,
+      "word": "three-story",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4703,
+      "word": "brick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5023,
+      "word": "Citadel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5470,
+      "word": "cost",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5726,
+      "word": "too",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5918,
+      "word": "much—so",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6302,
+      "word": "they",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6558,
+      "word": "sliced",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6942,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7134,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7326,
+      "word": "top",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7518,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7710,
+      "word": "floors",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8094,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8286,
+      "word": "poured",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8670,
+      "word": "'Broadway'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9309,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9629,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9885,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10077,
+      "word": "intact",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10461,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10781,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10973,
+      "word": "basement",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11484,
+      "word": "moat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11740,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11932,
+      "word": "casemates!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12507,
+      "word": "Watch",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12827,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13019,
+      "word": "tide",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13275,
+      "word": "cistern",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13722,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13978,
+      "word": "there,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14298,
+      "word": "sweetheart.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14977,
+      "mouthShape": "REST"
+    }
+  ]
+}

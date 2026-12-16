@@ -1,0 +1,248 @@
+{
+  "lineId": "act5_epilogue_012",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "95be3c66dc1c0dcbeafc63d85874eec31ed5aaf394a0aa2bbe641e6375c24afe",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "3505755535b9bc7d11081b323016fee9fadd2cb9b0cc8676fdca08cd70703aae",
+    "listCostUsd": 0.00253425,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:03:51.128Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 225,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 352,
+      "word": "spent",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 668,
+      "word": "six",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 858,
+      "word": "glorious",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1364,
+      "word": "hours",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1680,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1807,
+      "word": "dawn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2060,
+      "word": "yanking",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2503,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2819,
+      "word": "last",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3072,
+      "word": "Silicon",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3515,
+      "word": "Valley",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3895,
+      "word": "camera",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4275,
+      "word": "board",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4591,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4781,
+      "word": "LoRa",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5034,
+      "word": "wiretap",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5477,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5667,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5794,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5984,
+      "word": "Wharf",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6300,
+      "word": "Penny",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6616,
+      "word": "Arcade!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6996,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7186,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7439,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7819,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8072,
+      "word": "Oracle",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8452,
+      "word": "runs",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8705,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8832,
+      "word": "pure",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9085,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9401,
+      "word": "cams",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9654,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9844,
+      "word": "grease",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10224,
+      "word": "again—just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10793,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10983,
+      "word": "way",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11173,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11363,
+      "word": "Vance",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 11679,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11869,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11996,
+      "word": "grandma",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12439,
+      "word": "intended.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12985,
+      "mouthShape": "REST"
+    }
+  ]
+}

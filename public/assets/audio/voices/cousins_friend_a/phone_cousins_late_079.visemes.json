@@ -1,0 +1,173 @@
+{
+  "lineId": "phone_cousins_late_079",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "93611147f0426ddf68fef3dbc304e474ac0a92ef0399335f217f9a8a14ee0241",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ccd1c8e622c6f341f1a5b5292c0d531320a5f549a617d13c919cac513eaaf80e",
+    "listCostUsd": 0.002778,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-12-14T17:09:24.440Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Now",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 217,
+      "word": "strike",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 582,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 764,
+      "word": "master",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1129,
+      "word": "chime",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1433,
+      "word": "once—the",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1858,
+      "word": "four-note",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2344,
+      "word": "major",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2648,
+      "word": "chord",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2952,
+      "word": "will",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3195,
+      "word": "ricochet",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3681,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4046,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4228,
+      "word": "dome",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4471,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4653,
+      "word": "pop",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4835,
+      "word": "open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5078,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5260,
+      "word": "Vance's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5685,
+      "word": "1915",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5928,
+      "word": "sub-plinth",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6475,
+      "word": "chamber!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6900,
+      "word": "Just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7143,
+      "word": "watch",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7447,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7690,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7933,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8055,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8237,
+      "word": "fog,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8419,
+      "word": "Nancy!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8763,
+      "mouthShape": "REST"
+    }
+  ]
+}

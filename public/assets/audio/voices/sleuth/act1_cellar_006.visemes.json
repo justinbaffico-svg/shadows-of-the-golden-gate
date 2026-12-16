@@ -1,0 +1,188 @@
+{
+  "lineId": "act1_cellar_006",
+  "speakerId": "sleuth",
+  "ttsContentHash": "b295e49d44c09af59f8ed6c3b43256fcc5d27664f33299401b1df7a35d808fbb",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "849ff588f24d31fbb66a45808b3d4aec7f853e28c8c88aa4616b3e1ffc286d23",
+    "listCostUsd": 0.0030735,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T06:40:05.272Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Wait",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 283,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 407,
+      "word": "second—Julian",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1151,
+      "word": "said",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1523,
+      "word": "overloaded",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "fuse",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "blew",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "accident",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "midnight,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "except",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "brass-threaded",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5243,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5553,
+      "word": "fuses",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5863,
+      "word": "weren't",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "blown",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6607,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6731,
+      "word": "all.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6917,
+      "word": "Somebody",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7413,
+      "word": "unscrewed",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7971,
+      "word": "them",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8219,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8343,
+      "word": "hand",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8591,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8777,
+      "word": "left",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9025,
+      "word": "them",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9273,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9397,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9583,
+      "word": "porcelain",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10141,
+      "word": "tray!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10429,
+      "mouthShape": "REST"
+    }
+  ]
+}

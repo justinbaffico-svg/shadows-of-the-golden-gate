@@ -1,0 +1,138 @@
+{
+  "lineId": "phone_cousins_late_121",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "25cb3988979146da67bfc3f399f43f478d3d935d1b3c031305d853ffa1df3a0f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0a32f418344757a7ca2971182a65a22e9979c7c085a65303f44a02babd1b7cd6",
+    "listCostUsd": 0.00104775,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:12:22.555Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 273,
+      "word": "don't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 571,
+      "word": "let",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 750,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 869,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1167,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1644,
+      "word": "vanish",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2002,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2240,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2419,
+      "word": "Triad",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2717,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3075,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3313,
+      "word": "cutter",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3671,
+      "word": "reaches",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4088,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4267,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4744,
+      "word": "dock—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5161,
+      "word": "stay",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5399,
+      "word": "above",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5697,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5876,
+      "word": "tide",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6114,
+      "word": "line,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6352,
+      "word": "Nancy!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6690,
+      "mouthShape": "REST"
+    }
+  ]
+}

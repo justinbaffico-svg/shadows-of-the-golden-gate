@@ -1,0 +1,203 @@
+{
+  "lineId": "act3_otis_016",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "8f7ae7ae06bd400a484eeff94b56a7d0fbe7ee73c1803ad358416383e07b1893",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "575b3d015c3427539ca73c20b0d88328784b9dd2a6218538009f949697e077be",
+    "listCostUsd": 0.00198025,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:02:10.093Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Well,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 286,
+      "word": "I'll",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 537,
+      "word": "be",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 662,
+      "word": "dipped",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1038,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1163,
+      "word": "cable",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1476,
+      "word": "tar...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1664,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1915,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2040,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2228,
+      "word": "silk-screen",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2854,
+      "word": "stamp",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3167,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3292,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3543,
+      "word": "black",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3856,
+      "word": "circuit",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4294,
+      "word": "board:",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4607,
+      "word": "'Pythia",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5045,
+      "word": "AI",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5170,
+      "word": "—",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5295,
+      "word": "Marina",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5671,
+      "word": "Prototype",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "Lab,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6423,
+      "word": "Rev",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6611,
+      "word": "4B.'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6799,
+      "word": "That's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7175,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7426,
+      "word": "Bellamy's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7990,
+      "word": "outfit",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8366,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8617,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8742,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8930,
+      "word": "Palace",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9306,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9431,
+      "word": "Fine",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9682,
+      "word": "Arts!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9973,
+      "mouthShape": "REST"
+    }
+  ]
+}

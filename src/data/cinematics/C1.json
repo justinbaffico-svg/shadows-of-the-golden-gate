@@ -1,0 +1,246 @@
+{
+  "id": "C1",
+  "treeId": "act1_opening_case_desk_and_arrival",
+  "startNodeId": "opening_case_desk_letter",
+  "nodeIds": [
+    "opening_case_desk_letter",
+    "opening_alamo_twilight_arrival",
+    "opening_parlor_threshold_assessment"
+  ],
+  "shots": [
+    {
+      "id": "title",
+      "kind": "CARD",
+      "syncLineIds": [],
+      "durationMs": 2500,
+      "text": "{{meta.gameTitle}}\n{{meta.seriesLabel}}",
+      "style": "act",
+      "audioCue": "music_stem_01_fog_over_alamo"
+    },
+    {
+      "id": "act-one",
+      "kind": "CARD",
+      "syncLineIds": [],
+      "durationMs": 2500,
+      "text": "Act I — Fog Over Alamo Square",
+      "style": "act"
+    },
+    {
+      "id": "case-desk",
+      "kind": "PANEL",
+      "syncLineIds": [
+        "act1_opening_001"
+      ],
+      "durationMs": "line",
+      "panelId": "P01_case_desk_riverview",
+      "kenBurns": {
+        "from": {
+          "x": 50,
+          "y": 50,
+          "scale": 1
+        },
+        "to": {
+          "x": 50,
+          "y": 50,
+          "scale": 1.08
+        }
+      },
+      "nodeId": "opening_case_desk_letter"
+    },
+    {
+      "id": "summons-letter",
+      "kind": "INSERT",
+      "syncLineIds": [
+        "act1_opening_002",
+        "act1_opening_003"
+      ],
+      "durationMs": "line",
+      "docId": "doc_2026_eleanor_flight_summons_letter",
+      "highlightsByLine": {
+        "act1_opening_002": "opened the Eastlake parlor wall",
+        "act1_opening_003": "fog hides"
+      },
+      "audioCue": "sfx_telegraph_paper_rustle",
+      "nodeId": "opening_case_desk_letter"
+    },
+    {
+      "id": "alamo-arrival",
+      "kind": "PANEL",
+      "syncLineIds": [
+        "act1_opening_004"
+      ],
+      "durationMs": "line",
+      "lineRange": [
+        0,
+        0.6
+      ],
+      "panelId": "P02_aerial_fog_painted_ladies",
+      "kenBurns": {
+        "from": {
+          "x": 50,
+          "y": 42,
+          "scale": 1.08
+        },
+        "to": {
+          "x": 50,
+          "y": 56,
+          "scale": 1.04
+        }
+      },
+      "nodeId": "opening_alamo_twilight_arrival"
+    },
+    {
+      "id": "steiner-ride",
+      "kind": "PANEL",
+      "syncLineIds": [
+        "act1_opening_004"
+      ],
+      "durationMs": "line",
+      "lineRange": [
+        0.6,
+        1
+      ],
+      "panelId": "P03_wayfarer_cresting_steiner",
+      "kenBurns": {
+        "from": {
+          "x": 50,
+          "y": 50,
+          "scale": 1
+        },
+        "to": {
+          "x": 50,
+          "y": 50,
+          "scale": 1.06
+        }
+      },
+      "nodeId": "opening_alamo_twilight_arrival"
+    },
+    {
+      "id": "steiner-ride-curb",
+      "kind": "PANEL",
+      "syncLineIds": [
+        "act1_opening_005"
+      ],
+      "durationMs": "line",
+      "panelId": "P03_wayfarer_cresting_steiner",
+      "kenBurns": {
+        "from": {
+          "x": 50,
+          "y": 50,
+          "scale": 1.06
+        },
+        "to": {
+          "x": 50,
+          "y": 54,
+          "scale": 1.13
+        }
+      },
+      "nodeId": "opening_alamo_twilight_arrival"
+    },
+    {
+      "id": "house-gate",
+      "kind": "PANEL",
+      "syncLineIds": [],
+      "durationMs": 5500,
+      "panelId": "P04_714_gate_twilight",
+      "kenBurns": {
+        "from": {
+          "x": 46,
+          "y": 50,
+          "scale": 1.06
+        },
+        "to": {
+          "x": 54,
+          "y": 50,
+          "scale": 1.06
+        }
+      },
+      "fadeOut": {
+        "color": "black",
+        "ms": 400
+      }
+    },
+    {
+      "id": "parlor-threshold",
+      "kind": "ENGINE",
+      "syncLineIds": [
+        "act1_opening_006"
+      ],
+      "durationMs": "line",
+      "zoneId": "zone_1a_parlor",
+      "cameraNode": "parlor_entry_foyer",
+      "move": "drift",
+      "lineRange": [
+        0,
+        0.5
+      ],
+      "nodeId": "opening_parlor_threshold_assessment"
+    },
+    {
+      "id": "smashed-case",
+      "kind": "ENGINE",
+      "syncLineIds": [
+        "act1_opening_006"
+      ],
+      "durationMs": "line",
+      "zoneId": "zone_1a_parlor",
+      "cameraNode": "parlor_smashed_case",
+      "move": "push",
+      "meters": 0.4,
+      "lineRange": [
+        0.5,
+        1
+      ],
+      "propCues": [
+        {
+          "prop": "prop-display_case_glass",
+          "action": "glint"
+        }
+      ],
+      "nodeId": "opening_parlor_threshold_assessment"
+    },
+    {
+      "id": "opened-chimney-and-contractor",
+      "kind": "ENGINE",
+      "syncLineIds": [],
+      "durationMs": 1500,
+      "zoneId": "zone_1a_parlor",
+      "cameraNode": "parlor_wainscot_sconces",
+      "move": "hold",
+      "yawDeg": -15,
+      "standees": [
+        {
+          "characterId": "suspect_victorian",
+          "pose": "julian_kneel_spirit_level",
+          "at": "hotspot_1a_wainscot_pocket_door"
+        }
+      ],
+      "pitchDeg": -3
+    },
+    {
+      "id": "contractor-at-dialogue-anchor",
+      "kind": "ENGINE",
+      "syncLineIds": [],
+      "durationMs": 2000,
+      "zoneId": "zone_1a_parlor",
+      "cameraNode": "parlor_center_rug",
+      "move": "hold",
+      "yawDeg": -78,
+      "pitchDeg": -14,
+      "standees": [
+        {
+          "characterId": "suspect_victorian",
+          "pose": "julian_kneel_spirit_level",
+          "at": "hotspot_1a_dialogue_julian_interrogation"
+        }
+      ]
+    }
+  ],
+  "handoff": {
+    "mode": "dialogue",
+    "nodeId": "opening_parlor_threshold_assessment",
+    "zoneId": "zone_1a_parlor",
+    "cameraNode": "parlor_center_rug",
+    "retractLetterboxMs": 500
+  }
+}

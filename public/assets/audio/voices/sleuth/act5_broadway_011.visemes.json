@@ -1,0 +1,228 @@
+{
+  "lineId": "act5_broadway_011",
+  "speakerId": "sleuth",
+  "ttsContentHash": "515b1bc292c4c930e9dedbcdf357657d32ecb4514d6b6ac352b1dc7b341ff27a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9a26aef42e150219beebdcc098812b975b03e34e98bc3d4227663f5e711b35fe",
+    "listCostUsd": 0.0019245,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:03:36.622Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "It's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 286,
+      "word": "over,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 537,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 662,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 975,
+      "word": "Sterling.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1476,
+      "word": "You",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1664,
+      "word": "stole",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1977,
+      "word": "only",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2228,
+      "word": "ONE",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2416,
+      "word": "ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2667,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2792,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2980,
+      "word": "Palace—I",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3418,
+      "word": "still",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3731,
+      "word": "hold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3982,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4170,
+      "word": "Bastion",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4608,
+      "word": "Ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4859,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5110,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5361,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5674,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5862,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6050,
+      "word": "Vance's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6488,
+      "word": "Sea-Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6989,
+      "word": "Ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7240,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7491,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7679,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7930,
+      "word": "Oracle.",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8306,
+      "word": "Without",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8744,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8932,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9245,
+      "word": "Triad",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9558,
+      "word": "rings,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9871,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10059,
+      "word": "can't",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10372,
+      "word": "open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10623,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11061,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11750,
+      "word": "door.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12041,
+      "mouthShape": "REST"
+    }
+  ]
+}

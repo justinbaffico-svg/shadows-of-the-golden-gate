@@ -1,0 +1,340 @@
+{
+  "atlasWidth": 2048,
+  "atlasHeight": 2048,
+  "gutter": 8,
+  "tiles": {
+    "maybeck_chart": {
+      "rect": [
+        8,
+        888,
+        668,
+        501
+      ],
+      "aspectRatio": 1.3333333333333333
+    },
+    "keynote_banner": {
+      "rect": [
+        8,
+        8,
+        162,
+        864
+      ],
+      "aspectRatio": 0.1875
+    },
+    "lectern_brand": {
+      "rect": [
+        434,
+        1866,
+        408,
+        102
+      ],
+      "aspectRatio": 4.0
+    },
+    "vip_access": {
+      "rect": [
+        186,
+        308,
+        333,
+        111
+      ],
+      "aspectRatio": 3.0
+    },
+    "vip_guarded": {
+      "rect": [
+        858,
+        1730,
+        348,
+        228
+      ],
+      "aspectRatio": 1.5263157894736843
+    },
+    "vip_active": {
+      "rect": [
+        1222,
+        8,
+        348,
+        228
+      ],
+      "aspectRatio": 1.5263157894736843
+    },
+    "vip_decrypted": {
+      "rect": [
+        1586,
+        8,
+        348,
+        228
+      ],
+      "aspectRatio": 1.5263157894736843
+    },
+    "proj_red": {
+      "rect": [
+        692,
+        955,
+        264,
+        88
+      ],
+      "aspectRatio": 3.0
+    },
+    "proj_amber": {
+      "rect": [
+        692,
+        1059,
+        264,
+        88
+      ],
+      "aspectRatio": 3.0
+    },
+    "proj_emerald": {
+      "rect": [
+        692,
+        1163,
+        264,
+        88
+      ],
+      "aspectRatio": 3.0
+    },
+    "proj_cobalt": {
+      "rect": [
+        692,
+        1267,
+        264,
+        88
+      ],
+      "aspectRatio": 3.0
+    },
+    "frieze_i": {
+      "rect": [
+        535,
+        336,
+        234,
+        78
+      ],
+      "aspectRatio": 3.0
+    },
+    "frieze_ii": {
+      "rect": [
+        882,
+        855,
+        234,
+        78
+      ],
+      "aspectRatio": 3.0
+    },
+    "frieze_iii": {
+      "rect": [
+        933,
+        1371,
+        234,
+        78
+      ],
+      "aspectRatio": 3.0
+    },
+    "frieze_iv": {
+      "rect": [
+        972,
+        949,
+        234,
+        78
+      ],
+      "aspectRatio": 3.0
+    },
+    "frieze_v": {
+      "rect": [
+        1132,
+        855,
+        234,
+        78
+      ],
+      "aspectRatio": 3.0
+    },
+    "frieze_vi": {
+      "rect": [
+        1136,
+        549,
+        234,
+        78
+      ],
+      "aspectRatio": 3.0
+    },
+    "holo_market1906": {
+      "rect": [
+        465,
+        1730,
+        351,
+        117
+      ],
+      "aspectRatio": 3.0
+    },
+    "matcha_menu": {
+      "rect": [
+        861,
+        139,
+        336,
+        140
+      ],
+      "aspectRatio": 2.4
+    },
+    "matcha_pitch_deck": {
+      "rect": [
+        537,
+        8,
+        234,
+        312
+      ],
+      "aspectRatio": 0.75
+    },
+    "drone_unit_two": {
+      "rect": [
+        861,
+        8,
+        345,
+        115
+      ],
+      "aspectRatio": 3.0
+    },
+    "sdr_tag": {
+      "rect": [
+        186,
+        685,
+        288,
+        96
+      ],
+      "aspectRatio": 3.0
+    },
+    "wayfarer_alamo": {
+      "rect": [
+        882,
+        601,
+        238,
+        238
+      ],
+      "aspectRatio": 1.0
+    },
+    "wayfarer_presidio": {
+      "rect": [
+        1032,
+        295,
+        238,
+        238
+      ],
+      "aspectRatio": 1.0
+    },
+    "gate_rotunda": {
+      "rect": [
+        692,
+        649,
+        174,
+        290
+      ],
+      "aspectRatio": 0.6
+    },
+    "gate_lagoon": {
+      "rect": [
+        842,
+        295,
+        174,
+        290
+      ],
+      "aspectRatio": 0.6
+    },
+    "dome_acoustics": {
+      "rect": [
+        529,
+        435,
+        297,
+        198
+      ],
+      "aspectRatio": 1.5
+    },
+    "rotunda_n": {
+      "rect": [
+        582,
+        1405,
+        335,
+        134
+      ],
+      "aspectRatio": 2.5
+    },
+    "rotunda_e": {
+      "rect": [
+        861,
+        1555,
+        335,
+        134
+      ],
+      "aspectRatio": 2.5
+    },
+    "rotunda_s": {
+      "rect": [
+        186,
+        8,
+        335,
+        134
+      ],
+      "aspectRatio": 2.5
+    },
+    "rotunda_w": {
+      "rect": [
+        186,
+        158,
+        335,
+        134
+      ],
+      "aspectRatio": 2.5
+    },
+    "lagoon_rail": {
+      "rect": [
+        465,
+        1619,
+        380,
+        95
+      ],
+      "aspectRatio": 4.0
+    },
+    "hatch_access": {
+      "rect": [
+        186,
+        435,
+        327,
+        109
+      ],
+      "aspectRatio": 3.0
+    },
+    "chamber_exit": {
+      "rect": [
+        186,
+        560,
+        327,
+        109
+      ],
+      "aspectRatio": 3.0
+    },
+    "transformer_sign": {
+      "rect": [
+        8,
+        1619,
+        441,
+        231
+      ],
+      "aspectRatio": 1.9090909090909092
+    },
+    "capsule_dedication": {
+      "rect": [
+        8,
+        1405,
+        558,
+        198
+      ],
+      "aspectRatio": 2.8181818181818183
+    },
+    "chamber_scuffs": {
+      "rect": [
+        8,
+        1866,
+        410,
+        164
+      ],
+      "aspectRatio": 2.5
+    }
+  }
+}

@@ -1,0 +1,1015 @@
+/* Puzzle 18 — the hacked Golden Gate Oracle. Scoped under `.p18` (the board root). */
+
+.p18 .tk-board__face {
+  display: grid;
+  grid-template-columns: 29cqw minmax(0, 1fr);
+  gap: 1.6cqw;
+  padding: 2.2cqw 2.4cqw 1.8cqw;
+}
+
+/* ------------------------------------------------------- The automaton */
+
+.p18-cabinet {
+  min-height: 0;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  justify-items: center;
+  gap: 0.8cqw;
+}
+
+.p18-cabinet__marquee {
+  font-size: 0.76em;
+  letter-spacing: 0.1em;
+}
+
+.p18-window {
+  width: 100%;
+  min-height: 0;
+  border-radius: 13cqw 13cqw 0.6cqw 0.6cqw / 11cqw 11cqw 0.6cqw 0.6cqw;
+  overflow: hidden;
+  box-shadow:
+    0 0 0 0.45cqw var(--tk-brass-lo),
+    0 0 0 0.7cqw var(--tk-brass-deep),
+    inset 0 0 2.4cqw rgba(0, 0, 0, 0.8),
+    0 4px 8px rgba(0, 0, 0, 0.6);
+}
+
+.p18-oracle {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.p18-oracle__night {
+  fill: #12203a;
+}
+
+.p18-oracle__star {
+  fill: #e9cf86;
+  opacity: 0.8;
+}
+
+.p18-oracle__robe {
+  fill: #4a2358;
+  stroke: #1c0c22;
+  stroke-width: 1;
+}
+
+.p18-oracle__trim {
+  fill: none;
+  stroke: #d7b455;
+  stroke-width: 1.6;
+}
+
+.p18-oracle__skin {
+  fill: #e7cfae;
+  stroke: #7a5a3a;
+  stroke-width: 0.7;
+}
+
+.p18-oracle__line {
+  fill: none;
+  stroke: #5a3d24;
+  stroke-width: 1;
+  stroke-linecap: round;
+}
+
+.p18-oracle__moustache {
+  fill: #23160d;
+}
+
+.p18-oracle__eye {
+  fill: #fbf7ea;
+  stroke: #3a2a1a;
+  stroke-width: 0.8;
+}
+
+.p18-oracle__pupils {
+  transform: translate(0, 1.7px);
+  transition: transform 200ms ease-out;
+}
+
+.p18-oracle[data-phase="camera"] .p18-oracle__pupils {
+  transform: translate(calc(var(--lx, 0) * 3px), calc(var(--ly, 0) * 2px));
+}
+
+.p18-oracle__iris {
+  fill: #3c7a6e;
+  transition: fill 400ms ease;
+}
+
+.p18-oracle__pupil {
+  fill: #0b0806;
+}
+
+.p18-oracle[data-phase="riddle"] .p18-oracle__iris,
+.p18-oracle[data-phase="clockwork"] .p18-oracle__iris {
+  fill: #6f7a78;
+}
+
+.p18-oracle[data-phase="solved"] .p18-oracle__iris {
+  fill: #ffcf5a;
+}
+
+.p18-oracle[data-phase="solved"] .p18-oracle__pupils {
+  transform: none;
+}
+
+.p18-oracle__led {
+  fill: #2a0a06;
+}
+
+.p18-oracle[data-phase="camera"] .p18-oracle__led {
+  fill: #ff3a24;
+  filter: drop-shadow(0 0 2px #ff3a24);
+  animation: p18-led 0.8s steps(2, jump-none) infinite;
+}
+
+@keyframes p18-led {
+  50% {
+    opacity: 0.25;
+  }
+}
+
+.p18-oracle__voice {
+  fill: #7fe9ff;
+  opacity: 0;
+}
+
+.p18-oracle[data-phase="riddle"] .p18-oracle__voice {
+  opacity: 0.9;
+}
+
+.p18-oracle[data-phase="riddle"] .p18-oracle__voice rect {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: p18-voice 0.5s ease-in-out infinite alternate;
+}
+
+.p18-oracle__voice rect:nth-child(2) {
+  animation-delay: -0.2s !important;
+}
+.p18-oracle__voice rect:nth-child(3) {
+  animation-delay: -0.35s !important;
+}
+
+@keyframes p18-voice {
+  from {
+    transform: scaleY(0.25);
+  }
+  to {
+    transform: scaleY(1.2);
+  }
+}
+
+.p18-oracle__turban {
+  fill: #1f6a66;
+  stroke: #0c2c2a;
+  stroke-width: 1;
+}
+
+.p18-oracle__turban-fold {
+  fill: none;
+  stroke: #d7b455;
+  stroke-width: 1;
+  opacity: 0.8;
+}
+
+.p18-oracle__jewel {
+  fill: #b3221a;
+  stroke: #e9cf86;
+  stroke-width: 1.2;
+}
+
+.p18-oracle__plume {
+  fill: #f3eede;
+  opacity: 0.9;
+}
+
+.p18-oracle__ball {
+  fill: #7fb7d9;
+  fill-opacity: 0.4;
+  stroke: #cfe9f6;
+  stroke-width: 0.8;
+}
+
+.p18-oracle[data-phase="solved"] .p18-oracle__ball {
+  fill: #ffd27a;
+  fill-opacity: 0.8;
+  filter: drop-shadow(0 0 5px #ffd27a);
+}
+
+.p18-oracle__ball-glint {
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  opacity: 0.7;
+}
+
+.p18-oracle__hand {
+  transform-box: fill-box;
+  transform-origin: 100% 60%;
+}
+
+.p18-oracle[data-phase="solved"] .p18-oracle__hand {
+  animation: p18-deal 1.4s ease-in-out 0.5s 1 both;
+}
+
+@keyframes p18-deal {
+  40% {
+    transform: rotate(-26deg) translate(-4px, 6px);
+  }
+}
+
+.p18-oracle__curtain {
+  fill: #7a1420;
+  stroke: #3a060c;
+  stroke-width: 0.8;
+}
+
+.p18-oracle__pelmet {
+  fill: #5a0e18;
+  stroke: #d7b455;
+  stroke-width: 1;
+}
+
+.p18-oracle__glass {
+  fill: #ffffff;
+  opacity: 0.07;
+  pointer-events: none;
+}
+
+.p18-cup {
+  position: relative;
+  width: 62%;
+  height: 5.4cqw;
+  border-radius: 0.6cqw 0.6cqw 2.6cqw 2.6cqw;
+  background: linear-gradient(180deg, var(--tk-brass-lo), var(--tk-brass) 45%, var(--tk-brass-hi) 60%, var(--tk-brass-lo));
+  box-shadow:
+    inset 0 0.5cqw 0.8cqw rgba(0, 0, 0, 0.6),
+    0 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+.p18-cup__slot {
+  position: absolute;
+  left: 16%;
+  right: 16%;
+  top: 0.6cqw;
+  height: 0.8cqw;
+  border-radius: 0.4cqw;
+  background: #120c05;
+}
+
+.p18-ring {
+  position: absolute;
+  left: 50%;
+  bottom: 0.2cqw;
+  width: 8.4cqw;
+  margin-left: -4.2cqw;
+  height: auto;
+  filter: drop-shadow(0 0 1cqw rgba(255, 215, 120, 0.9));
+  animation: p18-ring-drop 0.9s cubic-bezier(0.4, 0, 0.5, 1.7) 1.5s both;
+}
+
+@keyframes p18-ring-drop {
+  from {
+    transform: translateY(-5cqw) rotate(-30deg);
+    opacity: 0;
+  }
+}
+
+.p18-ring__band {
+  fill: #d8ae4c;
+  stroke: #6b4d14;
+  stroke-width: 1.2;
+}
+
+.p18-ring__bore {
+  fill: #2a1c08;
+}
+
+.p18-ring__signet {
+  fill: #f6e2a4;
+  stroke: #6b4d14;
+  stroke-width: 1;
+}
+
+.p18-ring__glint {
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  opacity: 0.8;
+}
+
+/* ------------------------------------------------------------ The bay */
+
+.p18-bay {
+  min-width: 0;
+  min-height: 0;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: 1cqw;
+}
+
+.p18-stations {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.p18-station {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9cqw;
+  transition: opacity 300ms ease;
+}
+
+.p18-station.is-wait {
+  opacity: 0.6;
+}
+
+.p18-panel {
+  position: relative;
+  min-height: 0;
+  display: grid;
+}
+
+.p18-panel > * {
+  min-height: 0;
+  min-width: 0;
+  border-radius: 4px;
+  animation: p18-panel-in 520ms cubic-bezier(0.3, 1.3, 0.5, 1);
+}
+
+@keyframes p18-panel-in {
+  from {
+    opacity: 0;
+    transform: translateY(-7%);
+  }
+}
+
+/* ------------------------------------------------ Phase 1: optical bench */
+
+.p18-bench {
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(90% 70% at 50% 20%, rgba(255, 90, 60, 0.1), transparent 70%),
+    repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.02) 0 2px, transparent 2px 5px),
+    linear-gradient(180deg, #16110d, #0b0806);
+  box-shadow:
+    inset 0 0 0 1px rgba(0, 0, 0, 0.8),
+    inset 0 0 3cqw rgba(0, 0, 0, 0.8);
+}
+
+.p18-bench__scene {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 200 / 130;
+}
+
+@media (min-width: 641px) and (max-height: 500px) {
+  .p18 .tk-board:has(.p18-bench) {
+    aspect-ratio: 2.5;
+  }
+
+  .p18-bench {
+    container-type: size;
+  }
+
+  .p18-bench__scene {
+    width: min(100%, calc(100cqh * 200 / 130));
+  }
+}
+
+.p18:where([data-ui-narrow="false"][data-ui-short="true"] .p18) .tk-board:has(.p18-bench) {
+  aspect-ratio: 2.5;
+}
+
+.p18:where([data-ui-narrow="false"][data-ui-short="true"] .p18) .p18-bench {
+  container-type: size;
+}
+
+.p18:where([data-ui-narrow="false"][data-ui-short="true"] .p18) .p18-bench__scene {
+  width: min(100%, calc(100cqh * 200 / 130));
+}
+
+.p18-bench__svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.p18-bench__housing {
+  fill: #a8842f;
+  stroke: #3b2a0c;
+  stroke-width: 1;
+}
+
+.p18-bench__housing-glint {
+  fill: #f6e2a4;
+  opacity: 0.6;
+}
+
+.p18-bench__barrel {
+  fill: #2a2f35;
+  stroke: #0d0f11;
+  stroke-width: 1.4;
+}
+
+.p18-bench__led {
+  fill: #ff3a24;
+  filter: drop-shadow(0 0 3px #ff3a24);
+  animation: p18-led 0.8s steps(2, jump-none) infinite;
+}
+
+.p18-bench__lens {
+  fill: #20384a;
+  stroke: #7fb7d9;
+  stroke-width: 0.8;
+}
+
+.p18-bench__pinhole {
+  fill: #000000;
+}
+
+.p18-bench__engraving {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 4.6px;
+  letter-spacing: 0.8px;
+  fill: #2b1d08;
+}
+
+.p18-bench__wire {
+  fill: none;
+  stroke: #1f8f6a;
+  stroke-width: 1.4;
+}
+
+.p18-bench__rail {
+  fill: #6b4d14;
+  stroke: #2b1d08;
+  stroke-width: 0.8;
+}
+
+.p18-beam__cone {
+  fill: #ff4a30;
+  opacity: 0.16;
+  transition: fill 200ms ease;
+}
+
+.p18-beam__ray {
+  stroke: #ff5a3c;
+  stroke-width: 1.1;
+  stroke-dasharray: 4 2.4;
+  transition: stroke 200ms ease;
+  animation: p18-ray 0.6s linear infinite;
+}
+
+@keyframes p18-ray {
+  to {
+    stroke-dashoffset: -6.4;
+  }
+}
+
+.p18-beam__hit circle {
+  fill: none;
+  stroke: #ff5a3c;
+  stroke-width: 1;
+}
+
+.p18-beam__hit path {
+  stroke: #ff5a3c;
+  stroke-width: 0.8;
+}
+
+.p18-beam.is-aligned .p18-beam__cone {
+  fill: #58d27c;
+  opacity: 0.24;
+}
+
+.p18-beam.is-aligned .p18-beam__ray,
+.p18-beam.is-aligned .p18-beam__hit circle,
+.p18-beam.is-aligned .p18-beam__hit path {
+  stroke: #58d27c;
+}
+
+.p18-glint {
+  fill: #ffffff;
+  filter: drop-shadow(0 0 3px #cfe9ff);
+  transition: opacity 160ms ease;
+  pointer-events: none;
+}
+
+.p18 .p18-prism {
+  position: absolute;
+  width: 11.4cqw;
+  min-width: 56px;
+  aspect-ratio: 1;
+  margin: 0;
+  transform: translate(-50%, -50%);
+  background:
+    radial-gradient(circle at 50% 50%, transparent 0 56%, rgba(0, 0, 0, 0.35) 57% 60%, transparent 61%),
+    radial-gradient(circle at 34% 28%, var(--tk-brass-hi), var(--tk-brass) 48%, var(--tk-brass-lo) 84%);
+  box-shadow:
+    0 0 0 1px var(--tk-brass-deep),
+    inset 0 -2px 3px rgba(0, 0, 0, 0.45),
+    0 3px 6px rgba(0, 0, 0, 0.7);
+}
+
+.p18-prism__art {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.p18-prism__glass {
+  fill: #bfe6f2;
+  fill-opacity: 0.55;
+  stroke: #e8f7ff;
+  stroke-width: 1;
+}
+
+.p18-prism__bevel {
+  fill: #ffffff;
+  fill-opacity: 0.22;
+}
+
+.p18-prism__mirror {
+  fill: #e9eef2;
+  stroke: #56636b;
+  stroke-width: 0.7;
+}
+
+.p18-prism__mirror-glint {
+  stroke: #ffffff;
+  stroke-width: 1.2;
+  stroke-linecap: round;
+}
+
+.p18-prism__pivot {
+  fill: #2b1d08;
+}
+
+.p18 .p18-clamp {
+  position: absolute;
+  right: 3.5%;
+  bottom: 5%;
+  width: 9.6cqw;
+  min-width: 52px;
+  display: grid;
+  justify-items: center;
+  gap: 0.2cqw;
+  padding: 0.5cqw 0 0.4cqw;
+  font-family: var(--hud-font-display, Georgia, serif);
+  font-size: 0.72em;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--tk-brass-hi);
+}
+
+.p18-clamp svg {
+  width: 72%;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.7));
+  transition: transform 160ms cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+
+.p18-clamp:hover svg {
+  transform: rotate(18deg);
+}
+
+.p18-clamp:active svg {
+  transform: rotate(80deg);
+}
+
+.p18-clamp__wing {
+  fill: #c9a14a;
+  stroke: #3b2a0c;
+  stroke-width: 1.2;
+}
+
+.p18-clamp__stem {
+  fill: #8f9aa3;
+  stroke: #2a2f35;
+  stroke-width: 0.8;
+}
+
+.p18-clamp__thread {
+  stroke: #2a2f35;
+  stroke-width: 1;
+}
+
+.p18-bench__status {
+  position: absolute;
+  left: 3.5%;
+  bottom: 6%;
+  display: flex;
+  align-items: center;
+  gap: 1cqw;
+}
+
+/* --------------------------------------------- Phase 2: the gatekeeper */
+
+.p18-pcb {
+  position: relative;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: 1cqw;
+  padding: 1.4cqw 1.6cqw 1.3cqw;
+  background:
+    radial-gradient(circle at 1.6cqw 1.6cqw, #d7b455 0 0.5cqw, #0b2f25 0.55cqw 0.8cqw, transparent 0.85cqw),
+    radial-gradient(circle at calc(100% - 1.6cqw) 1.6cqw, #d7b455 0 0.5cqw, #0b2f25 0.55cqw 0.8cqw, transparent 0.85cqw),
+    repeating-linear-gradient(0deg, rgba(120, 220, 170, 0.07) 0 1px, transparent 1px 2.2cqw),
+    repeating-linear-gradient(90deg, rgba(120, 220, 170, 0.07) 0 1px, transparent 1px 2.2cqw),
+    linear-gradient(160deg, #175a45, #0e3d2f 60%, #082519);
+  box-shadow:
+    inset 0 0 0 1px rgba(0, 0, 0, 0.7),
+    0 3px 6px rgba(0, 0, 0, 0.6);
+}
+
+/* The ribbon cable running off to the brass works. */
+.p18-pcb__ribbon {
+  position: absolute;
+  left: -1.6cqw;
+  top: 16%;
+  width: 1.8cqw;
+  height: 22%;
+  background: repeating-linear-gradient(0deg, #c9ced2 0 2px, #7f8a92 2px 3px);
+  border-radius: 2px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
+}
+
+.p18-oled {
+  display: grid;
+  gap: 0.2em;
+  margin: 0 2.6cqw;
+  padding: 0.8cqw 1.2cqw;
+  border-radius: 3px;
+  font-family: var(--hud-font-mono, ui-monospace, "SF Mono", Menlo, monospace);
+  font-size: 0.86em;
+  line-height: 1.25;
+  color: #8fefff;
+  background:
+    repeating-linear-gradient(0deg, rgba(143, 239, 255, 0.05) 0 1px, transparent 1px 3px),
+    #04090c;
+  box-shadow:
+    0 0 0 0.3cqw #1d2226,
+    0 0 0 0.42cqw #000000,
+    inset 0 0 1.4cqw rgba(60, 200, 230, 0.2);
+  text-shadow: 0 0 5px rgba(120, 230, 255, 0.6);
+}
+
+.p18-oled__head {
+  color: #ffc45a;
+  text-shadow: 0 0 5px rgba(255, 190, 80, 0.5);
+}
+
+.p18-oled__cursor {
+  display: inline-block;
+  width: 0.55em;
+  height: 1em;
+  margin-left: 0.3em;
+  vertical-align: text-bottom;
+  background: #8fefff;
+  animation: p18-led 1s steps(2, jump-none) infinite;
+}
+
+.p18-chips {
+  min-height: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: minmax(48px, 1fr);
+  gap: 0.8cqw 1cqw;
+}
+
+.p18-chip {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  column-gap: 0.8cqw;
+  min-height: 48px;
+  padding: 0.5cqw 1cqw 0.5cqw 1.9cqw;
+  text-align: left;
+  color: var(--tk-ink);
+  border-radius: 3px;
+  background: linear-gradient(175deg, #f7f1df, #d9cfb2);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    inset 0 -2px 3px rgba(120, 105, 70, 0.4),
+    0 2px 3px rgba(0, 0, 0, 0.6);
+  transition:
+    transform 140ms cubic-bezier(0.3, 1.6, 0.5, 1),
+    box-shadow 140ms ease;
+}
+
+.p18-chip:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+/* Gold edge-connector fingers. */
+.p18-chip__pins {
+  position: absolute;
+  left: 0.4cqw;
+  top: 16%;
+  bottom: 16%;
+  width: 0.8cqw;
+  background: repeating-linear-gradient(0deg, #d7b455 0 2px, transparent 2px 4px);
+}
+
+.p18-chip__year {
+  grid-column: 1;
+  padding: 0.1em 0.4em;
+  font-family: var(--hud-font-mono, ui-monospace, Menlo, monospace);
+  font-size: 0.92em;
+  color: #f7f1df;
+  background: #1c2530;
+  border-radius: 2px;
+}
+
+.p18-chip__text {
+  grid-column: 2;
+  font-size: 0.86em;
+  line-height: 1.2;
+}
+
+.p18-chip.is-picked {
+  transform: translateY(-3px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    0 0 0 2px #8fefff,
+    0 0 1.6cqw rgba(120, 230, 255, 0.8),
+    0 5px 6px rgba(0, 0, 0, 0.6);
+}
+
+/* ------------------------------------------- Phase 3: the 1907 cam train */
+
+.p18-works {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto auto;
+  gap: 0.9cqw;
+  padding: 1.2cqw 1.2cqw 1cqw;
+  background:
+    repeating-linear-gradient(100deg, rgba(255, 255, 255, 0.05) 0 1px, transparent 1px 4px),
+    radial-gradient(120% 90% at 30% 0%, rgba(255, 240, 190, 0.25), transparent 60%),
+    linear-gradient(160deg, #b58d35, #8a6a25 55%, #5c4413);
+  box-shadow:
+    inset 0 0 0 1px rgba(0, 0, 0, 0.6),
+    inset 0 2px 0 rgba(255, 240, 190, 0.4),
+    0 3px 6px rgba(0, 0, 0, 0.6);
+}
+
+.p18-train {
+  min-height: 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: center;
+  justify-items: center;
+}
+
+.p18-spindle {
+  width: 100%;
+  max-width: 12.4cqw;
+  min-width: 48px;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 50%, rgba(0, 0, 0, 0.3) 0 58%, transparent 60%);
+}
+
+.p18-spindle__post {
+  width: 13%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #f1f4f6, #6c727a 70%);
+  box-shadow:
+    0 0 0 0.3cqw #2a2f35,
+    0 2px 3px rgba(0, 0, 0, 0.7);
+}
+
+.p18-spindle__numeral {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -0.3cqw;
+  text-align: center;
+  font-family: var(--hud-font-display, Georgia, serif);
+  font-size: 0.8em;
+  font-weight: 700;
+  color: #2b1d08;
+  text-shadow: 0 1px 0 rgba(255, 240, 200, 0.6);
+  pointer-events: none;
+}
+
+.p18-spindle__gear {
+  position: absolute;
+  inset: -4%;
+  display: grid;
+  animation: p18-seat 220ms cubic-bezier(0.3, 1.7, 0.5, 1);
+}
+
+@keyframes p18-seat {
+  from {
+    transform: scale(1.25);
+    opacity: 0.4;
+  }
+}
+
+.p18-works.is-running .p18-spindle__gear .p18-gear-art {
+  animation: p18-spin var(--spin, 6s) linear infinite;
+  animation-direction: var(--dir, normal);
+}
+
+@keyframes p18-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.p18-gear-art {
+  width: 100%;
+  height: 100%;
+  display: block;
+  filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.6));
+}
+
+.p18-gear-art__rim {
+  fill: #dcb659;
+  stroke: #4a3510;
+  stroke-width: 0.9;
+  stroke-linejoin: round;
+}
+
+.p18-gear-art__hole {
+  fill: #3b2a0c;
+  fill-opacity: 0.85;
+  stroke: #f6e2a4;
+  stroke-width: 0.4;
+}
+
+.p18-gear-art__hub {
+  fill: #f1d98c;
+  stroke: #4a3510;
+  stroke-width: 0.8;
+}
+
+.p18-gear-art__glint {
+  fill: none;
+  stroke: #fff6d0;
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  opacity: 0.7;
+}
+
+.p18-gear-art__count {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 6px;
+  fill: #3b2a0c;
+}
+
+.p18-gear-art__count.is-bold {
+  font-size: 9.6px;
+  font-weight: 700;
+}
+
+.p18-tray {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.3cqw;
+  min-height: 8.6cqw;
+  padding: 0.5cqw 0.6cqw;
+  border-radius: 3px;
+  background:
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.18) 0 1px, transparent 1px 5px),
+    linear-gradient(175deg, #4b2316, #2a120a);
+  box-shadow:
+    inset 0 0 0 1px rgba(0, 0, 0, 0.7),
+    inset 0 3px 6px rgba(0, 0, 0, 0.6);
+}
+
+.p18-gear {
+  min-width: 48px;
+  min-height: 48px;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  animation: p18-seat 240ms cubic-bezier(0.3, 1.7, 0.5, 1);
+}
+
+.p18-tray__empty {
+  grid-column: 1 / -1;
+  align-self: center;
+  justify-self: center;
+  font-size: 0.8em;
+  font-style: italic;
+  color: rgba(240, 220, 190, 0.5);
+}
+
+.p18-works__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.2cqw;
+}
+
+.p18-card {
+  display: grid;
+  justify-items: center;
+  padding: 0.5cqw 2cqw 0.5cqw;
+  color: var(--tk-ink);
+  font-family: "Bradley Hand", "Segoe Print", "Comic Sans MS", cursive;
+  background:
+    repeating-linear-gradient(0deg, transparent 0 1.7cqw, rgba(70, 110, 160, 0.25) 1.7cqw 1.8cqw),
+    linear-gradient(175deg, #f6ecd0, #e3d2a6);
+  border-radius: 2px;
+  box-shadow:
+    0 3px 5px rgba(0, 0, 0, 0.55),
+    inset 0 0 0 1px rgba(90, 60, 20, 0.35);
+  transform: rotate(-1.2deg);
+}
+
+.p18-card__head,
+.p18-card__foot {
+  font-size: 0.76em;
+  color: #6a4a22;
+}
+
+.p18-card__ratio {
+  font-size: 1.5em;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.p18-works__maker {
+  font-size: 0.74em;
+}
+
+.p18-crank {
+  flex: none;
+  width: 9.4cqw;
+  min-width: 52px;
+  display: grid;
+  justify-items: center;
+  font-family: var(--hud-font-display, Georgia, serif);
+  font-size: 0.72em;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #2b1d08;
+}
+
+.p18-crank__arm {
+  width: 78%;
+  aspect-ratio: 1;
+  display: grid;
+}
+
+.p18-crank__arm.is-turned {
+  animation: p18-crank 620ms cubic-bezier(0.4, 0, 0.3, 1);
+}
+
+@keyframes p18-crank {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.p18-crank svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.6));
+}
+
+.p18-crank__boss {
+  fill: #6c727a;
+  stroke: #15171a;
+  stroke-width: 1;
+}
+
+.p18-crank__lever {
+  fill: #9aa2aa;
+  stroke: #15171a;
+  stroke-width: 1;
+}
+
+.p18-crank__knob {
+  fill: #7a4a22;
+  stroke: #24100a;
+  stroke-width: 1;
+}
+
+.p18-crank__pin {
+  fill: #15171a;
+}
+
+.p18-ghost {
+  width: 9cqw;
+  height: 9cqw;
+}

@@ -1,0 +1,133 @@
+{
+  "lineId": "bark_act1_bedroom_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "dc3d28de23df3d5dbbc0805f51ed07efe2c1b239c6559581bbcc9ef73f058dd4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "aaa42dc1b7f6fb7200875f64278270598c4388b619986e9b87311356b1f272fa",
+    "listCostUsd": 0.00129975,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:04:06.005Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "My",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 158,
+      "word": "trusty",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 526,
+      "word": "travel",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 894,
+      "word": "trunk",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1201,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1447,
+      "word": "Riverview—magnifying",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2613,
+      "word": "loupe,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2920,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3227,
+      "word": "calipers,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3718,
+      "word": "spare",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4025,
+      "word": "notebook",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4516,
+      "word": "leads,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4823,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5007,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5130,
+      "word": "rainproof",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5682,
+      "word": "trench",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6050,
+      "word": "coat",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6296,
+      "word": "built",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6603,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6787,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6971,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7523,
+      "word": "mist.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7809,
+      "mouthShape": "REST"
+    }
+  ]
+}

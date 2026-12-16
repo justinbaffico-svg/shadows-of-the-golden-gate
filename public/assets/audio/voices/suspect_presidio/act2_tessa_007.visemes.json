@@ -1,0 +1,218 @@
+{
+  "lineId": "act2_tessa_007",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "819e68c0b910e29425f4ac35aa926ea21e1d9aeb57734dffb18e9e32746d196c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0e0c81777f7d849c33e9681be4a8aa247ec8056db0a2afc04b553fdf95798b8e",
+    "listCostUsd": 0.00162675,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T06:59:26.489Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Wedged",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 389,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 566,
+      "word": "outer",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 861,
+      "word": "wrought-iron",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1511,
+      "word": "drop-bar?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1924,
+      "word": "Don't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2219,
+      "word": "be",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2337,
+      "word": "melodramatic,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3046,
+      "word": "Nancy—I",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3400,
+      "word": "mean,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3636,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3931,
+      "word": "1861",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4167,
+      "word": "munition",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4639,
+      "word": "hinges",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4993,
+      "word": "sag",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5170,
+      "word": "three-eighths",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5879,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5997,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6115,
+      "word": "inch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6351,
+      "word": "whenever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6823,
+      "word": "sea",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7000,
+      "word": "gusts",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7295,
+      "word": "funnel",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7649,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7885,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8062,
+      "word": "courtyard.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8593,
+      "word": "One",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8770,
+      "word": "heavy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9065,
+      "word": "draft",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9360,
+      "word": "slams",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9655,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9832,
+      "word": "grate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10127,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10304,
+      "word": "drops",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10599,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10776,
+      "word": "exterior",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11248,
+      "word": "bar",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11425,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11543,
+      "word": "gravity.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11996,
+      "mouthShape": "REST"
+    }
+  ]
+}

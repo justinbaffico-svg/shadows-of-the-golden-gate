@@ -1,0 +1,178 @@
+{
+  "lineId": "phone_brothers_001",
+  "speakerId": "brother_a",
+  "ttsContentHash": "30e1987885f3ce7e074d7818458bbcd1ade8b06e4d91c8ea102457b216650b0d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9cd7df7a846572c9e96a516679a20d6326b0bfccd58c5e0723794076149e1c92",
+    "listCostUsd": 0.00121525,
+    "truePeakDbtp": -2.8,
+    "synthesizedAtIso": "2026-11-16T07:06:51.710Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Rule",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 281,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 465,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 588,
+      "word": "waterfront",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1202,
+      "word": "surveillance,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1939,
+      "word": "Nancy:",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2246,
+      "word": "never",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2553,
+      "word": "work",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2799,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2922,
+      "word": "busy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3168,
+      "word": "pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3414,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3537,
+      "word": "daylight!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4028,
+      "word": "Head",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4274,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4520,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4643,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4889,
+      "word": "Victorian",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5441,
+      "word": "guest",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5748,
+      "word": "room",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5994,
+      "word": "first",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6301,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6485,
+      "word": "wind",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6731,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6977,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7284,
+      "word": "alarm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7591,
+      "word": "clock",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7898,
+      "word": "forward",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8328,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8451,
+      "word": "Gaslit",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8819,
+      "word": "Night.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9166,
+      "mouthShape": "REST"
+    }
+  ]
+}

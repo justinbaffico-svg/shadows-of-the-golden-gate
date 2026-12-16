@@ -1,0 +1,153 @@
+{
+  "lineId": "phone_cousins_early_046",
+  "speakerId": "sleuth",
+  "ttsContentHash": "49371c14cdd0407cc546693893c39c07847cd30ec36137f5ef095b7d290d0d3c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0bedf4872e6923a02f719082823a710b3fc620d15fc2660f6ecde005103f867b",
+    "listCostUsd": 0.00147775,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:09:13.819Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 158,
+      "word": "climbed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 588,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 834,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1018,
+      "word": "turnaround",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1632,
+      "word": "manhole",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2062,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2308,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2492,
+      "word": "spinning",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2983,
+      "word": "12-foot",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3351,
+      "word": "cable",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3658,
+      "word": "sheave",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4026,
+      "word": "vault,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4333,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4517,
+      "word": "there's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4947,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5070,
+      "word": "live",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5316,
+      "word": "600-volt",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5746,
+      "word": "DC",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5869,
+      "word": "traction",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6360,
+      "word": "busbar",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6728,
+      "word": "blocking",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7219,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7342,
+      "word": "illegal",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7772,
+      "word": "radio",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8079,
+      "word": "tap.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8303,
+      "mouthShape": "REST"
+    }
+  ]
+}

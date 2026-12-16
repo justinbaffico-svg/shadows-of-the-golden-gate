@@ -1,0 +1,148 @@
+{
+  "lineId": "act2_dante_011",
+  "speakerId": "sleuth",
+  "ttsContentHash": "c1cfae4a70a31677eb91f0e190399148da523e231d0e14cdf987a9b5a41c073d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0124968bfa35d047efab833d4ca264bf6eb11f955ca30f315964f816dc71f27c",
+    "listCostUsd": 0.00127775,
+    "truePeakDbtp": -3,
+    "synthesizedAtIso": "2026-11-16T06:58:12.842Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 400,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 582,
+      "word": "Penny",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 886,
+      "word": "Arcade,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1251,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1373,
+      "word": "antique",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1798,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2102,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2406,
+      "word": "fortune-teller",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3196,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3439,
+      "word": "tracked",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3864,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3986,
+      "word": "face",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4229,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4411,
+      "word": "warned",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4776,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4898,
+      "word": "off—in",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5202,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5324,
+      "word": "eerie",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5628,
+      "word": "clone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5932,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6054,
+      "word": "Prof.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6722,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7391,
+      "word": "voice.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7735,
+      "mouthShape": "REST"
+    }
+  ]
+}

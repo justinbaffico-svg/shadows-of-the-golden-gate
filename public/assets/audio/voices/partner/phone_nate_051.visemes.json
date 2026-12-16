@@ -1,0 +1,183 @@
+{
+  "lineId": "phone_nate_051",
+  "speakerId": "partner",
+  "ttsContentHash": "24abc8b8c91849609bf999daa84db2c3ce671de8afd7dd7584f7013e2effb405",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "1121477d3b8c2ca90b2de1cac259c4ae98edce2303545870b13e7230f8360581",
+    "listCostUsd": 0.0015605,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:12:53.811Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Watch",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 336,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 517,
+      "word": "rotating",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 999,
+      "word": "Synchroscope",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1721,
+      "word": "pointer",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2142,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2383,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2503,
+      "word": "hawk—slam",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2985,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3166,
+      "word": "main",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3407,
+      "word": "breaker",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3828,
+      "word": "push-button",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4430,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4550,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4731,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5032,
+      "word": "split-second",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5694,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5875,
+      "word": "needle",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6236,
+      "word": "crosses",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6657,
+      "word": "12",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6777,
+      "word": "o'clock",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7198,
+      "word": "TDC",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7379,
+      "word": "(zero",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7620,
+      "word": "phase",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7921,
+      "word": "delta)",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8222,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8342,
+      "word": "lock",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8583,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8703,
+      "word": "three-phase",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9305,
+      "word": "power",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9606,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9726,
+      "word": "Broadway!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10248,
+      "mouthShape": "REST"
+    }
+  ]
+}

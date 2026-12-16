@@ -1,0 +1,512 @@
+{
+  "baselineCommit": "93d2c40",
+  "desktopScroll": {
+    "master": {
+      "panels": 24,
+      "scrollDimensionChanges": []
+    },
+    "amateur": {
+      "panels": 24,
+      "scrollDimensionChanges": []
+    }
+  },
+  "landscapeOpeningControlsMaster": [
+    {
+      "puzzle": 1,
+      "before": 8,
+      "after": 10,
+      "total": 11
+    },
+    {
+      "puzzle": 2,
+      "before": 6,
+      "after": 9,
+      "total": 11
+    },
+    {
+      "puzzle": 3,
+      "before": 1,
+      "after": 2,
+      "total": 2
+    },
+    {
+      "puzzle": 4,
+      "before": 8,
+      "after": 8,
+      "total": 8
+    },
+    {
+      "puzzle": 5,
+      "before": 4,
+      "after": 4,
+      "total": 4
+    },
+    {
+      "puzzle": 6,
+      "before": 10,
+      "after": 10,
+      "total": 10
+    },
+    {
+      "puzzle": 7,
+      "before": 0,
+      "after": 3,
+      "total": 6
+    },
+    {
+      "puzzle": 8,
+      "before": 0,
+      "after": 4,
+      "total": 5
+    },
+    {
+      "puzzle": 9,
+      "before": 0,
+      "after": 2,
+      "total": 4
+    },
+    {
+      "puzzle": 10,
+      "before": 0,
+      "after": 5,
+      "total": 7
+    },
+    {
+      "puzzle": 11,
+      "before": 0,
+      "after": 2,
+      "total": 9
+    },
+    {
+      "puzzle": 12,
+      "before": 0,
+      "after": 5,
+      "total": 13
+    },
+    {
+      "puzzle": 13,
+      "before": 0,
+      "after": 6,
+      "total": 16
+    },
+    {
+      "puzzle": 14,
+      "before": 15,
+      "after": 18,
+      "total": 18
+    },
+    {
+      "puzzle": 15,
+      "before": 20,
+      "after": 40,
+      "total": 40
+    },
+    {
+      "puzzle": 16,
+      "before": 8,
+      "after": 7,
+      "total": 10
+    },
+    {
+      "puzzle": 17,
+      "before": 4,
+      "after": 4,
+      "total": 4
+    },
+    {
+      "puzzle": 18,
+      "before": 2,
+      "after": 2,
+      "total": 2
+    },
+    {
+      "puzzle": 19,
+      "before": 0,
+      "after": 7,
+      "total": 22
+    },
+    {
+      "puzzle": 20,
+      "before": 0,
+      "after": 7,
+      "total": 16
+    },
+    {
+      "puzzle": 21,
+      "before": 0,
+      "after": 4,
+      "total": 4
+    },
+    {
+      "puzzle": 22,
+      "before": 0,
+      "after": 12,
+      "total": 18
+    },
+    {
+      "puzzle": 23,
+      "before": 0,
+      "after": 5,
+      "total": 8
+    },
+    {
+      "puzzle": 24,
+      "before": 0,
+      "after": 3,
+      "total": 7
+    }
+  ],
+  "touchTargetAudit": [
+    {
+      "device": "phone",
+      "mode": "amateur",
+      "puzzles": 24,
+      "openingControlCount": 251,
+      "openingControlsBelow44px": 0,
+      "unreachableEnabledOpeningControls": 0
+    },
+    {
+      "device": "landscape",
+      "mode": "amateur",
+      "puzzles": 24,
+      "openingControlCount": 251,
+      "openingControlsBelow44px": 0,
+      "unreachableEnabledOpeningControls": 0
+    },
+    {
+      "device": "phone",
+      "mode": "master",
+      "puzzles": 24,
+      "openingControlCount": 255,
+      "openingControlsBelow44px": 0,
+      "unreachableEnabledOpeningControls": 0
+    },
+    {
+      "device": "landscape",
+      "mode": "master",
+      "puzzles": 24,
+      "openingControlCount": 255,
+      "openingControlsBelow44px": 0,
+      "unreachableEnabledOpeningControls": 0
+    }
+  ],
+  "touchSessionsAmateur": [
+    {
+      "device": "phone",
+      "puzzle": 1,
+      "mechanismTaps": 9,
+      "scrolledByTouch": true,
+      "solved": true
+    },
+    {
+      "device": "phone",
+      "puzzle": 15,
+      "mechanismTaps": 63,
+      "scrolledByTouch": true,
+      "solved": true
+    },
+    {
+      "device": "phone",
+      "puzzle": 16,
+      "mechanismTaps": 5,
+      "scrolledByTouch": true,
+      "weightsReached": 5
+    },
+    {
+      "device": "landscape",
+      "puzzle": 1,
+      "mechanismTaps": 9,
+      "scrolledByTouch": true,
+      "solved": true
+    },
+    {
+      "device": "landscape",
+      "puzzle": 15,
+      "mechanismTaps": 63,
+      "scrolledByTouch": true,
+      "solved": true
+    },
+    {
+      "device": "landscape",
+      "puzzle": 16,
+      "mechanismTaps": 5,
+      "scrolledByTouch": true,
+      "weightsReached": 5
+    }
+  ],
+  "rotatedCampaignTargets": [
+    {
+      "puzzle": 1,
+      "x": 263,
+      "y": 116,
+      "origin": 28.484375,
+      "width": 56.390625,
+      "height": 56.390625,
+      "firstViewHit": true,
+      "tapAccepted": true
+    },
+    {
+      "puzzle": 15,
+      "x": 261,
+      "y": 113,
+      "origin": 29.3125,
+      "width": 80.625,
+      "height": 48.640625,
+      "firstViewHit": true,
+      "tapAccepted": true
+    },
+    {
+      "puzzle": 16,
+      "x": 671,
+      "y": 125,
+      "origin": 40.375,
+      "width": 56.4375,
+      "height": 51.828125,
+      "firstViewHit": true,
+      "tapAccepted": true,
+      "entry": "staged"
+    }
+  ],
+  "hudComparisons": [
+    {
+      "device": "desktop",
+      "before": {
+        "location": [
+          {
+            "width": 388,
+            "contentWidth": 432
+          },
+          {
+            "width": 388,
+            "contentWidth": 388
+          }
+        ],
+        "back": {
+          "overlap": false,
+          "correctTarget": true
+        },
+        "document": {
+          "headings": 0,
+          "em": 0,
+          "strong": 0,
+          "paragraphs": 0,
+          "rawStars": true
+        },
+        "world": [
+          {
+            "width": 140,
+            "contentWidth": 372,
+            "height": 19,
+            "contentHeight": 19
+          },
+          {
+            "width": 256,
+            "contentWidth": 259,
+            "height": 16,
+            "contentHeight": 16
+          }
+        ]
+      },
+      "after": {
+        "location": [
+          {
+            "width": 388,
+            "contentWidth": 432
+          },
+          {
+            "width": 388,
+            "contentWidth": 388
+          }
+        ],
+        "back": {
+          "overlap": false,
+          "correctTarget": true
+        },
+        "document": {
+          "headings": 2,
+          "em": 3,
+          "strong": 12,
+          "paragraphs": 6,
+          "rawStars": false
+        },
+        "world": [
+          {
+            "width": 372,
+            "contentWidth": 372,
+            "height": 19,
+            "contentHeight": 19
+          },
+          {
+            "width": 259,
+            "contentWidth": 259,
+            "height": 16,
+            "contentHeight": 16
+          }
+        ]
+      }
+    },
+    {
+      "device": "landscape",
+      "before": {
+        "location": [
+          {
+            "width": 352,
+            "contentWidth": 352
+          },
+          {
+            "width": 352,
+            "contentWidth": 352
+          }
+        ],
+        "back": {
+          "overlap": false,
+          "correctTarget": true
+        },
+        "document": {
+          "headings": 0,
+          "em": 0,
+          "strong": 0,
+          "paragraphs": 0,
+          "rawStars": true
+        },
+        "world": [
+          {
+            "width": 0,
+            "contentWidth": 372,
+            "height": 19,
+            "contentHeight": 19
+          },
+          {
+            "width": 246,
+            "contentWidth": 259,
+            "height": 16,
+            "contentHeight": 16
+          }
+        ]
+      },
+      "after": {
+        "location": [
+          {
+            "width": 352,
+            "contentWidth": 352
+          },
+          {
+            "width": 352,
+            "contentWidth": 352
+          }
+        ],
+        "back": {
+          "overlap": false,
+          "correctTarget": true
+        },
+        "document": {
+          "headings": 2,
+          "em": 3,
+          "strong": 12,
+          "paragraphs": 6,
+          "rawStars": false
+        },
+        "world": [
+          {
+            "width": 372,
+            "contentWidth": 372,
+            "height": 19,
+            "contentHeight": 19
+          },
+          {
+            "width": 259,
+            "contentWidth": 259,
+            "height": 16,
+            "contentHeight": 16
+          }
+        ]
+      }
+    },
+    {
+      "device": "phone",
+      "before": {
+        "location": [
+          {
+            "width": 42,
+            "contentWidth": 360
+          },
+          {
+            "width": 42,
+            "contentWidth": 303
+          }
+        ],
+        "back": {
+          "overlap": true,
+          "correctTarget": true
+        },
+        "document": {
+          "headings": 0,
+          "em": 0,
+          "strong": 0,
+          "paragraphs": 0,
+          "rawStars": true
+        },
+        "world": [
+          {
+            "width": 1,
+            "contentWidth": 372,
+            "height": 1,
+            "contentHeight": 19
+          },
+          {
+            "width": 1,
+            "contentWidth": 259,
+            "height": 1,
+            "contentHeight": 16
+          }
+        ]
+      },
+      "after": {
+        "location": [
+          {
+            "width": 332,
+            "contentWidth": 332
+          },
+          {
+            "width": 332,
+            "contentWidth": 332
+          }
+        ],
+        "back": {
+          "overlap": false,
+          "correctTarget": true,
+          "closedByTouch": true
+        },
+        "document": {
+          "headings": 2,
+          "em": 3,
+          "strong": 12,
+          "paragraphs": 6,
+          "rawStars": false
+        },
+        "world": [
+          {
+            "width": 1,
+            "contentWidth": 53,
+            "height": 185,
+            "contentHeight": 185
+          },
+          {
+            "width": 1,
+            "contentWidth": 76,
+            "height": 79,
+            "contentHeight": 79
+          }
+        ]
+      }
+    }
+  ],
+  "antiCheeseDom": {
+    "sessions": 48,
+    "sessionsWithAnswerMarkers": 0
+  },
+  "antiCheesePuzzles": {
+    "sessions": 48,
+    "incomplete": 0
+  }
+}

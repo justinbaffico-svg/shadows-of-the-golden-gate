@@ -1,0 +1,173 @@
+{
+  "lineId": "phone_cousins_early_003",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "7dcc2375dfb4bb6fea2550a8275feda70c3a9332e69893fcb694df4ca9a24ee5",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e183fc3f649a291efad8297f5a36eab467057c0063b295ff7ccf9a7723254d93",
+    "listCostUsd": 0.003091,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-12-14T17:02:04.792Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Seat",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 281,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 465,
+      "word": "curved",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 833,
+      "word": "outer",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1140,
+      "word": "arch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1386,
+      "word": "bevels",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1754,
+      "word": "first",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2061,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2184,
+      "word": "matching",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2675,
+      "word": "each",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2921,
+      "word": "arc",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3228,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3412,
+      "word": "semicircular",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4149,
+      "word": "redwood",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4579,
+      "word": "border—rotate",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5316,
+      "word": "any",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5500,
+      "word": "misaligned",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6114,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "piece",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6728,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6851,
+      "word": "90-degree",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7342,
+      "word": "quarter-turns",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8079,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8386,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8570,
+      "word": "flat",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8816,
+      "word": "lead",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9062,
+      "word": "edges",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9369,
+      "word": "sit",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9553,
+      "word": "flush.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9900,
+      "mouthShape": "REST"
+    }
+  ]
+}

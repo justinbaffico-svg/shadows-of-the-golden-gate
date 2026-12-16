@@ -1,0 +1,163 @@
+{
+  "lineId": "act1_wainscot_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "89ec3fc3491aa174ab3edb257e433cefafbc1fc0b5d8754b64225f6ce7fe0aa1",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "2bdcd690649670d5185a134524358948d34eaf69bc15904cd89fe53f29e0a2bb",
+    "listCostUsd": 0.00172925,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T06:57:58.049Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Forty-five",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 582,
+      "word": "degrees,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1007,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1189,
+      "word": "hundred",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1614,
+      "word": "thirty-five",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2222,
+      "word": "degrees,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2647,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2829,
+      "word": "hundred",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3254,
+      "word": "seventy",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3679,
+      "word": "degrees—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4287,
+      "word": "calibrated",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4895,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5138,
+      "word": "sash",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5381,
+      "word": "weights",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5806,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5928,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6110,
+      "word": "cellar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6475,
+      "word": "hoist.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6779,
+      "word": "Let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7083,
+      "word": "see",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7265,
+      "word": "what",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7508,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7933,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8237,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8784,
+      "word": "built",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9088,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9453,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9696,
+      "word": "wall!",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9979,
+      "mouthShape": "REST"
+    }
+  ]
+}

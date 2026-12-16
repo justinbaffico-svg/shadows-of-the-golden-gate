@@ -1,0 +1,123 @@
+{
+  "lineId": "phone_dad_021",
+  "speakerId": "dad",
+  "ttsContentHash": "ca9a5a601adf60a02b883883e83b48b462dfae45cd47a5f0645f7e3133b78115",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ecdb4d05a03e61ef7d255b97d6be22b4e0e49276b359d06860eb91e6547157ed",
+    "listCostUsd": 0.001322,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:12:33.415Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Embezzlement",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 802,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 930,
+      "word": "bailee",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1314,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1506,
+      "word": "contractor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2145,
+      "word": "bond",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2401,
+      "word": "default—plenty",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3232,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3360,
+      "word": "make",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3616,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3744,
+      "word": "desperate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4319,
+      "word": "carpenter",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4894,
+      "word": "unclip",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5278,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5406,
+      "word": "basement",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5917,
+      "word": "alarm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "reed",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6493,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6621,
+      "word": "nine-thirty",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7260,
+      "word": "PM!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7428,
+      "mouthShape": "REST"
+    }
+  ]
+}

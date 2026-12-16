@@ -1,0 +1,93 @@
+{
+  "lineId": "act3_otis_010",
+  "speakerId": "sleuth",
+  "ttsContentHash": "e07583cbf7192295a00020e46422be580f31f94bcf562f63d4ffb34e930fb350",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a4b3ec90b4d9216b7baa86ccd406dab159a476abdde035b59267aee7b13f2cb3",
+    "listCostUsd": 0.00056275,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:00:19.290Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Why",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 221,
+      "word": "move",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 469,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 655,
+      "word": "chest",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 965,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1523,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1709,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "Lobos",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "sea-cave",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "weeks",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "ago?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3485,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "lineId": "act1_julian_020",
+  "speakerId": "suspect_victorian",
+  "ttsContentHash": "b2af7d14a63960e648c76434c0efc2ab1c36390fe4a8eb301beeb2e523c4857c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "65505414e8d037d57b984e46fd72c411957bf92bf6ac630f077c907cd95f56a2",
+    "listCostUsd": 0.0066145,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T06:42:08.721Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Unfamiliar",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 620,
+      "word": "people?",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 971,
+      "word": "Half",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1205,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1322,
+      "word": "'Cerebral",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1848,
+      "word": "Valley'",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2257,
+      "word": "treats",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2608,
+      "word": "Alamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2900,
+      "word": "Square",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3251,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3485,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3602,
+      "word": "open-air",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4011,
+      "word": "Series",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4362,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4479,
+      "word": "pitch",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4771,
+      "word": "deck!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5005,
+      "word": "Last",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5239,
+      "word": "month",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5531,
+      "word": "some",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5765,
+      "word": "twenty-four-year-old",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6759,
+      "word": "AI",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6876,
+      "word": "founder",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7285,
+      "word": "turned",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7636,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7811,
+      "word": "1889",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8045,
+      "word": "Stick-Eastlake",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8805,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8980,
+      "word": "doors",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9272,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9506,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9740,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9857,
+      "word": "'agentic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10325,
+      "word": "hacker",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10676,
+      "word": "house'—ripped",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11378,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11553,
+      "word": "hand-turned",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12138,
+      "word": "Honduras",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12606,
+      "word": "mahogany",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13074,
+      "word": "balusters",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13600,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 13775,
+      "word": "RGB",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 13950,
+      "word": "strip",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14242,
+      "word": "lighting",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 14710,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14885,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15002,
+      "word": "oat-milk",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 15411,
+      "word": "espresso",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15879,
+      "word": "robot!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 16171,
+      "word": "It's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16405,
+      "word": "architectural",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 17165,
+      "word": "vandalism!",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 17731,
+      "mouthShape": "REST"
+    }
+  ]
+}

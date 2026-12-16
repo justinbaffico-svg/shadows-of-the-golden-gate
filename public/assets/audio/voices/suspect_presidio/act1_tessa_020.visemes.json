@@ -1,0 +1,318 @@
+{
+  "lineId": "act1_tessa_020",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "bd5ad6714899680c4bf5617e837e3f9f37ce91eb4ddcfd716e3e391002b4df91",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c651e9e55294f6247686eb71047e6f2b5dd36382b7931fdb5fdd9c7a58d799a3",
+    "listCostUsd": 0.00267,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T06:57:40.756Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "However,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 465,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 588,
+      "word": "am",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 711,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1018,
+      "word": "weeks",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1325,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1693,
+      "word": "cataloging",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2307,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2430,
+      "word": "tray",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2676,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2799,
+      "word": "torn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3045,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3291,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3598,
+      "word": "Lobos",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3905,
+      "word": "telegraph",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4457,
+      "word": "strips",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4825,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5071,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5194,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5378,
+      "word": "lightbox.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5869,
+      "word": "Take",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6115,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6361,
+      "word": "Union",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6668,
+      "word": "Signal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7036,
+      "word": "Corps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7343,
+      "word": "Myer",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7589,
+      "word": "Wig-Wag",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7957,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8264,
+      "word": "cipher",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8632,
+      "word": "disc:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8878,
+      "word": "if",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9001,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9185,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9369,
+      "word": "splice",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9737,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10044,
+      "word": "fragile",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10474,
+      "word": "Morse",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10781,
+      "word": "tapes",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11088,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11272,
+      "word": "translate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11824,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12008,
+      "word": "garrison",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12499,
+      "word": "dispatch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12990,
+      "word": "accurately,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13604,
+      "word": "I'll",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13850,
+      "word": "sign",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14096,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14280,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14403,
+      "word": "as",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14526,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14649,
+      "word": "temporary",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15201,
+      "word": "research",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 15692,
+      "word": "fellow",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 16060,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 16306,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16429,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 16675,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 16982,
+      "word": "Casemate",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 17473,
+      "word": "Pass.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 17759,
+      "mouthShape": "REST"
+    }
+  ]
+}

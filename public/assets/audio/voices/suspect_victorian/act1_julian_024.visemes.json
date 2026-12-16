@@ -1,0 +1,298 @@
+{
+  "lineId": "act1_julian_024",
+  "speakerId": "suspect_victorian",
+  "ttsContentHash": "b630fb5dad3506e1820612ba56bc6679e2add43c9cf496a117f2307cbaeacafb",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9e92a3a731bba01c7544e8e728e00becbe7eea0eeed6197509d0439f53997721",
+    "listCostUsd": 0.005466,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:42:07.919Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Everyone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 517,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 637,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 818,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1360,
+      "word": "knows",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1661,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1902,
+      "word": "name.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "Half",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2384,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2565,
+      "word": "waterfront",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3167,
+      "word": "swears",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3528,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3709,
+      "word": "Castellano",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4311,
+      "word": "family",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4672,
+      "word": "ran",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4853,
+      "word": "rum",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5034,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5215,
+      "word": "hot",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5396,
+      "word": "antiquities",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6058,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6479,
+      "word": "Shanghaiing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7141,
+      "word": "tunnels",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7562,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7743,
+      "word": "seventy",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8164,
+      "word": "years;",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8465,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8646,
+      "word": "other",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8947,
+      "word": "half",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9188,
+      "word": "buys",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9429,
+      "word": "sourdough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9971,
+      "word": "clam",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10212,
+      "word": "chowder",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10633,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10874,
+      "word": "them",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11115,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11235,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11476,
+      "word": "43.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11596,
+      "word": "Better",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11957,
+      "word": "yet—Dante",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12439,
+      "word": "Castellano",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13041,
+      "word": "stood",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13342,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 13643,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 13763,
+      "word": "Eleanor's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14305,
+      "word": "front",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 14606,
+      "word": "stoop",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14907,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15208,
+      "word": "days",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15449,
+      "word": "ago",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15630,
+      "word": "arguing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16051,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 16292,
+      "word": "some",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 16533,
+      "word": "19th-century",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 17195,
+      "word": "tidal",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 17496,
+      "word": "chart!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 17837,
+      "mouthShape": "REST"
+    }
+  ]
+}

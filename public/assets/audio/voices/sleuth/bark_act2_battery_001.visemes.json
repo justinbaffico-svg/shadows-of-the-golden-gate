@@ -1,0 +1,118 @@
+{
+  "lineId": "bark_act2_battery_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "5028120c19ac976c6e76891983bef8a45985c7e61169ee57508df8e6db2ddc7d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "057cd822fb5c9aa1a68036f289d3b79355bd38aea3afa2614c8ff96fb19e2578",
+    "listCostUsd": 0.0013545,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T07:06:13.127Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 286,
+      "word": "anchor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 662,
+      "word": "bolts",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 975,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1226,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1351,
+      "word": "1890s",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1664,
+      "word": "Buffington-Crozier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2729,
+      "word": "disappearing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3481,
+      "word": "gun",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3669,
+      "word": "carriage—built",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4483,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4796,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5047,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5485,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5798,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6487,
+      "word": "older",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6800,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7113,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7301,
+      "word": "earthworks.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7967,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "lineId": "bark_act3_sutro_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "e2c0409c34b924be8afbac082feefe25b6c569cbfeae0f24a748b912a04e339a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "264fb4731a4404072c0e5353571a0993b773bd41b8591d10d1eb3e7ecea2077f",
+    "listCostUsd": 0.001132,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:06:24.443Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Even",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 281,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 465,
+      "word": "here",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 711,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 834,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1018,
+      "word": "edge",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1264,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1387,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1571,
+      "word": "Pacific,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2001,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2492,
+      "word": "Autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3106,
+      "word": "cruisers",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3597,
+      "word": "glide",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3904,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4334,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4518,
+      "word": "mist",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4764,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5010,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5317,
+      "word": "roof",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5563,
+      "word": "LiDAR",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5870,
+      "word": "domes",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6177,
+      "word": "spinning",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6668,
+      "word": "nonstop.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7138,
+      "mouthShape": "REST"
+    }
+  ]
+}

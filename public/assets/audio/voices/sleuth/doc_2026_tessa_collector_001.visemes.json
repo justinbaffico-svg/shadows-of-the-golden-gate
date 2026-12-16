@@ -1,0 +1,163 @@
+{
+  "lineId": "doc_2026_tessa_collector_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "07acd4269eca5a46fc833a094dffd6cdd97f45410372a8aebcd02bbdf1baa1ac",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "208079277ddc250ec7f053eeab5f5c6f8abe202caf2b337d96a5588652a09be4",
+    "listCostUsd": 0.0013705,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:06:52.050Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 157,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 461,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 947,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1069,
+      "word": "'Ferryman'—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1859,
+      "word": "she's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2163,
+      "word": "already",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2588,
+      "word": "planning",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3074,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3196,
+      "word": "double-cross",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3865,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4108,
+      "word": "Bellamy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4533,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4655,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5141,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5263,
+      "word": "she",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5445,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5627,
+      "word": "quietly",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6052,
+      "word": "sell",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6295,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6477,
+      "word": "1854",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6720,
+      "word": "gold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6963,
+      "word": "slugs",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7267,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7389,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7511,
+      "word": "private",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7936,
+      "word": "Geneva",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8301,
+      "word": "syndicate!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8888,
+      "mouthShape": "REST"
+    }
+  ]
+}

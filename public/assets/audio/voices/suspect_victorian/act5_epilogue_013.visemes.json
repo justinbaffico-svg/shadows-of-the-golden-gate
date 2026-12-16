@@ -1,0 +1,228 @@
+{
+  "lineId": "act5_epilogue_013",
+  "speakerId": "suspect_victorian",
+  "ttsContentHash": "c58822c59de078726c27603c54f0e1e8539ac3054c3a16fa36db7a334cd61382",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e1674b387c758d27517d3003f323552d5ce9ace0c7b2db4fac49ac56eaf51a65",
+    "listCostUsd": 0.00213375,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:03:50.567Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Yes,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 216,
+      "word": "well...",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 457,
+      "word": "Prof.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 698,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1119,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1661,
+      "word": "has",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1842,
+      "word": "graciously",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2444,
+      "word": "agreed",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2805,
+      "word": "not",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2986,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3106,
+      "word": "press",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3407,
+      "word": "charges",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3828,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4069,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4370,
+      "word": "salvaged",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4852,
+      "word": "moldings—provided",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5815,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5935,
+      "word": "hand-craft",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6477,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6597,
+      "word": "museum-grade",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7259,
+      "word": "beveled",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7680,
+      "word": "mahogany",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8162,
+      "word": "case",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8403,
+      "word": "here",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8644,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8764,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8945,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9306,
+      "word": "pro",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9487,
+      "word": "bono.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9728,
+      "word": "Do",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9848,
+      "word": "try",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10029,
+      "word": "not",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10210,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10330,
+      "word": "set",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10511,
+      "word": "chowder",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10932,
+      "word": "bowls",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11233,
+      "word": "directly",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11715,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11835,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12016,
+      "word": "heart-pine",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12558,
+      "word": "dado!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12839,
+      "mouthShape": "REST"
+    }
+  ]
+}

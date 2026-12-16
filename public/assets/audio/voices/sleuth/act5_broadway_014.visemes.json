@@ -1,0 +1,73 @@
+{
+  "lineId": "act5_broadway_014",
+  "speakerId": "sleuth",
+  "ttsContentHash": "d0e7d9460d22f3d5d5092315fe5895110cfb0fab616ccc9735f3e98057e938a7",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5c5c6b919acbef7e61de01d7a816149c704a42ae9350e1e0f1544ce0f99e2172",
+    "listCostUsd": 0.00083675,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:03:42.285Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 339,
+      "word": "rings",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 643,
+      "word": "united",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1008,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1130,
+      "word": "last.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1373,
+      "word": "Down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1616,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1859,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2041,
+      "word": "1859",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2284,
+      "word": "Citadel!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2749,
+      "mouthShape": "REST"
+    }
+  ]
+}

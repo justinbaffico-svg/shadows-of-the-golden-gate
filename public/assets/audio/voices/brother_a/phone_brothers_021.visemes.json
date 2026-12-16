@@ -1,0 +1,203 @@
+{
+  "lineId": "phone_brothers_021",
+  "speakerId": "brother_a",
+  "ttsContentHash": "32907d9a7505198da34fe57f010c57611ee7a6d938671d586b22276f84eacecf",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "53a02aa1b16b92851ae38833aea6c3f18babd66439a97139ab1d263c77c10531",
+    "listCostUsd": 0.00147925,
+    "truePeakDbtp": -3.2,
+    "synthesizedAtIso": "2026-11-16T07:07:01.745Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hand",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 281,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 404,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 588,
+      "word": "phone!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 895,
+      "word": "Sorry",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1202,
+      "word": "about",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1509,
+      "word": "Leo",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1693,
+      "word": "Harper,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2061,
+      "word": "Nancy—we've",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2675,
+      "word": "been",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2921,
+      "word": "staked",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3289,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3473,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3596,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3719,
+      "word": "coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4149,
+      "word": "customs",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4579,
+      "word": "warehouse",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5131,
+      "word": "since",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5438,
+      "word": "dawn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5684,
+      "word": "tracking",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6175,
+      "word": "West",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "Coast",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6728,
+      "word": "antiquities",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7403,
+      "word": "fences.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7771,
+      "word": "Tell",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8017,
+      "word": "us",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8140,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8324,
+      "word": "didn't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8692,
+      "word": "stumble",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9122,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9368,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9552,
+      "word": "old",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9736,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9920,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10472,
+      "word": "harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10840,
+      "word": "syndicates!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11494,
+      "mouthShape": "REST"
+    }
+  ]
+}

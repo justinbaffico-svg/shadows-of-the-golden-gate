@@ -1,0 +1,123 @@
+{
+  "lineId": "phone_brothers_028",
+  "speakerId": "brother_a",
+  "ttsContentHash": "a741fe64970397210db2026c3c0b163b3e1ee9d90d6a01c0940c40cc04c7936e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "7899d8e0bd9049658573093223c6d297c83d613f5360e5f83b2bb3ae0cfc15c0",
+    "listCostUsd": 0.00093075,
+    "truePeakDbtp": -2.9,
+    "synthesizedAtIso": "2026-11-16T07:07:02.276Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "We've",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 339,
+      "word": "got",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 521,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 703,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 946,
+      "word": "harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1311,
+      "word": "inquest",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1736,
+      "word": "archives",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2222,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2404,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2647,
+      "word": "43",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2769,
+      "word": "charts",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3134,
+      "word": "open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3377,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3681,
+      "word": "here,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3924,
+      "word": "Nancy—what",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4471,
+      "word": "angle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4775,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4957,
+      "word": "we",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5079,
+      "word": "checking",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5565,
+      "word": "next?",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5848,
+      "mouthShape": "REST"
+    }
+  ]
+}

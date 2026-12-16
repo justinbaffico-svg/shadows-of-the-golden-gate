@@ -1,0 +1,138 @@
+{
+  "lineId": "act3_1907_arcade_002",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "91116263e0552770cd0a8ce5674572ce3ba3b55f1c1d882ad39eb3323cc1bbec",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "80501b24cd42e9c3558c90941b4f51620399fb3895b0664ef6f47703d99cd357",
+    "listCostUsd": 0.001585,
+    "truePeakDbtp": -2.6,
+    "synthesizedAtIso": "2026-11-16T06:59:33.874Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Five",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 288,
+      "word": "prime",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 604,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 920,
+      "word": "cams:",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1173,
+      "word": "seventeen,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1742,
+      "word": "eleven,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2122,
+      "word": "twenty-three,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2818,
+      "word": "thirteen,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3324,
+      "word": "nineteen.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3830,
+      "word": "Guard",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4146,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4589,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4905,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5601,
+      "word": "secret",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5981,
+      "word": "well,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6234,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6361,
+      "word": "clockwork",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6930,
+      "word": "lady—wherever",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7689,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7879,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8448,
+      "word": "carries",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8891,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9081,
+      "word": "next!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9374,
+      "mouthShape": "REST"
+    }
+  ]
+}

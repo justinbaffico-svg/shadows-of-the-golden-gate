@@ -1,0 +1,218 @@
+{
+  "lineId": "phone_nate_059",
+  "speakerId": "partner",
+  "ttsContentHash": "698bdb67ebafe67c016da99a63e124057ba1d87e081c317a5f0e033e7eb242cd",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9fa262d91cd26db3f34ac7ee091ad41f7babfead5625936347e4f0d9a63400e4",
+    "listCostUsd": 0.00192,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:12:54.681Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Because",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 469,
+      "word": "Confederate",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1151,
+      "word": "sympathizers",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "owned",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "telescopes",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "too,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "Signal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "Corps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4561,
+      "word": "officers",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "used",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "two-ring",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6049,
+      "word": "cipher",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "discs",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6731,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "scramble",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7351,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7661,
+      "word": "letter—and",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8219,
+      "word": "whenever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8715,
+      "word": "Karl",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8963,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9149,
+      "word": "Fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9335,
+      "word": "rolled",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9707,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9831,
+      "word": "thick,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10141,
+      "word": "they",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10389,
+      "word": "switched",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10885,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11071,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11381,
+      "word": "same",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11629,
+      "word": "numeric",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12063,
+      "word": "code",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12311,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 12559,
+      "word": "paper",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12869,
+      "word": "telegraph",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13427,
+      "word": "strips!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13839,
+      "mouthShape": "REST"
+    }
+  ]
+}

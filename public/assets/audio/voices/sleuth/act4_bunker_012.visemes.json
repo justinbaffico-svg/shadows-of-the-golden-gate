@@ -1,0 +1,128 @@
+{
+  "lineId": "act4_bunker_012",
+  "speakerId": "sleuth",
+  "ttsContentHash": "726f76137eed087a3ca29c7035f92f5a63ce90331b4dff22b2be1c9531dd595f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a107b4e6124b10af63089619977a95bdbc2a4e97bc8775ffa90f045faf5fd6ee",
+    "listCostUsd": 0.00129125,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:02:39.054Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Heavy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 342,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 649,
+      "word": "key",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 833,
+      "word": "stamped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "'SIGNAL",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1693,
+      "word": "CORPS",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2000,
+      "word": "PLOTTING",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2491,
+      "word": "BUNKER—2C.'",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3043,
+      "word": "Let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3350,
+      "word": "see",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3534,
+      "word": "what",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3780,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3903,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4210,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4701,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4824,
+      "word": "hiding",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5192,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5560,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5744,
+      "word": "Battery",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6174,
+      "word": "map",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6358,
+      "word": "rack.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6644,
+      "mouthShape": "REST"
+    }
+  ]
+}

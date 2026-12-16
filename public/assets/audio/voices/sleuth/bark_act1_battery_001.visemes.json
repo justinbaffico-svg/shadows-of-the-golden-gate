@@ -1,0 +1,138 @@
+{
+  "lineId": "bark_act1_battery_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "832ad58ba009f049c593e00308bb0b17e594ef77e4118b33461c5933be6794d3",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "86204bc8a48bd62258af3a66f7473ca20f335f341c02333e1af5f9f543e40952",
+    "listCostUsd": 0.00129075,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-11-16T07:04:01.215Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Massive",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 469,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 717,
+      "word": "anchor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "bolts",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1771,
+      "word": "Endicott-era",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "disappearing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "gun",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "carriage—built",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "artillery",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "could",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "drop",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5863,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6049,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "sight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "concrete",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7351,
+      "word": "parapets",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7847,
+      "word": "between",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8281,
+      "word": "shots.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8631,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "lineId": "act2_dante_029",
+  "speakerId": "sleuth",
+  "ttsContentHash": "f198cc7ec214d52742c1513e92ab27741db536db7623e7dbe03946931634b249",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d3e52b12028b857c5c58f0b5c3a4f85b98b0398985c72aae2e8336cb58b250e4",
+    "listCostUsd": 0.0005945,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:58:24.171Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Give",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 278,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 400,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 582,
+      "word": "minutes—let",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1190,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1312,
+      "word": "ask",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1494,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1676,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1858,
+      "word": "more",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2101,
+      "word": "thing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2405,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2770,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2952,
+      "word": "next",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3195,
+      "word": "kettle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3560,
+      "word": "comes",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3864,
+      "word": "up.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4026,
+      "mouthShape": "REST"
+    }
+  ]
+}

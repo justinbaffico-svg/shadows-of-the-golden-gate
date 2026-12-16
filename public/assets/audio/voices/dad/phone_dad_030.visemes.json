@@ -1,0 +1,223 @@
+{
+  "lineId": "phone_dad_030",
+  "speakerId": "dad",
+  "ttsContentHash": "848eb46f70c38a148b975ecf8f5d43448ca0d4d6e4de1a61f6b14ae82e7ca2f0",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "8718655872b5dfc9562c64a1d8df50e72445d0424bdc0ae34a980b38a0288df2",
+    "listCostUsd": 0.0026555,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:12:35.001Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 355,
+      "word": "California",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 994,
+      "word": "Public",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1378,
+      "word": "Utilities",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1953,
+      "word": "Commission",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2592,
+      "word": "autonomous-carrier",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3679,
+      "word": "rules,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3999,
+      "word": "pedestrian",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4638,
+      "word": "faces",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4958,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5086,
+      "word": "RGB",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5278,
+      "word": "video",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5598,
+      "word": "blur",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5854,
+      "word": "automatically,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6685,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6877,
+      "word": "raw",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7069,
+      "word": "ring-buffer",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7708,
+      "word": "LiDAR",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8028,
+      "word": "overwrites",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8667,
+      "word": "after",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8987,
+      "word": "seventy-two",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9626,
+      "word": "hours",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9946,
+      "word": "unless",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10330,
+      "word": "preserved",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10905,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11225,
+      "word": "litigation",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11864,
+      "word": "hold.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12120,
+      "word": "Whoever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12567,
+      "word": "staged",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12951,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13207,
+      "word": "midnight",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13718,
+      "word": "break-in",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14165,
+      "word": "assumed",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14612,
+      "word": "fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 14804,
+      "word": "made",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 15060,
+      "word": "Steiner",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15507,
+      "word": "Street",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15891,
+      "word": "invisible—they",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16722,
+      "word": "forgot",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 17106,
+      "word": "physics!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 17593,
+      "mouthShape": "REST"
+    }
+  ]
+}

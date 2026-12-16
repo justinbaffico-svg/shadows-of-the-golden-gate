@@ -1,0 +1,153 @@
+{
+  "lineId": "bark_act4_palace_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "a2c128a3273d998a8c03e486c9c5304d042bdabf7d6e4f5e3d53ec82805db52b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b60329de139c364738e988027594ccf75d2b3326c86f6245d0b543afdcd1242c",
+    "listCostUsd": 0.0013875,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:06:29.412Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Six",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 221,
+      "word": "carbon-arc",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 779,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 965,
+      "word": "laser",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "projector",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1833,
+      "word": "mounts",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "aimed",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "lagoon,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "but",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "filter",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "wheels",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4561,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "empty.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "I'll",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "need",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5553,
+      "word": "Bernard",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5987,
+      "word": "Maybeck's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6545,
+      "word": "1915",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6793,
+      "word": "color",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "notes",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7413,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7599,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7909,
+      "word": "gobos.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8259,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "clueId": {
+      "type": "string",
+      "enum": [
+        "clue_eleanor_flight_letter",
+        "clue_smashed_case_plaque",
+        "clue_trident_cufflink_crest",
+        "clue_wayfarer_steiner_sighting",
+        "clue_knob_and_tube_wattage_tags",
+        "clue_hawthorne_family_portraits",
+        "clue_julian_salvage_pawn_receipt",
+        "clue_pythia_ai_archive_contract",
+        "clue_1864_ordnance_map_fragment",
+        "clue_wigwag_codeword_bastion",
+        "clue_scorched_1907_archive_scans",
+        "clue_automaton_cloned_voice_warning",
+        "clue_substation_lora_wiretap",
+        "clue_battery_azimuth_plaque",
+        "clue_foghorn_triangulation_bearing",
+        "clue_bastion_ring_tidal_coordinates",
+        "clue_sutro_1896_tide_table",
+        "clue_ada_vance_1907_diary",
+        "clue_1907_cutter_semaphore_coords",
+        "clue_1907_oracle_cam_tooth_ratios",
+        "clue_oracle_edge_ai_board_serial",
+        "clue_lidar_planted_cufflink_proof",
+        "clue_presidio_bunker_embezzlement_audit",
+        "clue_ais_marina_sdr_spoofer_log",
+        "clue_ship_watch_bells_cipher",
+        "clue_spectrogram_presidio_foghorn_signature",
+        "clue_maybeck_1915_color_notes",
+        "clue_pythia_tessa_conspiracy_emails",
+        "clue_weeping_maiden_plinth_inscriptions",
+        "clue_bay_shoal_radar_vectors",
+        "clue_1854_assay_specific_gravity_table",
+        "clue_alcatraz_triad_treasury_manifest"
+      ]
+    },
+    "definition": {
+      "type": "object",
+      "properties": {
+        "clueId": {
+          "type": "string",
+          "enum": [
+            "clue_eleanor_flight_letter",
+            "clue_smashed_case_plaque",
+            "clue_trident_cufflink_crest",
+            "clue_wayfarer_steiner_sighting",
+            "clue_knob_and_tube_wattage_tags",
+            "clue_hawthorne_family_portraits",
+            "clue_julian_salvage_pawn_receipt",
+            "clue_pythia_ai_archive_contract",
+            "clue_1864_ordnance_map_fragment",
+            "clue_wigwag_codeword_bastion",
+            "clue_scorched_1907_archive_scans",
+            "clue_automaton_cloned_voice_warning",
+            "clue_substation_lora_wiretap",
+            "clue_battery_azimuth_plaque",
+            "clue_foghorn_triangulation_bearing",
+            "clue_bastion_ring_tidal_coordinates",
+            "clue_sutro_1896_tide_table",
+            "clue_ada_vance_1907_diary",
+            "clue_1907_cutter_semaphore_coords",
+            "clue_1907_oracle_cam_tooth_ratios",
+            "clue_oracle_edge_ai_board_serial",
+            "clue_lidar_planted_cufflink_proof",
+            "clue_presidio_bunker_embezzlement_audit",
+            "clue_ais_marina_sdr_spoofer_log",
+            "clue_ship_watch_bells_cipher",
+            "clue_spectrogram_presidio_foghorn_signature",
+            "clue_maybeck_1915_color_notes",
+            "clue_pythia_tessa_conspiracy_emails",
+            "clue_weeping_maiden_plinth_inscriptions",
+            "clue_bay_shoal_radar_vectors",
+            "clue_1854_assay_specific_gravity_table",
+            "clue_alcatraz_triad_treasury_manifest"
+          ]
+        },
+        "clueType": {
+          "type": "string",
+          "enum": [
+            "physical_evidence",
+            "historical_document",
+            "cipher_solution",
+            "forensic_analysis",
+            "environmental_observation",
+            "digital_correspondence"
+          ]
+        },
+        "act": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "era": {
+          "type": "string",
+          "enum": [
+            "1907",
+            "2026"
+          ]
+        },
+        "sourceZoneId": {
+          "type": "string",
+          "enum": [
+            "zone_1a_parlor",
+            "zone_1b_turret_library",
+            "zone_1c_guest_bedroom",
+            "zone_1d_cellar_workshop",
+            "zone_1e_hidden_staircase",
+            "zone_2a_military_archive",
+            "zone_2b_battery_overlook",
+            "zone_2c_plotting_bunker",
+            "zone_3a_cable_turnaround",
+            "zone_3b_pier43_boardwalk",
+            "zone_3c_penny_arcade",
+            "zone_3d_chandlery_office",
+            "zone_3e_cable_sheave_vault",
+            "zone_4a_fort_courtyard",
+            "zone_4b_powder_magazine",
+            "zone_4c_barbette_roof",
+            "zone_4d_counterscarp_gallery",
+            "zone_5a1_lands_end_terrace",
+            "zone_5a2_sutro_baths_ruins",
+            "zone_5a3_basalt_sea_cave",
+            "zone_5b1_1907_ocean_parlor",
+            "zone_5b2_1907_camera_obscura",
+            "zone_5b3_1907_edison_dynamo",
+            "zone_6a_lagoon_pavilion",
+            "zone_6b_whispering_rotunda",
+            "zone_6c_sub_plinth_chamber",
+            "zone_7a_alcatraz_powerhouse",
+            "zone_7b_cellhouse_broadway",
+            "zone_7c_brick_citadel_vault"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "notebookSummary": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "clueId",
+        "clueType",
+        "act",
+        "era",
+        "sourceZoneId",
+        "title",
+        "notebookSummary"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "clueId",
+    "definition"
+  ],
+  "additionalProperties": false,
+  "$id": "https://shadows-golden-gate.local/schemas/clues.schema.json",
+  "title": "ClueContracts"
+}

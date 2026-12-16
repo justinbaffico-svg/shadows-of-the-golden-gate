@@ -1,0 +1,2584 @@
+{
+  "summary": {
+    "check": "A4",
+    "anchors": 34,
+    "dolly": 34,
+    "aimOnlyOrRefused": 0,
+    "target": 30,
+    "meetsTarget": true,
+    "mobileDolly": 34,
+    "classicDolly": 31,
+    "predictedA5": {
+      "rule": "device extent along the view's narrow axis (height on laptop, width on mobile portrait) >= 35 %, centre within 10 % on both axes",
+      "laptop": 34,
+      "mobile": 34
+    },
+    "inFront": {
+      "rule": "plan end eye within 35 degrees of the face normal",
+      "withNormal": 34,
+      "laptop": 34,
+      "mobile": 33
+    },
+    "camera": {
+      "fovDegrees": 62,
+      "near": 0.08,
+      "aspects": {
+        "laptop": 1.7777777777777777,
+        "mobile": 0.46208530805687204
+      }
+    },
+    "notDollying": []
+  },
+  "anchors": [
+    {
+      "puzzleId": "puzzle_01_victorian_fuse_box",
+      "hotspotId": "hotspot_1d_puzzle_01_victorian_fuse_box",
+      "zoneId": "zone_1d_cellar_workshop",
+      "focus": [
+        -2.1999999999999997,
+        -1.2500000000000002,
+        -2.1
+      ],
+      "boundsRadius": 0.736,
+      "stand": {
+        "feet": [
+          -2.042,
+          -2.698,
+          -1.546
+        ],
+        "eye": [
+          -2.042,
+          -1.078,
+          -1.546
+        ],
+        "yaw": 0.2775,
+        "pitch": -0.29,
+        "horizontalToHotspot": 0.563,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "cellar_fuse_box_wall",
+        "quarterTurns": 0,
+        "clearView": true,
+        "dolly": true
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 1.929,
+        "duration": 0.35,
+        "pathLength": 1.929,
+        "to": [
+          -3.882,
+          -1.25,
+          -2.1
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        -5.438,
+        -1.25,
+        -2.1
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.495,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.445,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_02_substation_sheave_tensioner",
+      "hotspotId": "hotspot_3e_puzzle_substation_sheave_tensioner",
+      "zoneId": "zone_3e_cable_sheave_vault",
+      "focus": [
+        10.7,
+        -1.5,
+        0
+      ],
+      "boundsRadius": 0.656,
+      "stand": {
+        "feet": [
+          11.054,
+          -2.998,
+          -0.23
+        ],
+        "eye": [
+          11.054,
+          -1.378,
+          -0.23
+        ],
+        "yaw": 2.1458,
+        "pitch": -0.2813,
+        "horizontalToHotspot": 0.6,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "node_3e_lora_wiretap_closeup",
+        "quarterTurns": 0,
+        "clearView": true,
+        "dolly": true
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 1.223,
+        "duration": 0.35,
+        "pathLength": 1.223,
+        "to": [
+          11.088,
+          -1.5,
+          -1.447
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        10.7,
+        -0.754,
+        -2.785
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 15,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.422,
+            "centreX": 0.011,
+            "centreY": 0,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 15,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.58,
+            "centreX": 0,
+            "centreY": 0.003,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_03_cable_car_bell_rhythm",
+      "hotspotId": "hotspot_3a_puzzle_cable_bell_rhythm",
+      "zoneId": "zone_3a_cable_turnaround",
+      "focus": [
+        3.7,
+        1.5,
+        -0.7
+      ],
+      "boundsRadius": 0.611,
+      "stand": {
+        "feet": [
+          3.7,
+          0.002,
+          -0.1
+        ],
+        "eye": [
+          3.7,
+          1.622,
+          -0.1
+        ],
+        "yaw": 0,
+        "pitch": -0.2006,
+        "horizontalToHotspot": 0.6,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "node_3a_gripman_kiosk",
+        "quarterTurns": 0,
+        "clearView": true,
+        "dolly": true
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 0.805,
+        "duration": 0.35,
+        "pathLength": 0.805,
+        "to": [
+          3.7,
+          1.5,
+          0.696
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        3.7,
+        1.5,
+        1.988
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.477,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.469,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_04_1907_edison_dynamo_balancer",
+      "hotspotId": "hotspot_5b3_edison_dynamo_puzzle",
+      "zoneId": "zone_5b3_1907_edison_dynamo",
+      "focus": [
+        31.3,
+        13.8,
+        -1.1
+      ],
+      "boundsRadius": 0.898,
+      "stand": {
+        "feet": [
+          31.118,
+          12.322,
+          -0.546
+        ],
+        "eye": [
+          31.118,
+          13.942,
+          -0.546
+        ],
+        "yaw": -0.3174,
+        "pitch": -0.2387,
+        "horizontalToHotspot": 0.56,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "node_5b3_marble_switchboard",
+        "quarterTurns": 0,
+        "clearView": true,
+        "dolly": true
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 1.955,
+        "duration": 0.35,
+        "pathLength": 1.955,
+        "to": [
+          29.248,
+          13.8,
+          -1.1
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        27.35,
+        13.8,
+        -1.1
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.406,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.547,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_04_1907_edison_dynamo_balancer",
+      "hotspotId": "hotspot_5b2_pneumatic_hoist_receiver",
+      "zoneId": "zone_5b2_1907_camera_obscura",
+      "focus": [
+        -7.050000000000001,
+        27.75,
+        0.96
+      ],
+      "boundsRadius": 0.569,
+      "stand": {
+        "feet": [
+          -7.604,
+          26.362,
+          0.902
+        ],
+        "eye": [
+          -7.604,
+          27.982,
+          0.902
+        ],
+        "yaw": -1.6749,
+        "pitch": -0.3944,
+        "horizontalToHotspot": 0.557,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "node_5b2_pneumatic_receiver_desk",
+        "quarterTurns": -1,
+        "clearView": true,
+        "dolly": true
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 0.783,
+        "duration": 0.35,
+        "pathLength": 0.783,
+        "to": [
+          -8.35,
+          27.75,
+          0.96
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        -9.553,
+        27.75,
+        0.96
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.448,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.504,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_05_keynote_rgb_searchlight",
+      "hotspotId": "hotspot_6a_puzzle_05_rgb_searchlight",
+      "zoneId": "zone_6a_lagoon_pavilion",
+      "focus": [
+        -5.65,
+        2,
+        2.9
+      ],
+      "boundsRadius": 1.06,
+      "stand": {
+        "feet": [
+          -5.9,
+          0.002,
+          1.148
+        ],
+        "eye": [
+          -5.9,
+          1.622,
+          1.148
+        ],
+        "yaw": -2.9999,
+        "pitch": 0.2104,
+        "horizontalToHotspot": 0.752,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "node_6a_searchlight_console",
+        "quarterTurns": 0,
+        "clearView": true,
+        "dolly": true
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 4.198,
+        "duration": 1.019,
+        "pathLength": 6.116,
+        "to": [
+          -5.65,
+          2,
+          5.322
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        -5.65,
+        2,
+        7.562
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.412,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.541,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_06_alcatraz_powerhouse_manifold",
+      "hotspotId": "hotspot_7a_puzzle_06_powerhouse_manifold",
+      "zoneId": "zone_7a_alcatraz_powerhouse",
+      "focus": [
+        0.8,
+        1.65,
+        -5.1
+      ],
+      "boundsRadius": 0.898,
+      "stand": {
+        "feet": [
+          0.8,
+          0.002,
+          -4.7
+        ],
+        "eye": [
+          0.8,
+          1.622,
+          -4.7
+        ],
+        "yaw": 0,
+        "pitch": 0.0699,
+        "horizontalToHotspot": 0.6,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "node_7a_switchgear_hall",
+        "quarterTurns": 0,
+        "clearView": true,
+        "dolly": true
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 1.651,
+        "duration": 0.35,
+        "pathLength": 1.651,
+        "to": [
+          0.8,
+          1.507,
+          -3.053
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        0.8,
+        1.374,
+        -1.16
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 4,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.405,
+            "centreX": 0,
+            "centreY": 0.003,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 4,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.552,
+            "centreX": 0,
+            "centreY": 0.001,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_06_alcatraz_powerhouse_manifold",
+      "hotspotId": "hotspot_7b_utility_powerhouse_relay",
+      "zoneId": "zone_7b_cellhouse_broadway",
+      "focus": [
+        -29.349999999999998,
+        10.3,
+        -59.800000000000004
+      ],
+      "boundsRadius": 0.611,
+      "stand": {
+        "feet": [
+          -29.13,
+          9.002,
+          -60.754
+        ],
+        "eye": [
+          -29.13,
+          10.622,
+          -60.754
+        ],
+        "yaw": 2.9146,
+        "pitch": -0.3176,
+        "horizontalToHotspot": 0.6,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "node_7b_utility_cutoff_niche",
+        "quarterTurns": 0,
+        "clearView": true,
+        "dolly": true
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 1.905,
+        "duration": 0.35,
+        "pathLength": 1.905,
+        "to": [
+          -30.746,
+          10.3,
+          -59.8
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        -32.038,
+        10.3,
+        -59.8
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.477,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.469,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_07_presidio_wigwag_cipher",
+      "hotspotId": "hotspot_2a_puzzle_07_presidio_wigwag_cipher",
+      "zoneId": "zone_2a_military_archive",
+      "focus": [
+        4.199999999999999,
+        13.549999999999999,
+        50.5
+      ],
+      "boundsRadius": 0.813,
+      "stand": {
+        "feet": [
+          3.198,
+          12.542,
+          50.5
+        ],
+        "eye": [
+          3.198,
+          14.162,
+          50.5
+        ],
+        "yaw": -1.5708,
+        "pitch": -0.5483,
+        "horizontalToHotspot": 0.902,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "node_2a_telegraph_exhibit_view",
+        "quarterTurns": 0,
+        "clearView": true,
+        "dolly": true
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 0.915,
+        "duration": 0.35,
+        "pathLength": 0.915,
+        "to": [
+          3.139,
+          15.075,
+          50.5
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        1.148,
+        15.414,
+        50.5
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.448,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 23.8,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.534,
+            "centreX": 0,
+            "centreY": 0.006,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_08_foghorn_acoustic_rangefinder",
+      "hotspotId": "hotspot_4c_puzzle_foghorn_rangefinder",
+      "zoneId": "zone_4c_barbette_roof",
+      "focus": [
+        -5.1,
+        12.9,
+        -23.499999999999996
+      ],
+      "boundsRadius": 0.732,
+      "stand": {
+        "feet": [
+          -5.1,
+          10.802,
+          -22.469
+        ],
+        "eye": [
+          -5.1,
+          12.422,
+          -22.469
+        ],
+        "yaw": 0,
+        "pitch": 0.434,
+        "horizontalToHotspot": 0.831,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "node_4c_foghorn_parapet_west",
+        "quarterTurns": 0,
+        "clearView": true,
+        "dolly": true
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 0.799,
+        "duration": 0.35,
+        "pathLength": 0.799,
+        "to": [
+          -5.1,
+          12.9,
+          -21.828
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        -5.1,
+        12.9,
+        -20.282
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.448,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.504,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_09_columbiad_cannon_sight",
+      "hotspotId": "hotspot_4c_puzzle_columbiad_cannon_sight",
+      "zoneId": "zone_4c_barbette_roof",
+      "focus": [
+        1,
+        12.4,
+        -19.799999999999997
+      ],
+      "boundsRadius": 1.024,
+      "stand": {
+        "feet": [
+          1,
+          10.802,
+          -18.635
+        ],
+        "eye": [
+          1,
+          12.422,
+          -18.635
+        ],
+        "yaw": 0,
+        "pitch": -0.0189,
+        "horizontalToHotspot": 1.164,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "node_4c_columbiad_breech_sight",
+        "quarterTurns": 0,
+        "clearView": true,
+        "dolly": true
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 1.174,
+        "duration": 0.35,
+        "pathLength": 1.174,
+        "to": [
+          1,
+          12.444,
+          -17.462
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        1,
+        12.485,
+        -15.299
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 1.1,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.391,
+            "centreX": 0,
+            "centreY": 0.001,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 1.1,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.561,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_09_columbiad_cannon_sight",
+      "hotspotId": "hotspot_4a_puzzle_columbiad_boresight_target",
+      "zoneId": "zone_4a_fort_courtyard",
+      "focus": [
+        -5.6,
+        1.45,
+        -11.05
+      ],
+      "boundsRadius": 0.736,
+      "stand": {
+        "feet": [
+          -5.6,
+          0.002,
+          -9.9
+        ],
+        "eye": [
+          -5.6,
+          1.622,
+          -9.9
+        ],
+        "yaw": 0,
+        "pitch": -0.1485,
+        "horizontalToHotspot": 0.6,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "node_4a_counterscarp_ashlar_wall",
+        "quarterTurns": 0,
+        "clearView": true,
+        "dolly": true
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 0.519,
+        "duration": 0.35,
+        "pathLength": 0.519,
+        "to": [
+          -5.6,
+          1.699,
+          -9.386
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        -5.6,
+        1.929,
+        -7.847
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 8.5,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.49,
+            "centreX": 0,
+            "centreY": 0.011,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 8.5,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.455,
+            "centreX": 0,
+            "centreY": 0.003,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_09_columbiad_cannon_sight",
+      "hotspotId": "hotspot_4d_puzzle_counterscarp_trunnion_latch",
+      "zoneId": "zone_4d_counterscarp_gallery",
+      "focus": [
+        -5.6,
+        1.25,
+        -12.020000000000001
+      ],
+      "boundsRadius": 0.898,
+      "stand": {
+        "feet": [
+          -6.536,
+          0.002,
+          -12.568
+        ],
+        "eye": [
+          -6.536,
+          1.622,
+          -12.568
+        ],
+        "yaw": -2.1004,
+        "pitch": -0.3304,
+        "horizontalToHotspot": 0.555,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "node_4d_gallery_north_passage",
+        "quarterTurns": 2,
+        "clearView": false,
+        "dolly": false
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 1.81,
+        "duration": 0.35,
+        "pathLength": 1.81,
+        "to": [
+          -5.6,
+          1.25,
+          -14.072
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        -5.6,
+        1.25,
+        -15.97
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.487,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.456,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_10_powder_magazine_escape",
+      "hotspotId": "hotspot_4b_puzzle_magazine_escape",
+      "zoneId": "zone_4b_powder_magazine",
+      "focus": [
+        0.3,
+        5.500000000000001,
+        -20.6
+      ],
+      "boundsRadius": 0.898,
+      "stand": {
+        "feet": [
+          0.724,
+          3.602,
+          -20.576
+        ],
+        "eye": [
+          0.724,
+          5.222,
+          -20.576
+        ],
+        "yaw": 1.5137,
+        "pitch": 0.5793,
+        "horizontalToHotspot": 0.6,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "node_4b_magazine_iron_grate",
+        "quarterTurns": 0,
+        "clearView": true,
+        "dolly": true
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 2.09,
+        "duration": 0.35,
+        "pathLength": 2.09,
+        "to": [
+          0.3,
+          5.5,
+          -18.548
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        0.3,
+        5.5,
+        -16.65
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.406,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.547,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_11_1907_camera_obscura_alignment",
+      "hotspotId": "hotspot_5b2_camera_obscura_puzzle",
+      "zoneId": "zone_5b2_1907_camera_obscura",
+      "focus": [
+        -10.000000000000002,
+        27.45,
+        -0.8999999999999999
+      ],
+      "boundsRadius": 1.057,
+      "stand": {
+        "feet": [
+          -8.276,
+          26.362,
+          -0.716
+        ],
+        "eye": [
+          -8.276,
+          27.982,
+          -0.716
+        ],
+        "yaw": 1.4643,
+        "pitch": -0.2977,
+        "horizontalToHotspot": 0.6,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "node_5b2_projection_table_south",
+        "quarterTurns": 0,
+        "clearView": true,
+        "dolly": true
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 1.49,
+        "duration": 0.35,
+        "pathLength": 1.49,
+        "to": [
+          -8.653,
+          29.372,
+          -0.331
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        -6.409,
+        28.813,
+        1.719
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 9.1,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.531,
+            "centreX": 0.007,
+            "centreY": 0.01,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 35.7,
+          "inFront": false,
+          "a5": {
+            "axis": "width",
+            "fill": 0.548,
+            "centreX": 0.006,
+            "centreY": 0.008,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_12_whispering_rotunda_resonance",
+      "hotspotId": "hotspot_6b_puzzle_12_rotunda_resonance",
+      "zoneId": "zone_6b_whispering_rotunda",
+      "focus": [
+        -30.78,
+        0.75,
+        -33.78
+      ],
+      "boundsRadius": 0.575,
+      "stand": {
+        "feet": [
+          -30.797,
+          0.302,
+          -34.862
+        ],
+        "eye": [
+          -30.797,
+          1.922,
+          -34.862
+        ],
+        "yaw": -3.126,
+        "pitch": -0.8252,
+        "horizontalToHotspot": 0.82,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "node_6b_northeast_focal_plinth",
+        "quarterTurns": -1,
+        "clearView": true,
+        "dolly": true
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 2.512,
+        "duration": 0.445,
+        "pathLength": 2.667,
+        "to": [
+          -29.851,
+          0.75,
+          -32.851
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        -28.992,
+        0.75,
+        -31.992
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.38,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.57,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_13_assay_balance_triad_vault",
+      "hotspotId": "hotspot_7c_puzzle_13_assay_triad_vault",
+      "zoneId": "zone_7c_brick_citadel_vault",
+      "focus": [
+        -29.4,
+        5.1000000000000005,
+        -84
+      ],
+      "boundsRadius": 0.774,
+      "stand": {
+        "feet": [
+          -29.4,
+          3.502,
+          -82.998
+        ],
+        "eye": [
+          -29.4,
+          5.122,
+          -82.998
+        ],
+        "yaw": 0,
+        "pitch": -0.022,
+        "horizontalToHotspot": 1.002,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "node_7c_columbiad_triad_door",
+        "quarterTurns": -1,
+        "clearView": true,
+        "dolly": true
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 0.765,
+        "duration": 0.35,
+        "pathLength": 0.765,
+        "to": [
+          -29.4,
+          5.139,
+          -82.233
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        -29.4,
+        5.175,
+        -80.599
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 1.3,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.424,
+            "centreX": 0,
+            "centreY": 0.001,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 1.3,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.531,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_14_pier43_chowder_matcha_rush",
+      "hotspotId": "hotspot_3b_puzzle_chowder_matcha_rush",
+      "zoneId": "zone_3b_pier43_boardwalk",
+      "focus": [
+        -5.5,
+        1.45,
+        -18.78
+      ],
+      "boundsRadius": 0.774,
+      "stand": {
+        "feet": [
+          -5.5,
+          0.002,
+          -18.578
+        ],
+        "eye": [
+          -5.5,
+          1.622,
+          -18.578
+        ],
+        "yaw": 0,
+        "pitch": -0.7051,
+        "horizontalToHotspot": 1.022,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "node_3b_chowder_matcha_counter",
+        "quarterTurns": 0,
+        "clearView": true,
+        "dolly": true
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 1.574,
+        "duration": 0.35,
+        "pathLength": 1.574,
+        "to": [
+          -5.5,
+          1.45,
+          -17.013
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        -5.5,
+        1.45,
+        -15.378
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.471,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.476,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_15_stained_glass_transom",
+      "hotspotId": "hotspot_1d_puzzle_15_stained_glass_transom",
+      "zoneId": "zone_1d_cellar_workshop",
+      "focus": [
+        -7.14,
+        -1.6500000000000001,
+        -1
+      ],
+      "boundsRadius": 0.656,
+      "stand": {
+        "feet": [
+          -6.063,
+          -2.698,
+          -1
+        ],
+        "eye": [
+          -6.063,
+          -1.078,
+          -1
+        ],
+        "yaw": 1.5708,
+        "pitch": -0.4882,
+        "horizontalToHotspot": 1.077,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "cellar_stained_glass_table",
+        "quarterTurns": 0,
+        "clearView": true,
+        "dolly": false
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 0.413,
+        "duration": 0.35,
+        "pathLength": 0.413,
+        "to": [
+          -5.694,
+          -1.262,
+          -1
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        -4.355,
+        -0.903,
+        -1
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.389,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.562,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_16_gas_sconce_dumbwaiter_passage",
+      "hotspotId": "hotspot_1a_puzzle_16_gas_sconce_dumbwaiter_passage",
+      "zoneId": "zone_1a_parlor",
+      "focus": [
+        -4.18,
+        2.2,
+        -3.5
+      ],
+      "boundsRadius": 1.428,
+      "stand": {
+        "feet": [
+          -3.6,
+          0.002,
+          -1.75
+        ],
+        "eye": [
+          -3.6,
+          1.622,
+          -1.75
+        ],
+        "yaw": 0.32,
+        "pitch": 0.3038,
+        "horizontalToHotspot": 0.6,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "parlor_wainscot_sconces",
+        "quarterTurns": 0,
+        "clearView": true,
+        "dolly": true
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 3.255,
+        "duration": 0.542,
+        "pathLength": 3.255,
+        "to": [
+          -0.917,
+          2.2,
+          -3.5
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        2.101,
+        2.2,
+        -3.5
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.485,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.459,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_16_gas_sconce_dumbwaiter_passage",
+      "hotspotId": "hotspot_1d_puzzle_16_dumbwaiter_car",
+      "zoneId": "zone_1d_cellar_workshop",
+      "focus": [
+        -8.14,
+        -1.7000000000000002,
+        -2.3
+      ],
+      "boundsRadius": 0.936,
+      "stand": {
+        "feet": [
+          -8.914,
+          -2.698,
+          -2.476
+        ],
+        "eye": [
+          -8.914,
+          -1.078,
+          -2.476
+        ],
+        "yaw": -1.794,
+        "pitch": -0.6645,
+        "horizontalToHotspot": 0.6,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "cellar_dumbwaiter_hoist",
+        "quarterTurns": 1,
+        "clearView": true,
+        "dolly": true
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 2.518,
+        "duration": 0.42,
+        "pathLength": 2.518,
+        "to": [
+          -8.14,
+          -1.7,
+          -0.162
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        -8.14,
+        -1.7,
+        1.816
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.467,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.481,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_17_sutro_tide_sluice_wheel",
+      "hotspotId": "hotspot_5a2_sutro_sluice_puzzle",
+      "zoneId": "zone_5a2_sutro_baths_ruins",
+      "focus": [
+        34.4,
+        1.4,
+        -24.2
+      ],
+      "boundsRadius": 0.813,
+      "stand": {
+        "feet": [
+          34.4,
+          0.002,
+          -23.6
+        ],
+        "eye": [
+          34.4,
+          1.622,
+          -23.6
+        ],
+        "yaw": 0,
+        "pitch": -0.3544,
+        "horizontalToHotspot": 0.6,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "node_5a2_sluice_gate_3",
+        "quarterTurns": 0,
+        "clearView": true,
+        "dolly": true
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 1.965,
+        "duration": 0.35,
+        "pathLength": 1.965,
+        "to": [
+          36.257,
+          1.4,
+          -24.2
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        37.976,
+        1.4,
+        -24.2
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.448,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.504,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_17_sutro_tide_sluice_wheel",
+      "hotspotId": "hotspot_5a3_sutro_sluice_drain_channel",
+      "zoneId": "zone_5a3_basalt_sea_cave",
+      "focus": [
+        49.6,
+        -0.8,
+        -25.2
+      ],
+      "boundsRadius": 0.943,
+      "stand": {
+        "feet": [
+          49.6,
+          -0.358,
+          -23.6
+        ],
+        "eye": [
+          49.6,
+          1.262,
+          -23.6
+        ],
+        "yaw": 0,
+        "pitch": -0.9109,
+        "horizontalToHotspot": 0.6,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "node_5a3_tidal_channel_walkway",
+        "quarterTurns": 2,
+        "clearView": true,
+        "dolly": true
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 0.456,
+        "duration": 0.35,
+        "pathLength": 0.456,
+        "to": [
+          49.6,
+          0.902,
+          -23.879
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        49.6,
+        2.477,
+        -22.658
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 7.8,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.383,
+            "centreX": 0,
+            "centreY": 0.006,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 7.8,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.574,
+            "centreX": 0,
+            "centreY": 0.002,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_18_hacked_golden_gate_oracle",
+      "hotspotId": "hotspot_3c_puzzle_hacked_golden_gate_oracle",
+      "zoneId": "zone_3c_penny_arcade",
+      "focus": [
+        -22.05,
+        1.0999999999999999,
+        -18.7
+      ],
+      "boundsRadius": 0.774,
+      "stand": {
+        "feet": [
+          -21.848,
+          0.152,
+          -18.053
+        ],
+        "eye": [
+          -21.848,
+          1.772,
+          -18.053
+        ],
+        "yaw": 0.3029,
+        "pitch": -0.7813,
+        "horizontalToHotspot": 0.736,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "node_3c_oracle_apron_closeup",
+        "quarterTurns": 0,
+        "clearView": true,
+        "dolly": true
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 1.822,
+        "duration": 0.35,
+        "pathLength": 1.822,
+        "to": [
+          -20.283,
+          1.1,
+          -18.7
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        -18.648,
+        1.1,
+        -18.7
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.471,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.476,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_18_hacked_golden_gate_oracle",
+      "hotspotId": "hotspot_5b1_oracle_1907_escapement",
+      "zoneId": "zone_5b1_1907_ocean_parlor",
+      "focus": [
+        5.9,
+        18.099999999999998,
+        -3.15
+      ],
+      "boundsRadius": 0.898,
+      "stand": {
+        "feet": [
+          5.9,
+          17.002,
+          -2.52
+        ],
+        "eye": [
+          5.9,
+          18.622,
+          -2.52
+        ],
+        "yaw": 0,
+        "pitch": -0.6919,
+        "horizontalToHotspot": 0.6,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "node_5b1_oracle_alcove",
+        "quarterTurns": -1,
+        "clearView": true,
+        "dolly": false
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 1.514,
+        "duration": 0.35,
+        "pathLength": 1.514,
+        "to": [
+          5.9,
+          18.1,
+          -1.098
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        5.9,
+        18.1,
+        0.8
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.487,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.456,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_19_ais_transponder_spoof_trace",
+      "hotspotId": "hotspot_3d_puzzle_ais_spoof_trace",
+      "zoneId": "zone_3d_chandlery_office",
+      "focus": [
+        19.6,
+        1.55,
+        -17
+      ],
+      "boundsRadius": 1.06,
+      "stand": {
+        "feet": [
+          18.473,
+          0.502,
+          -17.35
+        ],
+        "eye": [
+          18.473,
+          2.122,
+          -17.35
+        ],
+        "yaw": -1.8719,
+        "pitch": -0.4513,
+        "horizontalToHotspot": 1.027,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "node_3d_ship_telegraphs_west",
+        "quarterTurns": 2,
+        "clearView": true,
+        "dolly": true
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 1.488,
+        "duration": 0.35,
+        "pathLength": 1.488,
+        "to": [
+          18.363,
+          3.605,
+          -17.331
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        15.593,
+        3.584,
+        -18.244
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 7.9,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.56,
+            "centreX": 0.005,
+            "centreY": 0.008,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 34.4,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.58,
+            "centreX": 0.012,
+            "centreY": 0.013,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_20_wayfarer_lidar_forensics",
+      "hotspotId": "hotspot_1c_puzzle_20_wayfarer_lidar_forensics",
+      "zoneId": "zone_1c_guest_bedroom",
+      "focus": [
+        6.38,
+        5,
+        6.99
+      ],
+      "boundsRadius": 0.265,
+      "stand": {
+        "feet": [
+          7.342,
+          3.962,
+          7.09
+        ],
+        "eye": [
+          7.342,
+          5.582,
+          7.09
+        ],
+        "yaw": 1.4672,
+        "pitch": -0.5417,
+        "horizontalToHotspot": 0.852,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "bedroom_forensics_workbench",
+        "quarterTurns": 0,
+        "clearView": true,
+        "dolly": true
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 1.675,
+        "duration": 0.35,
+        "pathLength": 1.675,
+        "to": [
+          5.775,
+          5,
+          6.99
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        5.214,
+        5,
+        6.99
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.412,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.541,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_21_clipper_ship_safe",
+      "hotspotId": "hotspot_3d_puzzle_clipper_ship_safe",
+      "zoneId": "zone_3d_chandlery_office",
+      "focus": [
+        24.849999999999998,
+        2.15,
+        -15
+      ],
+      "boundsRadius": 0.732,
+      "stand": {
+        "feet": [
+          24.828,
+          0.502,
+          -14.246
+        ],
+        "eye": [
+          24.828,
+          2.122,
+          -14.246
+        ],
+        "yaw": -0.0293,
+        "pitch": 0.0371,
+        "horizontalToHotspot": 0.555,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "node_3d_wall_safe_closeup",
+        "quarterTurns": 0,
+        "clearView": true,
+        "dolly": true
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 1.814,
+        "duration": 0.35,
+        "pathLength": 1.814,
+        "to": [
+          23.178,
+          2.15,
+          -15
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        21.632,
+        2.15,
+        -15
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.448,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.504,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_22_deepfake_foghorn_spectrogram",
+      "hotspotId": "hotspot_1c_puzzle_22_deepfake_foghorn_spectrogram",
+      "zoneId": "zone_1c_guest_bedroom",
+      "focus": [
+        6.38,
+        5,
+        6.989999999999999
+      ],
+      "boundsRadius": 0.265,
+      "stand": {
+        "feet": [
+          6.49,
+          3.962,
+          8.517
+        ],
+        "eye": [
+          6.49,
+          5.582,
+          8.517
+        ],
+        "yaw": 0.0719,
+        "pitch": -0.3633,
+        "horizontalToHotspot": 0.627,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "bedroom_forensics_workbench",
+        "quarterTurns": 0,
+        "clearView": true,
+        "dolly": true
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 1.784,
+        "duration": 0.35,
+        "pathLength": 1.784,
+        "to": [
+          5.775,
+          5,
+          6.99
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        5.214,
+        5,
+        6.99
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.412,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.541,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_22_deepfake_foghorn_spectrogram",
+      "hotspotId": "hotspot_2b_puzzle_22_foghorn_reference_post",
+      "zoneId": "zone_2b_battery_overlook",
+      "focus": [
+        -1.25,
+        16.15,
+        -4.1
+      ],
+      "boundsRadius": 0.53,
+      "stand": {
+        "feet": [
+          -1.25,
+          14.702,
+          -3.5
+        ],
+        "eye": [
+          -1.25,
+          16.322,
+          -3.5
+        ],
+        "yaw": 0,
+        "pitch": -0.2792,
+        "horizontalToHotspot": 0.6,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "node_2b_azimuth_parapet",
+        "quarterTurns": 0,
+        "clearView": true,
+        "dolly": true
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 0.635,
+        "duration": 0.35,
+        "pathLength": 0.635,
+        "to": [
+          -1.25,
+          16.15,
+          -2.889
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        -1.25,
+        16.15,
+        -1.769
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.481,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.463,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_23_pythia_tensor_firewall",
+      "hotspotId": "hotspot_6a_puzzle_23_tensor_firewall",
+      "zoneId": "zone_6a_lagoon_pavilion",
+      "focus": [
+        9.3,
+        1.3,
+        -2.8499999999999996
+      ],
+      "boundsRadius": 1.185,
+      "stand": {
+        "feet": [
+          9.3,
+          0.002,
+          -4.952
+        ],
+        "eye": [
+          9.3,
+          1.622,
+          -4.952
+        ],
+        "yaw": -3.1416,
+        "pitch": -0.152,
+        "horizontalToHotspot": 0.852,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "node_6a_vip_backstage_rack",
+        "quarterTurns": 0,
+        "clearView": true,
+        "dolly": true
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 4.821,
+        "duration": 1.155,
+        "pathLength": 6.933,
+        "to": [
+          9.3,
+          1.3,
+          -0.142
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        9.3,
+        1.3,
+        2.363
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.4,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.553,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_24_midnight_bay_radar_navigation",
+      "hotspotId": "hotspot_3b_puzzle_midnight_radar_launch",
+      "zoneId": "zone_3b_pier43_boardwalk",
+      "focus": [
+        8.26,
+        0.96,
+        -27.439999999999998
+      ],
+      "boundsRadius": 0.855,
+      "stand": {
+        "feet": [
+          8.2,
+          0.002,
+          -26.1
+        ],
+        "eye": [
+          8.2,
+          1.622,
+          -26.1
+        ],
+        "yaw": -0.0447,
+        "pitch": -0.4585,
+        "horizontalToHotspot": 0.6,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "node_3b_alcatraz_telescope_rail",
+        "quarterTurns": 0,
+        "clearView": true,
+        "dolly": true
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 0.904,
+        "duration": 0.35,
+        "pathLength": 0.904,
+        "to": [
+          8.26,
+          0.96,
+          -25.487
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        8.26,
+        0.96,
+        -23.681
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.469,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.479,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_24_midnight_bay_radar_navigation",
+      "hotspotId": "hotspot_3e_puzzle_midnight_radar_navigation",
+      "zoneId": "zone_3e_cable_sheave_vault",
+      "focus": [
+        17.52,
+        -2.09,
+        -9.2
+      ],
+      "boundsRadius": 0.409,
+      "stand": {
+        "feet": [
+          16.246,
+          -2.998,
+          -9.43
+        ],
+        "eye": [
+          16.246,
+          -1.378,
+          -9.43
+        ],
+        "yaw": -1.7491,
+        "pitch": -0.5027,
+        "horizontalToHotspot": 0.6,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "node_3e_tidal_slip_mooring",
+        "quarterTurns": 0,
+        "clearView": true,
+        "dolly": true
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 1.949,
+        "duration": 0.35,
+        "pathLength": 2.038,
+        "to": [
+          18.18,
+          -1.43,
+          -9.2
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        18.791,
+        -0.819,
+        -9.2
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.401,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.551,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "puzzle_24_midnight_bay_radar_navigation",
+      "hotspotId": "hotspot_7a_puzzle_24_radar_crossing",
+      "zoneId": "zone_7a_alcatraz_powerhouse",
+      "focus": [
+        4.5,
+        1.15,
+        10
+      ],
+      "boundsRadius": 0.732,
+      "stand": {
+        "feet": [
+          4.73,
+          0.002,
+          10.548
+        ],
+        "eye": [
+          4.73,
+          1.622,
+          10.548
+        ],
+        "yaw": 0.3968,
+        "pitch": -0.6714,
+        "horizontalToHotspot": 0.594,
+        "withinInteractionRadius": true,
+        "inSpawnComponent": true
+      },
+      "classic": {
+        "nodeId": "node_7a_radar_helm",
+        "quarterTurns": 2,
+        "clearView": true,
+        "dolly": true
+      },
+      "plan": {
+        "dolly": true,
+        "eyeMove": 2.281,
+        "duration": 0.38,
+        "pathLength": 2.281,
+        "to": [
+          4.5,
+          1.15,
+          8.328
+        ]
+      },
+      "mobileDolly": true,
+      "mobileTo": [
+        4.5,
+        1.15,
+        6.782
+      ],
+      "framing": {
+        "laptop": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "height",
+            "fill": 0.448,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        },
+        "mobile": {
+          "offNormalDegrees": 0,
+          "inFront": true,
+          "a5": {
+            "axis": "width",
+            "fill": 0.504,
+            "centreX": 0,
+            "centreY": 0,
+            "pass": true
+          }
+        }
+      }
+    }
+  ]
+}

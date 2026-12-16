@@ -1,0 +1,148 @@
+{
+  "lineId": "phone_brothers_023",
+  "speakerId": "sleuth",
+  "ttsContentHash": "d68d9ee888cb1b4a1ddd9974871276b4a97fb2087aef1e91bc6a8ba9247de049",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "558c37f74e29fa61f3e2fa7e61ee1404fada1fbddc17f83ec01e5d253cadf11d",
+    "listCostUsd": 0.001445,
+    "truePeakDbtp": -4.2,
+    "synthesizedAtIso": "2026-11-16T07:07:02.044Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Someone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 465,
+      "word": "left",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 711,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 834,
+      "word": "sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1325,
+      "word": "silver",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1693,
+      "word": "1998",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1939,
+      "word": "Castellano",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2553,
+      "word": "Bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2737,
+      "word": "Shipping",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3228,
+      "word": "cufflink",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3719,
+      "word": "beside",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4087,
+      "word": "Prof.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4333,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4763,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5438,
+      "word": "smashed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5868,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6175,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6359,
+      "word": "case—is",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6727,
+      "word": "Dante",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7034,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7280,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7403,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7587,
+      "word": "family",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7955,
+      "word": "smuggling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8507,
+      "word": "business?",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9038,
+      "mouthShape": "REST"
+    }
+  ]
+}

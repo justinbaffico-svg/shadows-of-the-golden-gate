@@ -1,0 +1,158 @@
+{
+  "lineId": "bark_act1_battery_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "1a0802eed6db3cfadc10f1c194c287253e536d87cf70034061b2a13aac17981a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "64e32fe6e77e0ecf995c401ccb423cabbbf1eaee5c599cde80d111ce24960fe1",
+    "listCostUsd": 0.00122025,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:04:05.695Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "That",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 283,
+      "word": "cypress",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 717,
+      "word": "switchback",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "drops",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "Point's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "sally",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "port,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "though",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "without",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4561,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4685,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4995,
+      "word": "Sterling's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "casemate",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "clearance",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6669,
+      "word": "pass,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6917,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "upper",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7413,
+      "word": "gun",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7599,
+      "word": "tiers",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7909,
+      "word": "will",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8157,
+      "word": "be",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8281,
+      "word": "locked",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8653,
+      "word": "tight.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9003,
+      "mouthShape": "REST"
+    }
+  ]
+}

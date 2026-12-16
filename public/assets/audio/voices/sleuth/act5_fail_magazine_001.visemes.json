@@ -1,0 +1,148 @@
+{
+  "lineId": "act5_fail_magazine_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "e5f5fc1c6084ebc170862efdebc73d391faf0dfda806a8f378e68460f28f6918",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "1ba76525497ba6e05d768a9189808d08bf11a949164671862b16a9d9a692c063",
+    "listCostUsd": 0.00129625,
+    "truePeakDbtp": -3.3,
+    "synthesizedAtIso": "2026-11-16T07:03:56.426Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "No,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 149,
+      "word": "no,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 263,
+      "word": "no—the",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 547,
+      "word": "copper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 888,
+      "word": "wire",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1116,
+      "word": "slipped!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1514,
+      "word": "That",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1742,
+      "word": "cast-iron",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2197,
+      "word": "shot",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2425,
+      "word": "canister",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2880,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3108,
+      "word": "crashed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3506,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3961,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4360,
+      "word": "granite",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4758,
+      "word": "threshold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5270,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5441,
+      "word": "wedged",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5782,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5953,
+      "word": "outer",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "drop-bar",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6635,
+      "word": "twice",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6919,
+      "word": "as",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7033,
+      "word": "tight!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7357,
+      "mouthShape": "REST"
+    }
+  ]
+}

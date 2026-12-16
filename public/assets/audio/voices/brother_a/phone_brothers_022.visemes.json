@@ -1,0 +1,113 @@
+{
+  "lineId": "phone_brothers_022",
+  "speakerId": "brother_a",
+  "ttsContentHash": "247d7f8b4e6e6323725fd71701acf7a22731548b821aeba96b1ad6f861e04c07",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "21d3810ccb594b06927b4d7e9c22a4f1a34549486ac2788675593a6e7212310d",
+    "listCostUsd": 0.000726,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:07:01.495Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "We've",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 345,
+      "word": "got",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 531,
+      "word": "thirty",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 903,
+      "word": "years",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "Pacific",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1771,
+      "word": "maritime",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "smuggling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2825,
+      "word": "files",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "front",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "us—whose",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4685,
+      "word": "name",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4933,
+      "word": "popped",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "up?",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5469,
+      "mouthShape": "REST"
+    }
+  ]
+}

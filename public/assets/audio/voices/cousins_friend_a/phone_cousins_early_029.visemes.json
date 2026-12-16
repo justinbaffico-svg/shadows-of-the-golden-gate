@@ -1,0 +1,203 @@
+{
+  "lineId": "phone_cousins_early_029",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "9f454146e13426e615aa81123ce32bced2f5243a8b36c15c6103f5ac54083704",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "69bcb2c9e32f6c1518ad92e12a441cefef16637f4897e3cc90a7cd17cb67e783",
+    "listCostUsd": 0.001678,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:08:31.135Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Stop",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 271,
+      "word": "everything,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 861,
+      "word": "you're",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1215,
+      "word": "living",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1569,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1687,
+      "word": "literal",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2100,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2277,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2808,
+      "word": "dream!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3103,
+      "word": "Read",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3339,
+      "word": "each",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3575,
+      "word": "order",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3870,
+      "word": "slip",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4106,
+      "word": "top-to-bottom",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4756,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5110,
+      "word": "plating:",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5523,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5700,
+      "word": "hot",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5877,
+      "word": "chowder",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6290,
+      "word": "kettle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6644,
+      "word": "takes",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6939,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7057,
+      "word": "beat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7293,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7411,
+      "word": "ladle,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7706,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8001,
+      "word": "startup",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8414,
+      "word": "cold-brews",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8945,
+      "word": "ruin",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9181,
+      "word": "instantly",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9712,
+      "word": "if",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9830,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10007,
+      "word": "add",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10184,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10361,
+      "word": "wrong",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10656,
+      "word": "milk!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10932,
+      "mouthShape": "REST"
+    }
+  ]
+}

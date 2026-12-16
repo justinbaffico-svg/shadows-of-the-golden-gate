@@ -1,0 +1,73 @@
+{
+  "lineId": "act3_otis_007",
+  "speakerId": "sleuth",
+  "ttsContentHash": "ef9860328de7e78b13e5a9580105282d15f72761eb8af0641867f294904ce325",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "4d6ed41bd9bd154f10b75a2ca6f89c5a183bc3f9ee6b6e9b204ac95cccad716a",
+    "listCostUsd": 0.00031875,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:00:17.317Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I'll",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 281,
+      "word": "let",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 465,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 649,
+      "word": "get",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 833,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1079,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1202,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1448,
+      "word": "grease",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1816,
+      "word": "rag,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2000,
+      "word": "Otis.",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2286,
+      "mouthShape": "REST"
+    }
+  ]
+}

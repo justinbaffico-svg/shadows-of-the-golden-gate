@@ -1,0 +1,238 @@
+{
+  "lineId": "phone_cousins_late_051",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "06de25ca531a109a24b4de8522aa5c4b3811302de96ac5edb43854e0e16b7659",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "cb6e3f1a552bc4574997f662bb80124b0e764bb9593c71469648bc5fcc0d94ba",
+    "listCostUsd": 0.004826,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-12-14T17:07:33.351Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 283,
+      "word": "closely",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 717,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 841,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "24-hour",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1709,
+      "word": "dial",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "numbered",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "0",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "23:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "ship's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "bell",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4065,
+      "word": "adds",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4499,
+      "word": "half-hour",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4995,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5367,
+      "word": "watch's",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "start",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "hour!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6359,
+      "word": "Convert",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6793,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7289,
+      "word": "Flying",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7661,
+      "word": "Cloud",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7971,
+      "word": "log",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8157,
+      "word": "entries—Middle",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8963,
+      "word": "Watch,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9273,
+      "word": "Forenoon",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9769,
+      "word": "Watch,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10079,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10265,
+      "word": "First",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10575,
+      "word": "Watch—and",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11071,
+      "word": "seat",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11319,
+      "word": "each",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11567,
+      "word": "tumbler",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12001,
+      "word": "after",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12311,
+      "word": "turning",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12745,
+      "word": "Port-Left,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13241,
+      "word": "Starboard-Right,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14109,
+      "word": "Port-Left!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14645,
+      "mouthShape": "REST"
+    }
+  ]
+}

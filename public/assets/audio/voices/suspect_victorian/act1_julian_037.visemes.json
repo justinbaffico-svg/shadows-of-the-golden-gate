@@ -1,0 +1,268 @@
+{
+  "lineId": "act1_julian_037",
+  "speakerId": "suspect_victorian",
+  "ttsContentHash": "4bfbf3ab13bcf6abccac436c169d40d4096407401760ead4e5f729e2b952547a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "51e839edafa7ca09a8825b63e083c7f8d6735d9ce7f1bd1937f3a4af04e29dcc",
+    "listCostUsd": 0.004695,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:43:06.053Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 160,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 473,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 974,
+      "word": "keeps",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1287,
+      "word": "daytime",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1725,
+      "word": "hours",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2038,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2163,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2351,
+      "word": "red-brick",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2852,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3228,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3479,
+      "word": "Military",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3980,
+      "word": "Archive",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4418,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4543,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4731,
+      "word": "Presidio,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5232,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5545,
+      "word": "above",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5858,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6109,
+      "word": "Point.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6422,
+      "word": "If",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6547,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6735,
+      "word": "found",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7048,
+      "word": "Eleanor's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7612,
+      "word": "SF",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7737,
+      "word": "Bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7925,
+      "word": "Heritage",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8426,
+      "word": "Transit",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8864,
+      "word": "Pass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9115,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9240,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9428,
+      "word": "study",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9741,
+      "word": "niche,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10054,
+      "word": "tap",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10242,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10367,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10492,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10680,
+      "word": "front",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10993,
+      "word": "stoop—it",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11431,
+      "word": "summons",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11869,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11994,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12495,
+      "word": "Autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13121,
+      "word": "EV",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13246,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13747,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14185,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14373,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14874,
+      "word": "gates.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15227,
+      "mouthShape": "REST"
+    }
+  ]
+}

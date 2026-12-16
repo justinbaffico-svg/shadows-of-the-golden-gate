@@ -1,0 +1,68 @@
+{
+  "lineId": "act1_julian_016",
+  "speakerId": "sleuth",
+  "ttsContentHash": "77923ce52cda9047a40ef69fee0695e064b3e36057b4b9ffe6aacd90d989d9fb",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "3f2f94839d5a1c3d9176fba871874c68227b6083acfc68572ed86799139c2499",
+    "listCostUsd": 0.000538,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:41:05.097Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I'll",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 278,
+      "word": "let",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 460,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 642,
+      "word": "get",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 824,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1067,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1189,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1432,
+      "word": "woodwork,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1918,
+      "word": "Julian.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2323,
+      "mouthShape": "REST"
+    }
+  ]
+}

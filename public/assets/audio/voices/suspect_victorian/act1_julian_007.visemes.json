@@ -1,0 +1,128 @@
+{
+  "lineId": "act1_julian_007",
+  "speakerId": "suspect_victorian",
+  "ttsContentHash": "8eab846813028a488d87701d6299fb655e3086b2b2b42c339ca633d3eb3c1447",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "10716bcc49bc1bd5a586f3f740c7e6ab90e39a83322e853e3fd91686519610fc",
+    "listCostUsd": 0.0016865,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T06:15:44.701Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Make",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 278,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 400,
+      "word": "quick,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 704,
+      "word": "Nancy.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1008,
+      "word": "Humidity",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1494,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1676,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1858,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2223,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2466,
+      "word": "swells",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2831,
+      "word": "redwood",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3256,
+      "word": "pocket",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3621,
+      "word": "doors",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3925,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4047,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4169,
+      "word": "sixteenth",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4716,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4838,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4960,
+      "word": "inch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5203,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5507,
+      "word": "afternoon.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6094,
+      "mouthShape": "REST"
+    }
+  ]
+}

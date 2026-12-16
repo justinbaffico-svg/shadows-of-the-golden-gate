@@ -1,0 +1,178 @@
+{
+  "lineId": "act2_tessa_011",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "be4c327f31a86df94215f7b36b5b931d779471dff24bdac6e4d36fca5ea1b7e1",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "613836632d2a004c7990d3d56bb1d953b4e6fb9796e2b93dc20dcc44b6e8c48c",
+    "listCostUsd": 0.00178725,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T06:59:29.138Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "312",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 219,
+      "word": "degrees",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 649,
+      "word": "Northwest",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1201,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1324,
+      "word": "simply",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1692,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1876,
+      "word": "standard",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2367,
+      "word": "bore-sight",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2919,
+      "word": "calibration",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3594,
+      "word": "benchmark",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4146,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4514,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4698,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5066,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5312,
+      "word": "channel,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5742,
+      "word": "Nancy.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6049,
+      "word": "Every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6356,
+      "word": "amateur",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6786,
+      "word": "treasure",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7277,
+      "word": "hunter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7645,
+      "word": "mistakes",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8136,
+      "word": "routine",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8566,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8873,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9057,
+      "word": "artillery",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9609,
+      "word": "surveying",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10161,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10345,
+      "word": "secret",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10713,
+      "word": "Gold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10959,
+      "word": "Rush",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11205,
+      "word": "vaults.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 11613,
+      "mouthShape": "REST"
+    }
+  ]
+}

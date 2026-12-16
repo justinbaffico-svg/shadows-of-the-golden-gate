@@ -1,0 +1,198 @@
+{
+  "lineId": "act1_battery_006",
+  "speakerId": "sleuth",
+  "ttsContentHash": "7b2a7bc2752dbc1b889f526dc10bbbe490201b99cba8548cfc7ab8d1cf8388f5",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9e87cc627ea1fe7675fcd557a461e1422458969e04d3f3b29476c50febc557c7",
+    "listCostUsd": 0.003672,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:38:39.824Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Got",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 219,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 403,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 710,
+      "word": "Helmholtz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1262,
+      "word": "acoustic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1753,
+      "word": "gauge",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2060,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2244,
+      "word": "sketched",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2735,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2919,
+      "word": "312-degree",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3471,
+      "word": "NW",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3594,
+      "word": "/",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3717,
+      "word": "+7.5-degree",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4208,
+      "word": "elevation",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4760,
+      "word": "table",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5067,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5313,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5436,
+      "word": "notebook.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5927,
+      "word": "With",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6296,
+      "word": "Sterling's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6910,
+      "word": "clearance",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7462,
+      "word": "lanyard,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7892,
+      "word": "I'm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8076,
+      "word": "ready",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8383,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8567,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8813,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9120,
+      "word": "whenever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9611,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9734,
+      "word": "head",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9980,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10226,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10410,
+      "word": "coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10840,
+      "word": "trail.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11187,
+      "mouthShape": "REST"
+    }
+  ]
+}

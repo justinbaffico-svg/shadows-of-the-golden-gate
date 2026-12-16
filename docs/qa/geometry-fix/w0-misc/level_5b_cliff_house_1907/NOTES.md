@@ -1,0 +1,6 @@
+# Cliff House 1907 (B6 items 5 and 6)
+
+Item 5 (rail kink): the cellar flight handrail (`shaft_n_handrail_l/r`) was a 4-point polyline with 32 degree corners where each flight meets the level landing run, which reads as a zigzag from the stair head (no segment reverses; the spec's "reversal" was the landing run seen in perspective). Corners are now eased with quadratic curves (0.45 m each side) and the elbow balls dropped, so the rail flows slope, level, slope. No new draw calls.
+Item 6 (passage): the parlor door at the head of the north service stair showed only the exterior shell from zone 5b3, because the parlor chunk is visible from 5b1 only. A 0.65 m deep finished passage (floor, ceiling, wallpaper walls and back wall) is added in the cellar chunk (visible from 5b3 only) behind the opening. Residual: a thin sliver of siding is still visible at the left jamb at the audit's extreme oblique angle; widening the lining into the door reveal collides with the door leaf and casing (coplanar check fails).
+Budgets: parlor Mobile 49 of 58 draws unchanged (the 63 of 64 figure in the spec predates this branch); zone 5b3 Mobile 31 draws; glb 14.3 MB.
+Stills: before/after 02-sight-a, 06-door, rail close-ups.

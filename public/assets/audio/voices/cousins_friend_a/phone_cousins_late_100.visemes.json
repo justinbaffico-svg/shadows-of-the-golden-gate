@@ -1,0 +1,258 @@
+{
+  "lineId": "phone_cousins_late_100",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "b468bf9a63b359a50fd54d05ac9eb75bd4736b5f5a29fc648a9357538c464775",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "7a75bbd6beb74abd8cf6302f35586b33583f461258ea9bff91aabc371faa2917",
+    "listCostUsd": 0.00209925,
+    "truePeakDbtp": -2.9,
+    "synthesizedAtIso": "2026-11-16T07:10:07.370Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Now",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 216,
+      "word": "mount",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 517,
+      "word": "Bastion",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 938,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1058,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1239,
+      "word": "outer",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1540,
+      "word": "ring,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1781,
+      "word": "Sea-Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2263,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2383,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2564,
+      "word": "middle,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2925,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3106,
+      "word": "Sentinel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3588,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3708,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3889,
+      "word": "center:",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4250,
+      "word": "rotate",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4611,
+      "word": "Outer",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4912,
+      "word": "Ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5153,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5273,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5393,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5574,
+      "word": "2-to-1",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5815,
+      "word": "pinion",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6176,
+      "word": "advances",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6658,
+      "word": "Middle",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7019,
+      "word": "Ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7260,
+      "word": "B",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7380,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7621,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7802,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8103,
+      "word": "Lobos",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8404,
+      "word": "horizon",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8825,
+      "word": "line,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9066,
+      "word": "then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9307,
+      "word": "lock",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9548,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9729,
+      "word": "decoupled",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10271,
+      "word": "inner",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10572,
+      "word": "Sentinel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11054,
+      "word": "Ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11295,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11415,
+      "word": "bridge",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11776,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 12017,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12318,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12438,
+      "word": "Alcatraz!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12960,
+      "mouthShape": "REST"
+    }
+  ]
+}

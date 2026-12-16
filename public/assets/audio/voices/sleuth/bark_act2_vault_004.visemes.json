@@ -1,0 +1,133 @@
+{
+  "lineId": "bark_act2_vault_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "fb43292bc58705645ace3cc74a2fb29b38b38bf97ada9306e0026bb1d4249bac",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "46a2bcf828a9f91e419ab30a5724a980dec0238646441b53d555173347926172",
+    "listCostUsd": 0.0015395,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:06:20.209Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "An",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 159,
+      "word": "1850s",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 469,
+      "word": "tidal",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 779,
+      "word": "rowboat",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "mooring",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "tucked",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "between",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "redwood",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "pilings,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "rungs",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "climbing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5243,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5367,
+      "word": "bolted",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "trapdoor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6545,
+      "word": "Castellano's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7289,
+      "word": "chandlery",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7847,
+      "word": "floor!",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8197,
+      "mouthShape": "REST"
+    }
+  ]
+}

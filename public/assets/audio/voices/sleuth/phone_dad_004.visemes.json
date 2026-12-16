@@ -1,0 +1,118 @@
+{
+  "lineId": "phone_dad_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "2b191f119c9c32fe80c4db90a5d57b3477e72eb6eb3b067415446bc2cf8750cb",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "941b03da4cc12dd5f5275048cd3bda3e8eb4d1b9470ed1f9e6b03e2fd72a045c",
+    "listCostUsd": 0.00089275,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:12:27.737Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Dad,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 219,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 403,
+      "word": "RGB",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 587,
+      "word": "dashcam",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1017,
+      "word": "clip",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1509,
+      "word": "Steiner",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1939,
+      "word": "Street",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2307,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2430,
+      "word": "solid",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2737,
+      "word": "white",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3044,
+      "word": "fog—where",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3535,
+      "word": "do",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3658,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3781,
+      "word": "start",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4088,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4211,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4395,
+      "word": "telemetry",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4947,
+      "word": "drive?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5294,
+      "mouthShape": "REST"
+    }
+  ]
+}

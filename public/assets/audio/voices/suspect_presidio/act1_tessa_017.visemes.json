@@ -1,0 +1,273 @@
+{
+  "lineId": "act1_tessa_017",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "6dd75718e9de8ba8d61dbb64eac3996e2f60baf95dfa7dedac16182547b1b69f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "3e42b2f6f45de5af06bbecc194c2aab5d20a10ae46ce331319b79f4289837ddc",
+    "listCostUsd": 0.00262375,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T06:57:39.159Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Because",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 456,
+      "word": "private",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 877,
+      "word": "militaria",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1419,
+      "word": "collectors",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2021,
+      "word": "pay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2202,
+      "word": "forty",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2503,
+      "word": "thousand",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2985,
+      "word": "dollars",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3406,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3526,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3707,
+      "word": "black",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4008,
+      "word": "market",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4369,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4550,
+      "word": "genuine",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4971,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5212,
+      "word": "Watervliet",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5814,
+      "word": "Arsenal",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "brass!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6536,
+      "word": "As",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6656,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6837,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7138,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7800,
+      "word": "'Triad",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8161,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8281,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8462,
+      "word": "Gate'—every",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9064,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9365,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9546,
+      "word": "garrison",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10028,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10269,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10510,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10811,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10931,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11413,
+      "word": "spun",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11654,
+      "word": "tall",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11895,
+      "word": "tales",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12196,
+      "word": "about",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12497,
+      "word": "vanished",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 12979,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13160,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 13702,
+      "word": "Assay",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14003,
+      "word": "Office",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 14364,
+      "word": "gold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14605,
+      "word": "after",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14906,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15087,
+      "word": "1863",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15328,
+      "word": "Chapman",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15749,
+      "word": "privateer",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 16291,
+      "word": "scare.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 16632,
+      "mouthShape": "REST"
+    }
+  ]
+}

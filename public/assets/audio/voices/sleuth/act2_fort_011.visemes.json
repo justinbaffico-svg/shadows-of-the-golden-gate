@@ -1,0 +1,93 @@
+{
+  "lineId": "act2_fort_011",
+  "speakerId": "sleuth",
+  "ttsContentHash": "dc3ea37ad9595dc76212610e6cca37dbf48548af09a00103c6d1fbb732fdfd9e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "1421c3c78867bd1b35c7671c5dc5e17d02db61437e3bbed372ead93daa565b22",
+    "listCostUsd": 0.000562,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T06:58:36.943Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Better",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 407,
+      "word": "head",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 655,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 903,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "wind",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "fingers",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "freeze",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "brass.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3609,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "lineId": "act1_tessa_018",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "d0e6939e159028aa8d3d95cd08f1ecf0dcbe9d6b38366da19fac49657d1c1a2f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "6f8cdea89a091954932431c73ec8fbcdef66f17a384cf81e126d72069ec27f93",
+    "listCostUsd": 0.00201625,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T06:57:39.903Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Union",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 342,
+      "word": "Signal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 710,
+      "word": "Corps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1017,
+      "word": "officers",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1508,
+      "word": "did",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1692,
+      "word": "stamp",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1999,
+      "word": "single-letter",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2736,
+      "word": "Myer",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2982,
+      "word": "Wig-Wag",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3350,
+      "word": "cipher",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3718,
+      "word": "keys",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3964,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4210,
+      "word": "coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4640,
+      "word": "battery",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5070,
+      "word": "quadrants",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5622,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5745,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6052,
+      "word": "Lobos,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6359,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6605,
+      "word": "Point,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6912,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7096,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7587,
+      "word": "could",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7894,
+      "word": "rotate",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8262,
+      "word": "flag",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8508,
+      "word": "codes",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8815,
+      "word": "weekly.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9183,
+      "word": "Beyond",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9551,
+      "word": "that,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9797,
+      "word": "Nancy,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10104,
+      "word": "treasure",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10595,
+      "word": "rings",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10902,
+      "word": "belong",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11270,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11393,
+      "word": "dime",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11639,
+      "word": "novels—not",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12191,
+      "word": "federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 12621,
+      "word": "archives.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13152,
+      "mouthShape": "REST"
+    }
+  ]
+}

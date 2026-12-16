@@ -1,0 +1,158 @@
+{
+  "lineId": "bark_act2_wharf_010",
+  "speakerId": "sleuth",
+  "ttsContentHash": "b8d7906991f5798e37c86699cec8285113b0462287d0cbeecd2aa71c5f059915",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "bcbfbf8b1739ac02c534009ade03ff97a14b2d574038144ecf4077eb820dff88",
+    "listCostUsd": 0.00132725,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:05:39.177Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 473,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 661,
+      "word": "frosted",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1099,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1412,
+      "word": "porthole",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1913,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2038,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2226,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2477,
+      "word": "make",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2728,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2916,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3041,
+      "word": "backlit",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3479,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3667,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4231,
+      "word": "Bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4419,
+      "word": "AIS",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4607,
+      "word": "chart",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4920,
+      "word": "table",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5233,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5421,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5546,
+      "word": "oil",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5734,
+      "word": "painting",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6360,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6485,
+      "word": "1850s",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6798,
+      "word": "clipper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7236,
+      "word": "ship.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7527,
+      "mouthShape": "REST"
+    }
+  ]
+}

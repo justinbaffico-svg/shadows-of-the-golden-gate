@@ -1,0 +1,138 @@
+{
+  "lineId": "bark_act2_battery_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "fedce448d05399877ab3853eebb54d246a953b53cfbd6565a89f3eecf242a813",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "8c5a729a3bd21ecf4b9934639dec527f5ab4e45bdcb57164f084b78cdf9df09a",
+    "listCostUsd": 0.00166525,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:06:13.173Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hmm...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 221,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 469,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 593,
+      "word": "that.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 841,
+      "word": "Brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1151,
+      "word": "Signal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1523,
+      "word": "Corps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1833,
+      "word": "table:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "312",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "degrees",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "Northwest",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "traverse,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "plus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4065,
+      "word": "7.5",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "degrees",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "elevation,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "calibrated",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6731,
+      "word": "foghorn",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7165,
+      "word": "intervals.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7763,
+      "mouthShape": "REST"
+    }
+  ]
+}

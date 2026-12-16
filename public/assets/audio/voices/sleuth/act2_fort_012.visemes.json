@@ -1,0 +1,163 @@
+{
+  "lineId": "act2_fort_012",
+  "speakerId": "sleuth",
+  "ttsContentHash": "acba2e24d0c01df0745a5ba19fa35a86c0b93e6876d72a807f0990f0a5e4fd96",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "1a66674e4150bbe21f81558f232ad9d737b519d9f92b77f4ab34b91e44eb676c",
+    "listCostUsd": 0.00132675,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T06:58:37.495Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 221,
+      "word": "hidden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 593,
+      "word": "counterscarp",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "latch",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1771,
+      "word": "primed",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2701,
+      "word": "courtyard",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "wall.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "Time",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "see",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4065,
+      "word": "what",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "sealed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5987,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6359,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6607,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6917,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7041,
+      "word": "hundred",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7475,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7661,
+      "word": "sixty",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7971,
+      "word": "years",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8281,
+      "word": "ago.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8507,
+      "mouthShape": "REST"
+    }
+  ]
+}

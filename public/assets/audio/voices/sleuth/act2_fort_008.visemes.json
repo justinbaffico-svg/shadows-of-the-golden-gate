@@ -1,0 +1,168 @@
+{
+  "lineId": "act2_fort_008",
+  "speakerId": "sleuth",
+  "ttsContentHash": "f56fc73924ed1c4a56ac212693b03d1e44422cf3c0fcc962a838913b530e8edf",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d40adfe48b35edd18a12d7da503013fcc2a04c008856580b61c044cb558883b9",
+    "listCostUsd": 0.00142775,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T06:58:35.830Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Can't",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 345,
+      "word": "trust",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 655,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 779,
+      "word": "magnetic",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "compass",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1709,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "close",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "ten",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "thousand",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "tons",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "bridge",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "steel.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "Let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "time",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4685,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4871,
+      "word": "beacon",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5243,
+      "word": "flashes",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5677,
+      "word": "against",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "South",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6607,
+      "word": "Tower,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6917,
+      "word": "Mid-Span,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7351,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7537,
+      "word": "Lime",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7785,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8095,
+      "word": "foghorn",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8529,
+      "word": "echoes.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8941,
+      "mouthShape": "REST"
+    }
+  ]
+}

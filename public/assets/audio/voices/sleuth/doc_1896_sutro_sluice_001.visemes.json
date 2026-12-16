@@ -1,0 +1,208 @@
+{
+  "lineId": "doc_1896_sutro_sluice_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "e0b3d4330aced723cc9d6dac097b57fe0507357fd92768bd3271e1bb66046125",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "66f442a01fead4ee0dbfacd117cb81ce66d7594d6c2e0767add81e6143561d5a",
+    "listCostUsd": 0.0018455,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T07:06:45.583Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "According",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 587,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 710,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 956,
+      "word": "1896",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1202,
+      "word": "Sutro",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1509,
+      "word": "Baths",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1816,
+      "word": "diagram,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2246,
+      "word": "if",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2369,
+      "word": "we",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2492,
+      "word": "dump",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2738,
+      "word": "water",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3045,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3291,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3475,
+      "word": "West",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3721,
+      "word": "Pool",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3967,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4335,
+      "word": "emptying",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4826,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5072,
+      "word": "4",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5195,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5318,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5502,
+      "word": "ocean",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5809,
+      "word": "first,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6116,
+      "word": "it'll",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6423,
+      "word": "overtop",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6853,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7037,
+      "word": "six-foot",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7467,
+      "word": "seawall—we",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8019,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8265,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8388,
+      "word": "drain",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8695,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8941,
+      "word": "seaward",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9371,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9617,
+      "word": "toward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9985,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10169,
+      "word": "cave.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10455,
+      "mouthShape": "REST"
+    }
+  ]
+}

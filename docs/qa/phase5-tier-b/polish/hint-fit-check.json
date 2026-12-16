@@ -1,0 +1,122 @@
+[
+  {
+    "size": "1280x720",
+    "puzzleId": "puzzle_01_victorian_fuse_box",
+    "before": {
+      "stageV": 0,
+      "stageH": 0,
+      "panelV": 0,
+      "footerInView": true,
+      "hintCard": 0,
+      "hints": 0
+    },
+    "after": {
+      "stageV": 0,
+      "stageH": 0,
+      "panelV": 0,
+      "footerInView": true,
+      "hintCard": 136,
+      "hints": 3
+    }
+  },
+  {
+    "size": "1280x720",
+    "puzzleId": "puzzle_09_columbiad_cannon_sight",
+    "before": {
+      "stageV": 0,
+      "stageH": 0,
+      "panelV": 0,
+      "footerInView": true,
+      "hintCard": 0,
+      "hints": 0
+    },
+    "after": {
+      "stageV": 0,
+      "stageH": 0,
+      "panelV": 0,
+      "footerInView": true,
+      "hintCard": 136,
+      "hints": 3
+    }
+  },
+  {
+    "size": "1280x720",
+    "puzzleId": "puzzle_21_clipper_ship_safe",
+    "before": {
+      "stageV": 0,
+      "stageH": 0,
+      "panelV": 0,
+      "footerInView": true,
+      "hintCard": 0,
+      "hints": 0
+    },
+    "after": {
+      "stageV": 0,
+      "stageH": 0,
+      "panelV": 0,
+      "footerInView": true,
+      "hintCard": 136,
+      "hints": 3
+    }
+  },
+  {
+    "size": "390x844",
+    "puzzleId": "puzzle_01_victorian_fuse_box",
+    "before": {
+      "stageV": 120,
+      "stageH": 0,
+      "panelV": 0,
+      "footerInView": true,
+      "hintCard": 0,
+      "hints": 0
+    },
+    "after": {
+      "stageV": 318,
+      "stageH": 0,
+      "panelV": 0,
+      "footerInView": true,
+      "hintCard": 199,
+      "hints": 3
+    }
+  },
+  {
+    "size": "390x844",
+    "puzzleId": "puzzle_09_columbiad_cannon_sight",
+    "before": {
+      "stageV": 387,
+      "stageH": 0,
+      "panelV": 0,
+      "footerInView": true,
+      "hintCard": 0,
+      "hints": 0
+    },
+    "after": {
+      "stageV": 699,
+      "stageH": 0,
+      "panelV": 0,
+      "footerInView": true,
+      "hintCard": 199,
+      "hints": 3
+    }
+  },
+  {
+    "size": "390x844",
+    "puzzleId": "puzzle_21_clipper_ship_safe",
+    "before": {
+      "stageV": 600,
+      "stageH": 0,
+      "panelV": 0,
+      "footerInView": true,
+      "hintCard": 0,
+      "hints": 0
+    },
+    "after": {
+      "stageV": 799,
+      "stageH": 0,
+      "panelV": 0,
+      "footerInView": true,
+      "hintCard": 199,
+      "hints": 3
+    }
+  }
+]

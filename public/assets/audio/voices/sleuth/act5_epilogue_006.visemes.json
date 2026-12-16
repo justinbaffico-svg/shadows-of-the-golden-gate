@@ -1,0 +1,113 @@
+{
+  "lineId": "act5_epilogue_006",
+  "speakerId": "sleuth",
+  "ttsContentHash": "21f57a4543d21361f030082f0f1aa23b207c48fa09b6c63cea8e5375486a2665",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "21b32c23bbd0afb1904afaf8ecf44fb09c394593db29d8f45947d0eae086b703",
+    "listCostUsd": 0.00087,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:03:48.821Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Looks",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 342,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 588,
+      "word": "Fisherman's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "Wharf,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1570,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1754,
+      "word": "Cable",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2061,
+      "word": "Car",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2245,
+      "word": "Barn,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2491,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2675,
+      "word": "Alamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2982,
+      "word": "Square",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3350,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3534,
+      "word": "declared",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4025,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4148,
+      "word": "truce",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4455,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4578,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4824,
+      "word": "entryway!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5355,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "C6",
+  "treeId": "act3_wayfarer_lidar_forensics_reveal",
+  "startNodeId": "lidar_breakthrough_deduction_scene",
+  "nodeIds": [
+    "lidar_breakthrough_deduction_scene"
+  ],
+  "shots": [
+    {
+      "id": "cufflink-frame",
+      "kind": "PANEL",
+      "syncLineIds": [
+        "act3_lidar_scrub_006"
+      ],
+      "durationMs": "line",
+      "panelId": "P14_lidar_frame_041818",
+      "kenBurns": {
+        "from": {
+          "x": 50,
+          "y": 50,
+          "scale": 1
+        },
+        "to": {
+          "x": 50,
+          "y": 50,
+          "scale": 1.08
+        }
+      },
+      "effects": [
+        "theme:lidar_forensics"
+      ],
+      "audioCue": "sfx_radar_crt_ping",
+      "nodeId": "lidar_breakthrough_deduction_scene"
+    },
+    {
+      "id": "roof-rack",
+      "kind": "PANEL",
+      "syncLineIds": [
+        "act3_lidar_scrub_007"
+      ],
+      "durationMs": "line",
+      "panelId": "P15_lidar_suv_roof_rack",
+      "kenBurns": {
+        "from": {
+          "x": 50,
+          "y": 50,
+          "scale": 1
+        },
+        "to": {
+          "x": 50,
+          "y": 50,
+          "scale": 1.08
+        }
+      },
+      "effects": [
+        "theme:lidar_forensics"
+      ],
+      "portraitCharacterId": "cousins_friend_b",
+      "nodeId": "lidar_breakthrough_deduction_scene"
+    },
+    {
+      "id": "suspect-deduction",
+      "kind": "ENGINE",
+      "syncLineIds": [
+        "act3_lidar_scrub_008"
+      ],
+      "durationMs": "line",
+      "zoneId": "zone_1c_guest_bedroom",
+      "cameraNode": "bedroom_forensics_workbench",
+      "move": "push",
+      "meters": 0.3,
+      "effects": [
+        "theme:2026"
+      ],
+      "portraitCharacterId": "suspect_presidio",
+      "audioCue": "music_stem_07_snooping_in_the_dark",
+      "nodeId": "lidar_breakthrough_deduction_scene"
+    }
+  ],
+  "handoff": {
+    "mode": "dialogue",
+    "zoneId": "zone_1c_guest_bedroom",
+    "cameraNode": "bedroom_forensics_workbench",
+    "nodeId": "lidar_workbench_hub"
+  }
+}

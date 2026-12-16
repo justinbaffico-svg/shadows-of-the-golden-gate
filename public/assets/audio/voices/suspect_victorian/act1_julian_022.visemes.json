@@ -1,0 +1,148 @@
+{
+  "lineId": "act1_julian_022",
+  "speakerId": "suspect_victorian",
+  "ttsContentHash": "67cb5a0922dbdd349703cdcff9e7f986abb8ad24d22cc4e277970bb01c62ecca",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "02bf46e4e4e7b0b570c6ccd232aef54c9c95c7067736083794a1565b7ff43842",
+    "listCostUsd": 0.0028735,
+    "truePeakDbtp": -4.1,
+    "synthesizedAtIso": "2026-11-16T06:42:06.409Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 291,
+      "word": "on—bring",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 738,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 994,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1314,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1506,
+      "word": "bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1698,
+      "word": "window.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2082,
+      "word": "That's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2466,
+      "word": "not",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2658,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2786,
+      "word": "sea",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2978,
+      "word": "serpent.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3425,
+      "word": "That's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3809,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4001,
+      "word": "twin-trident",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4704,
+      "word": "harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5088,
+      "word": "crest",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5408,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5536,
+      "word": "Castellano",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6175,
+      "word": "Bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6367,
+      "word": "Shipping",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6878,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7134,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7262,
+      "word": "Fisherman's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7965,
+      "word": "Wharf.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8325,
+      "mouthShape": "REST"
+    }
+  ]
+}

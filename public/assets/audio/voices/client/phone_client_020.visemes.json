@@ -1,0 +1,198 @@
+{
+  "lineId": "phone_client_020",
+  "speakerId": "client",
+  "ttsContentHash": "990952b04f302152f750474c4f7c927c9b18916553a25af94f4676f02d9d28fa",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "55e1fc26f20ead71f55ffe9dc5a34bff726546a1584571b2dfa6e3f7c6188b8a",
+    "listCostUsd": 0.0023205,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:09:01.462Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Good",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 288,
+      "word": "heavens...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 731,
+      "word": "Clause",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1111,
+      "word": "4B!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1238,
+      "word": "Last",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1491,
+      "word": "month",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1807,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2060,
+      "word": "Bellamy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2503,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2693,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2820,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3136,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3642,
+      "word": "sat",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3832,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3959,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4339,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4466,
+      "word": "studio",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4846,
+      "word": "condenser",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5415,
+      "word": "microphone",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6048,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6238,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6554,
+      "word": "hours",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6870,
+      "word": "reading",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7313,
+      "word": "1890s",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7629,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7945,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8261,
+      "word": "letters,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8704,
+      "word": "swearing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9210,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9337,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9527,
+      "word": "strictly",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10033,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10223,
+      "word": "museum",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10603,
+      "word": "accessibility",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11425,
+      "word": "headsets!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11971,
+      "mouthShape": "REST"
+    }
+  ]
+}

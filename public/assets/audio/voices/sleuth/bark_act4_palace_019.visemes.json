@@ -1,0 +1,123 @@
+{
+  "lineId": "bark_act4_palace_019",
+  "speakerId": "sleuth",
+  "ttsContentHash": "00f460fbfdf0850cfabecf0e9aa22a74467779d1d4891067e387659dcfe56365",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "3db2ba260cc045dca5ce86210852799bc2fdb1d2496473f5b2d9a1ac17ffb218",
+    "listCostUsd": 0.00097875,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:06:34.027Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Someone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 469,
+      "word": "traced",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 841,
+      "word": "red",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "grease-pencil",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1771,
+      "word": "vectors",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2701,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "Lands",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "End",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "center",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4995,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "Island's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "parade",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "ground.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6895,
+      "mouthShape": "REST"
+    }
+  ]
+}

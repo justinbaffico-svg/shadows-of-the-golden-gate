@@ -1,0 +1,128 @@
+{
+  "lineId": "act3_1907_dynamo_003",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "e8a8b96073941dced873ae3daff8abad4e886a432c2cc746ef9e8a7d1ba9981c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "75396156f2ccbc904c451eb67f91d1c5e3be762c99bb5fa01699fab599fdf75e",
+    "listCostUsd": 0.001051,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T06:59:40.185Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Both",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 278,
+      "word": "generators",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 886,
+      "word": "humming",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1311,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1433,
+      "word": "sweet",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1737,
+      "word": "parallel",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2223,
+      "word": "harmony—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2831,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3013,
+      "word": "pneumatic",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3560,
+      "word": "carrier",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3985,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4228,
+      "word": "delivered",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4775,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4957,
+      "word": "brass-rimmed",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5626,
+      "word": "meniscus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6112,
+      "word": "lens",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6355,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6598,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6780,
+      "word": "lower",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7084,
+      "word": "optical",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7509,
+      "word": "vault!",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7853,
+      "mouthShape": "REST"
+    }
+  ]
+}

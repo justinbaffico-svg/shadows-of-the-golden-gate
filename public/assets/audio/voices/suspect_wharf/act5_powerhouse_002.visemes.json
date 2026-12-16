@@ -1,0 +1,218 @@
+{
+  "lineId": "act5_powerhouse_002",
+  "speakerId": "suspect_wharf",
+  "ttsContentHash": "d7052a88c973a27eabfbdafb8f2343aeaf7b7f06c84def3c32f8b609260cac8d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "921875277ec25d1bc0d4d4bdbb3277a31a63f6975609cb4a243db920a99a2b64",
+    "listCostUsd": 0.0014755,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:04:00.621Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "See",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 214,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 512,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 691,
+      "word": "black",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 989,
+      "word": "ribs",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1227,
+      "word": "tied",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1465,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1644,
+      "word": "past",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1882,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2061,
+      "word": "coal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2299,
+      "word": "chute?",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2597,
+      "word": "Both",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2835,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3252,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3550,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3729,
+      "word": "already",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4146,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4265,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4802,
+      "word": "cellhouse.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5339,
+      "word": "Watch",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5637,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5875,
+      "word": "step—somebody",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6590,
+      "word": "dropped",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7007,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7126,
+      "word": "heavy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7424,
+      "word": "400-amp",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7782,
+      "word": "copper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8140,
+      "word": "cartridge",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8677,
+      "word": "fuse",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8915,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9213,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9332,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9511,
+      "word": "dock",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9749,
+      "word": "timbers",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10166,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10285,
+      "word": "their",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10583,
+      "word": "hurry!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10921,
+      "mouthShape": "REST"
+    }
+  ]
+}

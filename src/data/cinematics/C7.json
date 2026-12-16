@@ -1,0 +1,124 @@
+{
+  "id": "C7",
+  "treeId": "tree_act4_wharf_night_snoop_and_deepfake",
+  "startNodeId": "voicemail_playback_and_spectrogram",
+  "nodeIds": [
+    "voicemail_playback_and_spectrogram"
+  ],
+  "shots": [
+    {
+      "id": "safe-painting",
+      "kind": "ENGINE",
+      "syncLineIds": [
+        "act4_deepfake_005"
+      ],
+      "durationMs": "line",
+      "zoneId": "zone_3d_chandlery_office",
+      "cameraNode": "node_3d_wall_safe_closeup",
+      "framing": {
+        "eye": [2.07, 1.76, -4.63],
+        "target": [2.2, 1.59, -6.44]
+      },
+      "move": "hold",
+      "propCues": [
+        {
+          "prop": "prop-flying_cloud_painting",
+          "action": "swing_open",
+          "reducedCutAt": 0.23
+        }
+      ],
+      "nodeId": "voicemail_playback_and_spectrogram"
+    },
+    {
+      "id": "voicemail",
+      "kind": "CARD",
+      "syncLineIds": [
+        "act4_deepfake_006"
+      ],
+      "durationMs": "line",
+      "text": "Voicemail \u2014 1:30 AM",
+      "style": "location",
+      "decoration": "waveform",
+      "nodeId": "voicemail_playback_and_spectrogram"
+    },
+    {
+      "id": "vocoder-seams",
+      "kind": "PANEL",
+      "syncLineIds": [
+        "act4_deepfake_007"
+      ],
+      "durationMs": "line",
+      "panelId": "P16_mel_spectrogram_seams",
+      "kenBurns": {
+        "from": {
+          "x": 50,
+          "y": 50,
+          "scale": 1
+        },
+        "to": {
+          "x": 50,
+          "y": 50,
+          "scale": 1.08
+        }
+      },
+      "effects": [
+        "theme:lidar_forensics"
+      ],
+      "fadeIn": {
+        "color": "black",
+        "ms": 400
+      },
+      "nodeId": "voicemail_playback_and_spectrogram"
+    },
+    {
+      "id": "breath-gap",
+      "kind": "PANEL",
+      "syncLineIds": [
+        "act4_deepfake_008"
+      ],
+      "durationMs": "line",
+      "panelId": "P16_mel_spectrogram_seams",
+      "kenBurns": {
+        "from": {
+          "x": 50,
+          "y": 50,
+          "scale": 1
+        },
+        "to": {
+          "x": 50,
+          "y": 50,
+          "scale": 1.08
+        }
+      },
+      "effects": [
+        "theme:lidar_forensics"
+      ],
+      "audioCue": "foghorn_gg_south_tower",
+      "nodeId": "voicemail_playback_and_spectrogram"
+    },
+    {
+      "id": "alley-window",
+      "kind": "ENGINE",
+      "syncLineIds": [
+        "act4_deepfake_009"
+      ],
+      "durationMs": "line",
+      "zoneId": "zone_1c_guest_bedroom",
+      "cameraNode": "bedroom_side_alley_window",
+      "framing": {
+        "eye": [1.63, 1.51, -1.75],
+        "target": [4, 1.57, -2.2]
+      },
+      "move": "drift",
+      "effects": [
+        "theme:2026"
+      ],
+      "nodeId": "voicemail_playback_and_spectrogram"
+    }
+  ],
+  "handoff": {
+    "mode": "gameplay",
+    "zoneId": "zone_1c_guest_bedroom",
+    "cameraNode": "bedroom_side_alley_window"
+  }
+}

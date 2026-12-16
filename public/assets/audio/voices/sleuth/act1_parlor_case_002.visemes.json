@@ -1,0 +1,73 @@
+{
+  "lineId": "act1_parlor_case_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "b3ffd3fca6b7dd6c3a3af652eafd8d68a518f8599d1763cda1c73b338e730e53",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "1d8e7df05477f35e7225ebec9e61cc49c359a2933847c3efd8029529e32e0779",
+    "listCostUsd": 0.000925,
+    "truePeakDbtp": -4.1,
+    "synthesizedAtIso": "2026-11-16T06:44:02.670Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 342,
+      "word": "read",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 588,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 772,
+      "word": "curator",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1202,
+      "word": "plate",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1509,
+      "word": "screwed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1939,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2185,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2369,
+      "word": "velvet",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2737,
+      "word": "mount.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3084,
+      "mouthShape": "REST"
+    }
+  ]
+}

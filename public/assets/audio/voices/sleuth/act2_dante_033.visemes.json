@@ -1,0 +1,78 @@
+{
+  "lineId": "act2_dante_033",
+  "speakerId": "sleuth",
+  "ttsContentHash": "fdd93628904d55cea009b3ac7c83a9fd65672ee87859c29e4cfe87e4304886f8",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f4ca941a604336115ce3d4e7bd92338c5758b7556c6617cd6d937af274b988c5",
+    "listCostUsd": 0.00044525,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:58:25.699Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Do",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 155,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 336,
+      "word": "still",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 637,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 878,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1059,
+      "word": "recording",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1601,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1721,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1962,
+      "word": "1:30",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "AM",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2263,
+      "word": "call?",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2544,
+      "mouthShape": "REST"
+    }
+  ]
+}

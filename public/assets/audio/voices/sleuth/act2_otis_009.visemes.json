@@ -1,0 +1,78 @@
+{
+  "lineId": "act2_otis_009",
+  "speakerId": "sleuth",
+  "ttsContentHash": "ebd61b9b7921620e32afcb479c890c2e99df36e367e7da3e5806fa03121a8c8e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "aebddaaa68301bb327483ec610a95aca55a7c2c7d3d4e2a9b440b649fd553142",
+    "listCostUsd": 0.00042725,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:59:09.807Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Keep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 283,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 469,
+      "word": "cable",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 779,
+      "word": "humming,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "Otis.",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "I'll",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1709,
+      "word": "check",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2701,
+      "word": "soon.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2989,
+      "mouthShape": "REST"
+    }
+  ]
+}

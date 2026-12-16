@@ -1,0 +1,148 @@
+{
+  "lineId": "phone_cousins_late_018",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "7c73b99dedf86fb7c0d05df81347a3a2d35a6703e8714abf8fd34b98f8990fc2",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "fa4651d9fd0e13355f00054f25e82ba3153af051e72a9cd3dd766bda47d73727",
+    "listCostUsd": 0.0051105,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-12-14T17:06:00.855Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Plot",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 281,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 465,
+      "word": "five",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 711,
+      "word": "flashing",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1202,
+      "word": "coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1632,
+      "word": "grid",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1878,
+      "word": "pins",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2124,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2247,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2554,
+      "word": "order—C-17,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3045,
+      "word": "A-11,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3229,
+      "word": "E-23,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3413,
+      "word": "B-13,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3597,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3781,
+      "word": "D-19—recording",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4518,
+      "word": "Ada's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4825,
+      "word": "five",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5071,
+      "word": "prime",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5378,
+      "word": "cam-tooth",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5869,
+      "word": "numbers:",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6299,
+      "word": "17,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6422,
+      "word": "11,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6545,
+      "word": "23,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6668,
+      "word": "13,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6791,
+      "word": "19!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6954,
+      "mouthShape": "REST"
+    }
+  ]
+}

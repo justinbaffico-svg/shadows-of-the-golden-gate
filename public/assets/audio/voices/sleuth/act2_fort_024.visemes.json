@@ -1,0 +1,288 @@
+{
+  "lineId": "act2_fort_024",
+  "speakerId": "sleuth",
+  "ttsContentHash": "ec65c10c6ec3a0f640bc4bd9a8f5a1aa56ad67b9ab2b41f4d3222e17665b6a78",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "31e7af662b2b338004ad2d2137a6e7c1c7a0d13736f4b5dcba04025d69a428bc",
+    "listCostUsd": 0.002366,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T06:58:47.058Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Think",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 345,
+      "word": "about",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 655,
+      "word": "who",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 841,
+      "word": "knew",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "heading",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1833,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "Point's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "upper",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "tiers",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "today:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "signed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4995,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "clearance",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5677,
+      "word": "pass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6049,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "Presidio,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6731,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6917,
+      "word": "whoever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7351,
+      "word": "wired",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7661,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7909,
+      "word": "haunted",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8343,
+      "word": "Oracle",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8715,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8839,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9025,
+      "word": "Penny",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9335,
+      "word": "Arcade",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9707,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9831,
+      "word": "watching",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10327,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10513,
+      "word": "Wharf.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10823,
+      "word": "Better",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11195,
+      "word": "hold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11443,
+      "word": "tight",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11753,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11877,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12063,
+      "word": "Bastion",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12497,
+      "word": "Ring—and",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12931,
+      "word": "take",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13179,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13489,
+      "word": "low-tide",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 13923,
+      "word": "coordinates",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14605,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15101,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 15287,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15411,
+      "word": "Lands",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 15721,
+      "word": "End.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15947,
+      "mouthShape": "REST"
+    }
+  ]
+}

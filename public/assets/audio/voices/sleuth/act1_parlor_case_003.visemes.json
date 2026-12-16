@@ -1,0 +1,83 @@
+{
+  "lineId": "act1_parlor_case_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "01a2eede8ddd7e8326c7b1d0d954fd80f5bb168db815fece817b731fd14573da",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "12c419b636bb367a2cbdae0aa43eb17a4efbcbfbafc1b9422aa9534dc155c9eb",
+    "listCostUsd": 0.001395,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T06:44:03.068Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hmm...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 217,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 460,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 582,
+      "word": "that.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 825,
+      "word": "Something",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1372,
+      "word": "metallic",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1858,
+      "word": "rolled",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2223,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2527,
+      "word": "against",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2952,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3134,
+      "word": "heart-pine",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3681,
+      "word": "molding.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4146,
+      "mouthShape": "REST"
+    }
+  ]
+}

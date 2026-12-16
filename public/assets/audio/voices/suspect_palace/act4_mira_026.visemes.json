@@ -1,0 +1,263 @@
+{
+  "lineId": "act4_mira_026",
+  "speakerId": "suspect_palace",
+  "ttsContentHash": "24f97fbdeff038532b978a2267e40d278a8bd311497fe340c419d1a82bda8a08",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0fb331064334f886278440a15b89d9453563645c7d0489d0069d2181fcced467",
+    "listCostUsd": 0.00208575,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:03:29.887Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Listen",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 376,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 490,
+      "word": "me—I",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 661,
+      "word": "set",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 832,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1060,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1231,
+      "word": "ceremonial",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1800,
+      "word": "matcha",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2141,
+      "word": "when",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2369,
+      "word": "things",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2710,
+      "word": "turned",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3051,
+      "word": "physical!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3506,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3620,
+      "word": "only",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3848,
+      "word": "built",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4132,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4303,
+      "word": "digital",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4701,
+      "word": "smoke",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4985,
+      "word": "screen;",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5326,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5610,
+      "word": "holds",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5894,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6065,
+      "word": "federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6463,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6918,
+      "word": "keys,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7146,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7317,
+      "word": "she's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7601,
+      "word": "already",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7999,
+      "word": "circling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8454,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8682,
+      "word": "rotunda",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9080,
+      "word": "waiting",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9478,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9649,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9820,
+      "word": "third",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10104,
+      "word": "ring.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10332,
+      "word": "If",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10446,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10617,
+      "word": "open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10845,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11016,
+      "word": "Vance's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 11414,
+      "word": "vault",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 11698,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11982,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12153,
+      "word": "dome...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12381,
+      "word": "watch",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12665,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12836,
+      "word": "sky!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13047,
+      "mouthShape": "REST"
+    }
+  ]
+}

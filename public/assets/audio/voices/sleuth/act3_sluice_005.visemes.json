@@ -1,0 +1,198 @@
+{
+  "lineId": "act3_sluice_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "4670f8cdaaa0aa97c9e4787e2dd443be5854cf339c072b242dd18c264426517c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "751698f47b02f0711e03a70a54638b7156fea67c09d810ad4e1864886b4fbaaf",
+    "listCostUsd": 0.0016165,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:02:23.759Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Square",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 400,
+      "word": "socket",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 765,
+      "word": "fits",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1008,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1251,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1373,
+      "word": "left",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1616,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1798,
+      "word": "foundry",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2223,
+      "word": "yesterday.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2770,
+      "word": "Empty",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3074,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3256,
+      "word": "west",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3499,
+      "word": "pool",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3742,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3864,
+      "word": "sea",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4046,
+      "word": "first,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4350,
+      "word": "step",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4593,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4775,
+      "word": "middle",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5140,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5322,
+      "word": "threshold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5869,
+      "word": "basins",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6234,
+      "word": "down,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6477,
+      "word": "then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6720,
+      "word": "lock",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6963,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7145,
+      "word": "ocean",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7449,
+      "word": "surge",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7753,
+      "word": "gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7996,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8361,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8543,
+      "word": "next",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8786,
+      "word": "set",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8968,
+      "word": "rolls",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9272,
+      "word": "in.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9434,
+      "mouthShape": "REST"
+    }
+  ]
+}

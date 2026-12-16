@@ -1,0 +1,128 @@
+{
+  "lineId": "act3_sluice_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "154a9f91a53a56e8ba99efc7f1e0f7a0a12a469d3e1460548d92d6a7cc5e3ab8",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "6d72ed09e66c52d1e6edbdf9be2ebc26380b14b0a30b0eaf21cbfb7d4ac6c893",
+    "listCostUsd": 0.00104375,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:02:22.795Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "One-point-two",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 691,
+      "word": "feet",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 929,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1048,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1227,
+      "word": "Roman",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1525,
+      "word": "masonry",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1942,
+      "word": "gauge—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2419,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2598,
+      "word": "surge",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2896,
+      "word": "gate's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3254,
+      "word": "holding",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3671,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3909,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4088,
+      "word": "swell.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4386,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4565,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4863,
+      "word": "Lobos",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5161,
+      "word": "sea-cave",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5578,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5697,
+      "word": "wide",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5935,
+      "word": "open!",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6213,
+      "mouthShape": "REST"
+    }
+  ]
+}

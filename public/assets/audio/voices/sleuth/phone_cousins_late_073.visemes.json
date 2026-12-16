@@ -1,0 +1,148 @@
+{
+  "lineId": "phone_cousins_late_073",
+  "speakerId": "sleuth",
+  "ttsContentHash": "db64a88d8044bf13f01f2222494a91f01d6d8524f7ad40e576d0cd8d65a8feb7",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ac664ec758cb361dd037fedf5b3178c26f0d290a4315e4ebf0e5e9047aff329b",
+    "listCostUsd": 0.0023915,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-12-14T17:08:55.797Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 281,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 404,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 588,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 711,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 895,
+      "word": "lagoon",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "stage",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1570,
+      "word": "rehearsing,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2184,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2368,
+      "word": "I'm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2552,
+      "word": "staring",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2982,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "five",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3351,
+      "word": "encrypted",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3903,
+      "word": "packet",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4271,
+      "word": "sockets",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4701,
+      "word": "cycling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5131,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5561,
+      "word": "boolean",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5991,
+      "word": "gates",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6298,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6605,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6728,
+      "word": "tight",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7035,
+      "word": "move",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7281,
+      "word": "budget!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7689,
+      "mouthShape": "REST"
+    }
+  ]
+}

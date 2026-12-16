@@ -1,0 +1,360 @@
+[
+  {
+    "puzzleId": "puzzle_01_victorian_fuse_box",
+    "viewport": "laptop",
+    "baseOver": false,
+    "fullW": 1152,
+    "fullH": 696,
+    "minH": 681,
+    "minW": 632
+  },
+  {
+    "puzzleId": "puzzle_02_substation_sheave_tensioner",
+    "viewport": "laptop",
+    "baseOver": false,
+    "fullW": 1152,
+    "fullH": 696,
+    "minH": 681,
+    "minW": 632
+  },
+  {
+    "puzzleId": "puzzle_03_cable_car_bell_rhythm",
+    "viewport": "laptop",
+    "baseOver": false,
+    "fullW": 1152,
+    "fullH": 696,
+    "minH": 681,
+    "minW": 632
+  },
+  {
+    "puzzleId": "puzzle_04_1907_edison_dynamo_balancer",
+    "viewport": "laptop",
+    "baseOver": false,
+    "fullW": 1152,
+    "fullH": 696,
+    "minH": 681,
+    "minW": 632
+  },
+  {
+    "puzzleId": "puzzle_05_keynote_rgb_searchlight",
+    "viewport": "laptop",
+    "baseOver": false,
+    "fullW": 1152,
+    "fullH": 696,
+    "minH": 681,
+    "minW": 632
+  },
+  {
+    "puzzleId": "puzzle_06_alcatraz_powerhouse_manifold",
+    "viewport": "laptop",
+    "baseOver": false,
+    "fullW": 1152,
+    "fullH": 696,
+    "minH": 681,
+    "minW": 632
+  },
+  {
+    "puzzleId": "puzzle_07_presidio_wigwag_cipher",
+    "viewport": "laptop",
+    "baseOver": true,
+    "fullW": 1152,
+    "fullH": 696
+  },
+  {
+    "puzzleId": "puzzle_08_foghorn_acoustic_rangefinder",
+    "viewport": "laptop",
+    "baseOver": true,
+    "fullW": 1152,
+    "fullH": 696
+  },
+  {
+    "puzzleId": "puzzle_09_columbiad_cannon_sight",
+    "viewport": "laptop",
+    "baseOver": true,
+    "fullW": 1152,
+    "fullH": 696
+  },
+  {
+    "puzzleId": "puzzle_10_powder_magazine_escape",
+    "viewport": "laptop",
+    "baseOver": true,
+    "fullW": 1152,
+    "fullH": 696
+  },
+  {
+    "puzzleId": "puzzle_11_1907_camera_obscura_alignment",
+    "viewport": "laptop",
+    "baseOver": true,
+    "fullW": 1152,
+    "fullH": 696
+  },
+  {
+    "puzzleId": "puzzle_12_whispering_rotunda_resonance",
+    "viewport": "laptop",
+    "baseOver": true,
+    "fullW": 1152,
+    "fullH": 696
+  },
+  {
+    "puzzleId": "puzzle_13_assay_balance_triad_vault",
+    "viewport": "laptop",
+    "baseOver": true,
+    "fullW": 1152,
+    "fullH": 696
+  },
+  {
+    "puzzleId": "puzzle_14_pier43_chowder_matcha_rush",
+    "viewport": "laptop",
+    "baseOver": false,
+    "fullW": 1152,
+    "fullH": 696,
+    "minH": 681,
+    "minW": 632
+  },
+  {
+    "puzzleId": "puzzle_15_stained_glass_transom",
+    "viewport": "laptop",
+    "baseOver": false,
+    "fullW": 1152,
+    "fullH": 696,
+    "minH": 681,
+    "minW": 673
+  },
+  {
+    "puzzleId": "puzzle_16_gas_sconce_dumbwaiter_passage",
+    "viewport": "laptop",
+    "baseOver": false,
+    "fullW": 1152,
+    "fullH": 696,
+    "minH": 681,
+    "minW": 632
+  },
+  {
+    "puzzleId": "puzzle_17_sutro_tide_sluice_wheel",
+    "viewport": "laptop",
+    "baseOver": false,
+    "fullW": 1152,
+    "fullH": 696,
+    "minH": 681,
+    "minW": 632
+  },
+  {
+    "puzzleId": "puzzle_18_hacked_golden_gate_oracle",
+    "viewport": "laptop",
+    "baseOver": false,
+    "fullW": 1152,
+    "fullH": 696,
+    "minH": 681,
+    "minW": 632
+  },
+  {
+    "puzzleId": "puzzle_19_ais_transponder_spoof_trace",
+    "viewport": "laptop",
+    "baseOver": true,
+    "fullW": 1152,
+    "fullH": 696
+  },
+  {
+    "puzzleId": "puzzle_20_wayfarer_lidar_forensics",
+    "viewport": "laptop",
+    "baseOver": true,
+    "fullW": 1152,
+    "fullH": 696
+  },
+  {
+    "puzzleId": "puzzle_21_clipper_ship_safe",
+    "viewport": "laptop",
+    "baseOver": true,
+    "fullW": 1152,
+    "fullH": 696
+  },
+  {
+    "puzzleId": "puzzle_22_deepfake_foghorn_spectrogram",
+    "viewport": "laptop",
+    "baseOver": true,
+    "fullW": 1152,
+    "fullH": 696
+  },
+  {
+    "puzzleId": "puzzle_23_pythia_tensor_firewall",
+    "viewport": "laptop",
+    "baseOver": true,
+    "fullW": 1152,
+    "fullH": 696
+  },
+  {
+    "puzzleId": "puzzle_24_midnight_bay_radar_navigation",
+    "viewport": "laptop",
+    "baseOver": true,
+    "fullW": 1152,
+    "fullH": 696
+  },
+  {
+    "puzzleId": "puzzle_01_victorian_fuse_box",
+    "viewport": "mobile",
+    "baseOver": true,
+    "fullW": 366,
+    "fullH": 768
+  },
+  {
+    "puzzleId": "puzzle_02_substation_sheave_tensioner",
+    "viewport": "mobile",
+    "baseOver": true,
+    "fullW": 366,
+    "fullH": 768
+  },
+  {
+    "puzzleId": "puzzle_03_cable_car_bell_rhythm",
+    "viewport": "mobile",
+    "baseOver": true,
+    "fullW": 366,
+    "fullH": 768
+  },
+  {
+    "puzzleId": "puzzle_04_1907_edison_dynamo_balancer",
+    "viewport": "mobile",
+    "baseOver": true,
+    "fullW": 366,
+    "fullH": 768
+  },
+  {
+    "puzzleId": "puzzle_05_keynote_rgb_searchlight",
+    "viewport": "mobile",
+    "baseOver": true,
+    "fullW": 366,
+    "fullH": 768
+  },
+  {
+    "puzzleId": "puzzle_06_alcatraz_powerhouse_manifold",
+    "viewport": "mobile",
+    "baseOver": true,
+    "fullW": 366,
+    "fullH": 768
+  },
+  {
+    "puzzleId": "puzzle_07_presidio_wigwag_cipher",
+    "viewport": "mobile",
+    "baseOver": true,
+    "fullW": 366,
+    "fullH": 768
+  },
+  {
+    "puzzleId": "puzzle_08_foghorn_acoustic_rangefinder",
+    "viewport": "mobile",
+    "baseOver": true,
+    "fullW": 366,
+    "fullH": 768
+  },
+  {
+    "puzzleId": "puzzle_09_columbiad_cannon_sight",
+    "viewport": "mobile",
+    "baseOver": true,
+    "fullW": 366,
+    "fullH": 768
+  },
+  {
+    "puzzleId": "puzzle_10_powder_magazine_escape",
+    "viewport": "mobile",
+    "baseOver": true,
+    "fullW": 366,
+    "fullH": 768
+  },
+  {
+    "puzzleId": "puzzle_11_1907_camera_obscura_alignment",
+    "viewport": "mobile",
+    "baseOver": true,
+    "fullW": 366,
+    "fullH": 768
+  },
+  {
+    "puzzleId": "puzzle_12_whispering_rotunda_resonance",
+    "viewport": "mobile",
+    "baseOver": true,
+    "fullW": 366,
+    "fullH": 768
+  },
+  {
+    "puzzleId": "puzzle_13_assay_balance_triad_vault",
+    "viewport": "mobile",
+    "baseOver": true,
+    "fullW": 366,
+    "fullH": 768
+  },
+  {
+    "puzzleId": "puzzle_14_pier43_chowder_matcha_rush",
+    "viewport": "mobile",
+    "baseOver": true,
+    "fullW": 366,
+    "fullH": 768
+  },
+  {
+    "puzzleId": "puzzle_15_stained_glass_transom",
+    "viewport": "mobile",
+    "baseOver": true,
+    "fullW": 366,
+    "fullH": 768
+  },
+  {
+    "puzzleId": "puzzle_16_gas_sconce_dumbwaiter_passage",
+    "viewport": "mobile",
+    "baseOver": true,
+    "fullW": 366,
+    "fullH": 768
+  },
+  {
+    "puzzleId": "puzzle_17_sutro_tide_sluice_wheel",
+    "viewport": "mobile",
+    "baseOver": true,
+    "fullW": 366,
+    "fullH": 768
+  },
+  {
+    "puzzleId": "puzzle_18_hacked_golden_gate_oracle",
+    "viewport": "mobile",
+    "baseOver": true,
+    "fullW": 366,
+    "fullH": 768
+  },
+  {
+    "puzzleId": "puzzle_19_ais_transponder_spoof_trace",
+    "viewport": "mobile",
+    "baseOver": true,
+    "fullW": 366,
+    "fullH": 768
+  },
+  {
+    "puzzleId": "puzzle_20_wayfarer_lidar_forensics",
+    "viewport": "mobile",
+    "baseOver": true,
+    "fullW": 366,
+    "fullH": 768
+  },
+  {
+    "puzzleId": "puzzle_21_clipper_ship_safe",
+    "viewport": "mobile",
+    "baseOver": true,
+    "fullW": 366,
+    "fullH": 768
+  },
+  {
+    "puzzleId": "puzzle_22_deepfake_foghorn_spectrogram",
+    "viewport": "mobile",
+    "baseOver": true,
+    "fullW": 366,
+    "fullH": 768
+  },
+  {
+    "puzzleId": "puzzle_23_pythia_tensor_firewall",
+    "viewport": "mobile",
+    "baseOver": true,
+    "fullW": 366,
+    "fullH": 768
+  },
+  {
+    "puzzleId": "puzzle_24_midnight_bay_radar_navigation",
+    "viewport": "mobile",
+    "baseOver": true,
+    "fullW": 366,
+    "fullH": 768
+  }
+]

@@ -1,0 +1,263 @@
+{
+  "lineId": "act3_otis_012",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "951cee49afda41223265e61d224b715993c1cacf7b24ff3a146af624827ef540",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "be4df149336b9d64e1346531a76c8f1437d416d715ac19a1ffced96824c154db",
+    "listCostUsd": 0.00272275,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:02:07.537Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Dumb",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 293,
+      "word": "luck—and",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 745,
+      "word": "Miss",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1003,
+      "word": "Vance's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1455,
+      "word": "sharp",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1778,
+      "word": "scheduling!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2424,
+      "word": "Six",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2618,
+      "word": "o'clock",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3070,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3199,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3393,
+      "word": "morning",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3845,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3974,
+      "word": "September",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4555,
+      "word": "7th,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4749,
+      "word": "teamsters",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5330,
+      "word": "loaded",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5718,
+      "word": "six",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5912,
+      "word": "penny",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "machines",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6752,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7010,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7139,
+      "word": "hay",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7333,
+      "word": "dray",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7591,
+      "word": "bound",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7914,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8108,
+      "word": "Market",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8496,
+      "word": "Street.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8884,
+      "word": "Four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9142,
+      "word": "hours",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9465,
+      "word": "later,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9788,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9917,
+      "word": "defective",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10498,
+      "word": "flue—or",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10886,
+      "word": "Barbary",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11338,
+      "word": "Ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11596,
+      "word": "coal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11854,
+      "word": "oil,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 12048,
+      "word": "depending",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12629,
+      "word": "who",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12823,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13017,
+      "word": "ask—burned",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13598,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13792,
+      "word": "whole",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 14115,
+      "word": "eight-story",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14761,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15084,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15407,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15536,
+      "word": "ashes.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15899,
+      "mouthShape": "REST"
+    }
+  ]
+}

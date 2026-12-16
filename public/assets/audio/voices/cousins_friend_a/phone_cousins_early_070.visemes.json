@@ -1,0 +1,163 @@
+{
+  "lineId": "phone_cousins_early_070",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "2f94bdcc5e7de242a2ae978046d0646a1b6f106bf37b1d6474b1d9aae5219ec8",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "fe5fc895a3081ffc71e04ba0313c7806dc7f39deff8dc3f0e3533e6fed03c914",
+    "listCostUsd": 0.0010715,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T06:57:16.624Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Nancy!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 333,
+      "word": "Tell",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 571,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 690,
+      "word": "you're",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1048,
+      "word": "calling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1465,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1703,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1822,
+      "word": "Powell-Hyde",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2418,
+      "word": "cable",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2716,
+      "word": "car",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2895,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3193,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3431,
+      "word": "second",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3789,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4027,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4146,
+      "word": "sourdough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4683,
+      "word": "bread",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4981,
+      "word": "bowl",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5219,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5338,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5517,
+      "word": "hand",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5755,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5934,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6053,
+      "word": "dark-chocolate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6828,
+      "word": "square",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7186,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7305,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7484,
+      "word": "other!",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7822,
+      "mouthShape": "REST"
+    }
+  ]
+}

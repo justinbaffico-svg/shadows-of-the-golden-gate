@@ -1,0 +1,138 @@
+{
+  "lineId": "bark_act3_1907_cliff_014",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "dd9da37fac41a822652e2305a5cb033099669024dc575458c35b59b70ce8bb0b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e6ae6ef8ea2f6379d73dfb3f1d16c450cf446570152b246d82f36908434dd4bc",
+    "listCostUsd": 0.00115375,
+    "truePeakDbtp": -3.3,
+    "synthesizedAtIso": "2026-11-16T07:06:23.825Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Turning",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 478,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 731,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1047,
+      "word": "bevel",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1363,
+      "word": "wheel",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1679,
+      "word": "sweeps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2059,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2249,
+      "word": "rooftop",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2692,
+      "word": "mirror",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3072,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3388,
+      "word": "hundred",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3831,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4021,
+      "word": "sixty",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4337,
+      "word": "degrees",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4780,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5033,
+      "word": "Mile",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5286,
+      "word": "Rock",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5539,
+      "word": "Lighthouse",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6172,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6299,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6489,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6869,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7122,
+      "word": "narrows.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7605,
+      "mouthShape": "REST"
+    }
+  ]
+}

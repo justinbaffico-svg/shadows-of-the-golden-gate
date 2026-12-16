@@ -1,0 +1,153 @@
+{
+  "lineId": "act1_julian_013",
+  "speakerId": "sleuth",
+  "ttsContentHash": "1bd77f43046e941f696c682f4e898f2b382b5100e29ee8c0f15c323701ad9f0d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d0c098467f8a2bffac1da58cc1119b7bdf57fea37c3b0abc767cca030cde9b4c",
+    "listCostUsd": 0.0027655,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T06:41:04.806Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 160,
+      "word": "noticed",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 598,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 786,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1099,
+      "word": "1886",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1350,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1914,
+      "word": "portraits",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2478,
+      "word": "upstairs",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2979,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3167,
+      "word": "paint",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3480,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3668,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4044,
+      "word": "gasolier",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4545,
+      "word": "keys",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4796,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4921,
+      "word": "deliberate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5547,
+      "word": "angles—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "there's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6549,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6674,
+      "word": "cold",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6925,
+      "word": "draft",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7238,
+      "word": "coming",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7614,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7927,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8365,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8616,
+      "word": "wainscoting.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9345,
+      "mouthShape": "REST"
+    }
+  ]
+}

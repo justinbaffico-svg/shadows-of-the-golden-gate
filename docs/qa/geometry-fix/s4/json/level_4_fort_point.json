@@ -1,0 +1,831 @@
+{
+ "levelId": "level_4_fort_point",
+ "counts": {
+  "d2-support": 64,
+  "d5-uv-scale": 11,
+  "d7-open-floor": 1,
+  "d8-collision-parity": 12,
+  "d11-foliage": 29
+ },
+ "warnings": [
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_fort_laptop_pbr_castIron",
+   "message": "bar 10.1 m long at (-11.55, 0.10, 18.08) has a 2.8 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_fort_laptop_pbr_castIron",
+   "message": "bar 10.1 m long at (11.45, 0.10, 18.08) has a 2.8 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_fort_laptop_pbr_castIron",
+   "message": "bar 10.1 m long at (-18.79, 0.10, 2.44) has a 2.8 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_fort_laptop_pbr_castIron",
+   "message": "bar 10.1 m long at (-18.79, 0.10, -9.06) has a 2.8 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_fort_laptop_pbr_castIron",
+   "message": "bar 10.1 m long at (-18.79, 0.10, -21.06) has a 2.8 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_rock_6e6b64",
+   "message": "floating island at (-28.39, -2.62, -8.63), 1.55 x 0.61 x 1.44 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_rock_6e6b64",
+   "message": "floating island at (-27.98, -2.61, 0.86), 0.75 x 0.42 x 0.73 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_rock_6e6b64",
+   "message": "floating island at (-28.70, -2.62, 27.12), 1.27 x 0.68 x 1.40 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_rock_6e6b64",
+   "message": "floating island at (-28.10, -2.59, 17.90), 0.52 x 0.23 x 0.64 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_rock_6e6b64",
+   "message": "floating island at (-27.11, -2.60, -29.59), 0.65 x 0.24 x 0.50 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_rock_6e6b64",
+   "message": "floating island at (-27.29, -2.60, 11.12), 0.42 x 0.21 x 0.44 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_rock_6e6b64",
+   "message": "floating island at (-27.89, -2.59, -30.59), 0.54 x 0.21 x 0.51 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_rock_6e6b64",
+   "message": "floating island at (-28.23, -2.60, 5.37), 0.54 x 0.25 x 0.55 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_rock_6e6b64",
+   "message": "floating island at (-27.18, -2.60, 1.10), 0.57 x 0.28 x 0.73 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_rock_6e6b64",
+   "message": "floating island at (-27.62, -2.59, 25.96), 0.83 x 0.24 x 0.74 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_rock_6e6b64",
+   "message": "floating island at (-27.24, -2.61, -29.01), 0.56 x 0.27 x 0.55 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_rock_6e6b64",
+   "message": "floating island at (-28.53, -2.62, -17.56), 0.68 x 0.30 x 0.45 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_mobile_pbr_castIron",
+   "message": "bar 63.4 m long at (-25.26, 1.08, -34.25) has a 2.4 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_mobile_pbr_castIron",
+   "message": "bar 6.5 m long at (-25.25, 1.08, -34.26) has a 2.1 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_mobile_pbr_castIron",
+   "message": "bar 11.5 m long at (24.24, 1.08, 17.75) has a 2.2 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_mobile_pbr_castIron",
+   "message": "bar 5.4 m long at (18.90, 1.08, 17.74) has a 2.6 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "-",
+   "object": "STATIC_outside_mobile_pbr_rock_6e6b64",
+   "message": "floating island at (-18.27, -2.60, -30.03), 1.60 x 1.35 x 1.21 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "-",
+   "object": "STATIC_outside_mobile_pbr_rock_6e6b64",
+   "message": "floating island at (-15.84, -2.64, -30.72), 1.72 x 1.49 x 1.67 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "-",
+   "object": "STATIC_outside_mobile_pbr_rock_6e6b64",
+   "message": "floating island at (-13.56, -2.68, -31.29), 1.93 x 1.73 x 1.88 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "-",
+   "object": "STATIC_outside_mobile_pbr_rock_6e6b64",
+   "message": "floating island at (-8.46, -2.60, -30.67), 1.44 x 1.06 x 1.61 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "-",
+   "object": "STATIC_outside_mobile_pbr_rock_6e6b64",
+   "message": "floating island at (-6.33, -2.64, -31.15), 1.83 x 1.37 x 1.53 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "-",
+   "object": "STATIC_outside_mobile_pbr_rock_6e6b64",
+   "message": "floating island at (-1.91, -2.72, -30.98), 2.54 x 2.00 x 2.17 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "-",
+   "object": "STATIC_outside_mobile_pbr_rock_6e6b64",
+   "message": "floating island at (1.11, -2.60, -31.24), 1.31 x 1.18 x 1.65 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "-",
+   "object": "STATIC_outside_mobile_pbr_rock_6e6b64",
+   "message": "floating island at (3.29, -2.64, -30.32), 1.69 x 1.63 x 1.74 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "-",
+   "object": "STATIC_outside_mobile_pbr_rock_6e6b64",
+   "message": "floating island at (5.45, -2.68, -30.86), 2.17 x 1.55 x 1.91 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "-",
+   "object": "STATIC_outside_mobile_pbr_rock_6e6b64",
+   "message": "floating island at (10.64, -2.60, -29.99), 1.46 x 1.18 x 1.23 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "-",
+   "object": "STATIC_outside_mobile_pbr_rock_6e6b64",
+   "message": "floating island at (13.00, -2.64, -30.90), 1.53 x 1.59 x 1.87 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "-",
+   "object": "STATIC_outside_mobile_pbr_rock_6e6b64",
+   "message": "floating island at (15.26, -2.68, -31.28), 2.01 x 1.89 x 1.86 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_mobile_pbr_rock_6e6b64",
+   "message": "floating island at (19.32, -2.62, 13.87), 1.79 x 1.23 x 1.50 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_mobile_pbr_rock_6e6b64",
+   "message": "floating island at (20.00, -2.66, 10.74), 1.77 x 1.56 x 2.19 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_mobile_pbr_rock_6e6b64",
+   "message": "floating island at (19.57, -2.58, 6.08), 1.24 x 1.12 x 1.42 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_mobile_pbr_rock_6e6b64",
+   "message": "floating island at (19.94, -2.62, 3.30), 1.62 x 1.22 x 1.75 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_mobile_pbr_rock_6e6b64",
+   "message": "floating island at (19.25, -2.70, -2.28), 1.92 x 1.83 x 2.43 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_mobile_pbr_rock_6e6b64",
+   "message": "floating island at (20.12, -2.58, -4.21), 1.38 x 1.18 x 1.28 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_mobile_pbr_rock_6e6b64",
+   "message": "floating island at (18.83, -2.62, -7.04), 1.50 x 1.36 x 1.70 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_mobile_pbr_rock_6e6b64",
+   "message": "floating island at (19.29, -2.66, -9.72), 1.87 x 1.69 x 1.84 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "-",
+   "object": "STATIC_outside_mobile_pbr_rock_6e6b64",
+   "message": "floating island at (19.61, -2.70, -12.48), 2.32 x 1.83 x 2.28 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "-",
+   "object": "STATIC_outside_mobile_pbr_rock_6e6b64",
+   "message": "floating island at (18.96, -2.58, -14.75), 1.20 x 1.09 x 1.47 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "-",
+   "object": "STATIC_outside_mobile_pbr_rock_6e6b64",
+   "message": "floating island at (19.32, -2.62, -17.29), 1.70 x 1.27 x 1.38 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "-",
+   "object": "STATIC_outside_mobile_pbr_rock_6e6b64",
+   "message": "floating island at (19.94, -2.66, -20.28), 1.71 x 1.57 x 2.18 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "-",
+   "object": "STATIC_outside_mobile_pbr_rock_6e6b64",
+   "message": "floating island at (19.59, -2.58, -25.04), 1.25 x 1.12 x 1.32 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "-",
+   "object": "STATIC_outside_mobile_pbr_rock_6e6b64",
+   "message": "floating island at (19.99, -2.62, -27.81), 1.54 x 1.42 x 1.73 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_mobile_pbr_rock_6e6b64",
+   "message": "floating island at (25.68, -2.61, 25.94), 1.36 x 1.36 x 1.91 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_mobile_pbr_rock_6e6b64",
+   "message": "floating island at (25.84, -2.56, 22.32), 1.12 x 0.99 x 1.18 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_mobile_pbr_rock_6e6b64",
+   "message": "floating island at (25.43, -2.66, 18.04), 1.96 x 1.64 x 1.77 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_mobile_pbr_varnishedWood_6a4a32",
+   "message": "floating island at (-31.79, -3.60, -38.22), 0.38 x 3.70 x 0.44 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_mobile_pbr_varnishedWood_6a4a32",
+   "message": "floating island at (-32.39, -3.60, -38.57), 0.38 x 3.70 x 0.44 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_mobile_pbr_varnishedWood_6a4a32",
+   "message": "floating island at (-32.39, -3.60, -37.87), 0.38 x 3.70 x 0.44 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4b_powder_magazine",
+   "object": "DOOR_etower_roof_4c",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4b_powder_magazine",
+   "object": "DOOR_etower_roof_4c",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4b_powder_magazine",
+   "object": "DOOR_etower_roof_4c",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4b_powder_magazine",
+   "object": "DOOR_etower_roof_4c",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4b_powder_magazine",
+   "object": "DOOR_magazine_grate_4b",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4b_powder_magazine",
+   "object": "DOOR_magazine_grate_4b",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "DOOR_wtower_roof_4c",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "DOOR_wtower_roof_4c",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "DOOR_wtower_roof_4c",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "DOOR_wtower_roof_4c",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "DOOR_wtower_t2_4b",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_4_fort_point",
+   "zone": "-",
+   "object": "STATIC_bays_mobile_pbr_concrete_aaa69c",
+   "message": "13% of 96 m2 of pbr:concrete:aaa69c has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_4_fort_point",
+   "zone": "-",
+   "object": "STATIC_bays_mobile_pbr_redBrick_a3654c",
+   "message": "6% of 833 m2 of pbr:redBrick:a3654c has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_4_fort_point",
+   "zone": "-",
+   "object": "STATIC_gallery_mobile_pbr_redBrick_c27a5c",
+   "message": "7% of 194 m2 of pbr:redBrick:c27a5c has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_4_fort_point",
+   "zone": "-",
+   "object": "STATIC_gallery_mobile_pbr_stucco_ddd5c6",
+   "message": "11% of 697 m2 of pbr:stucco:ddd5c6 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_4_fort_point",
+   "zone": "-",
+   "object": "STATIC_hall_mobile_pbr_concrete_aaa69c",
+   "message": "34% of 58 m2 of pbr:concrete:aaa69c has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_4_fort_point",
+   "zone": "-",
+   "object": "STATIC_hall_mobile_pbr_redBrick_c27a5c",
+   "message": "13% of 844 m2 of pbr:redBrick:c27a5c has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_4_fort_point",
+   "zone": "-",
+   "object": "STATIC_outside_laptop_pbr_rock_6e6b64",
+   "message": "47% of 60 m2 of pbr:rock:6e6b64 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_4_fort_point",
+   "zone": "-",
+   "object": "STATIC_outside_mobile_pbr_grass_6a7a4a",
+   "message": "42% of 18777 m2 of pbr:grass:6a7a4a has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_4_fort_point",
+   "zone": "-",
+   "object": "STATIC_outside_mobile_pbr_paintedTimber_56604c",
+   "message": "65% of 3 m2 of pbr:paintedTimber:56604c has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_4_fort_point",
+   "zone": "-",
+   "object": "STATIC_outside_mobile_pbr_rock_6e6b64",
+   "message": "13% of 2832 m2 of pbr:rock:6e6b64 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_4_fort_point",
+   "zone": "-",
+   "object": "STATIC_vestibule_mobile_pbr_stucco_ddd5c6",
+   "message": "10% of 170 m2 of pbr:stucco:ddd5c6 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d7-open-floor",
+   "level": "level_4_fort_point",
+   "zone": "zone_4b_powder_magazine",
+   "object": "zone_4b_powder_magazine",
+   "message": "open floor circle of radius 4.6 m at (0.1, -16.6) (limit 3.0 m)"
+  },
+  {
+   "check": "d8-collision-parity",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_bays_mobile_pbr_varnishedWood_6a4a32",
+   "message": "0.53 x 0.75 x 0.56 m prop at (-16.87, 0.00, 0.72) has no solid"
+  },
+  {
+   "check": "d8-collision-parity",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_bays_mobile_pbr_varnishedWood_6a4a32",
+   "message": "0.53 x 0.75 x 0.56 m prop at (-16.87, 0.00, 0.02) has no solid"
+  },
+  {
+   "check": "d8-collision-parity",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_bays_mobile_pbr_varnishedWood_6a4a32",
+   "message": "0.53 x 0.75 x 0.56 m prop at (-16.27, 0.00, 0.72) has no solid"
+  },
+  {
+   "check": "d8-collision-parity",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_bays_mobile_pbr_varnishedWood_6a4a32",
+   "message": "0.53 x 0.75 x 0.56 m prop at (-16.87, 0.00, -2.28) has no solid"
+  },
+  {
+   "check": "d8-collision-parity",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_bays_mobile_pbr_varnishedWood_6a4a32",
+   "message": "0.53 x 0.75 x 0.56 m prop at (-16.27, 0.00, -2.38) has no solid"
+  },
+  {
+   "check": "d8-collision-parity",
+   "level": "level_4_fort_point",
+   "zone": "zone_4d_counterscarp_gallery",
+   "object": "STATIC_gallery_mobile_pbr_varnishedWood_6a4a30",
+   "message": "0.08 x 0.74 x 0.70 m prop at (14.21, -2.40, -25.65) has no solid"
+  },
+  {
+   "check": "d8-collision-parity",
+   "level": "level_4_fort_point",
+   "zone": "zone_4d_counterscarp_gallery",
+   "object": "STATIC_gallery_mobile_pbr_varnishedWood_6a4a30",
+   "message": "0.08 x 0.74 x 0.70 m prop at (12.91, -2.40, -25.65) has no solid"
+  },
+  {
+   "check": "d8-collision-parity",
+   "level": "level_4_fort_point",
+   "zone": "zone_4d_counterscarp_gallery",
+   "object": "STATIC_gallery_mobile_pbr_varnishedWood_6a4a32",
+   "message": "0.49 x 0.70 x 0.52 m prop at (2.75, -2.40, -25.81) has no solid"
+  },
+  {
+   "check": "d8-collision-parity",
+   "level": "level_4_fort_point",
+   "zone": "zone_4d_counterscarp_gallery",
+   "object": "STATIC_gallery_mobile_pbr_varnishedWood_6a4a32",
+   "message": "0.49 x 0.70 x 0.52 m prop at (3.35, -2.40, -25.81) has no solid"
+  },
+  {
+   "check": "d8-collision-parity",
+   "level": "level_4_fort_point",
+   "zone": "zone_4b_powder_magazine",
+   "object": "STATIC_hall_mobile_pbr_varnishedWood_6a4a30",
+   "message": "0.55 x 1.10 x 1.40 m prop at (2.27, 3.60, -17.50) has no solid"
+  },
+  {
+   "check": "d8-collision-parity",
+   "level": "level_4_fort_point",
+   "zone": "zone_4b_powder_magazine",
+   "object": "STATIC_hall_mobile_pbr_varnishedWood_6a4a30",
+   "message": "0.80 x 0.74 x 0.08 m prop at (-2.00, 3.60, -16.59) has no solid"
+  },
+  {
+   "check": "d8-collision-parity",
+   "level": "level_4_fort_point",
+   "zone": "zone_4b_powder_magazine",
+   "object": "STATIC_hall_mobile_pbr_varnishedWood_6a4a30",
+   "message": "0.80 x 0.74 x 0.08 m prop at (-2.00, 3.60, -14.69) has no solid"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.39 m wide at (-11.5, 0.6, 28.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.90 m wide at (-12.5, 0.6, 27.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.41 m wide at (-12.1, 0.4, 29.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.35 m wide at (-11.2, 0.4, 27.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.32 m wide at (-12.3, 0.3, 28.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.71 m wide at (-11.1, -0.1, 28.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.62 m wide at (-12.3, -0.2, 27.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.56 m wide at (-9.9, 0.4, 28.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.77 m wide at (-10.9, 0.8, 27.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.38 m wide at (-9.9, 0.3, 28.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.49 m wide at (-10.1, 0.4, 27.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.20 m wide at (-10.5, 0.3, 28.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.12 m wide at (-9.6, -0.1, 28.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.47 m wide at (-10.3, 0.1, 27.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.73 m wide at (9.6, 0.4, 28.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.23 m wide at (8.5, 0.8, 28.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.46 m wide at (8.9, 0.5, 29.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.22 m wide at (9.7, 0.2, 27.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.30 m wide at (8.3, -0.1, 28.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.23 m wide at (10.0, -0.0, 28.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.41 m wide at (9.0, 0.1, 27.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 2.02 m wide at (11.4, 0.5, 27.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.07 m wide at (10.5, 0.6, 28.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.88 m wide at (10.4, 0.3, 29.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.53 m wide at (11.1, 0.3, 27.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.16 m wide at (10.3, 0.2, 28.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.45 m wide at (11.9, 0.0, 28.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_4_fort_point",
+   "zone": "zone_4a_fort_courtyard",
+   "object": "STATIC_outside_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.44 m wide at (10.4, -0.0, 28.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_4_fort_point",
+   "zone": "-",
+   "object": "STATIC_outside_laptop_pbr_foliage_3e5236",
+   "message": "27 crown-shell piece(s) on a laptop node (no crown shells above Mobile)"
+  }
+ ]
+}

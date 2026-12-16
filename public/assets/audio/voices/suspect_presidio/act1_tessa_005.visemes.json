@@ -1,0 +1,243 @@
+{
+  "lineId": "act1_tessa_005",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "6dba15539a8a02c9a4087c77a1c90856f251a3b2e1546878ee0295f163e9179b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "744b3aada71c8fdf33015ee469e3b24e92cb2755404663b343c59ce379467aa7",
+    "listCostUsd": 0.0024545,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T06:57:27.229Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Poor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 278,
+      "word": "Eleanor—I",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 764,
+      "word": "heard",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1068,
+      "word": "about",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1372,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1554,
+      "word": "fall",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1797,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1919,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2101,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2344,
+      "word": "stairs",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2709,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2952,
+      "word": "morning.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3377,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3499,
+      "word": "warned",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3864,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4046,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4228,
+      "word": "years",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4532,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4775,
+      "word": "keeping",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5200,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5322,
+      "word": "uncataloged",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5991,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6234,
+      "word": "Columbiad",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6781,
+      "word": "sight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7085,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7450,
+      "word": "sixteenth-inch",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8240,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8605,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8909,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9031,
+      "word": "Alamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9335,
+      "word": "Square",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9700,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9882,
+      "word": "inviting",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10368,
+      "word": "disaster.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10854,
+      "word": "Still,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11158,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11280,
+      "word": "expected",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11766,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11948,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 12495,
+      "word": "PD,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12617,
+      "word": "not",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12799,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12921,
+      "word": "independent",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13590,
+      "word": "sleuth.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13995,
+      "mouthShape": "REST"
+    }
+  ]
+}

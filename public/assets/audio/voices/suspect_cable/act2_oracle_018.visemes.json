@@ -1,0 +1,118 @@
+{
+  "lineId": "act2_oracle_018",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "71ff21108fd43bbd9314176dddcddbbe4a4500c8c6c63230cf013cf5fbd029d2",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "1f5ae59dd3a5e5841b6dcd1f775103a77e228b81517bee736dd754bb05db9fea",
+    "listCostUsd": 0.00103325,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T06:58:58.819Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "...Where'd",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 512,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 716,
+      "word": "hear",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 989,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1193,
+      "word": "Vance's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1670,
+      "word": "name?",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1943,
+      "word": "Not",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2147,
+      "word": "many",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2420,
+      "word": "folks",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2761,
+      "word": "left",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3034,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3170,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3374,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3987,
+      "word": "remember",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4532,
+      "word": "who",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4736,
+      "word": "drew",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5009,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5213,
+      "word": "Sutro",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5554,
+      "word": "switchboards.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6412,
+      "mouthShape": "REST"
+    }
+  ]
+}

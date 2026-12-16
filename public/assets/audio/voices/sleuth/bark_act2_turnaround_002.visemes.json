@@ -1,0 +1,148 @@
+{
+  "lineId": "bark_act2_turnaround_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "3e64659b98a08b1cf9eef543e837150a24d9c065290e7a7c782658fc3d5e98ab",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "cf70252f1af2f164cd21059718d0d1c8d20509db1d8f191a7a46b045ffb07ad9",
+    "listCostUsd": 0.00126,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:06:19.436Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Smells",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 400,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 643,
+      "word": "machine",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1068,
+      "word": "oil",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1250,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1432,
+      "word": "toasted",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1857,
+      "word": "Monterey",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2343,
+      "word": "pine—cable",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2890,
+      "word": "cars",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3133,
+      "word": "press",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3437,
+      "word": "soft",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3680,
+      "word": "pine",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3923,
+      "word": "blocks",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4288,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4774,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5017,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5199,
+      "word": "steel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5503,
+      "word": "rails",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5807,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5929,
+      "word": "stop",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6172,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6294,
+      "word": "Hyde",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6537,
+      "word": "Street's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7023,
+      "word": "twenty-one-percent",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7996,
+      "word": "grade!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8340,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "lineId": "phone_cousins_late_050",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "316e1f8e7d596ebe6e3a38bfd8a4bbd5c31f75c3765e859a0f7ec5efc6622158",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "656e2c8d33f8e79a60efe52f269145d6cd3c037b49ca54dc0cca06adeed9d0b9",
+    "listCostUsd": 0.0012925,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:09:48.226Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Ooh,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 216,
+      "word": "inspect",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 637,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 878,
+      "word": "Brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1179,
+      "word": "Cable",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1480,
+      "word": "Car",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1661,
+      "word": "Bell",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1902,
+      "word": "Charm",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2203,
+      "word": "Otis",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2444,
+      "word": "gave",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2685,
+      "word": "you!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2866,
+      "word": "Its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3047,
+      "word": "rim",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3228,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3348,
+      "word": "engraved",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3830,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4071,
+      "word": "traditional",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4733,
+      "word": "four-hour",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5215,
+      "word": "nautical",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5697,
+      "word": "watches,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6118,
+      "word": "where",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6419,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6720,
+      "word": "half-hour",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7202,
+      "word": "adds",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7443,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7624,
+      "word": "bell",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7865,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7985,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8105,
+      "word": "eight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8406,
+      "word": "bells.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8747,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "lineId": "phone_cousins_early_008",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "d5dba45928968d5dbf04547f3d48f9efa2a3cd99f2223247f2c5f13dd33fbbb7",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "00f08966edc31f875dcdc56e53e0b31a8ca405bcfeb2c19bde7f3605810c63b6",
+    "listCostUsd": 0.001529,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:09:06.638Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Ooh,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 219,
+      "word": "pre-1906",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 649,
+      "word": "porcelain",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1201,
+      "word": "knob-and-tube!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1876,
+      "word": "Don't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2183,
+      "word": "guess",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2490,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2736,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2920,
+      "word": "switches,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3411,
+      "word": "Nancy—check",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4025,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4209,
+      "word": "faded",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4516,
+      "word": "cloth",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4823,
+      "word": "wattage",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5253,
+      "word": "tags",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5499,
+      "word": "tied",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5745,
+      "word": "beneath",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6175,
+      "word": "each",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "copper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6789,
+      "word": "throw",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7096,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7280,
+      "word": "remember",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7771,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7955,
+      "word": "house",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8262,
+      "word": "runs",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8508,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8631,
+      "word": "110",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8815,
+      "word": "volts.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9162,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "lineId": "bark_act3_1907_cliff_018",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "23c5e4920a289f0e3d8fc909bcd41108b8c1c62a196633478e601903a5e1db11",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ed70884f0c84576e43875c271d48483eac8d612c17002df66332266b388a241a",
+    "listCostUsd": 0.00124075,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:06:23.834Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 351,
+      "word": "wire",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 604,
+      "word": "gauge",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 920,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1110,
+      "word": "prime",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1426,
+      "word": "gear",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1679,
+      "word": "ratio",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1995,
+      "word": "logged",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2375,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2502,
+      "word": "waterproof",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "India",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3451,
+      "word": "ink—so",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3767,
+      "word": "even",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4020,
+      "word": "if",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4147,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4400,
+      "word": "chateau",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4843,
+      "word": "falls",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5159,
+      "word": "tomorrow,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5665,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5792,
+      "word": "sharp",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6108,
+      "word": "mind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6361,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6551,
+      "word": "follow",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6931,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7058,
+      "word": "trail.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7414,
+      "mouthShape": "REST"
+    }
+  ]
+}

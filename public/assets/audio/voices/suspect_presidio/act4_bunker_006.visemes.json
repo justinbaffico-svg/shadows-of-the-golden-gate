@@ -1,0 +1,173 @@
+{
+  "lineId": "act4_bunker_006",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "3d34ba0244575065f9c4fecb101007ddfcd2d59ac9cf966efcc0b88d512e1dc0",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a09482b1b2f4ccba7417bdb9b8e6e739f6253966f57b8780ab0313d782de81bc",
+    "listCostUsd": 0.0015045,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:02:36.208Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Half",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 271,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 389,
+      "word": "dozen",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 684,
+      "word": "park",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 920,
+      "word": "rangers,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1333,
+      "word": "coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1746,
+      "word": "engineers,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2277,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2454,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2690,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2985,
+      "word": "contractors",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3635,
+      "word": "share",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3930,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4166,
+      "word": "motor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4461,
+      "word": "pool.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4697,
+      "word": "Unless",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5051,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5228,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5464,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5582,
+      "word": "license",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5995,
+      "word": "plate—which",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6585,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6762,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7293,
+      "word": "fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7470,
+      "word": "tends",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7765,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7883,
+      "word": "swallow",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8296,
+      "word": "whole—you're",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8946,
+      "word": "chasing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9359,
+      "word": "taillights.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9989,
+      "mouthShape": "REST"
+    }
+  ]
+}

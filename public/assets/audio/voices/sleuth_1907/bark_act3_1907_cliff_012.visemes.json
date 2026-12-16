@@ -1,0 +1,153 @@
+{
+  "lineId": "bark_act3_1907_cliff_012",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "b8c2e2007a059351fa3fb65322fc2a9bc1b4a65231b7941bb96cc8703d96564c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "811abadb20c560674ce638c9b1c3051a6df38167936e46237ddfbe036f4b2b13",
+    "listCostUsd": 0.00110725,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:05:39.636Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "My",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 158,
+      "word": "escape",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 526,
+      "word": "stair",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 833,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1079,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1325,
+      "word": "Mr.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1448,
+      "word": "Sutro's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1878,
+      "word": "basalt",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2246,
+      "word": "sea-cave.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2676,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2799,
+      "word": "dare",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3045,
+      "word": "not",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3229,
+      "word": "bolt",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3475,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3721,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3967,
+      "word": "door",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4213,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4581,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4704,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5011,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5195,
+      "word": "Sea-Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5686,
+      "word": "Ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5932,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6055,
+      "word": "safely",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6423,
+      "word": "hidden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6791,
+      "word": "upstairs!",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7322,
+      "mouthShape": "REST"
+    }
+  ]
+}

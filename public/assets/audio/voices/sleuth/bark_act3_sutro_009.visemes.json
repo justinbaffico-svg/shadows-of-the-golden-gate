@@ -1,0 +1,118 @@
+{
+  "lineId": "bark_act3_sutro_009",
+  "speakerId": "sleuth",
+  "ttsContentHash": "1d1d6a5d3d35ed4110f6c562e82469a7dce4e7a2cce0249def42504e146a15ac",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "4283e49f0bc86a9f67b3bfb95f994a902f0087af71699b4cbfcf53c01fac2ce6",
+    "listCostUsd": 0.00104075,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:06:24.663Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hard",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 291,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 419,
+      "word": "believe",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 866,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1186,
+      "word": "acres",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1506,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1634,
+      "word": "stained",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2401,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2593,
+      "word": "ten",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2785,
+      "word": "thousand",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3296,
+      "word": "bathers",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3743,
+      "word": "once",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3999,
+      "word": "echoed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4383,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4703,
+      "word": "above",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5023,
+      "word": "these",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5343,
+      "word": "mossy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5663,
+      "word": "foundations.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6406,
+      "mouthShape": "REST"
+    }
+  ]
+}

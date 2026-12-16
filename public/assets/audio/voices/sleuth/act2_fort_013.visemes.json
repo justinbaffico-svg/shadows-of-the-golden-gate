@@ -1,0 +1,143 @@
+{
+  "lineId": "act2_fort_013",
+  "speakerId": "sleuth",
+  "ttsContentHash": "54628daa34d7c1cb4027360de8941e1a2e79a9a5d1d8c8f2d3d01993afc3129f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "075572a8e6ff20e18ea55e17ef3af70c2f684b66db19e3b6c4fe61562a57f994",
+    "listCostUsd": 0.00146225,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T06:58:38.081Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "An",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 163,
+      "word": "untouched",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 738,
+      "word": "1858",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 994,
+      "word": "brick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1314,
+      "word": "harbor-mining",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "gallery",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2528,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2848,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3232,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3424,
+      "word": "sea-wall",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3871,
+      "word": "granite!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4318,
+      "word": "You",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4510,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4702,
+      "word": "hear",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4958,
+      "word": "Pacific",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5405,
+      "word": "swells",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5789,
+      "word": "booming",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6236,
+      "word": "against",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6683,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6875,
+      "word": "outer",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7195,
+      "word": "masonry",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7642,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7898,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8218,
+      "word": "wave.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8514,
+      "mouthShape": "REST"
+    }
+  ]
+}

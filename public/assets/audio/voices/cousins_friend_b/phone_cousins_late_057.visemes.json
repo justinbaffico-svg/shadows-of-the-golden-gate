@@ -1,0 +1,208 @@
+{
+  "lineId": "phone_cousins_late_057",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "881de75dd641364a07da67a7259e232a4a769e94834f1e26d84cb2b8bbc0746c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "3cb35b24bd99b904ff4d2b9f1723777f7dc936c7e0166d23082efb6c8f27cb9d",
+    "listCostUsd": 0.0037425,
+    "truePeakDbtp": -2.6,
+    "synthesizedAtIso": "2026-12-14T17:07:53.510Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Tag",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 217,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 399,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 703,
+      "word": "high-frequency",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1493,
+      "word": "vocoder",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1918,
+      "word": "seams",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2222,
+      "word": "first,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2526,
+      "word": "then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2769,
+      "word": "sweep",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3255,
+      "word": "voice-rejection",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4106,
+      "word": "notch",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4410,
+      "word": "filter",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4775,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5018,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5200,
+      "word": "vocal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5504,
+      "word": "band",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5747,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5929,
+      "word": "raise",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6233,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6415,
+      "word": "noise-floor",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7023,
+      "word": "gain—even",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7509,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7631,
+      "word": "voice",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7935,
+      "word": "clone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8239,
+      "word": "records",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8664,
+      "word": "faint",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8968,
+      "word": "acoustic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9454,
+      "word": "bleed",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9758,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10001,
+      "word": "whatever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10487,
+      "word": "open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10730,
+      "word": "headland",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11216,
+      "word": "mic",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11398,
+      "word": "triggered",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11945,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12127,
+      "word": "call!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12410,
+      "mouthShape": "REST"
+    }
+  ]
+}

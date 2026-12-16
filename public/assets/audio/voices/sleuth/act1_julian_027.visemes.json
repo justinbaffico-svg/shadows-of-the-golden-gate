@@ -1,0 +1,118 @@
+{
+  "lineId": "act1_julian_027",
+  "speakerId": "sleuth",
+  "ttsContentHash": "47434c04f07820f8c3842b31611e0ed848527b9dd916a5d9ff56501015ab8578",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "664f738d203375f0265d97508c69938a225580158ac3a62f470ccbe3c9b634f9",
+    "listCostUsd": 0.001624,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:42:09.367Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Deal.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 276,
+      "word": "Show",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 517,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 637,
+      "word": "twenty",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 998,
+      "word": "pieces",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1359,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1479,
+      "word": "antique",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1900,
+      "word": "stained",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2321,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2622,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2803,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2923,
+      "word": "lightbox—I'll",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3645,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3886,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "transom",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4548,
+      "word": "sorted",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4909,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5029,
+      "word": "no",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5149,
+      "word": "time.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5430,
+      "mouthShape": "REST"
+    }
+  ]
+}

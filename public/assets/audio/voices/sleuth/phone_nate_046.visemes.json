@@ -1,0 +1,143 @@
+{
+  "lineId": "phone_nate_046",
+  "speakerId": "sleuth",
+  "ttsContentHash": "9a098981b73b4fbbe46416d9522dd3fc37dac0b751eb5133a07f7ba1264b5361",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ee7457b4258c41139d18b926c8c01d346bd12549639e41b0f475396cecefb9da",
+    "listCostUsd": 0.001252,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:12:48.903Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 158,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 404,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 588,
+      "word": "Vance's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1018,
+      "word": "four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1264,
+      "word": "1915",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1510,
+      "word": "tuned",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1817,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2124,
+      "word": "chimes",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2492,
+      "word": "beneath",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2922,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3106,
+      "word": "Whispering",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3720,
+      "word": "Rotunda,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4150,
+      "word": "Nate—how",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4580,
+      "word": "do",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4703,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4826,
+      "word": "pick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5072,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5256,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5563,
+      "word": "four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5809,
+      "word": "plinths",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6239,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6423,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6546,
+      "word": "eight?",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6893,
+      "mouthShape": "REST"
+    }
+  ]
+}

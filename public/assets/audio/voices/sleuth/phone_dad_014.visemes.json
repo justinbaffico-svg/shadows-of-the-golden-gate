@@ -1,0 +1,163 @@
+{
+  "lineId": "phone_dad_014",
+  "speakerId": "sleuth",
+  "ttsContentHash": "2b1796485a2f304bf5672b00d568236e1150e24a810e9e9344bbadf88f64dbfd",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9be4f1a27cc193fba15c5cbee571b2f41d415ab43aeacf11f4cfe968d3fbda7d",
+    "listCostUsd": 0.00153725,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-11-16T07:12:28.933Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Safe",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 283,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 469,
+      "word": "sound",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 779,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 903,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "Alamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "Square",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1771,
+      "word": "guest",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "room,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "Dad—though",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "someone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "cut",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "mansion's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "110-volt",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4685,
+      "word": "power",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4995,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5677,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "arrived",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "stole",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6731,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7165,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7475,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8157,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8405,
+      "word": "Columbiad",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8963,
+      "word": "sight.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9313,
+      "mouthShape": "REST"
+    }
+  ]
+}

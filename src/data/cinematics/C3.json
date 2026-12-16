@@ -1,0 +1,69 @@
+{
+  "id": "C3",
+  "treeId": "act3_sea_cave_stereoscope_transition",
+  "startNodeId": "seacave_read_1907_diary",
+  "nodeIds": [
+    "seacave_read_1907_diary"
+  ],
+  "shots": [
+    {
+      "id": "copper-chest",
+      "kind": "ENGINE",
+      "syncLineIds": [
+        "act3_seacave_006"
+      ],
+      "durationMs": "line",
+      "zoneId": "zone_5a3_basalt_sea_cave",
+      "cameraNode": "node_5a3_stereoscope_shelf",
+      "move": "push",
+      "meters": 0.3,
+      "audioCue": "amb_sea_cave_echoing_tide",
+      "propCues": [
+        {
+          "prop": "prop-copper_dispatch_chest",
+          "action": "lid_open"
+        }
+      ],
+      "nodeId": "seacave_read_1907_diary"
+    },
+    {
+      "id": "leather-diary",
+      "kind": "INSERT",
+      "syncLineIds": [
+        "act3_seacave_007"
+      ],
+      "durationMs": "line",
+      "docId": "doc_1907_ada_sea_cave_leather_diary",
+      "audioCue": "sfx_telegraph_paper_rustle",
+      "nodeId": "seacave_read_1907_diary"
+    },
+    {
+      "id": "inside-cover",
+      "kind": "PANEL",
+      "syncLineIds": [
+        "act3_seacave_008"
+      ],
+      "durationMs": "line",
+      "panelId": "P09_diary_inside_cover_otis_note",
+      "kenBurns": {
+        "from": {
+          "x": 50,
+          "y": 50,
+          "scale": 1
+        },
+        "to": {
+          "x": 50,
+          "y": 50,
+          "scale": 1.08
+        }
+      },
+      "nodeId": "seacave_read_1907_diary"
+    }
+  ],
+  "handoff": {
+    "mode": "dialogue",
+    "zoneId": "zone_5a3_basalt_sea_cave",
+    "cameraNode": "node_5a3_stereoscope_shelf",
+    "nodeId": "seacave_chest_discovery"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "lineId": "act1_tessa_024",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "145a60e732d3e534bd7d5b3c8f81f8dd92465ee2c4f6c318a8f86fc7b0fc9b4d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "1a21beb7f591f981590b6105371344a6d189d93a1a164b5fb8613603d51ee56f",
+    "listCostUsd": 0.0011155,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T06:57:43.170Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Where",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 327,
+      "word": "did",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 502,
+      "word": "you—?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 677,
+      "word": "Careful",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1086,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1320,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1495,
+      "word": "linen",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1787,
+      "word": "crease!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2138,
+      "word": "That's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2489,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2898,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3190,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3833,
+      "word": "personal",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4301,
+      "word": "west-sheet",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4827,
+      "word": "triangulation",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5587,
+      "word": "draft",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5879,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6113,
+      "word": "November",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6581,
+      "word": "1864...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6855,
+      "mouthShape": "REST"
+    }
+  ]
+}

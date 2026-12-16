@@ -1,0 +1,283 @@
+{
+  "lineId": "phone_cousins_early_076",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "172480efefa6f795709520bce559f4253b74417cc19da98f772179f99b74462f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "08fd44ffee20b61ff2e55da217ad8ccdbdf82622c0ed70779d6d758c36831af3",
+    "listCostUsd": 0.002308,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T07:09:24.365Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Wait—Mira",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 507,
+      "word": "Bellamy?!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 920,
+      "word": "Founder",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1333,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1451,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1805,
+      "word": "AI?!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1923,
+      "word": "She's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2218,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2395,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2631,
+      "word": "Pacific",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3044,
+      "word": "Heights",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3457,
+      "word": "society",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3870,
+      "word": "pages",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4165,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4342,
+      "word": "Cerebral",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4814,
+      "word": "Valley",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5168,
+      "word": "tech",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5404,
+      "word": "blogs!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5699,
+      "word": "Old",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5876,
+      "word": "shipping",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6348,
+      "word": "money",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6643,
+      "word": "turned",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6997,
+      "word": "AI",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7115,
+      "word": "visionary—she's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7942,
+      "word": "hosting",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8355,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8473,
+      "word": "massive",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8886,
+      "word": "night",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9181,
+      "word": "keynote",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9594,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9889,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10066,
+      "word": "Palace",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10420,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10538,
+      "word": "Fine",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10774,
+      "word": "Arts",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11010,
+      "word": "dome",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11246,
+      "word": "tomorrow,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11718,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11895,
+      "word": "rumor",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12190,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 12308,
+      "word": "TechMeme",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12780,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12898,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13075,
+      "word": "Series",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13429,
+      "word": "B",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13547,
+      "word": "investors",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14078,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14255,
+      "word": "panicking",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14786,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 15022,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15140,
+      "word": "benchmark",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 15671,
+      "word": "audit!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16006,
+      "mouthShape": "REST"
+    }
+  ]
+}

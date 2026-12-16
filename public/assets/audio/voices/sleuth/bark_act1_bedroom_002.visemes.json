@@ -1,0 +1,138 @@
+{
+  "lineId": "bark_act1_bedroom_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "28d5f663f17a01562ba988950ca387948c7f0c1a94371927ff86a28f8b92b721",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "6261244e04896e8398c0860150a7e1d6f06a94c0d835a9ed452f3bf46da2561d",
+    "listCostUsd": 0.00107375,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:04:05.679Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Ticking",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 469,
+      "word": "away",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 717,
+      "word": "steadily.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "Whenever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1709,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1833,
+      "word": "lead",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "calls",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "daytime",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "museum",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "hours",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "quiet",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "midnight",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "snoop,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "alarm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "clock",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "will",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "shift",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6607,
+      "word": "schedule.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7143,
+      "mouthShape": "REST"
+    }
+  ]
+}

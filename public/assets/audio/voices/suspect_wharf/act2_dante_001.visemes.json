@@ -1,0 +1,148 @@
+{
+  "lineId": "act2_dante_001",
+  "speakerId": "suspect_wharf",
+  "ttsContentHash": "b35a53f87df899f15035bb87a5d0a8b017fd7d0eff255c225077ac773455031b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a08315db83d9d0bc51d0b2a38075149ad0a49f783f5d2dde9be02e33101373ca",
+    "listCostUsd": 0.0011995,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T06:58:05.485Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Unless",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 407,
+      "word": "you're",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 779,
+      "word": "booking",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "2:15",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1771,
+      "word": "cruise",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "around",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "Alcatraz,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "43's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "loading",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "slip",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "crew-only.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4809,
+      "word": "Watch",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "wet",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5491,
+      "word": "planks—fog",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6049,
+      "word": "makes",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6359,
+      "word": "'em",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6545,
+      "word": "slicker",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "than",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7227,
+      "word": "seal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7475,
+      "word": "skin.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7763,
+      "mouthShape": "REST"
+    }
+  ]
+}

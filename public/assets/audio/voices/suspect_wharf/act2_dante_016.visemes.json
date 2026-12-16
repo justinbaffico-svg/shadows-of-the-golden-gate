@@ -1,0 +1,273 @@
+{
+  "lineId": "act2_dante_016",
+  "speakerId": "suspect_wharf",
+  "ttsContentHash": "384056722208e2c522158f615cba56708e4be3bdf53e0e7331a56aa4e7718b3b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "3e73aeac201362010104949b50c75f233d121a84e83a7146cd4d448142e197d9",
+    "listCostUsd": 0.00222625,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:58:15.266Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 517,
+      "word": "silver,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 878,
+      "word": "1998",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1119,
+      "word": "harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1480,
+      "word": "jubilee",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1901,
+      "word": "stamp.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2202,
+      "word": "Yeah,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2443,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2563,
+      "word": "uncle",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2864,
+      "word": "handed",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3225,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3406,
+      "word": "dozen",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3707,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3827,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4128,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4309,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4429,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4549,
+      "word": "Maritime",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5031,
+      "word": "Museum",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5392,
+      "word": "dinner—half",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5994,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6114,
+      "word": "which",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6415,
+      "word": "ended",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6716,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6836,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6956,
+      "word": "North",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7257,
+      "word": "Beach",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7558,
+      "word": "pawnshops",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8100,
+      "word": "ten",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8281,
+      "word": "years",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8582,
+      "word": "ago.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8763,
+      "word": "If",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8883,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9003,
+      "word": "broke",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9304,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9545,
+      "word": "Professor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10087,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10749,
+      "word": "parlor,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11110,
+      "word": "detective,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11652,
+      "word": "why",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11833,
+      "word": "not",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12014,
+      "word": "leave",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12315,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12435,
+      "word": "business",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12917,
+      "word": "card",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13158,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13339,
+      "word": "Social",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13700,
+      "word": "Security",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14182,
+      "word": "number",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 14543,
+      "word": "too?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14764,
+      "mouthShape": "REST"
+    }
+  ]
+}

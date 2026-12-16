@@ -1,0 +1,128 @@
+{
+  "lineId": "phone_nate_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "bf256189d296cbd5d14b45874940b0b5ede1183a5e38e9f7194dda6fdab24bce",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "163bc2f35a66418f7cc9a115ff0b9f31efe4585cf34b01ab2dc45268ca1e4c25",
+    "listCostUsd": 0.00120525,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:12:38.320Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Nate,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 281,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 404,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 711,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1202,
+      "word": "handed",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1570,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1693,
+      "word": "torn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1939,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2246,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2430,
+      "word": "paper",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2737,
+      "word": "telegraph",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3289,
+      "word": "strips",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3657,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3841,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3964,
+      "word": "two-ring",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4394,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4701,
+      "word": "Wig-Wag",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5069,
+      "word": "disc—where",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5621,
+      "word": "do",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5744,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5867,
+      "word": "begin?",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6214,
+      "mouthShape": "REST"
+    }
+  ]
+}

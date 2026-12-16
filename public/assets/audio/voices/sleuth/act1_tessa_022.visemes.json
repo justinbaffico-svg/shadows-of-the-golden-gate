@@ -1,0 +1,73 @@
+{
+  "lineId": "act1_tessa_022",
+  "speakerId": "sleuth",
+  "ttsContentHash": "ed8a3cee4b93ec31b3c8becd223c944094e6ff300f26e4082b2b031d37016485",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "416132f0593a58be41ee5fbd10216fb615f24a3a8ff0daa92a806e8493ee26cd",
+    "listCostUsd": 0.0005255,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:57:41.753Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 221,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 407,
+      "word": "papers",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 779,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 965,
+      "word": "scanned",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1771,
+      "word": "Eleanor's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2701,
+      "word": "last",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "Thursday?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3485,
+      "mouthShape": "REST"
+    }
+  ]
+}

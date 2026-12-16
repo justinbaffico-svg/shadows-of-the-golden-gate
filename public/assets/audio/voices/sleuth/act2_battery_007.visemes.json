@@ -1,0 +1,268 @@
+{
+  "lineId": "act2_battery_007",
+  "speakerId": "sleuth",
+  "ttsContentHash": "01ac9e4a544e60591a2a331baad018b9792a6b763b359b2be7cabba7d63c8372",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "84935c1607a9dedd85978547c531d2ff4bc370c747f6b8d6fe6805adc194d9ac",
+    "listCostUsd": 0.002288,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:58:05.017Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 351,
+      "word": "station",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 794,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 921,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1111,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1364,
+      "word": "sings",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1680,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1870,
+      "word": "own",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2060,
+      "word": "note",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2313,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2440,
+      "word": "mariners",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2946,
+      "word": "never",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3262,
+      "word": "confuse",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3705,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3895,
+      "word": "piers:",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4211,
+      "word": "South",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4527,
+      "word": "Tower",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4843,
+      "word": "booms",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5159,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5286,
+      "word": "deep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5539,
+      "word": "B-flat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5855,
+      "word": "single",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "blast,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6551,
+      "word": "Mid-Span",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6994,
+      "word": "sounds",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7374,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7501,
+      "word": "E-flat",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7817,
+      "word": "double",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8197,
+      "word": "blast,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8513,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8703,
+      "word": "Lime",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8956,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9272,
+      "word": "answers",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9715,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9842,
+      "word": "G",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9969,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10349,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10539,
+      "word": "Marin",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10855,
+      "word": "channel.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11298,
+      "word": "Even",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11551,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11741,
+      "word": "eucalyptus",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12374,
+      "word": "wind",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12627,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12754,
+      "word": "here",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13007,
+      "word": "has",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13197,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13324,
+      "word": "signature",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13893,
+      "word": "hiss.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14186,
+      "mouthShape": "REST"
+    }
+  ]
+}

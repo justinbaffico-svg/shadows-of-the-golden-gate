@@ -1,0 +1,123 @@
+{
+  "lineId": "act2_otis_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "8cade0ea4c05c955ed9fea2c3539877fd6f8fc285ee7a8c84264f7ca847681af",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "586d92f60453a3147d4081b8ecbe8b166ae4957cdd4fc8a8948793dd2e81d346",
+    "listCostUsd": 0.00074025,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:59:04.018Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Put",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 214,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 333,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 452,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 631,
+      "word": "bell",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 869,
+      "word": "cord,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1107,
+      "word": "Otis.",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1345,
+      "word": "Call",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1583,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1762,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2000,
+      "word": "four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2238,
+      "word": "Gripman",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2655,
+      "word": "passing",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3072,
+      "word": "signals",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3489,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3668,
+      "word": "let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3966,
+      "word": "earn",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4204,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4442,
+      "word": "substation",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5038,
+      "word": "wrench.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5436,
+      "mouthShape": "REST"
+    }
+  ]
+}

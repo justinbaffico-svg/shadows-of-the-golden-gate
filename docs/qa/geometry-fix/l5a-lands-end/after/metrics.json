@@ -1,0 +1,247 @@
+{
+  "5a1_lands_end_terrace-01-wide-day.jpg": {
+    "dark": 0.005,
+    "hot": 0.0001,
+    "mean": 0.661
+  },
+  "5a1_lands_end_terrace-02-sight-a-day.jpg": {
+    "dark": 0.005,
+    "hot": 0.0001,
+    "mean": 0.542
+  },
+  "5a1_lands_end_terrace-03-sight-b-day.jpg": {
+    "dark": 0.003,
+    "hot": 0.0002,
+    "mean": 0.498
+  },
+  "5a1_lands_end_terrace-04-cross-day.jpg": {
+    "dark": 0.003,
+    "hot": 0.0001,
+    "mean": 0.579
+  },
+  "5a1_lands_end_terrace-05-junction-day.jpg": {
+    "dark": 0.014,
+    "hot": 0.0,
+    "mean": 0.662
+  },
+  "5a1_lands_end_terrace-06-door-day.jpg": {
+    "dark": 0.039,
+    "hot": 0.0,
+    "mean": 0.657
+  },
+  "5a1_lands_end_terrace-07-wide-night.jpg": {
+    "dark": 0.159,
+    "hot": 0.0001,
+    "mean": 0.282
+  },
+  "5a1_lands_end_terrace-08-sight-a-night.jpg": {
+    "dark": 0.314,
+    "hot": 0.0,
+    "mean": 0.137
+  },
+  "5a2_sutro_baths_ruins-01-wide-day.jpg": {
+    "dark": 0.002,
+    "hot": 0.0002,
+    "mean": 0.458
+  },
+  "5a2_sutro_baths_ruins-02-sight-a-day.jpg": {
+    "dark": 0.02,
+    "hot": 0.0,
+    "mean": 0.631
+  },
+  "5a2_sutro_baths_ruins-03-sight-b-day.jpg": {
+    "dark": 0.002,
+    "hot": 0.0,
+    "mean": 0.643
+  },
+  "5a2_sutro_baths_ruins-04-cross-day.jpg": {
+    "dark": 0.0,
+    "hot": 0.0001,
+    "mean": 0.491
+  },
+  "5a2_sutro_baths_ruins-05-junction-day.jpg": {
+    "dark": 0.007,
+    "hot": 0.0,
+    "mean": 0.666
+  },
+  "5a2_sutro_baths_ruins-06-door-day.jpg": {
+    "dark": 0.001,
+    "hot": 0.0,
+    "mean": 0.371
+  },
+  "5a2_sutro_baths_ruins-07-wide-night.jpg": {
+    "dark": 0.012,
+    "hot": 0.0,
+    "mean": 0.227
+  },
+  "5a2_sutro_baths_ruins-08-sight-a-night.jpg": {
+    "dark": 0.159,
+    "hot": 0.0013,
+    "mean": 0.326
+  },
+  "5a3_basalt_sea_cave-01-wide-day.jpg": {
+    "dark": 0.0,
+    "hot": 0.0002,
+    "mean": 0.269
+  },
+  "5a3_basalt_sea_cave-02-sight-a-day.jpg": {
+    "dark": 0.009,
+    "hot": 0.0004,
+    "mean": 0.212
+  },
+  "5a3_basalt_sea_cave-03-sight-b-day.jpg": {
+    "dark": 0.0,
+    "hot": 0.0001,
+    "mean": 0.265
+  },
+  "5a3_basalt_sea_cave-04-cross-day.jpg": {
+    "dark": 0.009,
+    "hot": 0.0001,
+    "mean": 0.217
+  },
+  "5a3_basalt_sea_cave-05-junction-day.jpg": {
+    "dark": 0.0,
+    "hot": 0.0,
+    "mean": 0.267
+  },
+  "5a3_basalt_sea_cave-06-door-day.jpg": {
+    "dark": 0.0,
+    "hot": 0.0,
+    "mean": 0.222
+  },
+  "5a3_basalt_sea_cave-07-wide-night.jpg": {
+    "dark": 0.001,
+    "hot": 0.0002,
+    "mean": 0.258
+  },
+  "5a3_basalt_sea_cave-08-sight-a-night.jpg": {
+    "dark": 0.033,
+    "hot": 0.0004,
+    "mean": 0.2
+  },
+  "x01-coast-trail-west-day.jpg": {
+    "dark": 0.003,
+    "hot": 0.0,
+    "mean": 0.546
+  },
+  "x01-coast-trail-west-night.jpg": {
+    "dark": 0.224,
+    "hot": 0.0001,
+    "mean": 0.194
+  },
+  "x02-coast-trail-east-day.jpg": {
+    "dark": 0.002,
+    "hot": 0.0,
+    "mean": 0.516
+  },
+  "x02-coast-trail-east-night.jpg": {
+    "dark": 0.123,
+    "hot": 0.0001,
+    "mean": 0.188
+  },
+  "x03-west-overlook-day.jpg": {
+    "dark": 0.005,
+    "hot": 0.0,
+    "mean": 0.705
+  },
+  "x03-west-overlook-night.jpg": {
+    "dark": 0.131,
+    "hot": 0.0,
+    "mean": 0.287
+  },
+  "x04-trail-from-meadow-day.jpg": {
+    "dark": 0.023,
+    "hot": 0.0,
+    "mean": 0.522
+  },
+  "x05-tide-bench-north-day.jpg": {
+    "dark": 0.001,
+    "hot": 0.0,
+    "mean": 0.539
+  },
+  "x05-tide-bench-north-night.jpg": {
+    "dark": 0.263,
+    "hot": 0.0,
+    "mean": 0.133
+  },
+  "x06-tide-bench-outer-day.jpg": {
+    "dark": 0.0,
+    "hot": 0.0,
+    "mean": 0.565
+  },
+  "x06-tide-bench-outer-night.jpg": {
+    "dark": 0.317,
+    "hot": 0.0,
+    "mean": 0.135
+  },
+  "x07-lower-ruin-terrace-day.jpg": {
+    "dark": 0.0,
+    "hot": 0.0,
+    "mean": 0.592
+  },
+  "x07-lower-ruin-terrace-night.jpg": {
+    "dark": 0.267,
+    "hot": 0.0,
+    "mean": 0.151
+  },
+  "x08-ruin-terrace-back-day.jpg": {
+    "dark": 0.001,
+    "hot": 0.0,
+    "mean": 0.604
+  },
+  "x08-ruin-terrace-back-night.jpg": {
+    "dark": 0.295,
+    "hot": 0.0,
+    "mean": 0.173
+  },
+  "x09-cliff-house-sea-front-day.jpg": {
+    "dark": 0.0,
+    "hot": 0.0,
+    "mean": 0.579
+  },
+  "x09-cliff-house-sea-front-night.jpg": {
+    "dark": 0.485,
+    "hot": 0.0,
+    "mean": 0.117
+  },
+  "x10-cliff-house-terrace-day.jpg": {
+    "dark": 0.01,
+    "hot": 0.0,
+    "mean": 0.684
+  },
+  "x10-cliff-house-terrace-night.jpg": {
+    "dark": 0.204,
+    "hot": 0.0001,
+    "mean": 0.316
+  },
+  "x11-cliff-house-entrance-day.jpg": {
+    "dark": 0.011,
+    "hot": 0.0,
+    "mean": 0.665
+  },
+  "x11-cliff-house-entrance-night.jpg": {
+    "dark": 0.005,
+    "hot": 0.0,
+    "mean": 0.285
+  },
+  "x12-lawn-tufts-day.jpg": {
+    "dark": 0.009,
+    "hot": 0.0,
+    "mean": 0.464
+  },
+  "x13-basin-water-day.jpg": {
+    "dark": 0.003,
+    "hot": 0.0,
+    "mean": 0.529
+  },
+  "x14-flood-door-day.jpg": {
+    "dark": 0.008,
+    "hot": 0.0,
+    "mean": 0.329
+  },
+  "x14-flood-door-night.jpg": {
+    "dark": 0.0,
+    "hot": 0.0,
+    "mean": 0.214
+  }
+}

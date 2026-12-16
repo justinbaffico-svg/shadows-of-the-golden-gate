@@ -1,0 +1,83 @@
+{
+  "lineId": "act1_tessa_007",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "60caddccb08847335a09e9afeafe141d3bd95aca8b0322d58251eb66183e6f45",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "16a16dbdafd13bd57b59a0252325c547edf57043b9fc5e6fc73f818efa8a993b",
+    "listCostUsd": 0.00058925,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T06:57:28.181Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "What",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 281,
+      "word": "precisely",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 833,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1017,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1201,
+      "word": "hoping",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1569,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1753,
+      "word": "Presidio's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2367,
+      "word": "ordnance",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2858,
+      "word": "files",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3165,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3349,
+      "word": "tell",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3595,
+      "word": "you?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3819,
+      "mouthShape": "REST"
+    }
+  ]
+}

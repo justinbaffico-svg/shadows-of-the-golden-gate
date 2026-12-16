@@ -1,0 +1,118 @@
+{
+  "lineId": "bark_act3_1907_cliff_002",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "f1b5f4b23302a9ca8ba040171f774aa18d100e792c69d1734c9c2530b86c0077",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9674fdbee2361281e4271ecb50b366ef4cdfae9cff7639e515e0b795351bf9b5",
+    "listCostUsd": 0.00125875,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:05:38.893Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Amber",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 351,
+      "word": "Welsbach",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 857,
+      "word": "gas",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1047,
+      "word": "mantles",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1490,
+      "word": "side",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1743,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1870,
+      "word": "side",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2123,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2376,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2503,
+      "word": "new",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2693,
+      "word": "115-volt",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3136,
+      "word": "Edison",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3516,
+      "word": "incandescent",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4275,
+      "word": "loops—two",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4781,
+      "word": "centuries",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5350,
+      "word": "sharing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5793,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5983,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6299,
+      "word": "chandelier.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6972,
+      "mouthShape": "REST"
+    }
+  ]
+}

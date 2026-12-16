@@ -1,0 +1,148 @@
+{
+  "lineId": "bark_act3_sutro_008",
+  "speakerId": "sleuth",
+  "ttsContentHash": "1406d0316aaaf789a05417098a98c29878d3e93da78f1d9a799551d15b3de7cf",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d94a08b196e198e5d0185404f1584452f5cfa1736f871df577ccb49474248fbc",
+    "listCostUsd": 0.0010335,
+    "truePeakDbtp": -3.6,
+    "synthesizedAtIso": "2026-11-16T07:06:24.674Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Cold",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 283,
+      "word": "Pacific",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 717,
+      "word": "surge",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1151,
+      "word": "still",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "chest-deep",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "basalt",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "tunnel",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "entrance.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4003,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "drop",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4809,
+      "word": "threshold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5367,
+      "word": "pool",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "below",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6049,
+      "word": "foot",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6607,
+      "word": "half",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "first.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7205,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "lineId": "phone_cousins_early_057",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "e31707b0171fd1e814f3b449824ce39963c98293199073ae47b2bd48bcceb9fc",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "518ccaf069290205edcd5b18e79c805e4ffa896207dd8f705e8d378a12c53c96",
+    "listCostUsd": 0.00177625,
+    "truePeakDbtp": -3.3,
+    "synthesizedAtIso": "2026-11-16T07:09:18.179Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Match",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 345,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 531,
+      "word": "coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 965,
+      "word": "artillery",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1523,
+      "word": "plaque",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2825,
+      "word": "overlook:",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "crank",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4065,
+      "word": "traverse",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4561,
+      "word": "carriage",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "recorded",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6917,
+      "word": "seawall",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7351,
+      "word": "bearing,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7785,
+      "word": "then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8033,
+      "word": "stack",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8343,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8529,
+      "word": "graded",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8901,
+      "word": "oak",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9087,
+      "word": "quoins",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9459,
+      "word": "beneath",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9893,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10079,
+      "word": "breech",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10451,
+      "word": "screw",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10761,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10885,
+      "word": "their",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11195,
+      "word": "angles",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11567,
+      "word": "add",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11753,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11877,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12001,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12187,
+      "word": "target",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12559,
+      "word": "barrel",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12931,
+      "word": "inclination.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13653,
+      "mouthShape": "REST"
+    }
+  ]
+}

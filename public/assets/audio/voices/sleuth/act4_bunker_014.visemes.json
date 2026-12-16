@@ -1,0 +1,203 @@
+{
+  "lineId": "act4_bunker_014",
+  "speakerId": "sleuth",
+  "ttsContentHash": "ad912baff9baac86a280ea878e2c6cc57dd20c0946dd5aad293f14b3b4c4df22",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9f1cef92412fe792fd44b8670e563a46237212b1cdd4c9f180776a86e266d27e",
+    "listCostUsd": 0.00204275,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:02:44.346Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Even",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 278,
+      "word": "worse:",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 582,
+      "word": "here's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 947,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1069,
+      "word": "covert",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1434,
+      "word": "gate-override",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2163,
+      "word": "log",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2345,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2527,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2770,
+      "word": "Point's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3195,
+      "word": "powder",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3560,
+      "word": "magazine",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4046,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4168,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4350,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4654,
+      "word": "minute",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5019,
+      "word": "someone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5444,
+      "word": "locked",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5809,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5931,
+      "word": "inside,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6296,
+      "word": "sitting",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6721,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7025,
+      "word": "next",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7268,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7390,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7512,
+      "word": "crate",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7816,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7938,
+      "word": "four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8181,
+      "word": "1915",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8424,
+      "word": "Panama-Pacific",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9214,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9518,
+      "word": "chimes",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9883,
+      "word": "stamped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10308,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10430,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10612,
+      "word": "Vance!",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10956,
+      "mouthShape": "REST"
+    }
+  ]
+}

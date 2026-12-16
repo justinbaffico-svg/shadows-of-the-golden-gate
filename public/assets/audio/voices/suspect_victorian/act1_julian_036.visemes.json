@@ -1,0 +1,273 @@
+{
+  "lineId": "act1_julian_036",
+  "speakerId": "suspect_victorian",
+  "ttsContentHash": "a7b428e4e9fd6583c043cdf37a46b9bbd72456cb7604464527676a1841f06ed3",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "75862287325e3769f160cf6cd0f43442990616c0c844efb6ea2261e44ec4a11c",
+    "listCostUsd": 0.005357,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T06:43:07.343Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 219,
+      "word": "people",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 587,
+      "word": "saw",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 771,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1017,
+      "word": "cavity",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1385,
+      "word": "besides",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1815,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2245,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2429,
+      "word": "me.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2552,
+      "word": "Last",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2798,
+      "word": "Thursday",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3289,
+      "word": "afternoon,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3841,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3964,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4271,
+      "word": "Sterling—the",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4946,
+      "word": "Chief",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5253,
+      "word": "Curator",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5683,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5929,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6052,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6236,
+      "word": "Presidio's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6850,
+      "word": "Military",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7341,
+      "word": "Archive—came",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8016,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8139,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8385,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8508,
+      "word": "tech",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8754,
+      "word": "specialist",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9368,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9614,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9860,
+      "word": "Bellamy's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10412,
+      "word": "startup,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10842,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11210,
+      "word": "AI.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11333,
+      "word": "They",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11579,
+      "word": "photographed",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12316,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12500,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12746,
+      "word": "Columbiad",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13298,
+      "word": "plaque",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13666,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13850,
+      "word": "scanned",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14280,
+      "word": "charred",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14710,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14956,
+      "word": "papers",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 15324,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15754,
+      "word": "pulled",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 16122,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 16368,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16552,
+      "word": "niche!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 16899,
+      "mouthShape": "REST"
+    }
+  ]
+}

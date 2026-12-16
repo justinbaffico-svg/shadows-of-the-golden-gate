@@ -1,0 +1,143 @@
+{
+  "lineId": "act1_tessa_027",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "33c93a31f47d25858d9d4b8635702230163f85a0b4986805c66d302314d94640",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "4d431fe19acf65df15541a90728b6aa49441bb0418bb85a661c0d92637131c1d",
+    "listCostUsd": 0.00149075,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T06:57:44.882Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "'BASTION-SOUTH-TIER'...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1174,
+      "word": "You",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1364,
+      "word": "actually",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1870,
+      "word": "aligned",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2313,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2503,
+      "word": "inner",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2819,
+      "word": "Myer",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3072,
+      "word": "ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3325,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3452,
+      "word": "Index",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3768,
+      "word": "Key",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3958,
+      "word": "'G'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4148,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4338,
+      "word": "reconstructed",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5160,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5350,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5666,
+      "word": "Lobos",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5982,
+      "word": "dispatch.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6488,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6615,
+      "word": "underestimated",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7501,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7754,
+      "word": "archival",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8260,
+      "word": "eye,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8450,
+      "word": "Nancy.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8806,
+      "mouthShape": "REST"
+    }
+  ]
+}

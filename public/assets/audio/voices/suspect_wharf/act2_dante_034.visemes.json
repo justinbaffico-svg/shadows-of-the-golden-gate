@@ -1,0 +1,203 @@
+{
+  "lineId": "act2_dante_034",
+  "speakerId": "suspect_wharf",
+  "ttsContentHash": "3215f290f97afe9dd9f5c3d3bcb30155e536f1f3337d9e5cfab18571bf3780a0",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "55debcc512a917a8620233d833672310d817ec8726cec774ac6ecbddf7817eea",
+    "listCostUsd": 0.0015465,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T06:58:26.291Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Locked",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 415,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 542,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 669,
+      "word": "clipper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1112,
+      "word": "safe",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1365,
+      "word": "where",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1681,
+      "word": "Harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2061,
+      "word": "Patrol",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2441,
+      "word": "can't",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2757,
+      "word": "twist",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3200,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3453,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3580,
+      "word": "indictment",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4213,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4593,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4720,
+      "word": "prove",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5036,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5289,
+      "word": "cufflink",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5795,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5922,
+      "word": "Alamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6238,
+      "word": "Square",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6618,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6808,
+      "word": "planted.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7251,
+      "word": "Bring",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7567,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7694,
+      "word": "hard",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7947,
+      "word": "proof",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8263,
+      "word": "clearing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8769,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8896,
+      "word": "family's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9402,
+      "word": "name,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9655,
+      "word": "Nancy,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9971,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10161,
+      "word": "we'll",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10477,
+      "word": "talk.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10770,
+      "mouthShape": "REST"
+    }
+  ]
+}

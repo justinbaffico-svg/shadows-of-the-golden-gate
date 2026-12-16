@@ -1,0 +1,208 @@
+{
+  "lineId": "act3_lidar_scrub_006",
+  "speakerId": "sleuth",
+  "ttsContentHash": "d0e8e0d50e177143c6dd14a8c5dd08a585dfa04edfb496d6d86816f51ac14d79",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "471bf2977d92f3715959ff975e57787f9707ea6004efa0f5cf90b873c0907bf4",
+    "listCostUsd": 0.002568,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:00:04.934Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Frame",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 342,
+      "word": "00:04:18...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 710,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 894,
+      "word": "intruder",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1385,
+      "word": "slips",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1692,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1876,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1999,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2551,
+      "word": "House's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2981,
+      "word": "tradesman",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3533,
+      "word": "alley",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3840,
+      "word": "carrying",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4331,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4515,
+      "word": "octagonal",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5067,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5313,
+      "word": "Columbiad",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5865,
+      "word": "sight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6172,
+      "word": "case",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6418,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6725,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6909,
+      "word": "arm—stops",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7400,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7707,
+      "word": "beside",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8075,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8259,
+      "word": "curb,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8505,
+      "word": "reaches",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8935,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9181,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9304,
+      "word": "coat",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9550,
+      "word": "pocket,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9918,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10102,
+      "word": "deliberately",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10839,
+      "word": "drops",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11146,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11330,
+      "word": "Castellano",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11944,
+      "word": "twin-trident",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12619,
+      "word": "cufflink!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13150,
+      "mouthShape": "REST"
+    }
+  ]
+}

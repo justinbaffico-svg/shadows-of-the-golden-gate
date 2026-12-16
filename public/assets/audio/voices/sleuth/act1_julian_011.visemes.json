@@ -1,0 +1,83 @@
+{
+  "lineId": "act1_julian_011",
+  "speakerId": "sleuth",
+  "ttsContentHash": "baa0d24acbd282b57c59c6f7ca2596c1fcc9d4c3e2c4453b9c6eff1615163b26",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a77521c05b3ba54282221ffc5ced0b6a156179746e148f87cdcdc7dd50e8c410",
+    "listCostUsd": 0.000952,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T06:41:02.970Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Mind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 281,
+      "word": "if",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 404,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 527,
+      "word": "head",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 773,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1019,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1203,
+      "word": "inspect",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1633,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1817,
+      "word": "cellar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2185,
+      "word": "fuse",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2431,
+      "word": "panel",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2738,
+      "word": "myself?",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3146,
+      "mouthShape": "REST"
+    }
+  ]
+}

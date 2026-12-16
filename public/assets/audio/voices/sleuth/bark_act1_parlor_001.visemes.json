@@ -1,0 +1,133 @@
+{
+  "lineId": "bark_act1_parlor_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "931778fca43afbfad020cc7a6b6fa5ce69373840497c8f02fccd837ed70ccdd5",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "6e5fc6c92b287d985b7bb46b912372677c59fa63c7798a6eb79bf8b3b78a2e78",
+    "listCostUsd": 0.001584,
+    "truePeakDbtp": -4.2,
+    "synthesizedAtIso": "2026-11-16T07:04:06.407Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hmm...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 221,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 469,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 593,
+      "word": "that.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 841,
+      "word": "Beveled",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "Victorian",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1833,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "everywhere,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "empty",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "mount,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4065,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "something",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4809,
+      "word": "silver",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "glinting",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5677,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "against",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6359,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6545,
+      "word": "redwood",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "baseboard.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7577,
+      "mouthShape": "REST"
+    }
+  ]
+}

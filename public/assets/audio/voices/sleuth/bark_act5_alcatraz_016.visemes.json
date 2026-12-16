@@ -1,0 +1,183 @@
+{
+  "lineId": "bark_act5_alcatraz_016",
+  "speakerId": "sleuth",
+  "ttsContentHash": "ed803f9d7f2ba3f0dba334af05a10bd2bf176d289a0a381c700bfb79b0f83f09",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "bcd7d5d174e3ff3d6e0ddfce2ecaf568a945c466377f7c7a739b187099427779",
+    "listCostUsd": 0.00156375,
+    "truePeakDbtp": -2.6,
+    "synthesizedAtIso": "2026-11-16T07:06:38.932Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "All",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 223,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 536,
+      "word": "interlocking",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1288,
+      "word": "rings",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1601,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1726,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1914,
+      "word": "Triad",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2227,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2352,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2540,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2791,
+      "word": "gleaming",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3292,
+      "word": "beside",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3668,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4106,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4419,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5108,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5359,
+      "word": "Columbiad",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5923,
+      "word": "Sight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6236,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6361,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6549,
+      "word": "morning",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6987,
+      "word": "sun—before",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7551,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7739,
+      "word": "Park",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7990,
+      "word": "Service",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8428,
+      "word": "armor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8741,
+      "word": "car",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8929,
+      "word": "escorts",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9367,
+      "word": "them",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9618,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9743,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9994,
+      "word": "Point.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10347,
+      "mouthShape": "REST"
+    }
+  ]
+}

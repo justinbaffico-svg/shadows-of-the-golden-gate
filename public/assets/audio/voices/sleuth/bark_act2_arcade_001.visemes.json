@@ -1,0 +1,108 @@
+{
+  "lineId": "bark_act2_arcade_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "f628c0cd817a0ea615f2147505f9e865ad18ba0b8ff5f16a88c5e2e06a5d2c67",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "967c020ca1d26132dfd7011fc5a52db3d1a63dcbf84d255ad470d8fe1b5a47c9",
+    "listCostUsd": 0.0014035,
+    "truePeakDbtp": -2.6,
+    "synthesizedAtIso": "2026-11-16T07:06:08.396Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 162,
+      "word": "1903",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 415,
+      "word": "perforated-paper-roll",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1617,
+      "word": "calliope",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2123,
+      "word": "wheezing",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2629,
+      "word": "waltzes",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3072,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3325,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3515,
+      "word": "old",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3705,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4021,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4337,
+      "word": "promenade—half",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5159,
+      "word": "charming",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5665,
+      "word": "carnival,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6171,
+      "word": "half",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6424,
+      "word": "ghost",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6740,
+      "word": "ship.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7033,
+      "mouthShape": "REST"
+    }
+  ]
+}

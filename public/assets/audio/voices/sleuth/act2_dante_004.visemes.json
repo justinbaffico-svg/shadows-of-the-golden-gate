@@ -1,0 +1,88 @@
+{
+  "lineId": "act2_dante_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "9af2e1175a029f35cc459725feaa0de657ad408178373559cdf6bd80d59c3f9a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9fa20c3058f135acf1f1dfec54ce694428947fa9082484689d82f41202bb0072",
+    "listCostUsd": 0.000609,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T06:58:06.453Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I'm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 219,
+      "word": "Nancy",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 526,
+      "word": "Drew.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 772,
+      "word": "I'm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 956,
+      "word": "looking",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1386,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1632,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1816,
+      "word": "break-in",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2246,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2369,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2921,
+      "word": "House—got",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3412,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3535,
+      "word": "minute?",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3943,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "lineId": "phone_nate_025",
+  "speakerId": "partner",
+  "ttsContentHash": "309f376ac18dd21ca30356e9dd9e909fb9f178bf1bc2548c95a096c8ab3a385a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b81377388464a8f607a34c97b9604d9c3c484fcf2b332c72425aa9ef5f5a0120",
+    "listCostUsd": 0.00149125,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:12:44.125Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Early",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 345,
+      "word": "1900s",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 655,
+      "word": "Edison",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "Type-H",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "bipolar",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1771,
+      "word": "dynamos",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "works",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2701,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2825,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "art!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "Before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "spinning",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "Dynamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4685,
+      "word": "B,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4809,
+      "word": "fresh",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "copper-plated",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5863,
+      "word": "carbon",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "commutator",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "brushes",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7289,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7537,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7661,
+      "word": "be",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7785,
+      "word": "seated",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8157,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8281,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8467,
+      "word": "brush",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8777,
+      "word": "holder.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9189,
+      "mouthShape": "REST"
+    }
+  ]
+}

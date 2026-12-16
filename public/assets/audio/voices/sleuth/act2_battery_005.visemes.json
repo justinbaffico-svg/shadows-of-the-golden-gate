@@ -1,0 +1,233 @@
+{
+  "lineId": "act2_battery_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "5e67171373edb84291045db06ca9395b1ed2080b11c274edfd690bb62fafcfbe",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "480b581136d6dce4dd3fde824946bd496f1c7008aaeeda338f50710d87bee61e",
+    "listCostUsd": 0.00273875,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:58:03.518Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hmm...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 217,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 460,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 582,
+      "word": "that.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 825,
+      "word": "Stamped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1250,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1554,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1797,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1979,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2222,
+      "word": "coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2647,
+      "word": "artillery",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3194,
+      "word": "table:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3498,
+      "word": "'BASTION",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3984,
+      "word": "SOUTH",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4288,
+      "word": "TIER",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4531,
+      "word": "—",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4653,
+      "word": "Traverse",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5139,
+      "word": "312",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5321,
+      "word": "degrees",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5746,
+      "word": "Northwest,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6293,
+      "word": "Breech",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6658,
+      "word": "Elevation",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7205,
+      "word": "plus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7448,
+      "word": "7.5",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7570,
+      "word": "degrees.'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8056,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8481,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8785,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9332,
+      "word": "hid",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9514,
+      "word": "his",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9696,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9939,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10243,
+      "word": "pointer",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10668,
+      "word": "calibration",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11337,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11459,
+      "word": "plain",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11763,
+      "word": "sight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12067,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 12189,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12311,
+      "word": "Army",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12554,
+      "word": "range",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12858,
+      "word": "plaque!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13263,
+      "mouthShape": "REST"
+    }
+  ]
+}

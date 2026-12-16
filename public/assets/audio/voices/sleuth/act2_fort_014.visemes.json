@@ -1,0 +1,108 @@
+{
+  "lineId": "act2_fort_014",
+  "speakerId": "sleuth",
+  "ttsContentHash": "0756fde6c8093acb2d5e4a1ee32d662e65e18c3ff05db3ef59ddfa9b69ec4300",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "75dcb45b99a3cfa04c9a92dfd912b45b4ce434975b3160739f85b138647544a3",
+    "listCostUsd": 0.0014435,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:58:38.660Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 293,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 422,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 616,
+      "word": "wax",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 810,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1004,
+      "word": "Department",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1650,
+      "word": "seal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1908,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2037,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2295,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2618,
+      "word": "cylinder—'Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3522,
+      "word": "Hawthorne,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4103,
+      "word": "U.S.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4232,
+      "word": "Corps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4555,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4684,
+      "word": "Engineers,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5265,
+      "word": "1864.'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5628,
+      "mouthShape": "REST"
+    }
+  ]
+}

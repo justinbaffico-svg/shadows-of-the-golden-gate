@@ -1,0 +1,143 @@
+{
+  "lineId": "act2_fort_019",
+  "speakerId": "sleuth",
+  "ttsContentHash": "eb3babd43448ab0cf1fbd316f73036e4a4dd7d93b71d3697c923b0230f5e9016",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "2e527f1bd7b5cc0f94c2299005cc5543c4d4212cc2752782bbf5301a07b8bbeb",
+    "listCostUsd": 0.00117875,
+    "truePeakDbtp": -2.8,
+    "synthesizedAtIso": "2026-11-16T06:58:41.096Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "It's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 276,
+      "word": "locked.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 637,
+      "word": "Somebody",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1119,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1360,
+      "word": "wedged",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1721,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1902,
+      "word": "outer",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2203,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2444,
+      "word": "drop-bar",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2865,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3226,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3407,
+      "word": "hasp—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3828,
+      "word": "seven",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4129,
+      "word": "feet",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4370,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4490,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4791,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4972,
+      "word": "brick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5273,
+      "word": "kills",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5574,
+      "word": "almost",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5935,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6116,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6236,
+      "word": "cell",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6477,
+      "word": "signal!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6878,
+      "mouthShape": "REST"
+    }
+  ]
+}

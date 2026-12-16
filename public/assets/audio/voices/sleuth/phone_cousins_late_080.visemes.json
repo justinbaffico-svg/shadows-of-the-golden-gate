@@ -1,0 +1,128 @@
+{
+  "lineId": "phone_cousins_late_080",
+  "speakerId": "sleuth",
+  "ttsContentHash": "726b27088030e5cea4a30c7ad8c10ed554e0ec219827e1845fb2031589654f18",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "673de592b060f949a235a31c3540daff6b2c22669671183f03d6e6c287252dfe",
+    "listCostUsd": 0.0012335,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:09:59.958Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I'm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 219,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 526,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 710,
+      "word": "Palace",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1078,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1201,
+      "word": "Fine",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1447,
+      "word": "Arts",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1693,
+      "word": "dome",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1939,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2185,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2369,
+      "word": "Vance's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2799,
+      "word": "four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3045,
+      "word": "1915",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3291,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3598,
+      "word": "exposition",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4212,
+      "word": "chimes",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4580,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4764,
+      "word": "eight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5071,
+      "word": "octagonal",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5623,
+      "word": "weeping-maiden",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "plinths.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6891,
+      "mouthShape": "REST"
+    }
+  ]
+}

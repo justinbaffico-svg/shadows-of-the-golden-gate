@@ -1,0 +1,123 @@
+{
+  "lineId": "act5_fail_substation_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "69952a09ebd49edd923f0e737932e169c9401758ead5567e8053d0b9fd091482",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "be601d286d20fa9b5b93c8d7acd126e5ddf556c68fe1fdb782ea6442c0ffaba6",
+    "listCostUsd": 0.0011155,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:03:56.104Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Whoa—blue",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 478,
+      "word": "lightning!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 976,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1087,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1308,
+      "word": "pulled",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1640,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1806,
+      "word": "main",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2027,
+      "word": "six-hundred-volt",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2802,
+      "word": "traction",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3245,
+      "word": "disconnect",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3799,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4076,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4242,
+      "word": "Powell-Hyde",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4796,
+      "word": "haulage",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5183,
+      "word": "bus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5349,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5515,
+      "word": "still",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5792,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6069,
+      "word": "full",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6290,
+      "word": "load!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6551,
+      "mouthShape": "REST"
+    }
+  ]
+}

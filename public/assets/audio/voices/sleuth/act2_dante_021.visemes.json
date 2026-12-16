@@ -1,0 +1,83 @@
+{
+  "lineId": "act2_dante_021",
+  "speakerId": "sleuth",
+  "ttsContentHash": "d45244ec2392c241359cfdd01d9f45612c2fa417bb93a45259082b8dbd403fc1",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "bd220d04d0fe4b00ccc28bcf0ef211ab8f9ce9261439d37ca5c4765361363942",
+    "listCostUsd": 0.00061575,
+    "truePeakDbtp": -3,
+    "synthesizedAtIso": "2026-11-16T06:58:17.675Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "How",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 221,
+      "word": "do",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 345,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 531,
+      "word": "spoof",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 841,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 965,
+      "word": "commercial",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "boat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1833,
+      "word": "transponder",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "Gate?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3733,
+      "mouthShape": "REST"
+    }
+  ]
+}

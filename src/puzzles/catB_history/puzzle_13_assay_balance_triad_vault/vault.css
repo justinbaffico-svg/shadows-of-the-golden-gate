@@ -1,0 +1,198 @@
+/* Hammered iron housing, an engraved brass reference and a velvet-lined assay tray. */
+.vault-workbench {
+  --iron: #232e2c;
+  --brass: #c7ac74;
+  --rim: #665b46;
+  width: 100%;
+  align-self: start;
+  box-sizing: border-box;
+  padding: 10px clamp(10px, calc(1.4vw / var(--nd-ui-scale, 1)), 20px);
+  color: #eee2c5;
+  background: repeating-linear-gradient(114deg, #ffffff03 0 1px, transparent 2px 5px),
+              linear-gradient(115deg, #3d4740, #202a28 52%, #353b32);
+  border: 5px ridge #70684f;
+  border-radius: 7px;
+  box-shadow: inset 0 0 22px #111b19;
+  font: 15px/1.3 Georgia, serif;
+}
+.vault-workbench *, .vault-workbench *::before, .vault-workbench *::after { box-sizing: border-box; }
+.vault-workbench .hist-instructions { margin: 0 0 5px; color: #e1dccc; }
+.vault-workbench .hist-tide { margin: 0; min-height: 0; padding: 4px; font-size: 12px; }
+.vault-workbench .hist-status { margin: 8px 0 0; padding: 6px 10px; min-height: 30px; }
+.vault-nameplate, .vault-tray-label, .vault-door h4 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.vault-nameplate { gap: 8px; padding: 8px 0; }
+.vault-nameplate small, .vault-reference strong, .vault-tray-label strong, .vault-door h4 {
+  font: 600 11px/1.3 system-ui, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .16em;
+}
+.vault-nameplate > div > small { color: #dac18b; }
+.vault-nameplate h3 { color: #f4e5bf; margin: 0; font: normal clamp(22px, calc(2vw / var(--nd-ui-scale, 1)), 31px)/1.05 Georgia, serif; }
+.vault-stations { display: grid; grid-template-columns: minmax(0, 1.28fr) minmax(0, 1fr); gap: 12px; }
+.vault-bench { display: grid; gap: 7px; min-width: 0; }
+.vault-reference {
+  padding: 7px 12px;
+  background: linear-gradient(110deg, #c9b787, #e7d5a6 50%, #bfac82);
+  color: #2b251a;
+  border: 3px double #625537;
+  border-radius: 2px;
+}
+.vault-reference p, .vault-door p { margin: 3px 0; font-size: 14px; }
+.vault-reference dl { display: flex; margin: 6px 0 0; gap: 8px; }
+.vault-reference dl div { flex: 1; border-left: 1px solid #85754d; padding-left: 8px; }
+.vault-reference dt { font: 12px/1.25 system-ui, sans-serif; }
+.vault-reference dd { margin: 0; font-weight: bold; }
+.vault-reference dd small { font-weight: normal; }
+.vault-instruments, .vault-cradle, .vault-wheels { display: grid; gap: 7px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.vault-workbench .hist-part {
+  min-width: 44px;
+  min-height: 44px;
+  gap: 1px;
+  padding: 4px 6px;
+  border: 1px solid #95805a;
+  border-radius: 3px;
+  background: linear-gradient(#3e443a, #242b25);
+  box-shadow: inset 0 0 0 2px #18201b, 0 2px 2px #1119;
+  color: #fff1d0;
+  text-shadow: none;
+  font: 14px/1.2 Georgia, serif;
+}
+.vault-workbench .hist-part:focus-visible, .vault-workbench .hist-part:focus {
+  outline: 3px solid #9be4e7; outline-offset: 1px; z-index: 1;
+}
+.vault-workbench .vault-bezel {
+  min-width: 145px;
+  padding: 5px 12px;
+  border: 3px ridge #c9aa70;
+  color: #282011;
+  background: linear-gradient(115deg,#b99a5d,#f0dbab 49%,#bba16a);
+  box-shadow: 0 2px 3px #1119;
+  font-weight: bold;
+}
+.vault-bezel small { font: 12px/1.2 system-ui,sans-serif; letter-spacing: 0; text-transform: none; }
+.vault-instruments .hist-part { background: radial-gradient(ellipse at top, #3e5148, #182722); }
+.vault-instruments svg { height: clamp(42px, calc(6vh / var(--nd-ui-scale, 1)), 62px); width: 90%; }
+.vault-instruments b { color: #edd7a0; font: 600 14px/1.2 ui-monospace, monospace; }
+.vault-tray {
+  padding: 7px 9px 9px;
+  background: repeating-linear-gradient(37deg, transparent 0 2px,#ffffff04 2px 3px), linear-gradient(110deg,#332126,#28181e);
+  border: 5px ridge #71533f; box-shadow: inset 0 2px 9px #180e11;
+}
+.vault-tray-label { margin-bottom: 5px; color: #ead9bf; font-size: 13px; gap: 5px; }
+.vault-slugs { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 4px; }
+.vault-workbench .vault-slug {
+  background: radial-gradient(ellipse at center, #412a2d, #24191c);
+  border-color: #645047;
+  box-shadow: inset 0 2px 4px #180d12;
+  color: #f1debc;
+}
+.vault-coin {
+  width: clamp(32px, calc(4.2vh / var(--nd-ui-scale, 1)), 48px); aspect-ratio: 1;
+  background: url("/assets/art/items/item_1854_octagonal_gold_slugs__front.webp") 32.8% 35.5% / 450% auto;
+  clip-path: polygon(28% 2%, 70% 2%, 98% 28%, 98% 70%, 71% 98%, 29% 98%, 2% 71%, 2% 29%);
+}
+.vault-slug small, .vault-cradle small { color: #d9cbb2; font: 12px/1.2 system-ui,sans-serif; }
+.vault-workbench .vault-slug[aria-pressed="true"] { background: #4c3e28; border-color: #efcf7f; }
+.vault-door {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  min-width: 0;
+  gap: 7px;
+  padding: 10px clamp(10px, calc(1.3vw / var(--nd-ui-scale, 1)), 20px);
+  background: radial-gradient(circle at 7px 7px,#cfbb87 0 1px,#71674d 2px,#1b2420 4px,transparent 5px) 0 0 / 100% 100%,
+              repeating-linear-gradient(5deg, transparent 0 2px, #ffffff04 3px 4px),
+              radial-gradient(ellipse at 35% 10%,#586256,#25312d 65%,#1d2522);
+  border: 5px ridge #716f5d; border-radius: 7px;
+  box-shadow: inset 0 0 0 2px #1d2822, inset 0 0 18px #121e19;
+}
+.vault-escutcheon { position: relative; isolation: isolate; }
+.vault-escutcheon::before, .vault-escutcheon::after {
+  content: ""; position: absolute; top: 38%; width: 12%; height: 25%; z-index: -1;
+  border: 2px solid #39382d; border-radius: 4px;
+  background: linear-gradient(90deg,#373d35,#a29879 28%,#686c5c 54%,#30372f);
+  box-shadow: inset 0 3px #ad9c77, inset 0 -4px #36372e, 0 4px 3px #152019;
+}
+.vault-escutcheon::before { left: -7%; }
+.vault-escutcheon::after { right: -7%; }
+.vault-workbench .vault-wheel {
+  background: transparent; border-color: transparent; box-shadow: none;
+}
+.vault-door h4 { margin: 0; text-align: center; color: #dfc693; }
+.vault-escutcheon {
+  display: grid; place-items: center; width: min(94%, clamp(164px, calc(26vh / var(--nd-ui-scale, 1)), 300px)); aspect-ratio: 1;
+  border-radius: 50%;
+  background: repeating-conic-gradient(#ab966a 0 1deg, #403c31 2deg 7deg);
+  border: 5px solid #282b22;
+  box-shadow: 2px 5px 8px #111b16, 0 0 0 2px #928369, inset 0 0 0 3px #8d8266;
+}
+.vault-escutcheon svg { display: block; width: 95%; }
+.vault-wheels { grid-template-columns: repeat(3,minmax(0,1fr)); width: 100%; }
+.vault-wheel .vault-knob {
+  width: 36px; aspect-ratio: 1; border-radius: 50%; border: 3px ridge #ba9e6e;
+  background: linear-gradient(90deg, transparent 44%, #332b1e 46% 54%, transparent 56%) center top / 100% 36% no-repeat,
+              conic-gradient(#d3ba84,#645438,#b09460,#e4cea2,#706047,#d3ba84);
+}
+.vault-door p { max-width: 38ch; color: #e4ddc8; text-align: center; }
+@media (min-width: 960px) {
+  .vault-workbench {
+    display: grid; grid-template-columns: auto minmax(160px,1fr);
+    gap: 6px 16px; padding: 8px 14px;
+  }
+  .vault-workbench .hist-instructions { align-self: center; margin: 0; }
+  .vault-machine, .vault-workbench .hist-status, .vault-workbench > aside { grid-column: 1 / -1; }
+  .vault-workbench .hist-status { margin-top: 0; }
+  .vault-bench { grid-template-columns: minmax(110px,.62fr) minmax(0,1.7fr); }
+  .vault-reference, .vault-cradle { grid-column: 1 / -1; }
+  .vault-instruments { grid-template-columns: 1fr; }
+  .vault-slugs { flex: 1; }
+  .vault-tray { display: flex; flex-direction: column; min-width: 0; }
+  .vault-coin { width: clamp(36px, calc(4vw / var(--nd-ui-scale, 1)), 59px); }
+}
+@media (min-width: 960px) and (max-height: 820px) {
+  .vault-nameplate { padding: 3px 0 6px; }
+  .vault-door { display: grid; grid-template-columns: minmax(0,1fr) 72px; gap: 3px 10px; }
+  .vault-door h4, .vault-door p { grid-column: 1 / -1; justify-self: center; }
+  .vault-escutcheon { width: min(94%, calc(23vh / var(--nd-ui-scale, 1))); justify-self: center; }
+  .vault-wheels { grid-template-columns: 1fr; gap: 1px; }
+  .vault-wheel .vault-knob { width: 24px; }
+  .vault-coin { width: 31px; }
+  .vault-reference { padding: 3px 8px; }
+  .vault-reference p { display: inline; margin-left: 8px; font-size: 13px; }
+  .vault-reference dl { margin-top: 2px; }
+  .vault-instruments svg { height: 32px; }
+  .vault-tray { padding: 5px; border-width: 3px; }
+  .vault-workbench .vault-slug { padding: 2px 4px; }
+  .vault-bench { gap: 4px; }
+  .vault-workbench { padding: 5px 10px; gap: 3px 8px; }
+}
+@media (max-width: 760px) {
+  .vault-stations { grid-template-columns: minmax(0,1fr); }
+  .vault-nameplate h3 { font-size: 21px; }
+  .vault-workbench .vault-bezel { min-width: 118px; }
+}
+@media (max-width: 410px) {
+  .vault-workbench { padding: 6px; }
+  .vault-reference dl { gap: 4px; }
+  .vault-reference dl div { padding-left: 4px; }
+  .vault-slugs { gap: 3px; }
+  .vault-workbench .vault-slug { padding: 4px 0; }
+}
+[data-ui-scaled-narrow="true"] .vault-workbench {
+  display: block;
+}
+[data-ui-scaled-narrow="true"] .vault-stations {
+  grid-template-columns: minmax(0, 1fr);
+}
+[data-ui-scaled-narrow="true"] .vault-nameplate h3 {
+  font-size: 21px;
+}
+[data-ui-scaled-narrow="true"] .vault-workbench .vault-bezel {
+  min-width: 118px;
+}

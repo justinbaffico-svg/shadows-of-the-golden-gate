@@ -1,0 +1,143 @@
+{
+  "lineId": "act5_epilogue_019",
+  "speakerId": "brother_b",
+  "ttsContentHash": "eddd8d1ea740d03306ef160c721f679d0dec284ca88afa8cf75763fa7a18b53c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "4c991ab448fc58a8b2be25d656b51774d13cb34fd24fe541d96af0c34e0815c6",
+    "listCostUsd": 0.001214,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:03:55.022Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Next",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 281,
+      "word": "time",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 527,
+      "word": "you're",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 895,
+      "word": "racing",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1386,
+      "word": "midnight",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1877,
+      "word": "launch",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2245,
+      "word": "toward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2613,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2736,
+      "word": "island",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3104,
+      "word": "prison",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3472,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3595,
+      "word": "pea-soup",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4025,
+      "word": "fog,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4209,
+      "word": "though,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4577,
+      "word": "maybe",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4884,
+      "word": "text",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5130,
+      "word": "us",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5253,
+      "word": "BEFORE",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5621,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5805,
+      "word": "jump",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6051,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6174,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6358,
+      "word": "dock!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6644,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "lineId": "act5_alliance_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "094a84fe6ef8abc4b323bbb2dfd46229d2dd01c51fb205800549f7d1e9b410ac",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a2db4d8ce5099bd978efafabc0b16463ea13c13e640988b1a3ffce5a7cac20f0",
+    "listCostUsd": 0.001369,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:44:39.788Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Did",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 212,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 389,
+      "word": "hear",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 625,
+      "word": "twin",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 861,
+      "word": "outboards",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1392,
+      "word": "tearing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1805,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1982,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2100,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2277,
+      "word": "Marina",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2631,
+      "word": "slips",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2926,
+      "word": "toward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3280,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3752,
+      "word": "five",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3988,
+      "word": "minutes",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4401,
+      "word": "ago?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4618,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "lineId": "phone_cousins_late_036",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "455a466f6c84ae4db543c75393e5270bcf71c2b3e7f0ea8a4f758be324c78993",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9a9cd55aed1aa9cf6585e8947159c6fde76a4d5b60c3ce8efa590472488e70f1",
+    "listCostUsd": 0.0021675,
+    "truePeakDbtp": -3.2,
+    "synthesizedAtIso": "2026-11-16T07:09:43.097Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Leave",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 333,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 512,
+      "word": "distraction",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1168,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1287,
+      "word": "me,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1406,
+      "word": "darling!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1823,
+      "word": "Make",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2061,
+      "word": "sure",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2299,
+      "word": "it's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2537,
+      "word": "Daytime",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2954,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3311,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3609,
+      "word": "bedroom",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4026,
+      "word": "alarm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4324,
+      "word": "clock,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4622,
+      "word": "then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4860,
+      "word": "pick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5098,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5217,
+      "word": "Crissy",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5575,
+      "word": "Field",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5873,
+      "word": "decoy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6171,
+      "word": "topic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6469,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6767,
+      "word": "here",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7005,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7124,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7303,
+      "word": "phone—I'll",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7840,
+      "word": "report",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8198,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8317,
+      "word": "washed-up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8794,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9092,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9271,
+      "word": "Parrott",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9688,
+      "word": "shell",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9986,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10105,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10284,
+      "word": "kelp",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10522,
+      "word": "line",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10760,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10939,
+      "word": "lure",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11177,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11475,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11713,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11832,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12011,
+      "word": "beach",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12309,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 12488,
+      "word": "twenty",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12846,
+      "word": "glorious",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13323,
+      "word": "minutes!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13780,
+      "mouthShape": "REST"
+    }
+  ]
+}

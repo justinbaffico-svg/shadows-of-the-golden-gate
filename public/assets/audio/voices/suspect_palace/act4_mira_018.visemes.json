@@ -1,0 +1,173 @@
+{
+  "lineId": "act4_mira_018",
+  "speakerId": "suspect_palace",
+  "ttsContentHash": "7b543ede9c3ee39d95e587bb389fe0ab2f331cf2102d401bfc9e2b1a90a8def4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "361f8c8a1e920a55d43bc8114038209b64ec94add153df4d755818112081ba7e",
+    "listCostUsd": 0.00148,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:03:24.097Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "If",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 157,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 339,
+      "word": "neural",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 704,
+      "word": "net",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 886,
+      "word": "surfaced",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1372,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1494,
+      "word": "real",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1737,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2041,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2223,
+      "word": "discovery,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2770,
+      "word": "announcing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3378,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3500,
+      "word": "onstage",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3925,
+      "word": "tonight",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4350,
+      "word": "would",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4654,
+      "word": "triple",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5019,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5201,
+      "word": "valuation",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5748,
+      "word": "legally.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "Why",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6355,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6477,
+      "word": "earth",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6781,
+      "word": "would",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7085,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7207,
+      "word": "smash",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7511,
+      "word": "display",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7936,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8240,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8362,
+      "word": "Alamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8666,
+      "word": "Square?",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9071,
+      "mouthShape": "REST"
+    }
+  ]
+}

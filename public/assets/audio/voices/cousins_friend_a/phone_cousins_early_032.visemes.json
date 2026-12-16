@@ -1,0 +1,188 @@
+{
+  "lineId": "phone_cousins_early_032",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "bb19ba1ef3dad0a1c0f27db8d60b99fee8593cbef0143ab3a1ca04593f6b3c4c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "3a537bbeb7db2150524c39358c3c20c5296a7326880a82e0cd29fc417fb8cf7e",
+    "listCostUsd": 0.0028735,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-12-14T17:03:17.060Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Serve",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 336,
+      "word": "five",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 577,
+      "word": "accurate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1059,
+      "word": "orders",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1420,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1540,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1660,
+      "word": "row—always",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2202,
+      "word": "prioritizing",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2924,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "ticket",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3466,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3707,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3888,
+      "word": "lowest",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4249,
+      "word": "patience",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4731,
+      "word": "bar—and",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5092,
+      "word": "grab",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5333,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5453,
+      "word": "Coco",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5694,
+      "word": "Fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5875,
+      "word": "Sourdough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6417,
+      "word": "Crisp",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6718,
+      "word": "Bar",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6899,
+      "word": "plus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7140,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7441,
+      "word": "vintage",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7862,
+      "word": "Wharf",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8163,
+      "word": "quarters",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8645,
+      "word": "when",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8886,
+      "word": "Dante",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9187,
+      "word": "rings",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9488,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9669,
+      "word": "shift",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9970,
+      "word": "bell!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10251,
+      "mouthShape": "REST"
+    }
+  ]
+}

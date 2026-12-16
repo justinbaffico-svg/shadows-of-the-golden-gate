@@ -1,0 +1,263 @@
+{
+  "lineId": "phone_cousins_late_046",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "b95d4b127a347d318cd4b8e98caafa55c065158dbf37778495a7d936c89600b8",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "123b9078745d82dc58985294c57fa2c4d7f99eff0efa58fcc9922e0430c45b69",
+    "listCostUsd": 0.0052305,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-12-14T17:07:26.698Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 281,
+      "word": "scale",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 588,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 772,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1079,
+      "word": "-72",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1202,
+      "word": "dBm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1386,
+      "word": "receiver",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1877,
+      "word": "rings—6",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2245,
+      "word": "dBm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2429,
+      "word": "past",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2675,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2859,
+      "word": "-66",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2982,
+      "word": "dBm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3166,
+      "word": "reference",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3718,
+      "word": "doubles",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4148,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4394,
+      "word": "Receiver",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4885,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5008,
+      "word": "radius",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5376,
+      "word": "30,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5499,
+      "word": "North",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5806,
+      "word": "Receiver",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6420,
+      "word": "radius",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6788,
+      "word": "40,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6911,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7095,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7341,
+      "word": "Receiver",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7832,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7955,
+      "word": "radius",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8323,
+      "word": "30—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8630,
+      "word": "lock",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8876,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9060,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9367,
+      "word": "dividers",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9858,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9981,
+      "word": "(50,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10104,
+      "word": "65)",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10227,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10350,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10534,
+      "word": "Marina",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10902,
+      "word": "Shore",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11209,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11332,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11516,
+      "word": "Palace",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11884,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 12007,
+      "word": "Fine",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 12253,
+      "word": "Arts!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12539,
+      "mouthShape": "REST"
+    }
+  ]
+}

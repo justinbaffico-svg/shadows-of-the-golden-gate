@@ -1,0 +1,103 @@
+{
+  "lineId": "phone_client_010",
+  "speakerId": "sleuth",
+  "ttsContentHash": "e6d7cd5038b228193ea0c7ee3a1844febb80d75d898c782bddb1cbbc4dbac4bc",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "bca17428dd2783a325e0788c50b1517104836708fa185d3297705bf11503c177",
+    "listCostUsd": 0.000648,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:08:01.102Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Did",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 221,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 407,
+      "word": "catch",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 717,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 841,
+      "word": "glimpse",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "whoever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1833,
+      "word": "smashed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "display",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "case",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4003,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "fell?",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4477,
+      "mouthShape": "REST"
+    }
+  ]
+}

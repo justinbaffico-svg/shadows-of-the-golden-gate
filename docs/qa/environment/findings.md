@@ -1,0 +1,86 @@
+# Environment findings
+
+The audit found **16 defects** in the eight shipped levels at commit `a39d3d1`. The two largest visual changes occur at ordinary zone boundaries. At the Presidio, 84 cm of movement removes the lawn and barracks. In the 1907 Cliff House, 75 cm of movement removes the parlor floor. Their comparison sheets use the same heading on both sides.
+
+[Zone coverage and reproduction commands](coverage.md) · [Camera poses](witnesses.json) · [Live witness ray hits](measurements/witness-rays.json.gz)
+
+Severity describes where a player can see the defect. Rows run from normal path to edge-only to hidden within each level. Coordinates are metres in three.js world space, ordered X, Y, Z. Object positions refer to measured centres or explicit points on the affected surfaces. The level links open the listed camera when Vite is running on port 5194. For water and other state-driven props, use the witness runner in the coverage report to synchronize game progress and the dev view.
+
+| Flaw type | Count |
+|---|---:|
+| drop-off | 3 |
+| floating | 3 |
+| sunk | 1 |
+| stairs | 4 |
+| opening | 0 |
+| hole | 1 |
+| backdrop | 1 |
+| flicker | 0 |
+| scale | 0 |
+| tier mismatch | 2 |
+| other | 1 |
+
+## Hawthorne House
+
+| ID | Zone | Flaw type | Severity | Object name and position | Measured value | Where to stand and look | Still | Likely source |
+|---|---|---|---|---|---|---|---|---|
+| H01 | zone_1a_parlor | drop-off | seen from the normal path | **The west end of the street opens directly onto sky.** `road` at (-1, -1.74, -17), `street_end_barrier_w` at (-16.6, -1.04, -17). | The road ends at X = -17, 0.40 m beyond the rail centre. A ray through the rail first hits the sky dome at 195.59 m. | [mobile, day](http://localhost:5194/?level=level_1_hawthorne_house&zone=zone_1a_parlor&tier=mobile&time=day&hud=0&eye=-12.44,0.182,-12.99&look=-16.600000381469727,-1.1399998664855957,-17.0)<br>Eye `-12.44,0.182,-12.99`<br>Look `-16.600000381469727,-1.1399998664855957,-17.0` | [Full size](captures/findings/H01.webp) | [level_1_hawthorne_house.py L1145](../../../tools/blender/levels/level_1_hawthorne_house.py#L1145) |
+
+## Presidio
+
+| ID | Zone | Flaw type | Severity | Object name and position | Measured value | Where to stand and look | Still | Likely source |
+|---|---|---|---|---|---|---|---|---|
+| P01 | zone_2b_battery_overlook | drop-off | seen from the normal path | **The front lawn, road and barracks disappear when crossing into the battery zone.** `STATIC_front_mobile_pbr_grass_6a7a4a` at (13.33, 12, 60.56), with the `front` chunk. | Eyes 0.84 m apart. The same direction changes from grass at 10.27 m to the sky dome at 196.30 m. | [mobile, day](http://localhost:5194/?level=level_2_presidio&zone=zone_2b_battery_overlook&tier=mobile&time=day&hud=0&eye=13.33,13.622,49.58&look=13.33,13.462,50.58)<br>Eye `13.33,13.622,49.58`<br>Look `13.33,13.462,50.58` | [Full size](captures/findings/P01.webp) · [Pair](captures/findings/P01-comparison.webp) | [level_2_presidio.py L109](../../../tools/blender/levels/level_2_presidio.py#L109) |
+| P02 | zone_2b_battery_overlook | floating | seen from the normal path | **From the overlook the turf projects over open water and cypress trunks hang below it.** `bluff_cypress_1` at (-19.22, 16.11, -16.45). The second trunk is `bluff_cypress_2` near (27.72, 11.32, -13.32). | Lowest-vertex clearance over the actual bluff is 0.982 to 2.102 m for tree 1 and 0.453 to 1.723 m for tree 2. | [mobile, day](http://localhost:5194/?level=level_2_presidio&zone=zone_2b_battery_overlook&tier=mobile&time=day&hud=0&eye=-0.627,16.322,-3.98&look=-18.24959945678711,11.569999694824219,-13.7677001953125)<br>Eye `-0.627,16.322,-3.98`<br>Look `-18.24959945678711,11.569999694824219,-13.7677001953125` | [Full size](captures/findings/P02.webp) · [Pair](captures/findings/P02-comparison.webp) | [level_2_presidio.py L891](../../../tools/blender/levels/level_2_presidio.py#L891) |
+
+## Wharf
+
+| ID | Zone | Flaw type | Severity | Object name and position | Measured value | Where to stand and look | Still | Likely source |
+|---|---|---|---|---|---|---|---|---|
+| W01 | zone_3a_cable_turnaround | other | seen only at the edges | **At the turntable, a standing player can enter the cable-car body and see its interior faces clip.** `cable_car` at (0, 1.757, 0). Near painted face at (-1.877, 1.622, 0.258). | Valid capsule. Centre ray touches the back of the shell 1.37 cm ahead. The lower live ray hits timber at 4.67 cm, inside the 8 cm near plane. | [laptop, day](http://localhost:5194/?level=level_3_wharf&zone=zone_3a_cable_turnaround&tier=laptop&time=day&hud=0&eye=-1.877,1.622,0.244&look=-1.877,1.622,1.244)<br>Eye `-1.877,1.622,0.244`<br>Look `-1.877,1.622,1.244` | [Full size](captures/findings/W01.webp) | [level_3_wharf.py L226](../../../tools/blender/levels/level_3_wharf.py#L226) |
+
+## Fort Point
+
+| ID | Zone | Flaw type | Severity | Object name and position | Measured value | Where to stand and look | Still | Likely source |
+|---|---|---|---|---|---|---|---|---|
+|  | All zones |  |  | No confirmed finding. The gallery firing slits are open. A centred ray passed through the slit at (11.6, -1.1, -26) to the sky. Oblique views see the thick reveal. | [Tier measurements](measurements/level_4_fort_point.json.gz) | [Coverage](coverage.md) |  | [level_4_fort_point.py](../../../tools/blender/levels/level_4_fort_point.py) |
+
+## Lands End and Sutro Baths
+
+| ID | Zone | Flaw type | Severity | Object name and position | Measured value | Where to stand and look | Still | Likely source |
+|---|---|---|---|---|---|---|---|---|
+| L01 | zone_5a2_sutro_baths_ruins | hole | seen from the normal path | **Broad strips of daylight show between stacked rock layers beside the flood door.** `cliff_crags` near (43.16, 3.55, -34.51). | At image column 220, successive samples between rows 223 and 283 clear all zone-eligible GLB faces for 260 m. Rock brackets the gap above and below. | [mobile, day](http://localhost:5194/?level=level_5a_lands_end&zone=zone_5a2_sutro_baths_ruins&tier=mobile&time=day&hud=0&eye=27.6,1.65,-23.6&look=28.6,1.65,-23.6)<br>Eye `27.6,1.65,-23.6`<br>Look `28.6,1.65,-23.6` | [Full size](captures/findings/L01.webp) | [level_5a_lands_end.py L1644](../../../tools/blender/levels/level_5a_lands_end.py#L1644) |
+| L02 | zone_5a2_sutro_baths_ruins | stairs | seen from the normal path | **The rock stair between shelves has a high first step and its upper landing falls away.** `shelf_steps` meets `shelf_surface` at (17.7, -1.8565, -41.405). | Regular rise 0.180 m. At 5 mm from the ends, first tread to rock is 0.4165 m and top tread to rock is 1.0146 m. The upper drop still measures 0.7535 m at 18 cm. | [mobile, day](http://localhost:5194/?level=level_5a_lands_end&zone=zone_5a2_sutro_baths_ruins&tier=mobile&time=day&hud=0&eye=16.17,0.002,-43.6&look=17.7,-1.8565,-41.405)<br>Eye `16.17,0.002,-43.6`<br>Look `17.7,-1.8565,-41.405` | [Full size](captures/findings/L02.webp) · [Pair](captures/findings/L02-comparison.webp) | [level_5a_lands_end.py L1023](../../../tools/blender/levels/level_5a_lands_end.py#L1023) |
+| L03 | zone_5a2_sutro_baths_ruins | stairs | seen from the normal path | **The cove staircase begins above the sloping rock approach.** `cove_steps` and `shelf_surface` at (11.745, -1.1187, -28.7). | First tread 0.3987 m above the rock at the join and 0.3371 m at 18 cm. Regular riser 0.180 m. | [mobile, day](http://localhost:5194/?level=level_5a_lands_end&zone=zone_5a2_sutro_baths_ruins&tier=mobile&time=day&hud=0&eye=11.48,0.722,-28.07&look=11.745,-1.1187,-28.7)<br>Eye `11.48,0.722,-28.07`<br>Look `11.745,-1.1187,-28.7` | [Full size](captures/findings/L03.webp) | [level_5a_lands_end.py L908](../../../tools/blender/levels/level_5a_lands_end.py#L908) |
+| L04 | zone_5a2_sutro_baths_ruins | stairs | seen from the normal path | **The lowest step through the seawall breach is more than twice the regular rise.** `breach_steps` and `shelf_surface` at (16, -1.1085, -36.155). | First rise 0.3885 m at the join and 0.3079 m at 9 cm. Regular riser 0.180 m. | [mobile, day](http://localhost:5194/?level=level_5a_lands_end&zone=zone_5a2_sutro_baths_ruins&tier=mobile&time=day&hud=0&eye=13.87,0.722,-37.82&look=16.0,-1.1085,-36.155)<br>Eye `13.87,0.722,-37.82`<br>Look `16.0,-1.1085,-36.155` | [Full size](captures/findings/L04.webp) | [level_5a_lands_end.py L929](../../../tools/blender/levels/level_5a_lands_end.py#L929) |
+| L05 | zone_5a2_sutro_baths_ruins | stairs | seen from the normal path | **The upper end of the apron staircase stands proud of its rock landing.** `apron_steps` beside `shelf_surface` near (10.09, -1.105, -37.3). | Top tread is 0.2748 m above the rock at 5 mm and 0.2050 m above it at 9 cm. Regular riser 0.180 m. | [mobile, day](http://localhost:5194/?level=level_5a_lands_end&zone=zone_5a2_sutro_baths_ruins&tier=mobile&time=day&hud=0&eye=12.53,0.722,-37.82&look=10.09,-1.105,-37.3)<br>Eye `12.53,0.722,-37.82`<br>Look `10.09,-1.105,-37.3` | [Full size](captures/findings/L05.webp) | [level_5a_lands_end.py L1067](../../../tools/blender/levels/level_5a_lands_end.py#L1067) |
+| L06 | zone_5a1_lands_end_terrace | backdrop | seen only at the edges | **The ocean ends in a diagonal line with open sky below the bridge backdrop.** Runtime `lands-end-water/water-surface`, centred at (25, -3, -110). | 380 m depth puts the south edge at Z = 80. At column 1100 the last water sample approaches Z = 79.75, about 99.6 m from the eye. The next sample above sees sky. | [mobile, day](http://localhost:5194/?level=level_5a_lands_end&zone=zone_5a1_lands_end_terrace&tier=mobile&time=day&hud=0&eye=70.73,16.142,20.258&look=71.73,16.142,20.258)<br>Eye `70.73,16.142,20.258`<br>Look `71.73,16.142,20.258` | [Full size](captures/findings/L06.webp) | [Coast context](../../../tools/blender/levels/level_5a_lands_end.py#L1156), [water owner](../../../src/scenes/loc5_cliff_house/lands_end_level_props.tsx#L35) |
+| L07 | zone_5a2_sutro_baths_ruins | floating | seen only at the edges | **The player can stand above the visible tide-shelf rock.** Navigation support `shelf_b_06` at (14.95, -1.62, -45.05) over `shelf_surface`. | Support height -1.6200 m. Rendered rock directly below is at -2.3443 m, leaving 0.7243 m between feet and rock. | [mobile, day](http://localhost:5194/?level=level_5a_lands_end&zone=zone_5a2_sutro_baths_ruins&tier=mobile&time=day&hud=0&eye=14.95,0.002,-45.05&look=14.95,-2.3443,-45.051)<br>Eye `14.95,0.002,-45.05`<br>Look `14.95,-2.3443,-45.051` | [Full size](captures/findings/L07.webp) | [level_5a_lands_end.py L1018](../../../tools/blender/levels/level_5a_lands_end.py#L1018) |
+| L08 | zone_5a1_lands_end_terrace | sunk | not visible to the player | **A bench fitting sits below the terrace paving. The above-ground bench looks supported.** `bench_0` at (1.4, 12.047, -3.3233), with buried vertices near (2.02, 11.194, -3.215). | Lowest metal lies 0.806 m below the paving at Y = 12. The same minimum occurs on the 11 other benches in the same export. | [laptop, day](http://localhost:5194/?level=level_5a_lands_end&zone=zone_5a1_lands_end_terrace&tier=laptop&time=day&hud=0&eye=3.7,13.622,-6.25&look=1.4,11.314,-3.3233)<br>Eye `3.7,13.622,-6.25`<br>Look `1.4,11.314,-3.3233` | [Full size](captures/findings/L08.webp) | [level_5a_lands_end_parts.py L561](../../../tools/blender/levels/level_5a_lands_end_parts.py#L561) |
+
+## Cliff House, 1907
+
+| ID | Zone | Flaw type | Severity | Object name and position | Measured value | Where to stand and look | Still | Likely source |
+|---|---|---|---|---|---|---|---|---|
+| C01 | zone_5b2_1907_camera_obscura | drop-off | seen from the normal path | **Crossing the turret stair boundary removes the parlor floor and furnishings in plain view.** `STATIC_main_mobile_pbr_woodFloor_a06a42` at (1.8075, 17, 5.173) in the `main` chunk. | Eyes 0.746 m apart. Centre GLB hit changes from flooring at 10.27 m to the far shell at 41.53 m. | [mobile, storm_1907](http://localhost:5194/?level=level_5b_cliff_house_1907&zone=zone_5b2_1907_camera_obscura&tier=mobile&time=storm_1907&hud=0&eye=-8.99,18.622,5.52&look=-7.99,18.462,5.52)<br>Eye `-8.99,18.622,5.52`<br>Look `-7.99,18.462,5.52` | [Full size](captures/findings/C01.webp) · [Pair](captures/findings/C01-comparison.webp) | [level_5b_cliff_house_1907.py L113](../../../tools/blender/levels/level_5b_cliff_house_1907.py#L113) |
+| C02 | zone_5b1_1907_ocean_parlor | floating | seen only at the edges | **A cypress hangs clear of the 1907 headland when viewed from the exterior walk.** `bluff_cypress_6` at (69.215, 37.406, 9.892), root near (70.18, 31.395, 8.244). | The lowest trunk vertices clear the terrain by 1.585 to 2.386 m. The witness centre ray hits bark at 40.75 m. | [mobile, storm_1907](http://localhost:5194/?level=level_5b_cliff_house_1907&zone=zone_5b1_1907_ocean_parlor&tier=mobile&time=storm_1907&hud=0&eye=31.57,18.622,6.405&look=70.18049621582031,31.645299911499023,8.243599891662598)<br>Eye `31.57,18.622,6.405`<br>Look `70.18049621582031,31.645299911499023,8.243599891662598` | [Full size](captures/findings/C02.webp) | [level_5b_cliff_house_1907.py L971](../../../tools/blender/levels/level_5b_cliff_house_1907.py#L971) |
+
+## Palace of Fine Arts
+
+| ID | Zone | Flaw type | Severity | Object name and position | Measured value | Where to stand and look | Still | Likely source |
+|---|---|---|---|---|---|---|---|---|
+| F01 | zone_6a_lagoon_pavilion | tier mismatch | seen from the normal path | **The keynote screen becomes a blank luminous rectangle on Mobile.** `STATIC_grounds_laptop_pbr_paintingSeascape` at (0, 4.4, -10.218). | Laptop has a 6.8 × 3.5 m image. At pixel (640,145) the Mobile ray hits the plain panel at 4.309 m and the Laptop ray hits the artwork at 4.294 m. The builder explicitly omits the image on Mobile to save a draw call. | [mobile, night](http://localhost:5194/?level=level_6_palace&zone=zone_6a_lagoon_pavilion&tier=mobile&time=night&hud=0&eye=0.77,2.372,-6.17&look=0.77,2.372,-7.17)<br>Eye `0.77,2.372,-6.17`<br>Look `0.77,2.372,-7.17` | [Full size](captures/findings/F01.webp) · [Pair](captures/findings/F01-comparison.webp) | [level_6_palace.py L325](../../../tools/blender/levels/level_6_palace.py#L325) |
+
+## Alcatraz
+
+| ID | Zone | Flaw type | Severity | Object name and position | Measured value | Where to stand and look | Still | Likely source |
+|---|---|---|---|---|---|---|---|---|
+| A01 | zone_7c_brick_citadel_vault | tier mismatch | seen from the normal path | **The treasury chests lose all six bullion blocks on Mobile, changing what the player finds inside the vault.** `treasury_laptop` at (-32, 4.06, -92.4). Chest geometry belongs to `treasury`. | Six boxes of 0.80 × 0.40 × 0.12 m on Laptop. Zero on Mobile at the identical eye, time and story state. | [mobile, night](http://localhost:5194/?level=level_7_alcatraz&zone=zone_7c_brick_citadel_vault&tier=mobile&time=night&hud=0&eye=-32.706,5.122,-90.13&look=-31.9989,5.122,-90.8371)<br>Eye `-32.706,5.122,-90.13`<br>Look `-31.9989,5.122,-90.8371` | [Full size](captures/findings/A01.webp) · [Pair](captures/findings/A01-comparison.webp) | [level_7_alcatraz.py L1337](../../../tools/blender/levels/level_7_alcatraz.py#L1337) |
+
+## How the model evidence was evaluated
+
+- Measurements use the shipped GLBs. A read-only Blender rebuild recovers authoring names lost when meshes were joined by material. Ambiguous triangles retain the exported mesh name. The [measurement directory](measurements/) contains the per-object bounds, lowest-vertex support contacts, enclosure and opening probes, shell intersections, stair treads, landing contacts, rail-height rays and zone sight rays.
+- Support clearances over 3 cm and penetrations over 5 cm were inspection candidates. Hedges above a broad planter rim, overhanging foliage, intentional gate clearances, body parts in assembled furniture and submerged rock foundations require individual interpretation. A sampled ray can miss a different foot or support. The evidence tables preserve both extrema.
+- The stair screen measures both ends of each marked flight at five offsets from 5 mm to 35 cm, plus actual riser heights. At the apron bottom, a narrow bevel or paving joint produces a 0.63 m reading at 5 mm but an ordinary 0.18 m rise at 4 cm. L05 records the separate upper landing problem. The three other reported joins persist across several offsets.
+- Coplanar reports retain near-parallel triangle pairs and burial estimates above 1 cm², grouped by material pair. No identical entire primitives were found on either tier. The largest reported overlap group is under 0.003 m². The reviewed views did not establish visible flicker. Scale screening compares individual named leaves, seats, vehicles and other assemblies with broad display ranges and records dimensions for every exported group. A batched object can contain multiple props.
+- The [tier comparison sheets](captures/tier-comparisons/) rank differences at identical camera poses for every supported zone and time. A brightness or foliage change alone did not establish a defect. The measurements and images are sampled evidence. A blank category means the review did not confirm an instance. Sub-centimetre cracks between unsampled surfaces, occluded geometry and animation-dependent defects remain possible.

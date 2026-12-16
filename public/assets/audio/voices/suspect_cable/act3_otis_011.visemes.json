@@ -1,0 +1,278 @@
+{
+  "lineId": "act3_otis_011",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "13119add8e74bb9bf438638c4af0f90677aed1e50689e1cfb8c9fe77c6e5adff",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "14ae0aab53bcdd6a0bad93c9ea750a9a132223ca2ba2420f621b46e9f7e865ac",
+    "listCostUsd": 0.00271025,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:00:20.288Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Because",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 478,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 668,
+      "word": "slick",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 984,
+      "word": "interns",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1427,
+      "word": "wearing",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1870,
+      "word": "'Pythia",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2313,
+      "word": "AI'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2503,
+      "word": "lanyards",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3009,
+      "word": "showed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3389,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3516,
+      "word": "offering",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4022,
+      "word": "five",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4275,
+      "word": "grand",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4591,
+      "word": "cash",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4844,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4971,
+      "word": "'laser-map'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5604,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5794,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6174,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6301,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6491,
+      "word": "Oracle!",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6871,
+      "word": "Next",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7124,
+      "word": "night,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7440,
+      "word": "somebody",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7946,
+      "word": "jimmied",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8389,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8516,
+      "word": "Cable",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8832,
+      "word": "Car",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9022,
+      "word": "Barn",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9275,
+      "word": "locker.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9655,
+      "word": "So",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9782,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9909,
+      "word": "greased",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10352,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10542,
+      "word": "copper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10922,
+      "word": "chest,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11238,
+      "word": "hauled",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11618,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11745,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11998,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12125,
+      "word": "Miss",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12378,
+      "word": "Vance's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 12821,
+      "word": "basalt",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13201,
+      "word": "niche",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 13517,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13644,
+      "word": "minus-tide,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14213,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14403,
+      "word": "pulled",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14783,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15036,
+      "word": "Four's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 15416,
+      "word": "wheel!",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 15772,
+      "mouthShape": "REST"
+    }
+  ]
+}

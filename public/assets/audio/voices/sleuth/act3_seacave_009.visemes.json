@@ -1,0 +1,153 @@
+{
+  "lineId": "act3_seacave_009",
+  "speakerId": "sleuth",
+  "ttsContentHash": "e13808d2b861d1c2e03f0834eda76968a138977ef6e781c9de31119f90e9e743",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f8ba59b1260b4ca14232ba844452618d205a2b8c03b5632e1bdedb98f24b46bd",
+    "listCostUsd": 0.00178625,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:02:16.853Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 239,
+      "word": "twin",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 512,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 853,
+      "word": "plates",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1262,
+      "word": "align...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1603,
+      "word": "Eight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1944,
+      "word": "stories",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2421,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2557,
+      "word": "Victorian",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3170,
+      "word": "gingerbread",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3919,
+      "word": "turrets,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4396,
+      "word": "warm",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4669,
+      "word": "amber",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5010,
+      "word": "gasoliers",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5623,
+      "word": "flickering",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6304,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6508,
+      "word": "hundred",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6985,
+      "word": "feet",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7258,
+      "word": "above",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7599,
+      "word": "foaming",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8076,
+      "word": "breakers,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8621,
+      "word": "storm",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8962,
+      "word": "rain",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9235,
+      "word": "lashing",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9712,
+      "word": "stained",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10189,
+      "word": "glass—",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10570,
+      "mouthShape": "REST"
+    }
+  ]
+}

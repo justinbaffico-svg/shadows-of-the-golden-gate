@@ -1,0 +1,108 @@
+{
+  "lineId": "act3_lidar_scrub_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "4444515c588c9c53b68aea03f0da4bafb41f255b533ef49546ed483939d40a04",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "7d7487b2f717e601cc8555a1eb86fe000d117f84781f7cfc7dee53a33869e41f",
+    "listCostUsd": 0.00079725,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:00:03.828Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Let",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 221,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 345,
+      "word": "lock",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 593,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 779,
+      "word": "screen",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1151,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "Julian",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "doesn't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "wander",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "past",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2701,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "hall",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "door",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "spot",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "fleet",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "telemetry.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4725,
+      "mouthShape": "REST"
+    }
+  ]
+}

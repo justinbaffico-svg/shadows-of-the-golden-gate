@@ -1,0 +1,158 @@
+{
+  "lineId": "act4_mira_020",
+  "speakerId": "suspect_palace",
+  "ttsContentHash": "5b54bec5a597c5e60944b7811556e25a2a04a1dbfc3690b8429e66e1d197308c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d4580b2e1cb57941d7dd695eb2a66b8c81a61332e3e92dfedb6b1b58b57f3cce",
+    "listCostUsd": 0.001504,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:03:24.113Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Though",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 407,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 531,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 779,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 903,
+      "word": "admit...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "wiring",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "modern",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "computer",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "vision",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2825,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "Vance's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "cam-gears?",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "Whoever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "built",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5491,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "hybrid",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "lock",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6359,
+      "word": "has",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6545,
+      "word": "exquisite",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "taste",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7413,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7537,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7723,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8281,
+      "word": "engineering.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9003,
+      "mouthShape": "REST"
+    }
+  ]
+}

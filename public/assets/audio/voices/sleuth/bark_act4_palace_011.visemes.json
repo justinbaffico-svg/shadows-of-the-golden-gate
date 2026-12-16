@@ -1,0 +1,153 @@
+{
+  "lineId": "bark_act4_palace_011",
+  "speakerId": "sleuth",
+  "ttsContentHash": "d0c8299c3cc00968186dcfd45fd77ad445dacd940314f6b8404262b6e3fc812b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "344b74349afa73f339c369df81b12a6c43f13f66fbd18fef6a398de4e37e413e",
+    "listCostUsd": 0.001806,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:06:33.213Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 159,
+      "word": "need",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 407,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 593,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 903,
+      "word": "key—or",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "very",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "clever",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "mechanism—to",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "this.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "Four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "threaded",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "bronze",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "sockets",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4685,
+      "word": "hidden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "along",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5367,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5553,
+      "word": "octagonal",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "plinth",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "collars—sized",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7227,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7413,
+      "word": "tuned",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7723,
+      "word": "1915",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7971,
+      "word": "exposition",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8591,
+      "word": "chimes.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9003,
+      "mouthShape": "REST"
+    }
+  ]
+}

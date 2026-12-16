@@ -1,0 +1,193 @@
+{
+  "lineId": "phone_cousins_early_004",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "148ee648ca332a38b56934b02a1d4a408ad65c8bc5870dc120034fda803e0bb0",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "142236440cba615dd11eb5570974f9f6a048f89f3e722cd4c54f6c3086411603",
+    "listCostUsd": 0.0033235,
+    "truePeakDbtp": -2.8,
+    "synthesizedAtIso": "2026-12-14T17:03:05.446Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Around",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 400,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 582,
+      "word": "central",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1007,
+      "word": "Amber",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1311,
+      "word": "sunburst",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1797,
+      "word": "rosette,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2222,
+      "word": "place",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2526,
+      "word": "Ruby,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2769,
+      "word": "Emerald,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3194,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3376,
+      "word": "Ruby",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3619,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3984,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4166,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4470,
+      "word": "inner",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4774,
+      "word": "wedges,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5139,
+      "word": "then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5382,
+      "word": "alternate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5929,
+      "word": "Emerald",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6354,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6536,
+      "word": "Ruby",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6779,
+      "word": "along",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7083,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7265,
+      "word": "four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7508,
+      "word": "outer",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7812,
+      "word": "arch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8055,
+      "word": "segments",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8541,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8663,
+      "word": "not",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8845,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8967,
+      "word": "single",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9332,
+      "word": "shared",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9697,
+      "word": "edge",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9940,
+      "word": "matches!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10405,
+      "mouthShape": "REST"
+    }
+  ]
+}

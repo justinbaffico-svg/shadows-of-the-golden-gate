@@ -1,0 +1,208 @@
+{
+  "lineId": "phone_nate_015",
+  "speakerId": "partner",
+  "ttsContentHash": "0b78914b85740dceb936b3ac164be3b979c73af9466e062d1503fcdd78b3e219",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "3fc018ba031c537c59c331237b1acadb01c56e09a88c4d2b7ab90f6d22fcf436",
+    "listCostUsd": 0.00161425,
+    "truePeakDbtp": -3.4,
+    "synthesizedAtIso": "2026-11-16T07:12:39.489Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Thread",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 400,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 643,
+      "word": "cord",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 886,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1129,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1372,
+      "word": "outer",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1676,
+      "word": "ringbolt,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2162,
+      "word": "hook",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2405,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2587,
+      "word": "underside",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3134,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3256,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3438,
+      "word": "wedged",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3803,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4046,
+      "word": "drop-bar,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4471,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4653,
+      "word": "hang",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4896,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5078,
+      "word": "heavy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5382,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5625,
+      "word": "shot",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5868,
+      "word": "canister",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6354,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6476,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6719,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7084,
+      "word": "line",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7327,
+      "word": "as",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7449,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7571,
+      "word": "smooth",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7936,
+      "word": "counterweight—pull",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8969,
+      "word": "gently",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9334,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9456,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9578,
+      "word": "slides",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9943,
+      "word": "open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10186,
+      "word": "without",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10611,
+      "word": "clanging!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11137,
+      "mouthShape": "REST"
+    }
+  ]
+}

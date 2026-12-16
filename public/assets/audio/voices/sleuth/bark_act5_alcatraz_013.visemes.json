@@ -1,0 +1,148 @@
+{
+  "lineId": "bark_act5_alcatraz_013",
+  "speakerId": "sleuth",
+  "ttsContentHash": "81f0ecab939688440677d13c58fdfc661a6326a7c285ed427730634123715c3a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "4a0e6b3e975fa08846c10e7917c1b34506d5e90dbf0509c7cf942af308d22a94",
+    "listCostUsd": 0.00160825,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:06:38.938Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Eight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 345,
+      "word": "heavy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 655,
+      "word": "octagonal",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "fifty-dollar",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "ingots",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "stamped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2701,
+      "word": "'U.S.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "ASSAY",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "OFFICE",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "OF",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "GOLD",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "SAN",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "FRANCISCO",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4685,
+      "word": "1854'—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5367,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5491,
+      "word": "them",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "has",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "fresh",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "tool",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "scratches",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7041,
+      "word": "around",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7413,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7599,
+      "word": "milled",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7971,
+      "word": "edge!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8259,
+      "mouthShape": "REST"
+    }
+  ]
+}

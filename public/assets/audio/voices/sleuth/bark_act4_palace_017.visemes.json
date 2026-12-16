@@ -1,0 +1,143 @@
+{
+  "lineId": "bark_act4_palace_017",
+  "speakerId": "sleuth",
+  "ttsContentHash": "528d7819b3f96b13c61a713b0e4c4867ff67d53dc9d298e3fe05db9d95f3d3c5",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f84f6d68ceaf82afbeda3e27a45d758bb60732099dc7851fac630e7828183574",
+    "listCostUsd": 0.00106075,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:06:33.089Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 152,
+      "word": "snapped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 561,
+      "word": "carbon-fiber",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1204,
+      "word": "drone",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1496,
+      "word": "propeller",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2022,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2197,
+      "word": "fresh",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2489,
+      "word": "rubber",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2840,
+      "word": "boot",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3074,
+      "word": "scuffs",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3425,
+      "word": "heading",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3834,
+      "word": "toward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4185,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4360,
+      "word": "Marina",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4711,
+      "word": "yacht",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5003,
+      "word": "slips.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5295,
+      "word": "They",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5529,
+      "word": "already",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5938,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6172,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6289,
+      "word": "head",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6523,
+      "word": "start",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6815,
+      "word": "toward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7166,
+      "word": "Alcatraz!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7674,
+      "mouthShape": "REST"
+    }
+  ]
+}

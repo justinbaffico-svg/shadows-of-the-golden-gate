@@ -1,0 +1,148 @@
+{
+  "lineId": "phone_cousins_late_012",
+  "speakerId": "sleuth",
+  "ttsContentHash": "531bb69334a2694787fa6609fe5bd87da2b700e649aa24876c007453d1929da3",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "07808eb318c638e48eb936de4847dae1d47d2209208b3da938e23c2458df4357",
+    "listCostUsd": 0.00154575,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:09:35.688Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I'm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 219,
+      "word": "tracing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 649,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 833,
+      "word": "Vance's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "September",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1815,
+      "word": "6,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1938,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2184,
+      "word": "diary—she",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2675,
+      "word": "had",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2859,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2982,
+      "word": "parallel",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3473,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3657,
+      "word": "storm-surging",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4394,
+      "word": "Edison",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4762,
+      "word": "bipolar",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5192,
+      "word": "DC",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5315,
+      "word": "generators",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5929,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6052,
+      "word": "115",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6236,
+      "word": "volts",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6543,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6666,
+      "word": "power",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6973,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7157,
+      "word": "turret",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7525,
+      "word": "hoist.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7872,
+      "mouthShape": "REST"
+    }
+  ]
+}

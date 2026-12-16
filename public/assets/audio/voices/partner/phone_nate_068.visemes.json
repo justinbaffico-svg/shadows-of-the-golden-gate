@@ -1,0 +1,148 @@
+{
+  "lineId": "phone_nate_068",
+  "speakerId": "partner",
+  "ttsContentHash": "a5a53b82d1c25ea27feb7d0c0286ec7927508837f65d83e58d123f0a3fbf93a4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a9e5c433da7ad7b9e1dab80a90d5227b9dd6ce3c4dd36009c25b2450e641ea21",
+    "listCostUsd": 0.0011665,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-11-16T07:12:58.167Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Still",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 345,
+      "word": "awake",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 655,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 965,
+      "word": "here",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "fresh",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "pot",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "coffee,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "Nancy.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "Whether",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "it's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "1915",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "World's",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "Fair",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4499,
+      "word": "floodlights",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "Island",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "generators,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6793,
+      "word": "lay",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7227,
+      "word": "me!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7391,
+      "mouthShape": "REST"
+    }
+  ]
+}

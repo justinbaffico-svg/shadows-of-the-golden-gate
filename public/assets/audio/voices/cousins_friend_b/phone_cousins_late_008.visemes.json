@@ -1,0 +1,193 @@
+{
+  "lineId": "phone_cousins_late_008",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "6f8f24955fc02ca099543219fb2a8d5b6f1d3f5995f0bbcf102a5f72a6a21458",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f63c77117d53b33c1c966c90f8789f2f9d9be1551ad7b472b1a5d41cbd39f0e1",
+    "listCostUsd": 0.00172575,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:09:31.043Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Never",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 342,
+      "word": "throw",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 649,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 772,
+      "word": "marble",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1140,
+      "word": "paralleling",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1815,
+      "word": "knife",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2122,
+      "word": "switch",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2490,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2797,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2981,
+      "word": "DC",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3104,
+      "word": "dynamos",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3534,
+      "word": "sit",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3718,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3841,
+      "word": "mismatched",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4455,
+      "word": "voltages,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4946,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5069,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5253,
+      "word": "higher",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5621,
+      "word": "machine",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6051,
+      "word": "drives",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6419,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6603,
+      "word": "lower",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6910,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7094,
+      "word": "backward",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7585,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7831,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7954,
+      "word": "motor!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8261,
+      "word": "Match",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8568,
+      "word": "both",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8814,
+      "word": "Weston",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9182,
+      "word": "voltmeters",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9796,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9919,
+      "word": "115V",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10165,
+      "word": "first.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10512,
+      "mouthShape": "REST"
+    }
+  ]
+}

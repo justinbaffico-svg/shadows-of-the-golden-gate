@@ -1,0 +1,153 @@
+{
+  "lineId": "bark_act2_arcade_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "b04cc137695b940712d309ff5cac1247823af2cc33b787d45465a0710b1a091d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "1fa4f86c5f2d8061d65c90cad764606d6d5572697fb70add831a31bcd0f7f49b",
+    "listCostUsd": 0.00171875,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:06:13.188Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hand-cranked",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 717,
+      "word": "flip-card",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "mutoscope",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1771,
+      "word": "labeled",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "'SEAL",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "ROCKS",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2825,
+      "word": "&",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "SUTRO",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "BATHS,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "1905.'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "eight-story",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "Victorian",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "gingerbread",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "towers",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6669,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6917,
+      "word": "stood",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7227,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7351,
+      "word": "Lands",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7661,
+      "word": "End",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7847,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8219,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8405,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8653,
+      "word": "fire!",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8941,
+      "mouthShape": "REST"
+    }
+  ]
+}

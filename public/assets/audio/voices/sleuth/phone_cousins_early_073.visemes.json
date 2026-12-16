@@ -1,0 +1,143 @@
+{
+  "lineId": "phone_cousins_early_073",
+  "speakerId": "sleuth",
+  "ttsContentHash": "d49793df21d21848c86d0432acefcc4c8becbb9c609810ad3292dabdc3272cb3",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0532db265c02e0c44b56ad736e751af6ca5a753c98528019dcf1219df6f171ce",
+    "listCostUsd": 0.0024305,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T18:18:54.824Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 157,
+      "word": "neighborhood",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 886,
+      "word": "log",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1068,
+      "word": "shows",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1372,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1494,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1980,
+      "word": "Autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2588,
+      "word": "EV",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2710,
+      "word": "doing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3014,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3136,
+      "word": "three-point",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3744,
+      "word": "turn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3987,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4109,
+      "word": "Steiner",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4534,
+      "word": "Street",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4899,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5021,
+      "word": "12:04",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5264,
+      "word": "AM",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5386,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5690,
+      "word": "when",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5933,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6115,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6480,
+      "word": "fuses",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6784,
+      "word": "blew.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7067,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "lineId": "act5_citadel_004",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "7b3ecdcb516f842f28ced90d6b6b40304d99b7a75d4ddb4f680e44fd08b67dbe",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "4eb8061483bf9b4ee431a15be7b3ed698e8bb1bfbc49a9fe6b1f58e1eb4fcc71",
+    "listCostUsd": 0.000843,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:03:42.303Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 204,
+      "word": "water's",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 599,
+      "word": "already",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 994,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1219,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1332,
+      "word": "ankles!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1670,
+      "word": "Open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2064,
+      "word": "treasury",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "door",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2740,
+      "word": "first",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3022,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3191,
+      "word": "we",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3304,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3473,
+      "word": "argue",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "provenance",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4319,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4432,
+      "word": "dry",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4601,
+      "word": "ground!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4979,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "lineId": "phone_cousins_late_117",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "8bc16e3e3301d70eaacc3a991c3b683ed2cd75fe20e615028220f761cbd3155f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "408d4ab08569a6e7d1d39a11416a0f1679995a626b2261418cc0c56944af6474",
+    "listCostUsd": 0.00224675,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T07:12:22.943Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 221,
+      "word": "fun",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 407,
+      "word": "maritime",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 903,
+      "word": "history",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "note:",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "modern",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "satellite",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "chartplotters,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "Bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4995,
+      "word": "pilots",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5367,
+      "word": "relied",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5863,
+      "word": "line-of-sight",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6545,
+      "word": "VHF",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6731,
+      "word": "marine",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "channels",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7599,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7723,
+      "word": "161.975",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8095,
+      "word": "MHz",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8281,
+      "word": "alongside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8839,
+      "word": "steel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9149,
+      "word": "bell",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9397,
+      "word": "buoys",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9707,
+      "word": "anchored",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10203,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10327,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10637,
+      "word": "treacherous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11319,
+      "word": "shoal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11629,
+      "word": "between",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12063,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12311,
+      "word": "45",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12435,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12621,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12807,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13179,
+      "word": "Gate.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13467,
+      "mouthShape": "REST"
+    }
+  ]
+}

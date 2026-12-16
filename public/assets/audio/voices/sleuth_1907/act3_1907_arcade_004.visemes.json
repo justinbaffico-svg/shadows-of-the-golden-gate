@@ -1,0 +1,163 @@
+{
+  "lineId": "act3_1907_arcade_004",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "3f67b68e00fb301899f403447b7e7a2be95b92808184b8c947e984f0860b2538",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9216e46a440d0f8348a074d6d290813e74aed0810b1ec244408c5cf3f96e38c5",
+    "listCostUsd": 0.001315,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:59:34.328Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 223,
+      "word": "spring-loaded",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 975,
+      "word": "fortune",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1413,
+      "word": "tray",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1664,
+      "word": "clicks",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2040,
+      "word": "shut",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2291,
+      "word": "without",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2729,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2854,
+      "word": "seam",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "showing.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3543,
+      "word": "By",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3668,
+      "word": "sunrise",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4106,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4294,
+      "word": "draymen",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4732,
+      "word": "will",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4983,
+      "word": "haul",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5234,
+      "word": "these",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5547,
+      "word": "arcade",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5923,
+      "word": "machines",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6424,
+      "word": "safely",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6800,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6925,
+      "word": "Market",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7301,
+      "word": "Street—far",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7865,
+      "word": "beyond",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8241,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8429,
+      "word": "Barbary",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8867,
+      "word": "Ring's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9243,
+      "word": "torches.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9721,
+      "mouthShape": "REST"
+    }
+  ]
+}

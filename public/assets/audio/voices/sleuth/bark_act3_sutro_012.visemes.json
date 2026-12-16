@@ -1,0 +1,143 @@
+{
+  "lineId": "bark_act3_sutro_012",
+  "speakerId": "sleuth",
+  "ttsContentHash": "f3893b675a23693ea8abee872638e69b47af47875aad06463cf9148136e5aca1",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "7f86d26d06c68d2743d179e19c8cc672632bfa1b6c5e088a4c508e8712f30bb5",
+    "listCostUsd": 0.00136275,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:06:28.792Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Charred",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 465,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 711,
+      "word": "stair",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1018,
+      "word": "brackets",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1509,
+      "word": "leading",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1939,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2430,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2553,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2799,
+      "word": "collapsed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3351,
+      "word": "rubble—that",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3965,
+      "word": "used",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4211,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4334,
+      "word": "be",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4457,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4641,
+      "word": "emergency",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5193,
+      "word": "service",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5623,
+      "word": "stair",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5930,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6176,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6360,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6606,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6913,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7220,
+      "word": "dynamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7588,
+      "word": "room!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7874,
+      "mouthShape": "REST"
+    }
+  ]
+}

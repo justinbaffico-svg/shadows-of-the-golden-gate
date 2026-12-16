@@ -1,0 +1,278 @@
+{
+  "lineId": "phone_nate_067",
+  "speakerId": "partner",
+  "ttsContentHash": "f4c06cc7d19d4291944143eeddb1961e3292c5062cdeca3110ee8517f0b7bcd0",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e9a1a1f04ecb2d3fef09df46f9455708362651eb0a06f39d12ddc5a2cca3f3f1",
+    "listCostUsd": 0.0022855,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:12:58.532Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 221,
+      "word": "wild",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 469,
+      "word": "part",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 717,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 841,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 965,
+      "word": "survived",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "massive",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "1906",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "Earthquake",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "barely",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "cracked",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "chimney—only",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4809,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4933,
+      "word": "burn",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5491,
+      "word": "ground",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5863,
+      "word": "during",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "electrical",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7041,
+      "word": "flue",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7289,
+      "word": "renovations",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7971,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8095,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8281,
+      "word": "morning",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8715,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8839,
+      "word": "September",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9397,
+      "word": "7,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9521,
+      "word": "1907,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9769,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10079,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10265,
+      "word": "giant",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10575,
+      "word": "Sutro",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10885,
+      "word": "Baths",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11195,
+      "word": "next",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11443,
+      "word": "door",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11691,
+      "word": "filled",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 12063,
+      "word": "almost",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12435,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12621,
+      "word": "million",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13055,
+      "word": "gallons",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13489,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13613,
+      "word": "hour",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13861,
+      "word": "purely",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14233,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 14481,
+      "word": "ocean",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 14791,
+      "word": "wave",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 15039,
+      "word": "catch-basins!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15761,
+      "mouthShape": "REST"
+    }
+  ]
+}

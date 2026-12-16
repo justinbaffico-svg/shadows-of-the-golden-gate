@@ -1,0 +1,223 @@
+{
+  "lineId": "act1_julian_025",
+  "speakerId": "suspect_victorian",
+  "ttsContentHash": "a5225380f719767d878314e66260e4f15a5afdc5f42ca1669b207e6369d0dd1c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "641c251332567eb6a4743572981eea7a080071745828958bbe3340ed896b392d",
+    "listCostUsd": 0.0045235,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T06:42:05.653Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Normally",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 526,
+      "word": "I'd",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 710,
+      "word": "say",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 894,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1140,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "dead",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1509,
+      "word": "body.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1755,
+      "word": "However—my",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2307,
+      "word": "art-glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2798,
+      "word": "supplier",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3289,
+      "word": "dumped",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3657,
+      "word": "twenty",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4025,
+      "word": "unsorted",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4516,
+      "word": "ruby,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4762,
+      "word": "amber,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5069,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5253,
+      "word": "emerald",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5683,
+      "word": "transom",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6113,
+      "word": "bevels",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6481,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6727,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6911,
+      "word": "cellar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7279,
+      "word": "light-table,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7893,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8077,
+      "word": "if",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8200,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8446,
+      "word": "1886",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8692,
+      "word": "fanlight",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9183,
+      "word": "isn't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9490,
+      "word": "leaded",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9858,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10226,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10410,
+      "word": "insurance",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10962,
+      "word": "adjuster",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11453,
+      "word": "arrives,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11883,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12006,
+      "word": "restoration",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12681,
+      "word": "bond",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12927,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13050,
+      "word": "toast.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13397,
+      "mouthShape": "REST"
+    }
+  ]
+}

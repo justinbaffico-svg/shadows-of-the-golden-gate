@@ -1,0 +1,123 @@
+{
+  "lineId": "act3_terrace_010",
+  "speakerId": "sleuth",
+  "ttsContentHash": "c813eaec4add8fb199f97f7d985222e960a460569f520102fd7d0ee58779ef81",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b4dee965de2834d9aa8f01e5d975980a654b7cb847fbae1b5b36b79242add2fe",
+    "listCostUsd": 0.0011695,
+    "truePeakDbtp": -3.6,
+    "synthesizedAtIso": "2026-11-16T07:02:33.599Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Okay,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 276,
+      "word": "shutters",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 758,
+      "word": "open...",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 999,
+      "word": "Past",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1240,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1421,
+      "word": "middle",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1782,
+      "word": "concrete",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2264,
+      "word": "basin,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2565,
+      "word": "cut",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2746,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3228,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3469,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3650,
+      "word": "black",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3951,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4252,
+      "word": "Lobos",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4553,
+      "word": "basalt—there's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5336,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5517,
+      "word": "1896",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5758,
+      "word": "intake",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6119,
+      "word": "tunnel!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6520,
+      "mouthShape": "REST"
+    }
+  ]
+}

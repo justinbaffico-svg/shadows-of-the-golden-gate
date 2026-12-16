@@ -1,0 +1,128 @@
+{
+  "lineId": "bark_act2_turnaround_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "69169d0afdf3ac0f2bcb995d6627a8183d5d2e7bd86aa784272ee11ca2e6cb5b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "cfaacfb9bac190b0ba492b526e0c5eeebb166a8b09698132a3dfb6a2fa006a50",
+    "listCostUsd": 0.00130875,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:06:19.441Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Since",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 345,
+      "word": "1873,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 593,
+      "word": "gripmen",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "conductors",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1833,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "spun",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "twelve-ton",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "wooden",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "cable",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "cars",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "around",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "hand",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4561,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4685,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4933,
+      "word": "Douglas-fir",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5553,
+      "word": "turntable",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "above",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "Aquatic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "Park.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7143,
+      "mouthShape": "REST"
+    }
+  ]
+}

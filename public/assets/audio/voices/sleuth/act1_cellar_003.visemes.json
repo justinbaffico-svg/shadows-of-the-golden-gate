@@ -1,0 +1,128 @@
+{
+  "lineId": "act1_cellar_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "2e43c20b93711001cd6de3f189ad868c2a932e2009ed56ac7f40650c0b8d7073",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a69522f1a378607fb3be414caac5fbf033ebf4dfd3bf03c4f9cec58447aeb22d",
+    "listCostUsd": 0.0018855,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T06:38:45.733Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Now",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 221,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 469,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 655,
+      "word": "fanlight",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1151,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "finished,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1771,
+      "word": "let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "check",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "spare",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "parts",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "tray",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "faded",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "cloth",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4561,
+      "word": "wiring",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4933,
+      "word": "tags",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "beneath",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "panel.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6151,
+      "mouthShape": "REST"
+    }
+  ]
+}

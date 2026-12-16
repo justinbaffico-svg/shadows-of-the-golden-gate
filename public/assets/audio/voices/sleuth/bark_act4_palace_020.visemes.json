@@ -1,0 +1,138 @@
+{
+  "lineId": "bark_act4_palace_020",
+  "speakerId": "sleuth",
+  "ttsContentHash": "6cef9df2365c55b69278f7731d1d5de19c719b02ed675abffbebb70f60b4ee10",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9f16f6ae8b0a8006b4bd1c0fcd21b62e2617796e33dbb3b0ac08e9871f65976d",
+    "listCostUsd": 0.001376,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T07:06:34.144Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "An",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 157,
+      "word": "oil",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 339,
+      "word": "painting",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 825,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 947,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1129,
+      "word": "1851",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1372,
+      "word": "Gold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1615,
+      "word": "Rush",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1858,
+      "word": "clipper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2283,
+      "word": "Flying",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2648,
+      "word": "Cloud",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2952,
+      "word": "rounding",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3438,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3681,
+      "word": "Point—mounted",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4410,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4532,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4836,
+      "word": "piano",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5140,
+      "word": "hinges!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5505,
+      "word": "Definitely",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6113,
+      "word": "hiding",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6478,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6600,
+      "word": "wall",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6843,
+      "word": "safe.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7126,
+      "mouthShape": "REST"
+    }
+  ]
+}

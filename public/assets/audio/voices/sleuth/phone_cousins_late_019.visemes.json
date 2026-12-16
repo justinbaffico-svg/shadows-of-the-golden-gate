@@ -1,0 +1,153 @@
+{
+  "lineId": "phone_cousins_late_019",
+  "speakerId": "sleuth",
+  "ttsContentHash": "efccbe2125aa297f80380574d4bd43b23652ae53179fc8300f93e71d721839af",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "3948c7a0dbc31e6a47449ad290af53c9e549c57739b1db1b43441f1c20005290",
+    "listCostUsd": 0.0015045,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:09:35.359Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "In",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 158,
+      "word": "Ada's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 465,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 711,
+      "word": "diary,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1018,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1141,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1264,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1448,
+      "word": "eighth-story",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2123,
+      "word": "turret",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2491,
+      "word": "Camera",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2859,
+      "word": "Obscura,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3289,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3473,
+      "word": "offshore",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3964,
+      "word": "revenue",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4394,
+      "word": "cutter's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4885,
+      "word": "lantern",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5315,
+      "word": "flashes",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5745,
+      "word": "were",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5991,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6114,
+      "word": "blurry",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6482,
+      "word": "smear",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6789,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7157,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7341,
+      "word": "concave",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7771,
+      "word": "projection",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8385,
+      "word": "table.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8732,
+      "mouthShape": "REST"
+    }
+  ]
+}

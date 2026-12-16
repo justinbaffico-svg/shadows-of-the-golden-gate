@@ -1,0 +1,143 @@
+{
+  "lineId": "act3_lidar_call_005",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "88d33cb5787c7e060855346da6c43b043081118ad554fb47e95dca7c26308a61",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "84637cc5af7f69273911947df3cac84872405bf5e60030144af3b6fae454f0e7",
+    "listCostUsd": 0.001116,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T06:59:55.660Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Wait",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 269,
+      "word": "till",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 503,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 678,
+      "word": "see",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 853,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1028,
+      "word": "neon-cyan",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1496,
+      "word": "depth",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1788,
+      "word": "cloud,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2080,
+      "word": "Nancy—it",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2489,
+      "word": "looks",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2781,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3015,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3132,
+      "word": "sci-fi",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3424,
+      "word": "movie!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3716,
+      "word": "Did",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3891,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4066,
+      "word": "find",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4300,
+      "word": "anything",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4768,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5353,
+      "word": "creepy",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5704,
+      "word": "Wharf",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5996,
+      "word": "fortune-teller",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6756,
+      "word": "first?",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7088,
+      "mouthShape": "REST"
+    }
+  ]
+}

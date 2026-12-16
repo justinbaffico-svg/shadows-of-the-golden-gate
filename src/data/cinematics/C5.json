@@ -1,0 +1,128 @@
+{
+  "id": "C5",
+  "treeId": "act3_1907_oracle_ring_hide_and_exit",
+  "startNodeId": "oracle_1907_seacave_farewell_cinematic",
+  "nodeIds": [
+    "oracle_1907_seacave_farewell_cinematic"
+  ],
+  "shots": [
+    {
+      "id": "oracle-tray",
+      "kind": "ENGINE",
+      "syncLineIds": [
+        "act3_1907_arcade_004"
+      ],
+      "durationMs": "line",
+      "zoneId": "zone_5b1_1907_ocean_parlor",
+      "cameraNode": "node_5b1_oracle_alcove",
+      "framing": {
+        "eye": [5.81, 1.01, -2.49],
+        "target": [5.9, 0.655, -3.16]
+      },
+      "move": "push",
+      "meters": 0.17,
+      "audioCue": "sfx_safe_tumbler_click",
+      "propCues": [
+        {
+          "prop": "prop-golden_gate_oracle_1907",
+          "action": "fortune_tray_click_shut",
+          "reducedCutAt": 0.2
+        }
+      ],
+      "nodeId": "oracle_1907_seacave_farewell_cinematic"
+    },
+    {
+      "id": "predawn-dray",
+      "kind": "PANEL",
+      "syncLineIds": [
+        "act3_1907_arcade_005"
+      ],
+      "durationMs": "line",
+      "panelId": "P11_dray_wagons_predawn",
+      "kenBurns": {
+        "from": {
+          "x": 50,
+          "y": 50,
+          "scale": 1
+        },
+        "to": {
+          "x": 50,
+          "y": 50,
+          "scale": 1.08
+        }
+      },
+      "lineRange": [
+        0,
+        0.5
+      ],
+      "nodeId": "oracle_1907_seacave_farewell_cinematic"
+    },
+    {
+      "id": "chest-sealed",
+      "kind": "PANEL",
+      "syncLineIds": [
+        "act3_1907_arcade_005"
+      ],
+      "durationMs": "line",
+      "panelId": "P12_ada_seals_copper_chest",
+      "kenBurns": {
+        "from": {
+          "x": 50,
+          "y": 50,
+          "scale": 1
+        },
+        "to": {
+          "x": 50,
+          "y": 50,
+          "scale": 1.08
+        }
+      },
+      "lineRange": [
+        0.5,
+        1
+      ],
+      "nodeId": "oracle_1907_seacave_farewell_cinematic"
+    },
+    {
+      "id": "dawn-fire",
+      "kind": "PANEL",
+      "syncLineIds": [],
+      "durationMs": 3000,
+      "panelId": "P13_cliff_house_ablaze_dawn",
+      "kenBurns": {
+        "from": {
+          "x": 50,
+          "y": 50,
+          "scale": 1
+        },
+        "to": {
+          "x": 50,
+          "y": 50,
+          "scale": 1.08
+        }
+      }
+    },
+    {
+      "id": "return-to-cave",
+      "kind": "ENGINE",
+      "syncLineIds": [
+        "act3_1907_arcade_006"
+      ],
+      "durationMs": "line",
+      "zoneId": "zone_5a3_basalt_sea_cave",
+      "cameraNode": "node_5a3_stereoscope_shelf",
+      "move": "cut",
+      "effects": [
+        "theme:2026",
+        "stereoscopeMask"
+      ],
+      "audioCue": "amb_sea_cave_echoing_tide",
+      "nodeId": "oracle_1907_seacave_farewell_cinematic"
+    }
+  ],
+  "handoff": {
+    "mode": "gameplay",
+    "zoneId": "zone_5a3_basalt_sea_cave",
+    "cameraNode": "node_5a3_stereoscope_shelf"
+  }
+}

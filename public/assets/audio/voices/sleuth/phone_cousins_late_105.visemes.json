@@ -1,0 +1,143 @@
+{
+  "lineId": "phone_cousins_late_105",
+  "speakerId": "sleuth",
+  "ttsContentHash": "ec9429d0e226c595e10db6d4cd4ff4e5c06f5e9988ce4e284c30b721e20451bb",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e449b9d4e3d2895ae668fc22b1bbc3310a58b650d14fcf1e0e171180938eeb72",
+    "listCostUsd": 0.002158,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T17:56:54.882Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 155,
+      "word": "pulled",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 516,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 636,
+      "word": "custom",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 997,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1358,
+      "word": "AI",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1478,
+      "word": "neural",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1839,
+      "word": "vision",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2200,
+      "word": "board",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2501,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2802,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2983,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3103,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3284,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3645,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3886,
+      "word": "Oracle!",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4247,
+      "word": "Did",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4428,
+      "word": "Carson's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4910,
+      "word": "emergency",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5452,
+      "word": "subpoena",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5934,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6115,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6597,
+      "word": "Autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7199,
+      "word": "clear?",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7540,
+      "mouthShape": "REST"
+    }
+  ]
+}

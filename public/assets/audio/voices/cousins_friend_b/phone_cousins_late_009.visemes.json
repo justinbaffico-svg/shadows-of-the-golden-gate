@@ -1,0 +1,198 @@
+{
+  "lineId": "phone_cousins_late_009",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "5cd64474c1849c68b256899270b52cb8daf34edf82638cb03a67b8d6124effd8",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "97c74569b5ddbf4069231f0bc94bf7626ce9f684ff79c87857da3bac0364881a",
+    "listCostUsd": 0.003479,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-12-14T17:05:30.667Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Seat",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 283,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 469,
+      "word": "fresh",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 779,
+      "word": "copper-plated",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1523,
+      "word": "carbon",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "commutator",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "brushes",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "scaffolding",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4685,
+      "word": "Dynamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "B",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "first,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5491,
+      "word": "rock",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "each",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5987,
+      "word": "machine's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6545,
+      "word": "brush",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "yoke",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7351,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7537,
+      "word": "sparkless",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8095,
+      "word": "neutral",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8529,
+      "word": "mark,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8777,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8963,
+      "word": "only",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9211,
+      "word": "then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9459,
+      "word": "trim",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9707,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9893,
+      "word": "steam",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10203,
+      "word": "governors",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10761,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10947,
+      "word": "field",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 11257,
+      "word": "rheostats!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11855,
+      "mouthShape": "REST"
+    }
+  ]
+}

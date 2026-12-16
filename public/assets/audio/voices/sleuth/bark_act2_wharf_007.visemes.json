@@ -1,0 +1,153 @@
+{
+  "lineId": "bark_act2_wharf_007",
+  "speakerId": "sleuth",
+  "ttsContentHash": "54d303e740ad0641f2153da612aa7cd2ffc1ee4207799eec53026487f75d1036",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "02186ab884a05e8c40b1e7d1bfd5d330e3c0fc9db8ddd149622f6a3a72afd2ae",
+    "listCostUsd": 0.00133675,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:06:20.152Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "An",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 159,
+      "word": "old",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 345,
+      "word": "bronze",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 717,
+      "word": "harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "delivery",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "bell",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1833,
+      "word": "mounted",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "end",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "43—its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "clapper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "has",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "been",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4561,
+      "word": "unhooked",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "daytime",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "tourists",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "can't",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6669,
+      "word": "false",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "dock",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7227,
+      "word": "signals.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7701,
+      "mouthShape": "REST"
+    }
+  ]
+}

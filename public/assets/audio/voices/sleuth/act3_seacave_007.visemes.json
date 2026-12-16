@@ -1,0 +1,198 @@
+{
+  "lineId": "act3_seacave_007",
+  "speakerId": "sleuth",
+  "ttsContentHash": "2b1aa9513e2e796b2211c13d62ec55400e4c914fe09f26c9a39d5441a931d66c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "4c90cf1b266d5644e63d1b4ce81587b21dfbb31f78a77bdb54644acb149b07dc",
+    "listCostUsd": 0.0021295,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T07:02:15.403Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "'September",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 688,
+      "word": "6th,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 884,
+      "word": "1907.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1145,
+      "word": "Eleven",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1537,
+      "word": "o'clock",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1994,
+      "word": "PM.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2125,
+      "word": "If",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2256,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2452,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3039,
+      "word": "family",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3431,
+      "word": "ever",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3692,
+      "word": "finds",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4018,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4279,
+      "word": "chest,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4605,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4866,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5323,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5519,
+      "word": "glass—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6041,
+      "word": "trace",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6367,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6693,
+      "word": "switch",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7085,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7216,
+      "word": "hands",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7542,
+      "word": "touch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7868,
+      "word": "tonight.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8325,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8521,
+      "word": "Barbary",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8978,
+      "word": "Ring's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9370,
+      "word": "men",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9566,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9827,
+      "word": "bribed",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10219,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10415,
+      "word": "night",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10741,
+      "word": "watchman",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11263,
+      "word": "above...'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11695,
+      "mouthShape": "REST"
+    }
+  ]
+}

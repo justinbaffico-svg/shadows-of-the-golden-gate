@@ -1,0 +1,223 @@
+{
+  "lineId": "act4_mira_016",
+  "speakerId": "suspect_palace",
+  "ttsContentHash": "7ae46be947719da1fa333c231ddd3556d90e1d844838439b16c2da2f66d47954",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9357bc139b51b1976a63cdc40f9fb152fcfb41446151250b1a06f60acc8047a5",
+    "listCostUsd": 0.002059,
+    "truePeakDbtp": -2.6,
+    "synthesizedAtIso": "2026-11-16T07:03:25.077Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Tech",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 271,
+      "word": "blogs",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 566,
+      "word": "love",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 802,
+      "word": "blood",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1097,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1215,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1392,
+      "word": "water,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1687,
+      "word": "Nancy.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1982,
+      "word": "Every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2277,
+      "word": "frontier",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2749,
+      "word": "lab",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2926,
+      "word": "burns",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3221,
+      "word": "compute",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3634,
+      "word": "cash",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3870,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4224,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4342,
+      "word": "sixty-million-dollar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5405,
+      "word": "Series",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5759,
+      "word": "B",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5877,
+      "word": "close!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6172,
+      "word": "Our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6349,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6821,
+      "word": "partnership",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7471,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7648,
+      "word": "pure",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7884,
+      "word": "ground-truth",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8534,
+      "word": "heritage",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9006,
+      "word": "model",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9301,
+      "word": "training—aligning",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10246,
+      "word": "multimodal",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10836,
+      "word": "weights",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11249,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11367,
+      "word": "charred",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11780,
+      "word": "1906",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12016,
+      "word": "earthquake",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12606,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12783,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13019,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13314,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13609,
+      "word": "vellum.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 14003,
+      "mouthShape": "REST"
+    }
+  ]
+}

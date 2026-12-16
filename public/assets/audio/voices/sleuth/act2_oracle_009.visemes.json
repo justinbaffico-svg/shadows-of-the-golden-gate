@@ -1,0 +1,128 @@
+{
+  "lineId": "act2_oracle_009",
+  "speakerId": "sleuth",
+  "ttsContentHash": "0f5bfc066103c90fd34ac8be732388575e4ec8fffbceec86132d6729e2da8ae1",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c748b16e79f22118017750f9f7714e00ebb596b017de13f95d1d6f8222608f57",
+    "listCostUsd": 0.00114275,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:58:50.703Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "That",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 278,
+      "word": "wasn't",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 643,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 765,
+      "word": "ghost,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1069,
+      "word": "Otis—that",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1555,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1737,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1859,
+      "word": "real-time",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2345,
+      "word": "AI",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2467,
+      "word": "voice",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2771,
+      "word": "clone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3075,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "Prof.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3440,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3865,
+      "word": "Hawthorne,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4412,
+      "word": "triggered",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4959,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5081,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5203,
+      "word": "pinhole",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5628,
+      "word": "face-tracking",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6357,
+      "word": "camera.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6762,
+      "mouthShape": "REST"
+    }
+  ]
+}

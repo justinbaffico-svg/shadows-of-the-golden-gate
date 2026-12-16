@@ -1,0 +1,223 @@
+{
+  "lineId": "act2_dante_026",
+  "speakerId": "suspect_wharf",
+  "ttsContentHash": "a33a4e555037f9db8705d0eca240ff8729ba0e2420388b1c60fe15bb6973ea90",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "350472f96aac1dccb2f3b8f67e0552398280de4611f2b38f30525264448e429b",
+    "listCostUsd": 0.0022435,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:58:20.088Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Ha!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 153,
+      "word": "Welcome",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 566,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 684,
+      "word": "2026",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 920,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1097,
+      "word": "Francisco,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1628,
+      "word": "Nancy.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1923,
+      "word": "Half",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2159,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2336,
+      "word": "line",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2572,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2690,
+      "word": "crabbers",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3162,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3339,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3516,
+      "word": "dawn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3752,
+      "word": "boat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3988,
+      "word": "yelling",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4401,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4578,
+      "word": "extra-hot",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5050,
+      "word": "sourdough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5581,
+      "word": "clam",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5817,
+      "word": "chowder,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6230,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6407,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6584,
+      "word": "other",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6879,
+      "word": "half",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7115,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7233,
+      "word": "'Cerebral",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7764,
+      "word": "Valley'",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8177,
+      "word": "AI",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8295,
+      "word": "founders",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8767,
+      "word": "ordering",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9239,
+      "word": "half-sweet",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9770,
+      "word": "ceremonial",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10360,
+      "word": "oat-matcha",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10891,
+      "word": "cold",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11127,
+      "word": "brews",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11422,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11658,
+      "word": "zero",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11894,
+      "word": "chives.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12288,
+      "mouthShape": "REST"
+    }
+  ]
+}

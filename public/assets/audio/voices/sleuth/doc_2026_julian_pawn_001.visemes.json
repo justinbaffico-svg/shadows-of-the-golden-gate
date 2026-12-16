@@ -1,0 +1,183 @@
+{
+  "lineId": "doc_2026_julian_pawn_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "68daa7258189004c7a42a833290a00c6cde6720d8dd6346efa82ef7198fc35e4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9b318b3588a153c68cfad9729d01e46f72683cedec4a1e4d22fadeba227edc41",
+    "listCostUsd": 0.00172575,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:06:51.262Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Aha—Julian",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 582,
+      "word": "Croft",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 886,
+      "word": "owes",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1129,
+      "word": "eighty-four",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1737,
+      "word": "thousand",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2223,
+      "word": "dollars",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2648,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2770,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2892,
+      "word": "botched",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3317,
+      "word": "Napa",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3560,
+      "word": "bid,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3742,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3924,
+      "word": "he",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4046,
+      "word": "unclipped",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4593,
+      "word": "Eleanor's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5140,
+      "word": "cellar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5505,
+      "word": "alarm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5809,
+      "word": "sensor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6174,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6296,
+      "word": "nine-thirty",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6904,
+      "word": "PM",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7026,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7148,
+      "word": "sneak",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7452,
+      "word": "antique",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7877,
+      "word": "redwood",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8302,
+      "word": "moldings",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8788,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8910,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9032,
+      "word": "North",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9336,
+      "word": "Beach",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9640,
+      "word": "salvage",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10065,
+      "word": "shop!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10348,
+      "mouthShape": "REST"
+    }
+  ]
+}

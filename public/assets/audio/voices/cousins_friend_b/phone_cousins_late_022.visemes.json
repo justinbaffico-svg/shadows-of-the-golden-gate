@@ -1,0 +1,163 @@
+{
+  "lineId": "phone_cousins_late_022",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "b5b7b4c64668edff141665d45e0b63b1292f40e21d54ba10f95a87a9bb3c55cb",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "27269edbb35ebdacf1bc5a7f1e508822efdb8a76ccb0cb2b641201772947cf2a",
+    "listCostUsd": 0.0026015,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-12-14T17:06:48.267Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Fight",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 336,
+      "word": "optics",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 697,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 938,
+      "word": "optics,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1299,
+      "word": "Nancy!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1600,
+      "word": "That",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1841,
+      "word": "pinhole",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2262,
+      "word": "tracker",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2683,
+      "word": "uses",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2924,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3044,
+      "word": "infrared",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3526,
+      "word": "LED",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3707,
+      "word": "ring—mount",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4249,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4490,
+      "word": "beveled",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4911,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5212,
+      "word": "prism",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5513,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5694,
+      "word": "angle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5995,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6115,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6416,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6597,
+      "word": "return",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6958,
+      "word": "beam",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7199,
+      "word": "dazzles",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7620,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7801,
+      "word": "sensor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8162,
+      "word": "blind!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8503,
+      "mouthShape": "REST"
+    }
+  ]
+}

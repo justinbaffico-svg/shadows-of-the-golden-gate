@@ -1,0 +1,203 @@
+{
+  "lineId": "phone_client_021",
+  "speakerId": "client",
+  "ttsContentHash": "9edeaaa6b8724956d5a80ea12dae97a026cb40987621caf87cb95d5429cd3ac7",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c8c1f4c89a94d8cf4ec52dc67ec41d601c563e47b67b999af77336107948a6ec",
+    "listCostUsd": 0.002014,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:09:00.930Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "They",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 291,
+      "word": "twisted",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 738,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 866,
+      "word": "public",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1250,
+      "word": "accessibility",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "release",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2528,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2784,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2912,
+      "word": "zero-shot",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3423,
+      "word": "vocal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3743,
+      "word": "puppet—and",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4318,
+      "word": "wired",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4638,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4766,
+      "word": "own",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4958,
+      "word": "voice",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5278,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5662,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5790,
+      "word": "antique",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6557,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6877,
+      "word": "cabinet",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7324,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7452,
+      "word": "frighten",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7963,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8155,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8347,
+      "word": "Silas's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8794,
+      "word": "trail!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9114,
+      "word": "Tear",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9370,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9626,
+      "word": "circuit",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10073,
+      "word": "board",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10393,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10585,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10713,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10905,
+      "word": "roots,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11225,
+      "word": "Nancy!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11585,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "lineId": "phone_cousins_late_093",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "df737b77b3fc7cd765adc17eceab011265e914ff07a25e8f5545802cca53d0bc",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "008576175864e72897113acd13ad6bf51a9db97912ff55acb18ccecaa265840b",
+    "listCostUsd": 0.002677,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-12-14T17:10:28.543Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Watch",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 339,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 521,
+      "word": "synchroscope",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1250,
+      "word": "needle",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1615,
+      "word": "sweep",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1919,
+      "word": "clockwise",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2466,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2648,
+      "word": "press",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2952,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3134,
+      "word": "main",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3377,
+      "word": "breaker",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3802,
+      "word": "button",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4167,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4471,
+      "word": "as",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4593,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4775,
+      "word": "pointer",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5200,
+      "word": "crosses",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5625,
+      "word": "12",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5747,
+      "word": "o'clock",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6172,
+      "word": "zero",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6415,
+      "word": "phase—Broadway's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7327,
+      "word": "lights",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7692,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7874,
+      "word": "floor-hatch",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8482,
+      "word": "circuit",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8907,
+      "word": "will",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9150,
+      "word": "come",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9393,
+      "word": "roaring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9818,
+      "word": "online!",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10223,
+      "mouthShape": "REST"
+    }
+  ]
+}

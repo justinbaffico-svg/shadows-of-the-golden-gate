@@ -1,0 +1,153 @@
+{
+  "lineId": "act3_otis_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "e662bbc6351d78fc23bf02b9065a77764264cffd05960eb516c3956a46d63d95",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "725c5a5048655fcc9e066bb6efb8aab2367c2d4429089938cff4f6943c7eafce",
+    "listCostUsd": 0.00137775,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:00:16.628Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "With",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 278,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 521,
+      "word": "cabinet",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 946,
+      "word": "hex",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1128,
+      "word": "key,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1310,
+      "word": "Eleanor's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1857,
+      "word": "optical",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2282,
+      "word": "prism,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2586,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2768,
+      "word": "Ada's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3072,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3315,
+      "word": "cam",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3497,
+      "word": "ratios,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3862,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3984,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4166,
+      "word": "bypass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4531,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4774,
+      "word": "rogue",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5078,
+      "word": "AI",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5200,
+      "word": "board",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5504,
+      "word": "without",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5929,
+      "word": "scratching",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6537,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6659,
+      "word": "single",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7024,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7328,
+      "word": "tooth.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7672,
+      "mouthShape": "REST"
+    }
+  ]
+}

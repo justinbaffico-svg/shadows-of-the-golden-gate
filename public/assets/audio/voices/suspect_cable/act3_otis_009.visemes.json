@@ -1,0 +1,253 @@
+{
+  "lineId": "act3_otis_009",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "3cc627e5458d5d7a9781587bab85db3126c3bbccca9bbb0efb1d034eba44302d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "98eb70a19ce9620132baaa4c0793fcbbce30e1872fd98401d3a9933329915da0",
+    "listCostUsd": 0.002205,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:00:18.978Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Grandma",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 492,
+      "word": "kept",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 753,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1014,
+      "word": "spare",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1340,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1666,
+      "word": "hex",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1862,
+      "word": "key",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2058,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2189,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2385,
+      "word": "apron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2711,
+      "word": "ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2972,
+      "word": "till",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3233,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3429,
+      "word": "day",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3625,
+      "word": "she",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3821,
+      "word": "died.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4082,
+      "word": "Told",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4343,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4474,
+      "word": "Miss",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4735,
+      "word": "Vance",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5061,
+      "word": "trusted",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5518,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5714,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6301,
+      "word": "mechanics",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6888,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7149,
+      "word": "crooked",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7606,
+      "word": "harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7998,
+      "word": "bosses—and",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8585,
+      "word": "only",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8846,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8977,
+      "word": "true",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9238,
+      "word": "friend",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9630,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9761,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9957,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10544,
+      "word": "family",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10936,
+      "word": "had",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11132,
+      "word": "any",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11328,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11654,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11785,
+      "word": "what",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12046,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12242,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12634,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12895,
+      "word": "sea-cave",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13352,
+      "word": "box.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13588,
+      "mouthShape": "REST"
+    }
+  ]
+}

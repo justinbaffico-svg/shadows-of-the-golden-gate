@@ -1,0 +1,118 @@
+{
+  "lineId": "bark_act1_parlor_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "eba856d5be9864eaadf0f11c30821b89d215d19503192a1741933914ed531c45",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "29d6b8882b264497f6e8634349ecbb0de7e0d8ee7d70e99455720b914c97bef2",
+    "listCostUsd": 0.00100275,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:06:07.915Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "It's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 286,
+      "word": "locked.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 662,
+      "word": "Cold",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 913,
+      "word": "cellar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1289,
+      "word": "air",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1477,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1602,
+      "word": "whistling",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2166,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2479,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2917,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3168,
+      "word": "Eastlake",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3669,
+      "word": "wainscoting",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4358,
+      "word": "seam—and",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4796,
+      "word": "there",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5109,
+      "word": "isn't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5422,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5547,
+      "word": "visible",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5985,
+      "word": "keyhole",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6423,
+      "word": "anywhere.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6964,
+      "mouthShape": "REST"
+    }
+  ]
+}

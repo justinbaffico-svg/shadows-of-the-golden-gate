@@ -1,0 +1,103 @@
+{
+  "lineId": "bark_act2_turnaround_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "b9e224dec5d0c660516b1c750b5f51f7f9f893519e850784c562cfe0e1ed628c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "42c54a08ca653127f67b855dda10a27ca3831cc498193ddae08eb16a23282824",
+    "listCostUsd": 0.0010195,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:06:19.100Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "It's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 283,
+      "word": "locked.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 655,
+      "word": "Heavy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 965,
+      "word": "pentagonal",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "traction",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "bolt—I",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "need",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2825,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "key—or",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "very",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "clever",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "mechanism—to",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4871,
+      "word": "open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "this.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5407,
+      "mouthShape": "REST"
+    }
+  ]
+}

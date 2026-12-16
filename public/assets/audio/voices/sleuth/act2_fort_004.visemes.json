@@ -1,0 +1,78 @@
+{
+  "lineId": "act2_fort_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "cdd306087905ee445d7362136e12335469f81ed571c0ed96520dff2a5c89689a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e6f37b64ec56b16e689c4e33453e847963468441f758cb32c5968d368f78ad25",
+    "listCostUsd": 0.000445,
+    "truePeakDbtp": -3.5,
+    "synthesizedAtIso": "2026-11-16T06:58:30.285Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 342,
+      "word": "head",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 588,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 711,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 895,
+      "word": "spiral",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "granite",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1693,
+      "word": "stair",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2000,
+      "word": "toward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2368,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2552,
+      "word": "barbette",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3043,
+      "word": "roof.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3329,
+      "mouthShape": "REST"
+    }
+  ]
+}

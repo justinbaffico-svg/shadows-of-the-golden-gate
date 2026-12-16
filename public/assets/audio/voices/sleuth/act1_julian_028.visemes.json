@@ -1,0 +1,113 @@
+{
+  "lineId": "act1_julian_028",
+  "speakerId": "sleuth",
+  "ttsContentHash": "51ed04593acb082822bd96f44ef30ee2c8eb8c7042b29197eb4ba9fe1adf40dd",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5218b5e64c694e9442ba0ebdaeaba74602d2b15875440c3e56a89e21bbe06cde",
+    "listCostUsd": 0.0014255,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T06:42:09.708Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "You",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 219,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 465,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 588,
+      "word": "deal,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 834,
+      "word": "Julian.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1202,
+      "word": "Let",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1386,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1509,
+      "word": "finish",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1877,
+      "word": "checking",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2368,
+      "word": "upstairs",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2859,
+      "word": "first,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3166,
+      "word": "then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3412,
+      "word": "I'll",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3658,
+      "word": "head",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3904,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4150,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4273,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4457,
+      "word": "bench.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4804,
+      "mouthShape": "REST"
+    }
+  ]
+}

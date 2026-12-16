@@ -1,0 +1,173 @@
+{
+  "lineId": "act3_terrace_013",
+  "speakerId": "sleuth",
+  "ttsContentHash": "bbc2aa9cfdbb0feeb00627fcd5786ad048625d868abe3918b66069783d6776e4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f622108d914ed53c248ad4bd757ddc4cd3e27168fedfdf6b3d6afb9a1ec20c16",
+    "listCostUsd": 0.0014645,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:02:35.148Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Notice",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 400,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 582,
+      "word": "fresh",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 886,
+      "word": "brass-brush",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1494,
+      "word": "marks",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1798,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1920,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2102,
+      "word": "collar?",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2467,
+      "word": "Otis—or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2832,
+      "word": "whoever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3257,
+      "word": "maintains",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3804,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4047,
+      "word": "hidden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4412,
+      "word": "cache—stashed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5141,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5384,
+      "word": "wheel",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5688,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5810,
+      "word": "here",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6053,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6357,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6539,
+      "word": "surf.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6782,
+      "word": "Let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7086,
+      "word": "take",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7329,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7451,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7694,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7816,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7998,
+      "word": "sluice",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8363,
+      "word": "pools.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8707,
+      "mouthShape": "REST"
+    }
+  ]
+}

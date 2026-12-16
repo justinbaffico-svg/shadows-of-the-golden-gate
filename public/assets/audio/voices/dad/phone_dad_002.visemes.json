@@ -1,0 +1,198 @@
+{
+  "lineId": "phone_dad_002",
+  "speakerId": "dad",
+  "ttsContentHash": "40d72b57f18f07b45e9025bde20a4f800a6cc73239b68a7c09c04d98670e36ea",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "7704e68e3d871267a1581a67dc8aae16e9478a3bb16d71f9a50449055fa9f861",
+    "listCostUsd": 0.00190575,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:12:28.069Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 355,
+      "word": "now",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 547,
+      "word": "tiny",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 803,
+      "word": "water",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1123,
+      "word": "droplets",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1634,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1762,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1954,
+      "word": "Alamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2274,
+      "word": "Square",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2658,
+      "word": "mist",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2914,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3106,
+      "word": "clouding",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3617,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3809,
+      "word": "frame.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4129,
+      "word": "Slide",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4449,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4641,
+      "word": "Intensity",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5216,
+      "word": "Threshold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5791,
+      "word": "filter",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6175,
+      "word": "upward",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6559,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6879,
+      "word": "weak",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7135,
+      "word": "mist",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7391,
+      "word": "returns",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7838,
+      "word": "vanish",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8222,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8414,
+      "word": "only",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8670,
+      "word": "dense",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8990,
+      "word": "surfaces—brick",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9821,
+      "word": "walls,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10141,
+      "word": "coat",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10397,
+      "word": "fabric,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10781,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10973,
+      "word": "metal—stay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11548,
+      "word": "lit.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11780,
+      "mouthShape": "REST"
+    }
+  ]
+}

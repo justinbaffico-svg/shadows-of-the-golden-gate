@@ -1,0 +1,173 @@
+{
+  "lineId": "phone_client_001",
+  "speakerId": "client",
+  "ttsContentHash": "1a8c4440c47dd5fac41ed6e813dae1191decd6b4ac376b37e850d8b54d5b3efa",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "eaac1ffc9daa326a39046ee54372df0c30d55e8f12722130ebaecbff3d849ac5",
+    "listCostUsd": 0.0035595,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T08:26:26.982Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Great-Grandfather",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1079,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1405,
+      "word": "never",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1731,
+      "word": "trusted",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2188,
+      "word": "wall",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2449,
+      "word": "safes",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2775,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2906,
+      "word": "plain",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3232,
+      "word": "sight,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3558,
+      "word": "Nancy.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3884,
+      "word": "He",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4015,
+      "word": "built",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4341,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4472,
+      "word": "narrow",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4864,
+      "word": "servant",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5321,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5517,
+      "word": "smuggler",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6039,
+      "word": "stair",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6365,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6691,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7083,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7279,
+      "word": "Eastlake",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7801,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8193,
+      "word": "wainscoting,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8911,
+      "word": "linked",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9303,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9434,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9630,
+      "word": "cellar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10022,
+      "word": "dumbwaiter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10675,
+      "word": "shaft.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11041,
+      "mouthShape": "REST"
+    }
+  ]
+}

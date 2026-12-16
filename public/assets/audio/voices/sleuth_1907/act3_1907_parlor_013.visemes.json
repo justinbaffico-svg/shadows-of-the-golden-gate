@@ -1,0 +1,203 @@
+{
+  "lineId": "act3_1907_parlor_013",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "54535fde67cb60486dd2f5abfe3ce1560fd7cfa4455929a03ccf07c769355f1c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f46d1b65de3a290ab4b70dc6b85d6ec47480c66e8dfc25187fde387c36389704",
+    "listCostUsd": 0.00172175,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T06:59:52.558Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "If",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 155,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 456,
+      "word": "men",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 637,
+      "word": "set",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 818,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1059,
+      "word": "timber",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1420,
+      "word": "palace",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1781,
+      "word": "ablaze,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2142,
+      "word": "nothing",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2563,
+      "word": "left",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2804,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2924,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "office",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3466,
+      "word": "safe",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3707,
+      "word": "will",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3948,
+      "word": "survive.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4369,
+      "word": "All",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4550,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4731,
+      "word": "more",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4972,
+      "word": "reason",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5333,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5514,
+      "word": "ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5755,
+      "word": "goes",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5996,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6418,
+      "word": "downtown-bound",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7201,
+      "word": "automaton—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7923,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8043,
+      "word": "stereoscope",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8705,
+      "word": "diary",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9006,
+      "word": "goes",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9247,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9488,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9669,
+      "word": "solid",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9970,
+      "word": "basalt",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10331,
+      "word": "sea-cave!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10792,
+      "mouthShape": "REST"
+    }
+  ]
+}

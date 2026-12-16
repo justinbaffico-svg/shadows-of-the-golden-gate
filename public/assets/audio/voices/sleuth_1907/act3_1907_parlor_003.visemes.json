@@ -1,0 +1,163 @@
+{
+  "lineId": "act3_1907_parlor_003",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "d6e808825c3d589e160455f05c484225b9f575f5e1c6ed6591eb31c39f91fc32",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "53c52d6edaa07c5242348c3f94a00a2d130f06be7d229b127e2c85bec540db3b",
+    "listCostUsd": 0.001116,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-11-16T06:59:48.208Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 225,
+      "word": "oak",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 415,
+      "word": "storm-bar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 921,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1048,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1238,
+      "word": "west",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1491,
+      "word": "veranda",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1934,
+      "word": "will",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2187,
+      "word": "hold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2440,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2756,
+      "word": "hired",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3072,
+      "word": "crowbars",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3578,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3768,
+      "word": "twenty",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4148,
+      "word": "minutes,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4591,
+      "word": "no",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4718,
+      "word": "longer.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5098,
+      "word": "Every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5414,
+      "word": "circuit",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5857,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5984,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "chateau",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6680,
+      "word": "has",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6870,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6997,
+      "word": "answer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7377,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7504,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7631,
+      "word": "first.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7987,
+      "mouthShape": "REST"
+    }
+  ]
+}

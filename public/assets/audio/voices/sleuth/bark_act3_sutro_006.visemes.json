@@ -1,0 +1,163 @@
+{
+  "lineId": "bark_act3_sutro_006",
+  "speakerId": "sleuth",
+  "ttsContentHash": "45864b5e6826d4fb00a39f4b163c53fedefd94463bb1acf4ab1426938eb08f81",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5719100fb66a763babd84225b9bb943d688cbd68184d54074f70ed23eaebe105",
+    "listCostUsd": 0.001183,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:06:24.714Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 221,
+      "word": "west",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 469,
+      "word": "concrete",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 965,
+      "word": "seawall",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1523,
+      "word": "notched",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "five",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "feet—if",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2701,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2825,
+      "word": "transfer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "too",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "much",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "water",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4065,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4561,
+      "word": "basin",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4871,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4995,
+      "word": "once,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5243,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5429,
+      "word": "ocean",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "swell",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6049,
+      "word": "will",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "wash",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6545,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7351,
+      "word": "it.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7515,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "lineId": "phone_nate_032",
+  "speakerId": "partner",
+  "ttsContentHash": "44ef01c31769d8570d0ef845dcd25e2b8e2eaa08f7e186b1be29f9208993e959",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "825b9402d2322f593524cb148f0ddb72b9046452f16f03ccad51e9bc8b25f44b",
+    "listCostUsd": 0.0011235,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:12:47.879Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Turn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 283,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 469,
+      "word": "overhead",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 965,
+      "word": "turret",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "mirror",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1709,
+      "word": "wheel",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "west-southwest",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2825,
+      "word": "toward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "Seal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "Rocks",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4065,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "spot",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4499,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4685,
+      "word": "revenue",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "cutter's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "bright",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5987,
+      "word": "lantern",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "flashes",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "drifting",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7351,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7723,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7909,
+      "word": "table.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8259,
+      "mouthShape": "REST"
+    }
+  ]
+}

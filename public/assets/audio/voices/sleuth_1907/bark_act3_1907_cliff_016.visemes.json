@@ -1,0 +1,123 @@
+{
+  "lineId": "bark_act3_1907_cliff_016",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "d294ea3736c95891f73eb1c5a3dbcde8d83133b9d07cec3c52565ee3d445b466",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "39fc4a046d2f97af220f9179dd08bacae71bcb18f886b392dec1ed101f33eb65",
+    "listCostUsd": 0.00092,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:06:23.785Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 225,
+      "word": "azimuth",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 668,
+      "word": "collar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1048,
+      "word": "hiding",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1428,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1618,
+      "word": "Sea-Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2124,
+      "word": "Ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2377,
+      "word": "only",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2630,
+      "word": "unlatches",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3199,
+      "word": "when",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3452,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3642,
+      "word": "turret",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4022,
+      "word": "mirror",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4402,
+      "word": "locks",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4718,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4971,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5161,
+      "word": "true",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5414,
+      "word": "offshore",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5920,
+      "word": "semaphore",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6489,
+      "word": "bearing.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6972,
+      "mouthShape": "REST"
+    }
+  ]
+}

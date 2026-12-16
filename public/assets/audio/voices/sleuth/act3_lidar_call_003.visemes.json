@@ -1,0 +1,73 @@
+{
+  "lineId": "act3_lidar_call_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "3df68bc974502bc1ec41b250d0d02c4623ec0d8def0bbdab7154097684136d77",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "4120ee98ee98b5c1e5f4d12fbe0d3e70fde1a77adba5ecec1bc1a809bc52231d",
+    "listCostUsd": 0.00042225,
+    "truePeakDbtp": -3.1,
+    "synthesizedAtIso": "2026-11-16T06:59:53.682Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Please",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 389,
+      "word": "tell",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 625,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 743,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 920,
+      "word": "street",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1274,
+      "word": "cameras",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1687,
+      "word": "caught",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2041,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2218,
+      "word": "tradesman's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2868,
+      "word": "alley!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3203,
+      "mouthShape": "REST"
+    }
+  ]
+}

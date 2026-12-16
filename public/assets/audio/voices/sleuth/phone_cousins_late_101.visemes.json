@@ -1,0 +1,163 @@
+{
+  "lineId": "phone_cousins_late_101",
+  "speakerId": "sleuth",
+  "ttsContentHash": "a1db46f830db4acc8761470b34b52cc08eeacb0191821d9ffa6503d611451d06",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f61a9facf0c77656ae695eddd0858a93971fad1d981a101651c454237bdb2cfe",
+    "listCostUsd": 0.001731,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:10:06.858Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I'm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 219,
+      "word": "facing",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 587,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1017,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1324,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1999,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2245,
+      "word": "Treasury",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2736,
+      "word": "Door",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2982,
+      "word": "as",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3289,
+      "word": "water",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3596,
+      "word": "creeps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3964,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4210,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4394,
+      "word": "cistern!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4824,
+      "word": "One",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5008,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5131,
+      "word": "these",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5438,
+      "word": "eight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5745,
+      "word": "1854",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5991,
+      "word": "octagonal",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6543,
+      "word": "$50",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6666,
+      "word": "gold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6912,
+      "word": "slugs",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7219,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7342,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7465,
+      "word": "flood-trap",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8017,
+      "word": "counterfeit!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8732,
+      "mouthShape": "REST"
+    }
+  ]
+}

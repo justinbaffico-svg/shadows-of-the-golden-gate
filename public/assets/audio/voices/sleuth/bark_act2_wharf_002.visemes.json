@@ -1,0 +1,173 @@
+{
+  "lineId": "bark_act2_wharf_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "dc2999a3dd6735cf50ffb103a54e15eccb932479c44da8ede941a8a7770805d0",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "70366fdf87d149a9c0b354ace4d145e95fe8a50429922a230f20322c28ce093d",
+    "listCostUsd": 0.0014995,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:06:20.195Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Crusty",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 396,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 577,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1119,
+      "word": "sourdough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1661,
+      "word": "boules",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2022,
+      "word": "coming",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2383,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2865,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3046,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3166,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3347,
+      "word": "deck",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3588,
+      "word": "oven,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3829,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4010,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4191,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4492,
+      "word": "kitchen",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4913,
+      "word": "timers",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5274,
+      "word": "dinging",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5695,
+      "word": "nonstop—no",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "wonder",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6598,
+      "word": "Bea",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6779,
+      "word": "begged",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7140,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7260,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7380,
+      "word": "ship",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7621,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7741,
+      "word": "loaf",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7982,
+      "word": "home",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8223,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8343,
+      "word": "Riverview!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8925,
+      "mouthShape": "REST"
+    }
+  ]
+}

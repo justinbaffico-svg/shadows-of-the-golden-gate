@@ -1,0 +1,168 @@
+{
+  "lineId": "phone_nate_026",
+  "speakerId": "partner",
+  "ttsContentHash": "3e0366d60af3207cb67b7454d22b68386651545834ad8f26c62654edf462ee89",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "750dfb8779f08e0e7728cab435652d7f37c3c1bb6152e01d3a435e133443f601",
+    "listCostUsd": 0.00140525,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:12:44.103Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Watch",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 345,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 531,
+      "word": "blue",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 779,
+      "word": "arcing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1151,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "spinning",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "copper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "commutator—rock",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "brush",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "yoke",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "angle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4561,
+      "word": "sparking",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "stops,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5367,
+      "word": "then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "trim",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5863,
+      "word": "each",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "machine's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6669,
+      "word": "shunt",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "field",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7289,
+      "word": "rheostat",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7785,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7971,
+      "word": "steam",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8281,
+      "word": "valve",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8591,
+      "word": "toward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8963,
+      "word": "115",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9149,
+      "word": "volts.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9499,
+      "mouthShape": "REST"
+    }
+  ]
+}

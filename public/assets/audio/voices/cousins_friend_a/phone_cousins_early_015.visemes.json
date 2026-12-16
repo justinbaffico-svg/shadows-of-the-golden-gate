@@ -1,0 +1,148 @@
+{
+  "lineId": "phone_cousins_early_015",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "7f0a58269b2dfcba75b4c7bd7f95eaa553fea28cadc616f5063431b3f89b8383",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d9a6816e2211393aeaff3cb0071901c43921c38991e7c626ae4b3a15017d9b15",
+    "listCostUsd": 0.0014045,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:09:07.443Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Wait—didn't",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 637,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 818,
+      "word": "mention",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1239,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1359,
+      "word": "gallery",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1780,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1900,
+      "word": "1886",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2141,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2683,
+      "word": "ancestor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3165,
+      "word": "oil",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3346,
+      "word": "portraits",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3888,
+      "word": "upstairs",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4370,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4490,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4671,
+      "word": "Turret",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5032,
+      "word": "Library?",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5453,
+      "word": "Rich",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5694,
+      "word": "Victorians",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6296,
+      "word": "loved",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6597,
+      "word": "hiding",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6958,
+      "word": "mechanical",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7560,
+      "word": "clues",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7861,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8222,
+      "word": "family",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8583,
+      "word": "paintings!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9165,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "lineId": "phone_client_029",
+  "speakerId": "client",
+  "ttsContentHash": "097e71adb87e432600bfeb7f995f2d58b1adf1894d5388c8d4b6fbc9f74c9ddd",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "da4eb9c5438195c69fa9807dc66350a9d261a9d79f7c6b82099f98c198a00347",
+    "listCostUsd": 0.0019425,
+    "truePeakDbtp": -3.6,
+    "synthesizedAtIso": "2026-11-16T07:09:01.869Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 361,
+      "word": "wrote",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 687,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 948,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1144,
+      "word": "Citadel's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1731,
+      "word": "lowest",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2123,
+      "word": "brick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2449,
+      "word": "tier",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2710,
+      "word": "breathes",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3232,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3493,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3689,
+      "word": "bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3885,
+      "word": "tide,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4146,
+      "word": "rigged",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4538,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4669,
+      "word": "punish",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5061,
+      "word": "any",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5257,
+      "word": "greedy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5649,
+      "word": "syndicate",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6236,
+      "word": "hand",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6497,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6758,
+      "word": "rushes",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7150,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7346,
+      "word": "outer",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7672,
+      "word": "Columbiad",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8259,
+      "word": "bezel.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8585,
+      "word": "Read",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8846,
+      "word": "his",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9042,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9368,
+      "word": "assay",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9694,
+      "word": "plate",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10020,
+      "word": "carefully,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10607,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10738,
+      "word": "dear—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11195,
+      "word": "watch",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11521,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11717,
+      "word": "water!",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12083,
+      "mouthShape": "REST"
+    }
+  ]
+}

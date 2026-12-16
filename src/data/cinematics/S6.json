@@ -1,0 +1,32 @@
+{
+  "id": "S6",
+  "treeId": "tree_act5_fail_sutro_seawall_surge",
+  "startNodeId": "fail_sutro_sluice_overflow",
+  "nodeIds": [
+    "fail_sutro_sluice_overflow"
+  ],
+  "shots": [
+    {
+      "id": "hazard",
+      "kind": "ENGINE",
+      "syncLineIds": [
+        "act5_fail_sluice_001"
+      ],
+      "durationMs": "line",
+      "zoneId": "zone_5a2_sutro_baths_ruins",
+      "cameraNode": "node_5a2_west_seawall_weir",
+      "move": "hold",
+      "letterbox": false,
+      "audioCue": "sfx_sluice_wheel_groan",
+      "fadeIn": {
+        "color": "flash",
+        "ms": 200
+      },
+      "nodeId": "fail_sutro_sluice_overflow"
+    }
+  ],
+  "handoff": {
+    "mode": "secondChance"
+  },
+  "maxDurationMs": 6000
+}

@@ -1,0 +1,138 @@
+{
+  "lineId": "act2_fort_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "f25c3bb08dbd644cc7fb2ba1f91e3316fa048cb41ecdefad0f4bb887bd543c10",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d836bc54b47995d0b2b126be977494aace1287dd6c29d7ecdc1bb5d63b82b33b",
+    "listCostUsd": 0.001188,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T06:58:30.019Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 348,
+      "word": "single",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 724,
+      "word": "granite",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1162,
+      "word": "block",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1475,
+      "word": "along",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1788,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2039,
+      "word": "lower",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2352,
+      "word": "wall",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2603,
+      "word": "carries",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3041,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3166,
+      "word": "different",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3730,
+      "word": "1858",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3981,
+      "word": "mason's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4419,
+      "word": "chisel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4795,
+      "word": "mark.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5046,
+      "word": "Pressing",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5547,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5735,
+      "word": "wrong",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6048,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6236,
+      "word": "won't",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6549,
+      "word": "budge",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6862,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6987,
+      "word": "inch.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7278,
+      "mouthShape": "REST"
+    }
+  ]
+}

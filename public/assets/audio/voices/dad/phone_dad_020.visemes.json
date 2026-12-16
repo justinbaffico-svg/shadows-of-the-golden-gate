@@ -1,0 +1,233 @@
+{
+  "lineId": "phone_dad_020",
+  "speakerId": "dad",
+  "ttsContentHash": "a7a37969fbef57a6b247fe242885163c5f2c1723281c21472c5fb50419170fad",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "08db25d4af01b320252da5e0e11f19d4e9e3fdd8f4b048a3061eb4734ad4d87b",
+    "listCostUsd": 0.0026255,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-11-16T07:12:33.841Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Fillmore",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 557,
+      "word": "swept",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 883,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1209,
+      "word": "headland",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1731,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1862,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2058,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2450,
+      "word": "Gate—Alcatraz,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3233,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3494,
+      "word": "Point,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3820,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4016,
+      "word": "Presidio,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4538,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4734,
+      "word": "Lime",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4995,
+      "word": "Point—under",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5648,
+      "word": "exclusive",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "U.S.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6366,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6562,
+      "word": "Department",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7215,
+      "word": "sovereignty.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7933,
+      "word": "As",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8064,
+      "word": "Chief",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8390,
+      "word": "Pacific",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8847,
+      "word": "Ordnance",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9369,
+      "word": "Engineer,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9891,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10217,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10804,
+      "word": "held",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11065,
+      "word": "master",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11457,
+      "word": "keys",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11718,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11849,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12175,
+      "word": "brick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12501,
+      "word": "casemate",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13023,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 13154,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13350,
+      "word": "bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13546,
+      "word": "without",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 14003,
+      "word": "answering",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14590,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14721,
+      "word": "city",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14982,
+      "word": "politicians.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 15740,
+      "mouthShape": "REST"
+    }
+  ]
+}

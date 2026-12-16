@@ -1,0 +1,193 @@
+{
+  "lineId": "act1_tessa_015",
+  "speakerId": "sleuth",
+  "ttsContentHash": "64517fd5c64224721351ac56faf2356a8e96ac10864dba800ffee7264c97199d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "85abfefaeababab3ab8f7a81b106f890b22e3314cc716afa0634b83109a9fd58",
+    "listCostUsd": 0.0017635,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T06:57:38.002Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Funny",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 351,
+      "word": "thing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 667,
+      "word": "about",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 983,
+      "word": "fog,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1173,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1300,
+      "word": "Sterling:",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1806,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2312,
+      "word": "Autonomous's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3071,
+      "word": "905-nanometer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3830,
+      "word": "laser",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4146,
+      "word": "LiDAR",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4462,
+      "word": "cuts",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4715,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5031,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5474,
+      "word": "it.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5601,
+      "word": "Care",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5854,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5981,
+      "word": "explain",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6424,
+      "word": "why",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6614,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6741,
+      "word": "vehicle",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7184,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7437,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7564,
+      "word": "federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8007,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8513,
+      "word": "roof",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8766,
+      "word": "transponder",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9462,
+      "word": "picked",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9842,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9969,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10159,
+      "word": "burglar",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10602,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10729,
+      "word": "Steiner",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11172,
+      "word": "Street?",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11592,
+      "mouthShape": "REST"
+    }
+  ]
+}

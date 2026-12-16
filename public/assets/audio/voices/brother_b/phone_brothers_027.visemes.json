@@ -1,0 +1,153 @@
+{
+  "lineId": "phone_brothers_027",
+  "speakerId": "brother_b",
+  "ttsContentHash": "ec20e363fc26f29ab57ebf9c81372f06b0190d84c0b4e164e1782e1863cc3786",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "6ba2d9ea9464431eb01d0756024606ade15c717c44efe011d16d46a6dbd4298e",
+    "listCostUsd": 0.00144125,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:07:02.669Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Whoever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 465,
+      "word": "'Ferryman'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1079,
+      "word": "is,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1202,
+      "word": "they",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1448,
+      "word": "aren't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1816,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1939,
+      "word": "rusty",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2246,
+      "word": "Wharf",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2553,
+      "word": "dock",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2799,
+      "word": "boss—they",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3290,
+      "word": "speak",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3597,
+      "word": "fluent",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3965,
+      "word": "museum",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4333,
+      "word": "provenance",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4947,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5131,
+      "word": "offshore",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5622,
+      "word": "wire",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5868,
+      "word": "compliance.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6482,
+      "word": "Watch",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6789,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7035,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7281,
+      "word": "around",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7649,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7833,
+      "word": "white-collar",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8508,
+      "word": "crowd,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8815,
+      "word": "Nancy!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9162,
+      "mouthShape": "REST"
+    }
+  ]
+}

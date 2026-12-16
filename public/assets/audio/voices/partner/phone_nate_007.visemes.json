@@ -1,0 +1,188 @@
+{
+  "lineId": "phone_nate_007",
+  "speakerId": "partner",
+  "ttsContentHash": "52192bd03216052f878e6ab01a477a79843199c223f0a67af8304db82d94d3fd",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "01b0907eeefdf364110ffcd34d98474598b92d4473ca5229428005446a50db12",
+    "listCostUsd": 0.001686,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:12:39.501Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "You're",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 396,
+      "word": "standing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 878,
+      "word": "next",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1119,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1239,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1359,
+      "word": "real",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1600,
+      "word": "Rodman",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1961,
+      "word": "Columbiad?!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2503,
+      "word": "Lucky!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2804,
+      "word": "Check",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3286,
+      "word": "US",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3406,
+      "word": "Army",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3647,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3948,
+      "word": "plaque",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4309,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4490,
+      "word": "recorded",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4972,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5092,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5273,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5755,
+      "word": "Battery",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6176,
+      "word": "Overlook—Silas",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6959,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7501,
+      "word": "keyed",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7802,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7983,
+      "word": "counterscarp",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8705,
+      "word": "stone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9006,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9126,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9307,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9608,
+      "word": "azimuth",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10029,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10210,
+      "word": "elevation.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10792,
+      "mouthShape": "REST"
+    }
+  ]
+}

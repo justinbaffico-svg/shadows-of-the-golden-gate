@@ -1,0 +1,143 @@
+{
+  "lineId": "phone_brothers_011",
+  "speakerId": "sleuth",
+  "ttsContentHash": "5b1a7c27e6c820a1a1f5d9a839e23bf01273a025e9fac4414cd592d0d5fb91b8",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a142f9044d5ae69682dc2d256d1e8bb0a26b13a3f1786e1ff4e3365a62b2dcb9",
+    "listCostUsd": 0.0013275,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T07:06:57.142Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 158,
+      "word": "found",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 465,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 588,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 895,
+      "word": "wall",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1141,
+      "word": "safe",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1387,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1755,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1939,
+      "word": "1851",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2185,
+      "word": "clipper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2615,
+      "word": "Flying",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2983,
+      "word": "Cloud",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3290,
+      "word": "painting",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3781,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3904,
+      "word": "Dante's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4334,
+      "word": "office—how",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4886,
+      "word": "do",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5009,
+      "word": "ship's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5377,
+      "word": "watch",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5684,
+      "word": "bells",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5991,
+      "word": "turn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "dial",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6729,
+      "word": "numbers?",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7199,
+      "mouthShape": "REST"
+    }
+  ]
+}

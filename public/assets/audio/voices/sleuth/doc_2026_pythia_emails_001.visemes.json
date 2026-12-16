@@ -1,0 +1,193 @@
+{
+  "lineId": "doc_2026_pythia_emails_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "95a4ee013e215129ae9226b010fae114527015a81f2b90dab456be8feb5fbbf6",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b9f2c8eb7b1fad412b26f1347b333d4fd03ea4e5c0a5b1ece1602d771262c1a9",
+    "listCostUsd": 0.0016245,
+    "truePeakDbtp": -4.1,
+    "synthesizedAtIso": "2026-11-16T07:06:52.455Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Everything's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 744,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1039,
+      "word": "here",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1393,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1629,
+      "word": "Bellamy's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2160,
+      "word": "decrypted",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2691,
+      "word": "terminal—Pythia",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3518,
+      "word": "AI",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3636,
+      "word": "faked",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3931,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4108,
+      "word": "Series",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4462,
+      "word": "B",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4580,
+      "word": "benchmarks,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5170,
+      "word": "cloned",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5524,
+      "word": "Eleanor's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6055,
+      "word": "voice,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6350,
+      "word": "spoofed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6763,
+      "word": "Dante's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7176,
+      "word": "boat,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7412,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7589,
+      "word": "made",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7825,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7943,
+      "word": "midnight",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8415,
+      "word": "pact",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8651,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8887,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9005,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9300,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9772,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9890,
+      "word": "raid",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10126,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10303,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10775,
+      "word": "Citadel!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11228,
+      "mouthShape": "REST"
+    }
+  ]
+}

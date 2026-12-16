@@ -1,0 +1,188 @@
+{
+  "lineId": "act3_1907_parlor_001",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "bb7ac4f6820942560cc06ced1d291b7d8dfba2b92c751627c8493f1ed0815778",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "061d27c93bcea88b4710ca0e4f30e0ba9e24e12aa29ad6e3f838ad4e5a393732",
+    "listCostUsd": 0.00140175,
+    "truePeakDbtp": -3.2,
+    "synthesizedAtIso": "2026-11-16T06:59:43.915Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Eleven",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 411,
+      "word": "o'clock",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 849,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 974,
+      "word": "September",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1538,
+      "word": "sixth—the",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2039,
+      "word": "rewiring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2540,
+      "word": "crew",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2791,
+      "word": "left",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3042,
+      "word": "both",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3293,
+      "word": "Edison",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3669,
+      "word": "dynamos",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4107,
+      "word": "idling",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4483,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4608,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4796,
+      "word": "lower",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5109,
+      "word": "gallery,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5547,
+      "word": "smell",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5860,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5985,
+      "word": "hot",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "pitch",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6486,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6611,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6799,
+      "word": "flue,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7050,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7238,
+      "word": "Barbary",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7676,
+      "word": "Ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7927,
+      "word": "thugs",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8240,
+      "word": "already",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8678,
+      "word": "prying",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9054,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9179,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9367,
+      "word": "ocean",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9680,
+      "word": "shutters.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10221,
+      "mouthShape": "REST"
+    }
+  ]
+}

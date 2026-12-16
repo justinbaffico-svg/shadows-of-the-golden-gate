@@ -1,0 +1,133 @@
+{
+  "lineId": "act1_staircase_006",
+  "speakerId": "suspect_victorian",
+  "ttsContentHash": "f50a5cb6f8c1bf8e86ac64ceb06cc55aac9bb7162cce479491a0499a807ccc48",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a1129d23b48191c165ed6fa3c463c527f1a36d06aac1c860d2732d72074fc7b5",
+    "listCostUsd": 0.00089075,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T06:57:22.449Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "What",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 265,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 380,
+      "word": "earth—?!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 667,
+      "word": "Did",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 839,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1011,
+      "word": "dumbwaiter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "counterweight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2331,
+      "word": "slip",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2561,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2733,
+      "word": "pawl",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2963,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3078,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3250,
+      "word": "cellar?!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3594,
+      "word": "Hang",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3824,
+      "word": "on,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3939,
+      "word": "hang",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4169,
+      "word": "on,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4284,
+      "word": "don't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4571,
+      "word": "scrape",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4915,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5087,
+      "word": "brick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5374,
+      "word": "flue!",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5644,
+      "mouthShape": "REST"
+    }
+  ]
+}

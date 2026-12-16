@@ -1,0 +1,3903 @@
+{
+  "$schema": "../contracts/schemas/zone-graphics-budget-manifest.schema.json",
+  "schemaVersion": "1.0.0",
+  "zones": [
+    {
+      "zoneId": "zone_1a_parlor",
+      "usesBakedLightmaps": true,
+      "usesInstancedArchitectureMeshes": true,
+      "instancedPropExamples": [
+        "Victorian turned redwood spindles",
+        "Eastlake dado molding tiles",
+        "Tiffany sconce prisms"
+      ],
+      "pointLightPool": [
+        {
+          "lightId": "zone_1a_parlor_pt_01",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_1a_parlor_pt_02",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_1a_parlor_pt_03",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_1a_parlor_pt_04",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_1a_parlor_pt_05",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_1a_parlor_pt_06",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        }
+      ],
+      "shadowCasterLights": [
+        {
+          "lightId": "zone_1a_parlor_key_light_01",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "laptop",
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 95000
+        },
+        {
+          "lightId": "zone_1a_parlor_rim_spot_02",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 135000
+        }
+      ],
+      "closeUpInspectionRig": {
+        "maxCloseUpTriangles": 38000,
+        "freezeBackgroundShadowUpdates": true,
+        "maxCloseUpSpotLights": 1
+      },
+      "tiers": {
+        "mobile": {
+          "tier": "mobile",
+          "targetFps": 60,
+          "maxDpr": 1.5,
+          "maxVisibleTriangles": 65000,
+          "maxShadowPassTrianglesPerLight": 0,
+          "maxTrianglesPerSecond": 5000000,
+          "maxDrawCalls": 64,
+          "maxActivePointLights": 2,
+          "activeShadowSpotOrDirLights": 0,
+          "shadowMapResolutionPx": 0,
+          "fogMode": "fog_exp2_2d_planes",
+          "postProcessingMode": "tonemap_only",
+          "textureCompressionFormat": "basis_ktx2_1k",
+          "maxTextureAtlasPx": 1024
+        },
+        "laptop": {
+          "tier": "laptop",
+          "targetFps": 60,
+          "maxDpr": 1.75,
+          "maxVisibleTriangles": 155000,
+          "maxShadowPassTrianglesPerLight": 95000,
+          "maxTrianglesPerSecond": 18000000,
+          "maxDrawCalls": 120,
+          "maxActivePointLights": 4,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 1024,
+          "fogMode": "fog_exp2_simplex_drift",
+          "postProcessingMode": "merged_bloom_vignette",
+          "textureCompressionFormat": "ktx2_webp_2k",
+          "maxTextureAtlasPx": 2048
+        },
+        "ultra": {
+          "tier": "ultra",
+          "targetFps": 60,
+          "maxDpr": 2,
+          "maxVisibleTriangles": 330000,
+          "maxShadowPassTrianglesPerLight": 135000,
+          "maxTrianglesPerSecond": 45000000,
+          "maxDrawCalls": 205,
+          "maxActivePointLights": 6,
+          "activeShadowSpotOrDirLights": 2,
+          "shadowMapResolutionPx": 2048,
+          "fogMode": "multi_layer_depth_godrays",
+          "postProcessingMode": "bloom_grain_ssr",
+          "textureCompressionFormat": "ktx2_hero_4k",
+          "maxTextureAtlasPx": 4096
+        }
+      }
+    },
+    {
+      "zoneId": "zone_1b_turret_library",
+      "usesBakedLightmaps": true,
+      "usesInstancedArchitectureMeshes": true,
+      "instancedPropExamples": [
+        "Leather-bound shelf volumes",
+        "Leaded octagonal window mullions"
+      ],
+      "pointLightPool": [
+        {
+          "lightId": "zone_1b_turret_library_pt_01",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_1b_turret_library_pt_02",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_1b_turret_library_pt_03",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_1b_turret_library_pt_04",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_1b_turret_library_pt_05",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_1b_turret_library_pt_06",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        }
+      ],
+      "shadowCasterLights": [
+        {
+          "lightId": "zone_1b_turret_library_key_light_01",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "laptop",
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 95000
+        },
+        {
+          "lightId": "zone_1b_turret_library_rim_spot_02",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 135000
+        }
+      ],
+      "closeUpInspectionRig": {
+        "maxCloseUpTriangles": 38000,
+        "freezeBackgroundShadowUpdates": true,
+        "maxCloseUpSpotLights": 1
+      },
+      "tiers": {
+        "mobile": {
+          "tier": "mobile",
+          "targetFps": 60,
+          "maxDpr": 1.5,
+          "maxVisibleTriangles": 65000,
+          "maxShadowPassTrianglesPerLight": 0,
+          "maxTrianglesPerSecond": 5000000,
+          "maxDrawCalls": 64,
+          "maxActivePointLights": 2,
+          "activeShadowSpotOrDirLights": 0,
+          "shadowMapResolutionPx": 0,
+          "fogMode": "fog_exp2_2d_planes",
+          "postProcessingMode": "tonemap_only",
+          "textureCompressionFormat": "basis_ktx2_1k",
+          "maxTextureAtlasPx": 1024
+        },
+        "laptop": {
+          "tier": "laptop",
+          "targetFps": 60,
+          "maxDpr": 1.75,
+          "maxVisibleTriangles": 155000,
+          "maxShadowPassTrianglesPerLight": 95000,
+          "maxTrianglesPerSecond": 18000000,
+          "maxDrawCalls": 120,
+          "maxActivePointLights": 4,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 1024,
+          "fogMode": "fog_exp2_simplex_drift",
+          "postProcessingMode": "merged_bloom_vignette",
+          "textureCompressionFormat": "ktx2_webp_2k",
+          "maxTextureAtlasPx": 2048
+        },
+        "ultra": {
+          "tier": "ultra",
+          "targetFps": 60,
+          "maxDpr": 2,
+          "maxVisibleTriangles": 330000,
+          "maxShadowPassTrianglesPerLight": 135000,
+          "maxTrianglesPerSecond": 45000000,
+          "maxDrawCalls": 205,
+          "maxActivePointLights": 6,
+          "activeShadowSpotOrDirLights": 2,
+          "shadowMapResolutionPx": 2048,
+          "fogMode": "multi_layer_depth_godrays",
+          "postProcessingMode": "bloom_grain_ssr",
+          "textureCompressionFormat": "ktx2_hero_4k",
+          "maxTextureAtlasPx": 4096
+        }
+      }
+    },
+    {
+      "zoneId": "zone_1c_guest_bedroom",
+      "usesBakedLightmaps": true,
+      "usesInstancedArchitectureMeshes": true,
+      "instancedPropExamples": [
+        "Four-poster turned bedposts",
+        "Wainscot wall panels"
+      ],
+      "pointLightPool": [
+        {
+          "lightId": "zone_1c_guest_bedroom_pt_01",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_1c_guest_bedroom_pt_02",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_1c_guest_bedroom_pt_03",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_1c_guest_bedroom_pt_04",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_1c_guest_bedroom_pt_05",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_1c_guest_bedroom_pt_06",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        }
+      ],
+      "shadowCasterLights": [
+        {
+          "lightId": "zone_1c_guest_bedroom_key_light_01",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "laptop",
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 95000
+        },
+        {
+          "lightId": "zone_1c_guest_bedroom_rim_spot_02",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 135000
+        }
+      ],
+      "closeUpInspectionRig": {
+        "maxCloseUpTriangles": 38000,
+        "freezeBackgroundShadowUpdates": true,
+        "maxCloseUpSpotLights": 1
+      },
+      "tiers": {
+        "mobile": {
+          "tier": "mobile",
+          "targetFps": 60,
+          "maxDpr": 1.5,
+          "maxVisibleTriangles": 65000,
+          "maxShadowPassTrianglesPerLight": 0,
+          "maxTrianglesPerSecond": 5000000,
+          "maxDrawCalls": 64,
+          "maxActivePointLights": 2,
+          "activeShadowSpotOrDirLights": 0,
+          "shadowMapResolutionPx": 0,
+          "fogMode": "fog_exp2_2d_planes",
+          "postProcessingMode": "tonemap_only",
+          "textureCompressionFormat": "basis_ktx2_1k",
+          "maxTextureAtlasPx": 1024
+        },
+        "laptop": {
+          "tier": "laptop",
+          "targetFps": 60,
+          "maxDpr": 1.75,
+          "maxVisibleTriangles": 155000,
+          "maxShadowPassTrianglesPerLight": 95000,
+          "maxTrianglesPerSecond": 18000000,
+          "maxDrawCalls": 120,
+          "maxActivePointLights": 4,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 1024,
+          "fogMode": "fog_exp2_simplex_drift",
+          "postProcessingMode": "merged_bloom_vignette",
+          "textureCompressionFormat": "ktx2_webp_2k",
+          "maxTextureAtlasPx": 2048
+        },
+        "ultra": {
+          "tier": "ultra",
+          "targetFps": 60,
+          "maxDpr": 2,
+          "maxVisibleTriangles": 330000,
+          "maxShadowPassTrianglesPerLight": 135000,
+          "maxTrianglesPerSecond": 45000000,
+          "maxDrawCalls": 205,
+          "maxActivePointLights": 6,
+          "activeShadowSpotOrDirLights": 2,
+          "shadowMapResolutionPx": 2048,
+          "fogMode": "multi_layer_depth_godrays",
+          "postProcessingMode": "bloom_grain_ssr",
+          "textureCompressionFormat": "ktx2_hero_4k",
+          "maxTextureAtlasPx": 4096
+        }
+      }
+    },
+    {
+      "zoneId": "zone_1d_cellar_workshop",
+      "usesBakedLightmaps": true,
+      "usesInstancedArchitectureMeshes": true,
+      "instancedPropExamples": [
+        "Seismic brick pier courses",
+        "Porcelain knob-and-tube insulators"
+      ],
+      "pointLightPool": [
+        {
+          "lightId": "zone_1d_cellar_workshop_pt_01",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_1d_cellar_workshop_pt_02",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_1d_cellar_workshop_pt_03",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_1d_cellar_workshop_pt_04",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_1d_cellar_workshop_pt_05",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_1d_cellar_workshop_pt_06",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        }
+      ],
+      "shadowCasterLights": [
+        {
+          "lightId": "zone_1d_cellar_workshop_key_light_01",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "laptop",
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 95000
+        },
+        {
+          "lightId": "zone_1d_cellar_workshop_rim_spot_02",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 135000
+        }
+      ],
+      "closeUpInspectionRig": {
+        "maxCloseUpTriangles": 38000,
+        "freezeBackgroundShadowUpdates": true,
+        "maxCloseUpSpotLights": 1
+      },
+      "tiers": {
+        "mobile": {
+          "tier": "mobile",
+          "targetFps": 60,
+          "maxDpr": 1.5,
+          "maxVisibleTriangles": 65000,
+          "maxShadowPassTrianglesPerLight": 0,
+          "maxTrianglesPerSecond": 5000000,
+          "maxDrawCalls": 64,
+          "maxActivePointLights": 2,
+          "activeShadowSpotOrDirLights": 0,
+          "shadowMapResolutionPx": 0,
+          "fogMode": "fog_exp2_2d_planes",
+          "postProcessingMode": "tonemap_only",
+          "textureCompressionFormat": "basis_ktx2_1k",
+          "maxTextureAtlasPx": 1024
+        },
+        "laptop": {
+          "tier": "laptop",
+          "targetFps": 60,
+          "maxDpr": 1.75,
+          "maxVisibleTriangles": 155000,
+          "maxShadowPassTrianglesPerLight": 95000,
+          "maxTrianglesPerSecond": 18000000,
+          "maxDrawCalls": 120,
+          "maxActivePointLights": 4,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 1024,
+          "fogMode": "fog_exp2_simplex_drift",
+          "postProcessingMode": "merged_bloom_vignette",
+          "textureCompressionFormat": "ktx2_webp_2k",
+          "maxTextureAtlasPx": 2048
+        },
+        "ultra": {
+          "tier": "ultra",
+          "targetFps": 60,
+          "maxDpr": 2,
+          "maxVisibleTriangles": 330000,
+          "maxShadowPassTrianglesPerLight": 135000,
+          "maxTrianglesPerSecond": 45000000,
+          "maxDrawCalls": 205,
+          "maxActivePointLights": 6,
+          "activeShadowSpotOrDirLights": 2,
+          "shadowMapResolutionPx": 2048,
+          "fogMode": "multi_layer_depth_godrays",
+          "postProcessingMode": "bloom_grain_ssr",
+          "textureCompressionFormat": "ktx2_hero_4k",
+          "maxTextureAtlasPx": 4096
+        }
+      }
+    },
+    {
+      "zoneId": "zone_1e_hidden_staircase",
+      "usesBakedLightmaps": true,
+      "usesInstancedArchitectureMeshes": true,
+      "instancedPropExamples": [
+        "Spiral timber stair treads",
+        "Exposed lath strips"
+      ],
+      "pointLightPool": [
+        {
+          "lightId": "zone_1e_hidden_staircase_pt_01",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_1e_hidden_staircase_pt_02",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_1e_hidden_staircase_pt_03",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_1e_hidden_staircase_pt_04",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_1e_hidden_staircase_pt_05",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        }
+      ],
+      "shadowCasterLights": [
+        {
+          "lightId": "zone_1e_hidden_staircase_key_spot_01",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "laptop",
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 65000
+        }
+      ],
+      "closeUpInspectionRig": {
+        "maxCloseUpTriangles": 38000,
+        "freezeBackgroundShadowUpdates": true,
+        "maxCloseUpSpotLights": 1
+      },
+      "tiers": {
+        "mobile": {
+          "tier": "mobile",
+          "targetFps": 60,
+          "maxDpr": 1.5,
+          "maxVisibleTriangles": 48000,
+          "maxShadowPassTrianglesPerLight": 0,
+          "maxTrianglesPerSecond": 5000000,
+          "maxDrawCalls": 48,
+          "maxActivePointLights": 2,
+          "activeShadowSpotOrDirLights": 0,
+          "shadowMapResolutionPx": 0,
+          "fogMode": "fog_exp2_2d_planes",
+          "postProcessingMode": "tonemap_only",
+          "textureCompressionFormat": "basis_ktx2_1k",
+          "maxTextureAtlasPx": 1024
+        },
+        "laptop": {
+          "tier": "laptop",
+          "targetFps": 60,
+          "maxDpr": 1.75,
+          "maxVisibleTriangles": 115000,
+          "maxShadowPassTrianglesPerLight": 65000,
+          "maxTrianglesPerSecond": 18000000,
+          "maxDrawCalls": 92,
+          "maxActivePointLights": 3,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 1024,
+          "fogMode": "fog_exp2_simplex_drift",
+          "postProcessingMode": "merged_bloom_vignette",
+          "textureCompressionFormat": "ktx2_webp_2k",
+          "maxTextureAtlasPx": 2048
+        },
+        "ultra": {
+          "tier": "ultra",
+          "targetFps": 60,
+          "maxDpr": 2,
+          "maxVisibleTriangles": 240000,
+          "maxShadowPassTrianglesPerLight": 105000,
+          "maxTrianglesPerSecond": 45000000,
+          "maxDrawCalls": 155,
+          "maxActivePointLights": 5,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 2048,
+          "fogMode": "multi_layer_depth_godrays",
+          "postProcessingMode": "bloom_grain_ssr",
+          "textureCompressionFormat": "ktx2_hero_4k",
+          "maxTextureAtlasPx": 4096
+        }
+      }
+    },
+    {
+      "zoneId": "zone_2a_military_archive",
+      "usesBakedLightmaps": true,
+      "usesInstancedArchitectureMeshes": true,
+      "instancedPropExamples": [
+        "Mahogany card-catalog drawers",
+        "Framed ordnance map moldings"
+      ],
+      "pointLightPool": [
+        {
+          "lightId": "zone_2a_military_archive_pt_01",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_2a_military_archive_pt_02",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_2a_military_archive_pt_03",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_2a_military_archive_pt_04",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_2a_military_archive_pt_05",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_2a_military_archive_pt_06",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        }
+      ],
+      "shadowCasterLights": [
+        {
+          "lightId": "zone_2a_military_archive_key_light_01",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "laptop",
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 95000
+        },
+        {
+          "lightId": "zone_2a_military_archive_rim_spot_02",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 135000
+        }
+      ],
+      "closeUpInspectionRig": {
+        "maxCloseUpTriangles": 38000,
+        "freezeBackgroundShadowUpdates": true,
+        "maxCloseUpSpotLights": 1
+      },
+      "tiers": {
+        "mobile": {
+          "tier": "mobile",
+          "targetFps": 60,
+          "maxDpr": 1.5,
+          "maxVisibleTriangles": 65000,
+          "maxShadowPassTrianglesPerLight": 0,
+          "maxTrianglesPerSecond": 5000000,
+          "maxDrawCalls": 64,
+          "maxActivePointLights": 2,
+          "activeShadowSpotOrDirLights": 0,
+          "shadowMapResolutionPx": 0,
+          "fogMode": "fog_exp2_2d_planes",
+          "postProcessingMode": "tonemap_only",
+          "textureCompressionFormat": "basis_ktx2_1k",
+          "maxTextureAtlasPx": 1024
+        },
+        "laptop": {
+          "tier": "laptop",
+          "targetFps": 60,
+          "maxDpr": 1.75,
+          "maxVisibleTriangles": 155000,
+          "maxShadowPassTrianglesPerLight": 95000,
+          "maxTrianglesPerSecond": 18000000,
+          "maxDrawCalls": 120,
+          "maxActivePointLights": 4,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 1024,
+          "fogMode": "fog_exp2_simplex_drift",
+          "postProcessingMode": "merged_bloom_vignette",
+          "textureCompressionFormat": "ktx2_webp_2k",
+          "maxTextureAtlasPx": 2048
+        },
+        "ultra": {
+          "tier": "ultra",
+          "targetFps": 60,
+          "maxDpr": 2,
+          "maxVisibleTriangles": 330000,
+          "maxShadowPassTrianglesPerLight": 135000,
+          "maxTrianglesPerSecond": 45000000,
+          "maxDrawCalls": 205,
+          "maxActivePointLights": 6,
+          "activeShadowSpotOrDirLights": 2,
+          "shadowMapResolutionPx": 2048,
+          "fogMode": "multi_layer_depth_godrays",
+          "postProcessingMode": "bloom_grain_ssr",
+          "textureCompressionFormat": "ktx2_hero_4k",
+          "maxTextureAtlasPx": 4096
+        }
+      }
+    },
+    {
+      "zoneId": "zone_2b_battery_overlook",
+      "usesBakedLightmaps": true,
+      "usesInstancedArchitectureMeshes": true,
+      "instancedPropExamples": [
+        "Eucalyptus trunks",
+        "Concrete gun-pit anchor bolts",
+        "Iron safety railings"
+      ],
+      "pointLightPool": [
+        {
+          "lightId": "zone_2b_battery_overlook_pt_01",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_2b_battery_overlook_pt_02",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_2b_battery_overlook_pt_03",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_2b_battery_overlook_pt_04",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_2b_battery_overlook_pt_05",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_2b_battery_overlook_pt_06",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        }
+      ],
+      "shadowCasterLights": [
+        {
+          "lightId": "zone_2b_battery_overlook_key_light_01",
+          "type": "DirectionalLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "laptop",
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 110000
+        },
+        {
+          "lightId": "zone_2b_battery_overlook_rim_spot_02",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 165000
+        }
+      ],
+      "closeUpInspectionRig": {
+        "maxCloseUpTriangles": 38000,
+        "freezeBackgroundShadowUpdates": true,
+        "maxCloseUpSpotLights": 1
+      },
+      "tiers": {
+        "mobile": {
+          "tier": "mobile",
+          "targetFps": 60,
+          "maxDpr": 1.5,
+          "maxVisibleTriangles": 72000,
+          "maxShadowPassTrianglesPerLight": 0,
+          "maxTrianglesPerSecond": 5000000,
+          "maxDrawCalls": 70,
+          "maxActivePointLights": 2,
+          "activeShadowSpotOrDirLights": 0,
+          "shadowMapResolutionPx": 0,
+          "fogMode": "fog_exp2_2d_planes",
+          "postProcessingMode": "tonemap_only",
+          "textureCompressionFormat": "basis_ktx2_1k",
+          "maxTextureAtlasPx": 1024
+        },
+        "laptop": {
+          "tier": "laptop",
+          "targetFps": 60,
+          "maxDpr": 1.75,
+          "maxVisibleTriangles": 175000,
+          "maxShadowPassTrianglesPerLight": 110000,
+          "maxTrianglesPerSecond": 18000000,
+          "maxDrawCalls": 132,
+          "maxActivePointLights": 4,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 1024,
+          "fogMode": "fog_exp2_simplex_drift",
+          "postProcessingMode": "merged_bloom_vignette",
+          "textureCompressionFormat": "ktx2_webp_2k",
+          "maxTextureAtlasPx": 2048
+        },
+        "ultra": {
+          "tier": "ultra",
+          "targetFps": 60,
+          "maxDpr": 2,
+          "maxVisibleTriangles": 380000,
+          "maxShadowPassTrianglesPerLight": 165000,
+          "maxTrianglesPerSecond": 45000000,
+          "maxDrawCalls": 228,
+          "maxActivePointLights": 6,
+          "activeShadowSpotOrDirLights": 2,
+          "shadowMapResolutionPx": 2048,
+          "fogMode": "multi_layer_depth_godrays",
+          "postProcessingMode": "bloom_grain_ssr",
+          "textureCompressionFormat": "ktx2_hero_4k",
+          "maxTextureAtlasPx": 4096
+        }
+      }
+    },
+    {
+      "zoneId": "zone_2c_plotting_bunker",
+      "usesBakedLightmaps": true,
+      "usesInstancedArchitectureMeshes": true,
+      "instancedPropExamples": [
+        "Rivet-plate steel wall ribs",
+        "Signal Corps relay rack modules"
+      ],
+      "pointLightPool": [
+        {
+          "lightId": "zone_2c_plotting_bunker_pt_01",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_2c_plotting_bunker_pt_02",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_2c_plotting_bunker_pt_03",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_2c_plotting_bunker_pt_04",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_2c_plotting_bunker_pt_05",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        }
+      ],
+      "shadowCasterLights": [
+        {
+          "lightId": "zone_2c_plotting_bunker_key_spot_01",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "laptop",
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 65000
+        }
+      ],
+      "closeUpInspectionRig": {
+        "maxCloseUpTriangles": 38000,
+        "freezeBackgroundShadowUpdates": true,
+        "maxCloseUpSpotLights": 1
+      },
+      "tiers": {
+        "mobile": {
+          "tier": "mobile",
+          "targetFps": 60,
+          "maxDpr": 1.5,
+          "maxVisibleTriangles": 48000,
+          "maxShadowPassTrianglesPerLight": 0,
+          "maxTrianglesPerSecond": 5000000,
+          "maxDrawCalls": 48,
+          "maxActivePointLights": 2,
+          "activeShadowSpotOrDirLights": 0,
+          "shadowMapResolutionPx": 0,
+          "fogMode": "fog_exp2_2d_planes",
+          "postProcessingMode": "tonemap_only",
+          "textureCompressionFormat": "basis_ktx2_1k",
+          "maxTextureAtlasPx": 1024
+        },
+        "laptop": {
+          "tier": "laptop",
+          "targetFps": 60,
+          "maxDpr": 1.75,
+          "maxVisibleTriangles": 115000,
+          "maxShadowPassTrianglesPerLight": 65000,
+          "maxTrianglesPerSecond": 18000000,
+          "maxDrawCalls": 92,
+          "maxActivePointLights": 3,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 1024,
+          "fogMode": "fog_exp2_simplex_drift",
+          "postProcessingMode": "merged_bloom_vignette",
+          "textureCompressionFormat": "ktx2_webp_2k",
+          "maxTextureAtlasPx": 2048
+        },
+        "ultra": {
+          "tier": "ultra",
+          "targetFps": 60,
+          "maxDpr": 2,
+          "maxVisibleTriangles": 240000,
+          "maxShadowPassTrianglesPerLight": 105000,
+          "maxTrianglesPerSecond": 45000000,
+          "maxDrawCalls": 155,
+          "maxActivePointLights": 5,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 2048,
+          "fogMode": "multi_layer_depth_godrays",
+          "postProcessingMode": "bloom_grain_ssr",
+          "textureCompressionFormat": "ktx2_hero_4k",
+          "maxTextureAtlasPx": 4096
+        }
+      }
+    },
+    {
+      "zoneId": "zone_3a_cable_turnaround",
+      "usesBakedLightmaps": true,
+      "usesInstancedArchitectureMeshes": true,
+      "instancedPropExamples": [
+        "Turntable timber planks",
+        "Cobblestone setts",
+        "Cast-iron track yokes"
+      ],
+      "pointLightPool": [
+        {
+          "lightId": "zone_3a_cable_turnaround_pt_01",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_3a_cable_turnaround_pt_02",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_3a_cable_turnaround_pt_03",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_3a_cable_turnaround_pt_04",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_3a_cable_turnaround_pt_05",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_3a_cable_turnaround_pt_06",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        }
+      ],
+      "shadowCasterLights": [
+        {
+          "lightId": "zone_3a_cable_turnaround_key_light_01",
+          "type": "DirectionalLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "laptop",
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 110000
+        },
+        {
+          "lightId": "zone_3a_cable_turnaround_rim_spot_02",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 165000
+        }
+      ],
+      "closeUpInspectionRig": {
+        "maxCloseUpTriangles": 38000,
+        "freezeBackgroundShadowUpdates": true,
+        "maxCloseUpSpotLights": 1
+      },
+      "tiers": {
+        "mobile": {
+          "tier": "mobile",
+          "targetFps": 60,
+          "maxDpr": 1.5,
+          "maxVisibleTriangles": 72000,
+          "maxShadowPassTrianglesPerLight": 0,
+          "maxTrianglesPerSecond": 5000000,
+          "maxDrawCalls": 70,
+          "maxActivePointLights": 2,
+          "activeShadowSpotOrDirLights": 0,
+          "shadowMapResolutionPx": 0,
+          "fogMode": "fog_exp2_2d_planes",
+          "postProcessingMode": "tonemap_only",
+          "textureCompressionFormat": "basis_ktx2_1k",
+          "maxTextureAtlasPx": 1024
+        },
+        "laptop": {
+          "tier": "laptop",
+          "targetFps": 60,
+          "maxDpr": 1.75,
+          "maxVisibleTriangles": 175000,
+          "maxShadowPassTrianglesPerLight": 110000,
+          "maxTrianglesPerSecond": 18000000,
+          "maxDrawCalls": 132,
+          "maxActivePointLights": 4,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 1024,
+          "fogMode": "fog_exp2_simplex_drift",
+          "postProcessingMode": "merged_bloom_vignette",
+          "textureCompressionFormat": "ktx2_webp_2k",
+          "maxTextureAtlasPx": 2048
+        },
+        "ultra": {
+          "tier": "ultra",
+          "targetFps": 60,
+          "maxDpr": 2,
+          "maxVisibleTriangles": 380000,
+          "maxShadowPassTrianglesPerLight": 165000,
+          "maxTrianglesPerSecond": 45000000,
+          "maxDrawCalls": 228,
+          "maxActivePointLights": 6,
+          "activeShadowSpotOrDirLights": 2,
+          "shadowMapResolutionPx": 2048,
+          "fogMode": "multi_layer_depth_godrays",
+          "postProcessingMode": "bloom_grain_ssr",
+          "textureCompressionFormat": "ktx2_hero_4k",
+          "maxTextureAtlasPx": 4096
+        }
+      }
+    },
+    {
+      "zoneId": "zone_3b_pier43_boardwalk",
+      "usesBakedLightmaps": true,
+      "usesInstancedArchitectureMeshes": true,
+      "instancedPropExamples": [
+        "Creosote pier pilings",
+        "Sourdough bread bowls",
+        "String-light bulbs"
+      ],
+      "pointLightPool": [
+        {
+          "lightId": "zone_3b_pier43_boardwalk_pt_01",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_3b_pier43_boardwalk_pt_02",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_3b_pier43_boardwalk_pt_03",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_3b_pier43_boardwalk_pt_04",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_3b_pier43_boardwalk_pt_05",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_3b_pier43_boardwalk_pt_06",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        }
+      ],
+      "shadowCasterLights": [
+        {
+          "lightId": "zone_3b_pier43_boardwalk_key_light_01",
+          "type": "DirectionalLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "laptop",
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 110000
+        },
+        {
+          "lightId": "zone_3b_pier43_boardwalk_rim_spot_02",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 165000
+        }
+      ],
+      "closeUpInspectionRig": {
+        "maxCloseUpTriangles": 38000,
+        "freezeBackgroundShadowUpdates": true,
+        "maxCloseUpSpotLights": 1
+      },
+      "tiers": {
+        "mobile": {
+          "tier": "mobile",
+          "targetFps": 60,
+          "maxDpr": 1.5,
+          "maxVisibleTriangles": 72000,
+          "maxShadowPassTrianglesPerLight": 0,
+          "maxTrianglesPerSecond": 5000000,
+          "maxDrawCalls": 70,
+          "maxActivePointLights": 2,
+          "activeShadowSpotOrDirLights": 0,
+          "shadowMapResolutionPx": 0,
+          "fogMode": "fog_exp2_2d_planes",
+          "postProcessingMode": "tonemap_only",
+          "textureCompressionFormat": "basis_ktx2_1k",
+          "maxTextureAtlasPx": 1024
+        },
+        "laptop": {
+          "tier": "laptop",
+          "targetFps": 60,
+          "maxDpr": 1.75,
+          "maxVisibleTriangles": 175000,
+          "maxShadowPassTrianglesPerLight": 110000,
+          "maxTrianglesPerSecond": 18000000,
+          "maxDrawCalls": 132,
+          "maxActivePointLights": 4,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 1024,
+          "fogMode": "fog_exp2_simplex_drift",
+          "postProcessingMode": "merged_bloom_vignette",
+          "textureCompressionFormat": "ktx2_webp_2k",
+          "maxTextureAtlasPx": 2048
+        },
+        "ultra": {
+          "tier": "ultra",
+          "targetFps": 60,
+          "maxDpr": 2,
+          "maxVisibleTriangles": 380000,
+          "maxShadowPassTrianglesPerLight": 165000,
+          "maxTrianglesPerSecond": 45000000,
+          "maxDrawCalls": 228,
+          "maxActivePointLights": 6,
+          "activeShadowSpotOrDirLights": 2,
+          "shadowMapResolutionPx": 2048,
+          "fogMode": "multi_layer_depth_godrays",
+          "postProcessingMode": "bloom_grain_ssr",
+          "textureCompressionFormat": "ktx2_hero_4k",
+          "maxTextureAtlasPx": 4096
+        }
+      }
+    },
+    {
+      "zoneId": "zone_3c_penny_arcade",
+      "usesBakedLightmaps": true,
+      "usesInstancedArchitectureMeshes": true,
+      "instancedPropExamples": [
+        "Mahogany penny-arcade cabinets",
+        "Marquee incandescent bulbs",
+        "Brass coin slots"
+      ],
+      "pointLightPool": [
+        {
+          "lightId": "zone_3c_penny_arcade_pt_01",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_3c_penny_arcade_pt_02",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_3c_penny_arcade_pt_03",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_3c_penny_arcade_pt_04",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_3c_penny_arcade_pt_05",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_3c_penny_arcade_pt_06",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        }
+      ],
+      "shadowCasterLights": [
+        {
+          "lightId": "zone_3c_penny_arcade_key_light_01",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "laptop",
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 95000
+        },
+        {
+          "lightId": "zone_3c_penny_arcade_rim_spot_02",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 135000
+        }
+      ],
+      "closeUpInspectionRig": {
+        "maxCloseUpTriangles": 38000,
+        "freezeBackgroundShadowUpdates": true,
+        "maxCloseUpSpotLights": 1
+      },
+      "tiers": {
+        "mobile": {
+          "tier": "mobile",
+          "targetFps": 60,
+          "maxDpr": 1.5,
+          "maxVisibleTriangles": 65000,
+          "maxShadowPassTrianglesPerLight": 0,
+          "maxTrianglesPerSecond": 5000000,
+          "maxDrawCalls": 64,
+          "maxActivePointLights": 2,
+          "activeShadowSpotOrDirLights": 0,
+          "shadowMapResolutionPx": 0,
+          "fogMode": "fog_exp2_2d_planes",
+          "postProcessingMode": "tonemap_only",
+          "textureCompressionFormat": "basis_ktx2_1k",
+          "maxTextureAtlasPx": 1024
+        },
+        "laptop": {
+          "tier": "laptop",
+          "targetFps": 60,
+          "maxDpr": 1.75,
+          "maxVisibleTriangles": 155000,
+          "maxShadowPassTrianglesPerLight": 95000,
+          "maxTrianglesPerSecond": 18000000,
+          "maxDrawCalls": 120,
+          "maxActivePointLights": 4,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 1024,
+          "fogMode": "fog_exp2_simplex_drift",
+          "postProcessingMode": "merged_bloom_vignette",
+          "textureCompressionFormat": "ktx2_webp_2k",
+          "maxTextureAtlasPx": 2048
+        },
+        "ultra": {
+          "tier": "ultra",
+          "targetFps": 60,
+          "maxDpr": 2,
+          "maxVisibleTriangles": 330000,
+          "maxShadowPassTrianglesPerLight": 135000,
+          "maxTrianglesPerSecond": 45000000,
+          "maxDrawCalls": 205,
+          "maxActivePointLights": 6,
+          "activeShadowSpotOrDirLights": 2,
+          "shadowMapResolutionPx": 2048,
+          "fogMode": "multi_layer_depth_godrays",
+          "postProcessingMode": "bloom_grain_ssr",
+          "textureCompressionFormat": "ktx2_hero_4k",
+          "maxTextureAtlasPx": 4096
+        }
+      }
+    },
+    {
+      "zoneId": "zone_3d_chandlery_office",
+      "usesBakedLightmaps": true,
+      "usesInstancedArchitectureMeshes": true,
+      "instancedPropExamples": [
+        "Nautical chart tubes",
+        "Brass cleat hooks",
+        "Coiled hemp hawsers"
+      ],
+      "pointLightPool": [
+        {
+          "lightId": "zone_3d_chandlery_office_pt_01",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_3d_chandlery_office_pt_02",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_3d_chandlery_office_pt_03",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_3d_chandlery_office_pt_04",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_3d_chandlery_office_pt_05",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_3d_chandlery_office_pt_06",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        }
+      ],
+      "shadowCasterLights": [
+        {
+          "lightId": "zone_3d_chandlery_office_key_light_01",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "laptop",
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 95000
+        },
+        {
+          "lightId": "zone_3d_chandlery_office_rim_spot_02",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 135000
+        }
+      ],
+      "closeUpInspectionRig": {
+        "maxCloseUpTriangles": 38000,
+        "freezeBackgroundShadowUpdates": true,
+        "maxCloseUpSpotLights": 1
+      },
+      "tiers": {
+        "mobile": {
+          "tier": "mobile",
+          "targetFps": 60,
+          "maxDpr": 1.5,
+          "maxVisibleTriangles": 65000,
+          "maxShadowPassTrianglesPerLight": 0,
+          "maxTrianglesPerSecond": 5000000,
+          "maxDrawCalls": 64,
+          "maxActivePointLights": 2,
+          "activeShadowSpotOrDirLights": 0,
+          "shadowMapResolutionPx": 0,
+          "fogMode": "fog_exp2_2d_planes",
+          "postProcessingMode": "tonemap_only",
+          "textureCompressionFormat": "basis_ktx2_1k",
+          "maxTextureAtlasPx": 1024
+        },
+        "laptop": {
+          "tier": "laptop",
+          "targetFps": 60,
+          "maxDpr": 1.75,
+          "maxVisibleTriangles": 155000,
+          "maxShadowPassTrianglesPerLight": 95000,
+          "maxTrianglesPerSecond": 18000000,
+          "maxDrawCalls": 120,
+          "maxActivePointLights": 4,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 1024,
+          "fogMode": "fog_exp2_simplex_drift",
+          "postProcessingMode": "merged_bloom_vignette",
+          "textureCompressionFormat": "ktx2_webp_2k",
+          "maxTextureAtlasPx": 2048
+        },
+        "ultra": {
+          "tier": "ultra",
+          "targetFps": 60,
+          "maxDpr": 2,
+          "maxVisibleTriangles": 330000,
+          "maxShadowPassTrianglesPerLight": 135000,
+          "maxTrianglesPerSecond": 45000000,
+          "maxDrawCalls": 205,
+          "maxActivePointLights": 6,
+          "activeShadowSpotOrDirLights": 2,
+          "shadowMapResolutionPx": 2048,
+          "fogMode": "multi_layer_depth_godrays",
+          "postProcessingMode": "bloom_grain_ssr",
+          "textureCompressionFormat": "ktx2_hero_4k",
+          "maxTextureAtlasPx": 4096
+        }
+      }
+    },
+    {
+      "zoneId": "zone_3e_cable_sheave_vault",
+      "usesBakedLightmaps": true,
+      "usesInstancedArchitectureMeshes": true,
+      "instancedPropExamples": [
+        "Idler pulley sheaves",
+        "600V porcelain busbar standoffs",
+        "granite vault blocks"
+      ],
+      "pointLightPool": [
+        {
+          "lightId": "zone_3e_cable_sheave_vault_pt_01",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_3e_cable_sheave_vault_pt_02",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_3e_cable_sheave_vault_pt_03",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_3e_cable_sheave_vault_pt_04",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_3e_cable_sheave_vault_pt_05",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_3e_cable_sheave_vault_pt_06",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        }
+      ],
+      "shadowCasterLights": [
+        {
+          "lightId": "zone_3e_cable_sheave_vault_key_light_01",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "laptop",
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 95000
+        },
+        {
+          "lightId": "zone_3e_cable_sheave_vault_rim_spot_02",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 135000
+        }
+      ],
+      "closeUpInspectionRig": {
+        "maxCloseUpTriangles": 38000,
+        "freezeBackgroundShadowUpdates": true,
+        "maxCloseUpSpotLights": 1
+      },
+      "tiers": {
+        "mobile": {
+          "tier": "mobile",
+          "targetFps": 60,
+          "maxDpr": 1.5,
+          "maxVisibleTriangles": 65000,
+          "maxShadowPassTrianglesPerLight": 0,
+          "maxTrianglesPerSecond": 5000000,
+          "maxDrawCalls": 64,
+          "maxActivePointLights": 2,
+          "activeShadowSpotOrDirLights": 0,
+          "shadowMapResolutionPx": 0,
+          "fogMode": "fog_exp2_2d_planes",
+          "postProcessingMode": "tonemap_only",
+          "textureCompressionFormat": "basis_ktx2_1k",
+          "maxTextureAtlasPx": 1024
+        },
+        "laptop": {
+          "tier": "laptop",
+          "targetFps": 60,
+          "maxDpr": 1.75,
+          "maxVisibleTriangles": 155000,
+          "maxShadowPassTrianglesPerLight": 95000,
+          "maxTrianglesPerSecond": 18000000,
+          "maxDrawCalls": 120,
+          "maxActivePointLights": 4,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 1024,
+          "fogMode": "fog_exp2_simplex_drift",
+          "postProcessingMode": "merged_bloom_vignette",
+          "textureCompressionFormat": "ktx2_webp_2k",
+          "maxTextureAtlasPx": 2048
+        },
+        "ultra": {
+          "tier": "ultra",
+          "targetFps": 60,
+          "maxDpr": 2,
+          "maxVisibleTriangles": 330000,
+          "maxShadowPassTrianglesPerLight": 135000,
+          "maxTrianglesPerSecond": 45000000,
+          "maxDrawCalls": 205,
+          "maxActivePointLights": 6,
+          "activeShadowSpotOrDirLights": 2,
+          "shadowMapResolutionPx": 2048,
+          "fogMode": "multi_layer_depth_godrays",
+          "postProcessingMode": "bloom_grain_ssr",
+          "textureCompressionFormat": "ktx2_hero_4k",
+          "maxTextureAtlasPx": 4096
+        }
+      }
+    },
+    {
+      "zoneId": "zone_4a_fort_courtyard",
+      "usesBakedLightmaps": true,
+      "usesInstancedArchitectureMeshes": true,
+      "instancedPropExamples": [
+        "Civil War brick casemate arches",
+        "Stacked iron cannonballs",
+        "Granite stair risers"
+      ],
+      "pointLightPool": [
+        {
+          "lightId": "zone_4a_fort_courtyard_pt_01",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_4a_fort_courtyard_pt_02",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_4a_fort_courtyard_pt_03",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_4a_fort_courtyard_pt_04",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_4a_fort_courtyard_pt_05",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_4a_fort_courtyard_pt_06",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        }
+      ],
+      "shadowCasterLights": [
+        {
+          "lightId": "zone_4a_fort_courtyard_key_light_01",
+          "type": "DirectionalLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "laptop",
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 110000
+        },
+        {
+          "lightId": "zone_4a_fort_courtyard_rim_spot_02",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 165000
+        }
+      ],
+      "closeUpInspectionRig": {
+        "maxCloseUpTriangles": 38000,
+        "freezeBackgroundShadowUpdates": true,
+        "maxCloseUpSpotLights": 1
+      },
+      "tiers": {
+        "mobile": {
+          "tier": "mobile",
+          "targetFps": 60,
+          "maxDpr": 1.5,
+          "maxVisibleTriangles": 72000,
+          "maxShadowPassTrianglesPerLight": 0,
+          "maxTrianglesPerSecond": 5000000,
+          "maxDrawCalls": 70,
+          "maxActivePointLights": 2,
+          "activeShadowSpotOrDirLights": 0,
+          "shadowMapResolutionPx": 0,
+          "fogMode": "fog_exp2_2d_planes",
+          "postProcessingMode": "tonemap_only",
+          "textureCompressionFormat": "basis_ktx2_1k",
+          "maxTextureAtlasPx": 1024
+        },
+        "laptop": {
+          "tier": "laptop",
+          "targetFps": 60,
+          "maxDpr": 1.75,
+          "maxVisibleTriangles": 175000,
+          "maxShadowPassTrianglesPerLight": 110000,
+          "maxTrianglesPerSecond": 18000000,
+          "maxDrawCalls": 132,
+          "maxActivePointLights": 4,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 1024,
+          "fogMode": "fog_exp2_simplex_drift",
+          "postProcessingMode": "merged_bloom_vignette",
+          "textureCompressionFormat": "ktx2_webp_2k",
+          "maxTextureAtlasPx": 2048
+        },
+        "ultra": {
+          "tier": "ultra",
+          "targetFps": 60,
+          "maxDpr": 2,
+          "maxVisibleTriangles": 380000,
+          "maxShadowPassTrianglesPerLight": 165000,
+          "maxTrianglesPerSecond": 45000000,
+          "maxDrawCalls": 228,
+          "maxActivePointLights": 6,
+          "activeShadowSpotOrDirLights": 2,
+          "shadowMapResolutionPx": 2048,
+          "fogMode": "multi_layer_depth_godrays",
+          "postProcessingMode": "bloom_grain_ssr",
+          "textureCompressionFormat": "ktx2_hero_4k",
+          "maxTextureAtlasPx": 4096
+        }
+      }
+    },
+    {
+      "zoneId": "zone_4b_powder_magazine",
+      "usesBakedLightmaps": true,
+      "usesInstancedArchitectureMeshes": true,
+      "instancedPropExamples": [
+        "Barrel-vault brick courses",
+        "Iron munition grate bars",
+        "Powder kegs"
+      ],
+      "pointLightPool": [
+        {
+          "lightId": "zone_4b_powder_magazine_pt_01",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_4b_powder_magazine_pt_02",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_4b_powder_magazine_pt_03",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_4b_powder_magazine_pt_04",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_4b_powder_magazine_pt_05",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_4b_powder_magazine_pt_06",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        }
+      ],
+      "shadowCasterLights": [
+        {
+          "lightId": "zone_4b_powder_magazine_key_light_01",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "laptop",
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 95000
+        },
+        {
+          "lightId": "zone_4b_powder_magazine_rim_spot_02",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 135000
+        }
+      ],
+      "closeUpInspectionRig": {
+        "maxCloseUpTriangles": 38000,
+        "freezeBackgroundShadowUpdates": true,
+        "maxCloseUpSpotLights": 1
+      },
+      "tiers": {
+        "mobile": {
+          "tier": "mobile",
+          "targetFps": 60,
+          "maxDpr": 1.5,
+          "maxVisibleTriangles": 65000,
+          "maxShadowPassTrianglesPerLight": 0,
+          "maxTrianglesPerSecond": 5000000,
+          "maxDrawCalls": 64,
+          "maxActivePointLights": 2,
+          "activeShadowSpotOrDirLights": 0,
+          "shadowMapResolutionPx": 0,
+          "fogMode": "fog_exp2_2d_planes",
+          "postProcessingMode": "tonemap_only",
+          "textureCompressionFormat": "basis_ktx2_1k",
+          "maxTextureAtlasPx": 1024
+        },
+        "laptop": {
+          "tier": "laptop",
+          "targetFps": 60,
+          "maxDpr": 1.75,
+          "maxVisibleTriangles": 155000,
+          "maxShadowPassTrianglesPerLight": 95000,
+          "maxTrianglesPerSecond": 18000000,
+          "maxDrawCalls": 120,
+          "maxActivePointLights": 4,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 1024,
+          "fogMode": "fog_exp2_simplex_drift",
+          "postProcessingMode": "merged_bloom_vignette",
+          "textureCompressionFormat": "ktx2_webp_2k",
+          "maxTextureAtlasPx": 2048
+        },
+        "ultra": {
+          "tier": "ultra",
+          "targetFps": 60,
+          "maxDpr": 2,
+          "maxVisibleTriangles": 330000,
+          "maxShadowPassTrianglesPerLight": 135000,
+          "maxTrianglesPerSecond": 45000000,
+          "maxDrawCalls": 205,
+          "maxActivePointLights": 6,
+          "activeShadowSpotOrDirLights": 2,
+          "shadowMapResolutionPx": 2048,
+          "fogMode": "multi_layer_depth_godrays",
+          "postProcessingMode": "bloom_grain_ssr",
+          "textureCompressionFormat": "ktx2_hero_4k",
+          "maxTextureAtlasPx": 4096
+        }
+      }
+    },
+    {
+      "zoneId": "zone_4c_barbette_roof",
+      "usesBakedLightmaps": true,
+      "usesInstancedArchitectureMeshes": true,
+      "instancedPropExamples": [
+        "Golden Gate Bridge steel truss rivets",
+        "Iron cannon traverse rail plates"
+      ],
+      "pointLightPool": [
+        {
+          "lightId": "zone_4c_barbette_roof_pt_01",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_4c_barbette_roof_pt_02",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_4c_barbette_roof_pt_03",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_4c_barbette_roof_pt_04",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_4c_barbette_roof_pt_05",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_4c_barbette_roof_pt_06",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        }
+      ],
+      "shadowCasterLights": [
+        {
+          "lightId": "zone_4c_barbette_roof_key_light_01",
+          "type": "DirectionalLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "laptop",
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 110000
+        },
+        {
+          "lightId": "zone_4c_barbette_roof_rim_spot_02",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 165000
+        }
+      ],
+      "closeUpInspectionRig": {
+        "maxCloseUpTriangles": 38000,
+        "freezeBackgroundShadowUpdates": true,
+        "maxCloseUpSpotLights": 1
+      },
+      "tiers": {
+        "mobile": {
+          "tier": "mobile",
+          "targetFps": 60,
+          "maxDpr": 1.5,
+          "maxVisibleTriangles": 72000,
+          "maxShadowPassTrianglesPerLight": 0,
+          "maxTrianglesPerSecond": 5000000,
+          "maxDrawCalls": 70,
+          "maxActivePointLights": 2,
+          "activeShadowSpotOrDirLights": 0,
+          "shadowMapResolutionPx": 0,
+          "fogMode": "fog_exp2_2d_planes",
+          "postProcessingMode": "tonemap_only",
+          "textureCompressionFormat": "basis_ktx2_1k",
+          "maxTextureAtlasPx": 1024
+        },
+        "laptop": {
+          "tier": "laptop",
+          "targetFps": 60,
+          "maxDpr": 1.75,
+          "maxVisibleTriangles": 175000,
+          "maxShadowPassTrianglesPerLight": 110000,
+          "maxTrianglesPerSecond": 18000000,
+          "maxDrawCalls": 132,
+          "maxActivePointLights": 4,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 1024,
+          "fogMode": "fog_exp2_simplex_drift",
+          "postProcessingMode": "merged_bloom_vignette",
+          "textureCompressionFormat": "ktx2_webp_2k",
+          "maxTextureAtlasPx": 2048
+        },
+        "ultra": {
+          "tier": "ultra",
+          "targetFps": 60,
+          "maxDpr": 2,
+          "maxVisibleTriangles": 380000,
+          "maxShadowPassTrianglesPerLight": 165000,
+          "maxTrianglesPerSecond": 45000000,
+          "maxDrawCalls": 228,
+          "maxActivePointLights": 6,
+          "activeShadowSpotOrDirLights": 2,
+          "shadowMapResolutionPx": 2048,
+          "fogMode": "multi_layer_depth_godrays",
+          "postProcessingMode": "bloom_grain_ssr",
+          "textureCompressionFormat": "ktx2_hero_4k",
+          "maxTextureAtlasPx": 4096
+        }
+      }
+    },
+    {
+      "zoneId": "zone_4d_counterscarp_gallery",
+      "usesBakedLightmaps": true,
+      "usesInstancedArchitectureMeshes": true,
+      "instancedPropExamples": [
+        "1858 brick loophole embrasures",
+        "Granite ashlar blocks"
+      ],
+      "pointLightPool": [
+        {
+          "lightId": "zone_4d_counterscarp_gallery_pt_01",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_4d_counterscarp_gallery_pt_02",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_4d_counterscarp_gallery_pt_03",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_4d_counterscarp_gallery_pt_04",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_4d_counterscarp_gallery_pt_05",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        }
+      ],
+      "shadowCasterLights": [
+        {
+          "lightId": "zone_4d_counterscarp_gallery_key_spot_01",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "laptop",
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 65000
+        }
+      ],
+      "closeUpInspectionRig": {
+        "maxCloseUpTriangles": 38000,
+        "freezeBackgroundShadowUpdates": true,
+        "maxCloseUpSpotLights": 1
+      },
+      "tiers": {
+        "mobile": {
+          "tier": "mobile",
+          "targetFps": 60,
+          "maxDpr": 1.5,
+          "maxVisibleTriangles": 48000,
+          "maxShadowPassTrianglesPerLight": 0,
+          "maxTrianglesPerSecond": 5000000,
+          "maxDrawCalls": 48,
+          "maxActivePointLights": 2,
+          "activeShadowSpotOrDirLights": 0,
+          "shadowMapResolutionPx": 0,
+          "fogMode": "fog_exp2_2d_planes",
+          "postProcessingMode": "tonemap_only",
+          "textureCompressionFormat": "basis_ktx2_1k",
+          "maxTextureAtlasPx": 1024
+        },
+        "laptop": {
+          "tier": "laptop",
+          "targetFps": 60,
+          "maxDpr": 1.75,
+          "maxVisibleTriangles": 115000,
+          "maxShadowPassTrianglesPerLight": 65000,
+          "maxTrianglesPerSecond": 18000000,
+          "maxDrawCalls": 92,
+          "maxActivePointLights": 3,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 1024,
+          "fogMode": "fog_exp2_simplex_drift",
+          "postProcessingMode": "merged_bloom_vignette",
+          "textureCompressionFormat": "ktx2_webp_2k",
+          "maxTextureAtlasPx": 2048
+        },
+        "ultra": {
+          "tier": "ultra",
+          "targetFps": 60,
+          "maxDpr": 2,
+          "maxVisibleTriangles": 240000,
+          "maxShadowPassTrianglesPerLight": 105000,
+          "maxTrianglesPerSecond": 45000000,
+          "maxDrawCalls": 155,
+          "maxActivePointLights": 5,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 2048,
+          "fogMode": "multi_layer_depth_godrays",
+          "postProcessingMode": "bloom_grain_ssr",
+          "textureCompressionFormat": "ktx2_hero_4k",
+          "maxTextureAtlasPx": 4096
+        }
+      }
+    },
+    {
+      "zoneId": "zone_5a1_lands_end_terrace",
+      "usesBakedLightmaps": true,
+      "usesInstancedArchitectureMeshes": true,
+      "instancedPropExamples": [
+        "Cypress windbreak trees",
+        "Concrete balustrade posts"
+      ],
+      "pointLightPool": [
+        {
+          "lightId": "zone_5a1_lands_end_terrace_pt_01",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_5a1_lands_end_terrace_pt_02",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_5a1_lands_end_terrace_pt_03",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_5a1_lands_end_terrace_pt_04",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_5a1_lands_end_terrace_pt_05",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_5a1_lands_end_terrace_pt_06",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        }
+      ],
+      "shadowCasterLights": [
+        {
+          "lightId": "zone_5a1_lands_end_terrace_key_light_01",
+          "type": "DirectionalLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "laptop",
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 110000
+        },
+        {
+          "lightId": "zone_5a1_lands_end_terrace_rim_spot_02",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 165000
+        }
+      ],
+      "closeUpInspectionRig": {
+        "maxCloseUpTriangles": 38000,
+        "freezeBackgroundShadowUpdates": true,
+        "maxCloseUpSpotLights": 1
+      },
+      "tiers": {
+        "mobile": {
+          "tier": "mobile",
+          "targetFps": 60,
+          "maxDpr": 1.5,
+          "maxVisibleTriangles": 72000,
+          "maxShadowPassTrianglesPerLight": 0,
+          "maxTrianglesPerSecond": 5000000,
+          "maxDrawCalls": 70,
+          "maxActivePointLights": 2,
+          "activeShadowSpotOrDirLights": 0,
+          "shadowMapResolutionPx": 0,
+          "fogMode": "fog_exp2_2d_planes",
+          "postProcessingMode": "tonemap_only",
+          "textureCompressionFormat": "basis_ktx2_1k",
+          "maxTextureAtlasPx": 1024
+        },
+        "laptop": {
+          "tier": "laptop",
+          "targetFps": 60,
+          "maxDpr": 1.75,
+          "maxVisibleTriangles": 175000,
+          "maxShadowPassTrianglesPerLight": 110000,
+          "maxTrianglesPerSecond": 18000000,
+          "maxDrawCalls": 132,
+          "maxActivePointLights": 4,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 1024,
+          "fogMode": "fog_exp2_simplex_drift",
+          "postProcessingMode": "merged_bloom_vignette",
+          "textureCompressionFormat": "ktx2_webp_2k",
+          "maxTextureAtlasPx": 2048
+        },
+        "ultra": {
+          "tier": "ultra",
+          "targetFps": 60,
+          "maxDpr": 2,
+          "maxVisibleTriangles": 380000,
+          "maxShadowPassTrianglesPerLight": 165000,
+          "maxTrianglesPerSecond": 45000000,
+          "maxDrawCalls": 228,
+          "maxActivePointLights": 6,
+          "activeShadowSpotOrDirLights": 2,
+          "shadowMapResolutionPx": 2048,
+          "fogMode": "multi_layer_depth_godrays",
+          "postProcessingMode": "bloom_grain_ssr",
+          "textureCompressionFormat": "ktx2_hero_4k",
+          "maxTextureAtlasPx": 4096
+        }
+      }
+    },
+    {
+      "zoneId": "zone_5a2_sutro_baths_ruins",
+      "usesBakedLightmaps": true,
+      "usesInstancedArchitectureMeshes": true,
+      "instancedPropExamples": [
+        "Ruined concrete basin piers",
+        "Rusted sluice gate teeth"
+      ],
+      "pointLightPool": [
+        {
+          "lightId": "zone_5a2_sutro_baths_ruins_pt_01",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_5a2_sutro_baths_ruins_pt_02",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_5a2_sutro_baths_ruins_pt_03",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_5a2_sutro_baths_ruins_pt_04",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_5a2_sutro_baths_ruins_pt_05",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_5a2_sutro_baths_ruins_pt_06",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        }
+      ],
+      "shadowCasterLights": [
+        {
+          "lightId": "zone_5a2_sutro_baths_ruins_key_light_01",
+          "type": "DirectionalLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "laptop",
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 110000
+        },
+        {
+          "lightId": "zone_5a2_sutro_baths_ruins_rim_spot_02",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 165000
+        }
+      ],
+      "closeUpInspectionRig": {
+        "maxCloseUpTriangles": 38000,
+        "freezeBackgroundShadowUpdates": true,
+        "maxCloseUpSpotLights": 1
+      },
+      "tiers": {
+        "mobile": {
+          "tier": "mobile",
+          "targetFps": 60,
+          "maxDpr": 1.5,
+          "maxVisibleTriangles": 72000,
+          "maxShadowPassTrianglesPerLight": 0,
+          "maxTrianglesPerSecond": 5000000,
+          "maxDrawCalls": 70,
+          "maxActivePointLights": 2,
+          "activeShadowSpotOrDirLights": 0,
+          "shadowMapResolutionPx": 0,
+          "fogMode": "fog_exp2_2d_planes",
+          "postProcessingMode": "tonemap_only",
+          "textureCompressionFormat": "basis_ktx2_1k",
+          "maxTextureAtlasPx": 1024
+        },
+        "laptop": {
+          "tier": "laptop",
+          "targetFps": 60,
+          "maxDpr": 1.75,
+          "maxVisibleTriangles": 175000,
+          "maxShadowPassTrianglesPerLight": 110000,
+          "maxTrianglesPerSecond": 18000000,
+          "maxDrawCalls": 132,
+          "maxActivePointLights": 4,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 1024,
+          "fogMode": "fog_exp2_simplex_drift",
+          "postProcessingMode": "merged_bloom_vignette",
+          "textureCompressionFormat": "ktx2_webp_2k",
+          "maxTextureAtlasPx": 2048
+        },
+        "ultra": {
+          "tier": "ultra",
+          "targetFps": 60,
+          "maxDpr": 2,
+          "maxVisibleTriangles": 380000,
+          "maxShadowPassTrianglesPerLight": 165000,
+          "maxTrianglesPerSecond": 45000000,
+          "maxDrawCalls": 228,
+          "maxActivePointLights": 6,
+          "activeShadowSpotOrDirLights": 2,
+          "shadowMapResolutionPx": 2048,
+          "fogMode": "multi_layer_depth_godrays",
+          "postProcessingMode": "bloom_grain_ssr",
+          "textureCompressionFormat": "ktx2_hero_4k",
+          "maxTextureAtlasPx": 4096
+        }
+      }
+    },
+    {
+      "zoneId": "zone_5a3_basalt_sea_cave",
+      "usesBakedLightmaps": true,
+      "usesInstancedArchitectureMeshes": true,
+      "instancedPropExamples": [
+        "Fractured basalt rock columns",
+        "Iron survey ringbolts"
+      ],
+      "pointLightPool": [
+        {
+          "lightId": "zone_5a3_basalt_sea_cave_pt_01",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_5a3_basalt_sea_cave_pt_02",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_5a3_basalt_sea_cave_pt_03",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_5a3_basalt_sea_cave_pt_04",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_5a3_basalt_sea_cave_pt_05",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        }
+      ],
+      "shadowCasterLights": [
+        {
+          "lightId": "zone_5a3_basalt_sea_cave_key_spot_01",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "laptop",
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 65000
+        }
+      ],
+      "closeUpInspectionRig": {
+        "maxCloseUpTriangles": 38000,
+        "freezeBackgroundShadowUpdates": true,
+        "maxCloseUpSpotLights": 1
+      },
+      "tiers": {
+        "mobile": {
+          "tier": "mobile",
+          "targetFps": 60,
+          "maxDpr": 1.5,
+          "maxVisibleTriangles": 48000,
+          "maxShadowPassTrianglesPerLight": 0,
+          "maxTrianglesPerSecond": 5000000,
+          "maxDrawCalls": 48,
+          "maxActivePointLights": 2,
+          "activeShadowSpotOrDirLights": 0,
+          "shadowMapResolutionPx": 0,
+          "fogMode": "fog_exp2_2d_planes",
+          "postProcessingMode": "tonemap_only",
+          "textureCompressionFormat": "basis_ktx2_1k",
+          "maxTextureAtlasPx": 1024
+        },
+        "laptop": {
+          "tier": "laptop",
+          "targetFps": 60,
+          "maxDpr": 1.75,
+          "maxVisibleTriangles": 115000,
+          "maxShadowPassTrianglesPerLight": 65000,
+          "maxTrianglesPerSecond": 18000000,
+          "maxDrawCalls": 92,
+          "maxActivePointLights": 3,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 1024,
+          "fogMode": "fog_exp2_simplex_drift",
+          "postProcessingMode": "merged_bloom_vignette",
+          "textureCompressionFormat": "ktx2_webp_2k",
+          "maxTextureAtlasPx": 2048
+        },
+        "ultra": {
+          "tier": "ultra",
+          "targetFps": 60,
+          "maxDpr": 2,
+          "maxVisibleTriangles": 240000,
+          "maxShadowPassTrianglesPerLight": 105000,
+          "maxTrianglesPerSecond": 45000000,
+          "maxDrawCalls": 155,
+          "maxActivePointLights": 5,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 2048,
+          "fogMode": "multi_layer_depth_godrays",
+          "postProcessingMode": "bloom_grain_ssr",
+          "textureCompressionFormat": "ktx2_hero_4k",
+          "maxTextureAtlasPx": 4096
+        }
+      }
+    },
+    {
+      "zoneId": "zone_5b1_1907_ocean_parlor",
+      "usesBakedLightmaps": true,
+      "usesInstancedArchitectureMeshes": true,
+      "instancedPropExamples": [
+        "1907 gingerbread fretwork brackets",
+        "Gasolier globes",
+        "Timber scaffolding clamps"
+      ],
+      "pointLightPool": [
+        {
+          "lightId": "zone_5b1_1907_ocean_parlor_pt_01",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_5b1_1907_ocean_parlor_pt_02",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_5b1_1907_ocean_parlor_pt_03",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_5b1_1907_ocean_parlor_pt_04",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_5b1_1907_ocean_parlor_pt_05",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_5b1_1907_ocean_parlor_pt_06",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        }
+      ],
+      "shadowCasterLights": [
+        {
+          "lightId": "zone_5b1_1907_ocean_parlor_key_light_01",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "laptop",
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 95000
+        },
+        {
+          "lightId": "zone_5b1_1907_ocean_parlor_rim_spot_02",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 135000
+        }
+      ],
+      "closeUpInspectionRig": {
+        "maxCloseUpTriangles": 38000,
+        "freezeBackgroundShadowUpdates": true,
+        "maxCloseUpSpotLights": 1
+      },
+      "tiers": {
+        "mobile": {
+          "tier": "mobile",
+          "targetFps": 60,
+          "maxDpr": 1.5,
+          "maxVisibleTriangles": 65000,
+          "maxShadowPassTrianglesPerLight": 0,
+          "maxTrianglesPerSecond": 5000000,
+          "maxDrawCalls": 64,
+          "maxActivePointLights": 2,
+          "activeShadowSpotOrDirLights": 0,
+          "shadowMapResolutionPx": 0,
+          "fogMode": "fog_exp2_2d_planes",
+          "postProcessingMode": "tonemap_only",
+          "textureCompressionFormat": "basis_ktx2_1k",
+          "maxTextureAtlasPx": 1024
+        },
+        "laptop": {
+          "tier": "laptop",
+          "targetFps": 60,
+          "maxDpr": 1.75,
+          "maxVisibleTriangles": 155000,
+          "maxShadowPassTrianglesPerLight": 95000,
+          "maxTrianglesPerSecond": 18000000,
+          "maxDrawCalls": 120,
+          "maxActivePointLights": 4,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 1024,
+          "fogMode": "fog_exp2_simplex_drift",
+          "postProcessingMode": "merged_bloom_vignette",
+          "textureCompressionFormat": "ktx2_webp_2k",
+          "maxTextureAtlasPx": 2048
+        },
+        "ultra": {
+          "tier": "ultra",
+          "targetFps": 60,
+          "maxDpr": 2,
+          "maxVisibleTriangles": 330000,
+          "maxShadowPassTrianglesPerLight": 135000,
+          "maxTrianglesPerSecond": 45000000,
+          "maxDrawCalls": 205,
+          "maxActivePointLights": 6,
+          "activeShadowSpotOrDirLights": 2,
+          "shadowMapResolutionPx": 2048,
+          "fogMode": "multi_layer_depth_godrays",
+          "postProcessingMode": "bloom_grain_ssr",
+          "textureCompressionFormat": "ktx2_hero_4k",
+          "maxTextureAtlasPx": 4096
+        }
+      }
+    },
+    {
+      "zoneId": "zone_5b2_1907_camera_obscura",
+      "usesBakedLightmaps": true,
+      "usesInstancedArchitectureMeshes": true,
+      "instancedPropExamples": [
+        "Curved turret wainscot ribs",
+        "Brass optical rail brackets"
+      ],
+      "pointLightPool": [
+        {
+          "lightId": "zone_5b2_1907_camera_obscura_pt_01",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_5b2_1907_camera_obscura_pt_02",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_5b2_1907_camera_obscura_pt_03",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_5b2_1907_camera_obscura_pt_04",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_5b2_1907_camera_obscura_pt_05",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_5b2_1907_camera_obscura_pt_06",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        }
+      ],
+      "shadowCasterLights": [
+        {
+          "lightId": "zone_5b2_1907_camera_obscura_key_light_01",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "laptop",
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 95000
+        },
+        {
+          "lightId": "zone_5b2_1907_camera_obscura_rim_spot_02",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 135000
+        }
+      ],
+      "closeUpInspectionRig": {
+        "maxCloseUpTriangles": 38000,
+        "freezeBackgroundShadowUpdates": true,
+        "maxCloseUpSpotLights": 1
+      },
+      "tiers": {
+        "mobile": {
+          "tier": "mobile",
+          "targetFps": 60,
+          "maxDpr": 1.5,
+          "maxVisibleTriangles": 65000,
+          "maxShadowPassTrianglesPerLight": 0,
+          "maxTrianglesPerSecond": 5000000,
+          "maxDrawCalls": 64,
+          "maxActivePointLights": 2,
+          "activeShadowSpotOrDirLights": 0,
+          "shadowMapResolutionPx": 0,
+          "fogMode": "fog_exp2_2d_planes",
+          "postProcessingMode": "tonemap_only",
+          "textureCompressionFormat": "basis_ktx2_1k",
+          "maxTextureAtlasPx": 1024
+        },
+        "laptop": {
+          "tier": "laptop",
+          "targetFps": 60,
+          "maxDpr": 1.75,
+          "maxVisibleTriangles": 155000,
+          "maxShadowPassTrianglesPerLight": 95000,
+          "maxTrianglesPerSecond": 18000000,
+          "maxDrawCalls": 120,
+          "maxActivePointLights": 4,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 1024,
+          "fogMode": "fog_exp2_simplex_drift",
+          "postProcessingMode": "merged_bloom_vignette",
+          "textureCompressionFormat": "ktx2_webp_2k",
+          "maxTextureAtlasPx": 2048
+        },
+        "ultra": {
+          "tier": "ultra",
+          "targetFps": 60,
+          "maxDpr": 2,
+          "maxVisibleTriangles": 330000,
+          "maxShadowPassTrianglesPerLight": 135000,
+          "maxTrianglesPerSecond": 45000000,
+          "maxDrawCalls": 205,
+          "maxActivePointLights": 6,
+          "activeShadowSpotOrDirLights": 2,
+          "shadowMapResolutionPx": 2048,
+          "fogMode": "multi_layer_depth_godrays",
+          "postProcessingMode": "bloom_grain_ssr",
+          "textureCompressionFormat": "ktx2_hero_4k",
+          "maxTextureAtlasPx": 4096
+        }
+      }
+    },
+    {
+      "zoneId": "zone_5b3_1907_edison_dynamo",
+      "usesBakedLightmaps": true,
+      "usesInstancedArchitectureMeshes": true,
+      "instancedPropExamples": [
+        "Copper knife-switch blades",
+        "Stator winding coils",
+        "Pneumatic brass tubes"
+      ],
+      "pointLightPool": [
+        {
+          "lightId": "zone_5b3_1907_edison_dynamo_pt_01",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_5b3_1907_edison_dynamo_pt_02",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_5b3_1907_edison_dynamo_pt_03",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_5b3_1907_edison_dynamo_pt_04",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_5b3_1907_edison_dynamo_pt_05",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_5b3_1907_edison_dynamo_pt_06",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        }
+      ],
+      "shadowCasterLights": [
+        {
+          "lightId": "zone_5b3_1907_edison_dynamo_key_light_01",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "laptop",
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 95000
+        },
+        {
+          "lightId": "zone_5b3_1907_edison_dynamo_rim_spot_02",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 135000
+        }
+      ],
+      "closeUpInspectionRig": {
+        "maxCloseUpTriangles": 38000,
+        "freezeBackgroundShadowUpdates": true,
+        "maxCloseUpSpotLights": 1
+      },
+      "tiers": {
+        "mobile": {
+          "tier": "mobile",
+          "targetFps": 60,
+          "maxDpr": 1.5,
+          "maxVisibleTriangles": 65000,
+          "maxShadowPassTrianglesPerLight": 0,
+          "maxTrianglesPerSecond": 5000000,
+          "maxDrawCalls": 64,
+          "maxActivePointLights": 2,
+          "activeShadowSpotOrDirLights": 0,
+          "shadowMapResolutionPx": 0,
+          "fogMode": "fog_exp2_2d_planes",
+          "postProcessingMode": "tonemap_only",
+          "textureCompressionFormat": "basis_ktx2_1k",
+          "maxTextureAtlasPx": 1024
+        },
+        "laptop": {
+          "tier": "laptop",
+          "targetFps": 60,
+          "maxDpr": 1.75,
+          "maxVisibleTriangles": 155000,
+          "maxShadowPassTrianglesPerLight": 95000,
+          "maxTrianglesPerSecond": 18000000,
+          "maxDrawCalls": 120,
+          "maxActivePointLights": 4,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 1024,
+          "fogMode": "fog_exp2_simplex_drift",
+          "postProcessingMode": "merged_bloom_vignette",
+          "textureCompressionFormat": "ktx2_webp_2k",
+          "maxTextureAtlasPx": 2048
+        },
+        "ultra": {
+          "tier": "ultra",
+          "targetFps": 60,
+          "maxDpr": 2,
+          "maxVisibleTriangles": 330000,
+          "maxShadowPassTrianglesPerLight": 135000,
+          "maxTrianglesPerSecond": 45000000,
+          "maxDrawCalls": 205,
+          "maxActivePointLights": 6,
+          "activeShadowSpotOrDirLights": 2,
+          "shadowMapResolutionPx": 2048,
+          "fogMode": "multi_layer_depth_godrays",
+          "postProcessingMode": "bloom_grain_ssr",
+          "textureCompressionFormat": "ktx2_hero_4k",
+          "maxTextureAtlasPx": 4096
+        }
+      }
+    },
+    {
+      "zoneId": "zone_6a_lagoon_pavilion",
+      "usesBakedLightmaps": true,
+      "usesInstancedArchitectureMeshes": true,
+      "instancedPropExamples": [
+        "Corinthian colonnade flutes",
+        "Monumental urn pedestals",
+        "Keynote truss spots"
+      ],
+      "pointLightPool": [
+        {
+          "lightId": "zone_6a_lagoon_pavilion_pt_01",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_6a_lagoon_pavilion_pt_02",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_6a_lagoon_pavilion_pt_03",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_6a_lagoon_pavilion_pt_04",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_6a_lagoon_pavilion_pt_05",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_6a_lagoon_pavilion_pt_06",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        }
+      ],
+      "shadowCasterLights": [
+        {
+          "lightId": "zone_6a_lagoon_pavilion_key_light_01",
+          "type": "DirectionalLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "laptop",
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 110000
+        },
+        {
+          "lightId": "zone_6a_lagoon_pavilion_rim_spot_02",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 165000
+        }
+      ],
+      "closeUpInspectionRig": {
+        "maxCloseUpTriangles": 38000,
+        "freezeBackgroundShadowUpdates": true,
+        "maxCloseUpSpotLights": 1
+      },
+      "tiers": {
+        "mobile": {
+          "tier": "mobile",
+          "targetFps": 60,
+          "maxDpr": 1.5,
+          "maxVisibleTriangles": 72000,
+          "maxShadowPassTrianglesPerLight": 0,
+          "maxTrianglesPerSecond": 5000000,
+          "maxDrawCalls": 70,
+          "maxActivePointLights": 2,
+          "activeShadowSpotOrDirLights": 0,
+          "shadowMapResolutionPx": 0,
+          "fogMode": "fog_exp2_2d_planes",
+          "postProcessingMode": "tonemap_only",
+          "textureCompressionFormat": "basis_ktx2_1k",
+          "maxTextureAtlasPx": 1024
+        },
+        "laptop": {
+          "tier": "laptop",
+          "targetFps": 60,
+          "maxDpr": 1.75,
+          "maxVisibleTriangles": 175000,
+          "maxShadowPassTrianglesPerLight": 110000,
+          "maxTrianglesPerSecond": 18000000,
+          "maxDrawCalls": 132,
+          "maxActivePointLights": 4,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 1024,
+          "fogMode": "fog_exp2_simplex_drift",
+          "postProcessingMode": "merged_bloom_vignette",
+          "textureCompressionFormat": "ktx2_webp_2k",
+          "maxTextureAtlasPx": 2048
+        },
+        "ultra": {
+          "tier": "ultra",
+          "targetFps": 60,
+          "maxDpr": 2,
+          "maxVisibleTriangles": 380000,
+          "maxShadowPassTrianglesPerLight": 165000,
+          "maxTrianglesPerSecond": 45000000,
+          "maxDrawCalls": 228,
+          "maxActivePointLights": 6,
+          "activeShadowSpotOrDirLights": 2,
+          "shadowMapResolutionPx": 2048,
+          "fogMode": "multi_layer_depth_godrays",
+          "postProcessingMode": "bloom_grain_ssr",
+          "textureCompressionFormat": "ktx2_hero_4k",
+          "maxTextureAtlasPx": 4096
+        }
+      }
+    },
+    {
+      "zoneId": "zone_6b_whispering_rotunda",
+      "usesBakedLightmaps": true,
+      "usesInstancedArchitectureMeshes": true,
+      "instancedPropExamples": [
+        "Octagonal coffered dome rosettes",
+        "Weeping-maiden colonnade plinths"
+      ],
+      "pointLightPool": [
+        {
+          "lightId": "zone_6b_whispering_rotunda_pt_01",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_6b_whispering_rotunda_pt_02",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_6b_whispering_rotunda_pt_03",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_6b_whispering_rotunda_pt_04",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_6b_whispering_rotunda_pt_05",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_6b_whispering_rotunda_pt_06",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        }
+      ],
+      "shadowCasterLights": [
+        {
+          "lightId": "zone_6b_whispering_rotunda_key_light_01",
+          "type": "DirectionalLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "laptop",
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 110000
+        },
+        {
+          "lightId": "zone_6b_whispering_rotunda_rim_spot_02",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 165000
+        }
+      ],
+      "closeUpInspectionRig": {
+        "maxCloseUpTriangles": 38000,
+        "freezeBackgroundShadowUpdates": true,
+        "maxCloseUpSpotLights": 1
+      },
+      "tiers": {
+        "mobile": {
+          "tier": "mobile",
+          "targetFps": 60,
+          "maxDpr": 1.5,
+          "maxVisibleTriangles": 72000,
+          "maxShadowPassTrianglesPerLight": 0,
+          "maxTrianglesPerSecond": 5000000,
+          "maxDrawCalls": 70,
+          "maxActivePointLights": 2,
+          "activeShadowSpotOrDirLights": 0,
+          "shadowMapResolutionPx": 0,
+          "fogMode": "fog_exp2_2d_planes",
+          "postProcessingMode": "tonemap_only",
+          "textureCompressionFormat": "basis_ktx2_1k",
+          "maxTextureAtlasPx": 1024
+        },
+        "laptop": {
+          "tier": "laptop",
+          "targetFps": 60,
+          "maxDpr": 1.75,
+          "maxVisibleTriangles": 175000,
+          "maxShadowPassTrianglesPerLight": 110000,
+          "maxTrianglesPerSecond": 18000000,
+          "maxDrawCalls": 132,
+          "maxActivePointLights": 4,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 1024,
+          "fogMode": "fog_exp2_simplex_drift",
+          "postProcessingMode": "merged_bloom_vignette",
+          "textureCompressionFormat": "ktx2_webp_2k",
+          "maxTextureAtlasPx": 2048
+        },
+        "ultra": {
+          "tier": "ultra",
+          "targetFps": 60,
+          "maxDpr": 2,
+          "maxVisibleTriangles": 380000,
+          "maxShadowPassTrianglesPerLight": 165000,
+          "maxTrianglesPerSecond": 45000000,
+          "maxDrawCalls": 228,
+          "maxActivePointLights": 6,
+          "activeShadowSpotOrDirLights": 2,
+          "shadowMapResolutionPx": 2048,
+          "fogMode": "multi_layer_depth_godrays",
+          "postProcessingMode": "bloom_grain_ssr",
+          "textureCompressionFormat": "ktx2_hero_4k",
+          "maxTextureAtlasPx": 4096
+        }
+      }
+    },
+    {
+      "zoneId": "zone_6c_sub_plinth_chamber",
+      "usesBakedLightmaps": true,
+      "usesInstancedArchitectureMeshes": true,
+      "instancedPropExamples": [
+        "1915 ceramic transformer bushings",
+        "Cast-iron conduit elbows"
+      ],
+      "pointLightPool": [
+        {
+          "lightId": "zone_6c_sub_plinth_chamber_pt_01",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_6c_sub_plinth_chamber_pt_02",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_6c_sub_plinth_chamber_pt_03",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_6c_sub_plinth_chamber_pt_04",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_6c_sub_plinth_chamber_pt_05",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        }
+      ],
+      "shadowCasterLights": [
+        {
+          "lightId": "zone_6c_sub_plinth_chamber_key_spot_01",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "laptop",
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 65000
+        }
+      ],
+      "closeUpInspectionRig": {
+        "maxCloseUpTriangles": 38000,
+        "freezeBackgroundShadowUpdates": true,
+        "maxCloseUpSpotLights": 1
+      },
+      "tiers": {
+        "mobile": {
+          "tier": "mobile",
+          "targetFps": 60,
+          "maxDpr": 1.5,
+          "maxVisibleTriangles": 48000,
+          "maxShadowPassTrianglesPerLight": 0,
+          "maxTrianglesPerSecond": 5000000,
+          "maxDrawCalls": 48,
+          "maxActivePointLights": 2,
+          "activeShadowSpotOrDirLights": 0,
+          "shadowMapResolutionPx": 0,
+          "fogMode": "fog_exp2_2d_planes",
+          "postProcessingMode": "tonemap_only",
+          "textureCompressionFormat": "basis_ktx2_1k",
+          "maxTextureAtlasPx": 1024
+        },
+        "laptop": {
+          "tier": "laptop",
+          "targetFps": 60,
+          "maxDpr": 1.75,
+          "maxVisibleTriangles": 115000,
+          "maxShadowPassTrianglesPerLight": 65000,
+          "maxTrianglesPerSecond": 18000000,
+          "maxDrawCalls": 92,
+          "maxActivePointLights": 3,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 1024,
+          "fogMode": "fog_exp2_simplex_drift",
+          "postProcessingMode": "merged_bloom_vignette",
+          "textureCompressionFormat": "ktx2_webp_2k",
+          "maxTextureAtlasPx": 2048
+        },
+        "ultra": {
+          "tier": "ultra",
+          "targetFps": 60,
+          "maxDpr": 2,
+          "maxVisibleTriangles": 240000,
+          "maxShadowPassTrianglesPerLight": 105000,
+          "maxTrianglesPerSecond": 45000000,
+          "maxDrawCalls": 155,
+          "maxActivePointLights": 5,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 2048,
+          "fogMode": "multi_layer_depth_godrays",
+          "postProcessingMode": "bloom_grain_ssr",
+          "textureCompressionFormat": "ktx2_hero_4k",
+          "maxTextureAtlasPx": 4096
+        }
+      }
+    },
+    {
+      "zoneId": "zone_7a_alcatraz_powerhouse",
+      "usesBakedLightmaps": true,
+      "usesInstancedArchitectureMeshes": true,
+      "instancedPropExamples": [
+        "Industrial brick window bays",
+        "Steam manifold flanges",
+        "Switchgear gauges"
+      ],
+      "pointLightPool": [
+        {
+          "lightId": "zone_7a_alcatraz_powerhouse_pt_01",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_7a_alcatraz_powerhouse_pt_02",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_7a_alcatraz_powerhouse_pt_03",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_7a_alcatraz_powerhouse_pt_04",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_7a_alcatraz_powerhouse_pt_05",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_7a_alcatraz_powerhouse_pt_06",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        }
+      ],
+      "shadowCasterLights": [
+        {
+          "lightId": "zone_7a_alcatraz_powerhouse_key_light_01",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "laptop",
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 95000
+        },
+        {
+          "lightId": "zone_7a_alcatraz_powerhouse_rim_spot_02",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 135000
+        }
+      ],
+      "closeUpInspectionRig": {
+        "maxCloseUpTriangles": 38000,
+        "freezeBackgroundShadowUpdates": true,
+        "maxCloseUpSpotLights": 1
+      },
+      "tiers": {
+        "mobile": {
+          "tier": "mobile",
+          "targetFps": 60,
+          "maxDpr": 1.5,
+          "maxVisibleTriangles": 65000,
+          "maxShadowPassTrianglesPerLight": 0,
+          "maxTrianglesPerSecond": 5000000,
+          "maxDrawCalls": 64,
+          "maxActivePointLights": 2,
+          "activeShadowSpotOrDirLights": 0,
+          "shadowMapResolutionPx": 0,
+          "fogMode": "fog_exp2_2d_planes",
+          "postProcessingMode": "tonemap_only",
+          "textureCompressionFormat": "basis_ktx2_1k",
+          "maxTextureAtlasPx": 1024
+        },
+        "laptop": {
+          "tier": "laptop",
+          "targetFps": 60,
+          "maxDpr": 1.75,
+          "maxVisibleTriangles": 155000,
+          "maxShadowPassTrianglesPerLight": 95000,
+          "maxTrianglesPerSecond": 18000000,
+          "maxDrawCalls": 120,
+          "maxActivePointLights": 4,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 1024,
+          "fogMode": "fog_exp2_simplex_drift",
+          "postProcessingMode": "merged_bloom_vignette",
+          "textureCompressionFormat": "ktx2_webp_2k",
+          "maxTextureAtlasPx": 2048
+        },
+        "ultra": {
+          "tier": "ultra",
+          "targetFps": 60,
+          "maxDpr": 2,
+          "maxVisibleTriangles": 330000,
+          "maxShadowPassTrianglesPerLight": 135000,
+          "maxTrianglesPerSecond": 45000000,
+          "maxDrawCalls": 205,
+          "maxActivePointLights": 6,
+          "activeShadowSpotOrDirLights": 2,
+          "shadowMapResolutionPx": 2048,
+          "fogMode": "multi_layer_depth_godrays",
+          "postProcessingMode": "bloom_grain_ssr",
+          "textureCompressionFormat": "ktx2_hero_4k",
+          "maxTextureAtlasPx": 4096
+        }
+      }
+    },
+    {
+      "zoneId": "zone_7b_cellhouse_broadway",
+      "usesBakedLightmaps": true,
+      "usesInstancedArchitectureMeshes": true,
+      "instancedPropExamples": [
+        "Three-tier steel cell bars",
+        "Concrete catwalk brackets"
+      ],
+      "pointLightPool": [
+        {
+          "lightId": "zone_7b_cellhouse_broadway_pt_01",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_7b_cellhouse_broadway_pt_02",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_7b_cellhouse_broadway_pt_03",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_7b_cellhouse_broadway_pt_04",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_7b_cellhouse_broadway_pt_05",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_7b_cellhouse_broadway_pt_06",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        }
+      ],
+      "shadowCasterLights": [
+        {
+          "lightId": "zone_7b_cellhouse_broadway_key_light_01",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "laptop",
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 95000
+        },
+        {
+          "lightId": "zone_7b_cellhouse_broadway_rim_spot_02",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 135000
+        }
+      ],
+      "closeUpInspectionRig": {
+        "maxCloseUpTriangles": 38000,
+        "freezeBackgroundShadowUpdates": true,
+        "maxCloseUpSpotLights": 1
+      },
+      "tiers": {
+        "mobile": {
+          "tier": "mobile",
+          "targetFps": 60,
+          "maxDpr": 1.5,
+          "maxVisibleTriangles": 65000,
+          "maxShadowPassTrianglesPerLight": 0,
+          "maxTrianglesPerSecond": 5000000,
+          "maxDrawCalls": 64,
+          "maxActivePointLights": 2,
+          "activeShadowSpotOrDirLights": 0,
+          "shadowMapResolutionPx": 0,
+          "fogMode": "fog_exp2_2d_planes",
+          "postProcessingMode": "tonemap_only",
+          "textureCompressionFormat": "basis_ktx2_1k",
+          "maxTextureAtlasPx": 1024
+        },
+        "laptop": {
+          "tier": "laptop",
+          "targetFps": 60,
+          "maxDpr": 1.75,
+          "maxVisibleTriangles": 155000,
+          "maxShadowPassTrianglesPerLight": 95000,
+          "maxTrianglesPerSecond": 18000000,
+          "maxDrawCalls": 120,
+          "maxActivePointLights": 4,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 1024,
+          "fogMode": "fog_exp2_simplex_drift",
+          "postProcessingMode": "merged_bloom_vignette",
+          "textureCompressionFormat": "ktx2_webp_2k",
+          "maxTextureAtlasPx": 2048
+        },
+        "ultra": {
+          "tier": "ultra",
+          "targetFps": 60,
+          "maxDpr": 2,
+          "maxVisibleTriangles": 330000,
+          "maxShadowPassTrianglesPerLight": 135000,
+          "maxTrianglesPerSecond": 45000000,
+          "maxDrawCalls": 205,
+          "maxActivePointLights": 6,
+          "activeShadowSpotOrDirLights": 2,
+          "shadowMapResolutionPx": 2048,
+          "fogMode": "multi_layer_depth_godrays",
+          "postProcessingMode": "bloom_grain_ssr",
+          "textureCompressionFormat": "ktx2_hero_4k",
+          "maxTextureAtlasPx": 4096
+        }
+      }
+    },
+    {
+      "zoneId": "zone_7c_brick_citadel_vault",
+      "usesBakedLightmaps": true,
+      "usesInstancedArchitectureMeshes": true,
+      "instancedPropExamples": [
+        "1859 Citadel casemate brick arches",
+        "Iron gunport shutters",
+        "Cistern piers"
+      ],
+      "pointLightPool": [
+        {
+          "lightId": "zone_7c_brick_citadel_vault_pt_01",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_7c_brick_citadel_vault_pt_02",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_7c_brick_citadel_vault_pt_03",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_7c_brick_citadel_vault_pt_04",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_7c_brick_citadel_vault_pt_05",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        },
+        {
+          "lightId": "zone_7c_brick_citadel_vault_pt_06",
+          "type": "PointLight",
+          "castShadow": false,
+          "maxDistanceMeters": 5.5,
+          "decay": 2,
+          "usesEmissiveHaloSprite": true
+        }
+      ],
+      "shadowCasterLights": [
+        {
+          "lightId": "zone_7c_brick_citadel_vault_key_light_01",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "laptop",
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 95000
+        },
+        {
+          "lightId": "zone_7c_brick_citadel_vault_rim_spot_02",
+          "type": "SpotLight",
+          "castShadow": true,
+          "enabledOnTiers": [
+            "ultra"
+          ],
+          "shadowFilter": "PCFSoft",
+          "estimatedShadowFrustumTriangles": 135000
+        }
+      ],
+      "closeUpInspectionRig": {
+        "maxCloseUpTriangles": 38000,
+        "freezeBackgroundShadowUpdates": true,
+        "maxCloseUpSpotLights": 1
+      },
+      "tiers": {
+        "mobile": {
+          "tier": "mobile",
+          "targetFps": 60,
+          "maxDpr": 1.5,
+          "maxVisibleTriangles": 65000,
+          "maxShadowPassTrianglesPerLight": 0,
+          "maxTrianglesPerSecond": 5000000,
+          "maxDrawCalls": 64,
+          "maxActivePointLights": 2,
+          "activeShadowSpotOrDirLights": 0,
+          "shadowMapResolutionPx": 0,
+          "fogMode": "fog_exp2_2d_planes",
+          "postProcessingMode": "tonemap_only",
+          "textureCompressionFormat": "basis_ktx2_1k",
+          "maxTextureAtlasPx": 1024
+        },
+        "laptop": {
+          "tier": "laptop",
+          "targetFps": 60,
+          "maxDpr": 1.75,
+          "maxVisibleTriangles": 155000,
+          "maxShadowPassTrianglesPerLight": 95000,
+          "maxTrianglesPerSecond": 18000000,
+          "maxDrawCalls": 120,
+          "maxActivePointLights": 4,
+          "activeShadowSpotOrDirLights": 1,
+          "shadowMapResolutionPx": 1024,
+          "fogMode": "fog_exp2_simplex_drift",
+          "postProcessingMode": "merged_bloom_vignette",
+          "textureCompressionFormat": "ktx2_webp_2k",
+          "maxTextureAtlasPx": 2048
+        },
+        "ultra": {
+          "tier": "ultra",
+          "targetFps": 60,
+          "maxDpr": 2,
+          "maxVisibleTriangles": 330000,
+          "maxShadowPassTrianglesPerLight": 135000,
+          "maxTrianglesPerSecond": 45000000,
+          "maxDrawCalls": 205,
+          "maxActivePointLights": 6,
+          "activeShadowSpotOrDirLights": 2,
+          "shadowMapResolutionPx": 2048,
+          "fogMode": "multi_layer_depth_godrays",
+          "postProcessingMode": "bloom_grain_ssr",
+          "textureCompressionFormat": "ktx2_hero_4k",
+          "maxTextureAtlasPx": 4096
+        }
+      }
+    }
+  ]
+}

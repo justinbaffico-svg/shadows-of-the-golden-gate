@@ -1,0 +1,586 @@
+/* Puzzle 04 — 1907 Edison bipolar dynamo paralleling board. Scoped under `.p04`. */
+
+.p04 .tk-board__face {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 17cqw minmax(0, 1fr);
+  gap: 1.4cqw;
+  padding: 2.4cqw 2.6cqw 1.6cqw;
+}
+
+/* ------------------------------------------------------ Dynamo sides */
+
+.p04-side {
+  min-height: 0;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: 1cqw;
+}
+
+.p04-side__top {
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1.2cqw;
+  align-items: center;
+}
+
+/* Machines stand on the outside, their meters next to the paralleling switch. */
+.p04-side--a .p04-dynamo {
+  order: -1;
+}
+
+.p04-meter {
+  display: grid;
+  justify-items: center;
+  gap: 0.7cqw;
+}
+
+.p04-meter__row {
+  display: flex;
+  align-items: center;
+  gap: 1cqw;
+}
+
+.p04-dynamo {
+  position: relative;
+  justify-self: center;
+  width: 100%;
+  max-width: 21cqw;
+}
+
+.p04-dynamo__art {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  filter: drop-shadow(0 4px 4px rgba(40, 30, 20, 0.5));
+}
+
+.p04-dyn__bed {
+  fill: #5a3521;
+  stroke: #26130a;
+  stroke-width: 0.8;
+}
+
+.p04-dyn__iron {
+  fill: #3d4349;
+  stroke: #15181b;
+  stroke-width: 1;
+}
+
+.p04-dyn__coil {
+  fill: #23382b;
+  stroke: #0e1a12;
+  stroke-width: 0.8;
+}
+
+.p04-dyn__turn {
+  stroke: #4c6b55;
+  stroke-width: 0.9;
+  opacity: 0.75;
+}
+
+.p04-dyn__coil-glint {
+  fill: #a9c9b0;
+  opacity: 0.28;
+}
+
+.p04-dyn__band {
+  fill: #c9a14a;
+  stroke: #5f4516;
+  stroke-width: 0.6;
+}
+
+.p04-dyn__bore {
+  fill: #14110e;
+}
+
+.p04-dyn__armature {
+  fill: #a9602f;
+  stroke: #4f2710;
+  stroke-width: 1;
+}
+
+.p04-dyn__slot {
+  stroke: #4f2710;
+  stroke-width: 1.3;
+}
+
+.p04-dyn__commutator {
+  fill: #e3a066;
+  stroke: #6f3515;
+  stroke-width: 0.8;
+}
+
+.p04-dyn__mica {
+  stroke: #5a2c12;
+  stroke-width: 0.8;
+}
+
+.p04-dyn__shaft {
+  fill: #c9ced3;
+  stroke: #3a3f45;
+  stroke-width: 0.7;
+}
+
+.p04-dyn__key {
+  fill: #2a2e33;
+}
+
+.p04-dyn__rocker {
+  transition: transform 150ms cubic-bezier(0.3, 1.5, 0.5, 1);
+}
+
+.p04-dyn__rocker-arm {
+  fill: none;
+  stroke: #b08a35;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+}
+
+.p04 rect.p04-dyn__rocker-arm {
+  fill: #b08a35;
+  stroke: #5f4516;
+  stroke-width: 0.5;
+}
+
+.p04-dyn__carbon {
+  fill: #1b1b1d;
+  stroke: #000000;
+  stroke-width: 0.5;
+}
+
+.p04-dyn__sparks path {
+  fill: #dff1ff;
+  filter: drop-shadow(0 0 1.6px #7fc4ff);
+  animation: p04-spark 110ms steps(2, jump-none) infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.p04-dyn__sparks path:nth-child(2) {
+  animation-delay: 55ms;
+}
+
+.p04-dyn__sparks.is-heavy path {
+  fill: #ffffff;
+  filter: drop-shadow(0 0 3px #9fd4ff) drop-shadow(0 0 5px #5aa8ff);
+  animation-name: p04-spark-heavy;
+}
+
+@keyframes p04-spark {
+  0% {
+    opacity: 0.25;
+    transform: scale(0.7);
+  }
+  100% {
+    opacity: 0.9;
+    transform: scale(1.1) rotate(25deg);
+  }
+}
+
+@keyframes p04-spark-heavy {
+  0% {
+    opacity: 0.5;
+    transform: scale(1.3) rotate(-20deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(2.3) rotate(35deg);
+  }
+}
+
+/* The empty brush holder on Dynamo B. */
+.p04-seat {
+  position: absolute;
+  left: 50%;
+  top: 73.2%;
+  width: 8.6cqw;
+  min-width: 48px;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+.p04-seat svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.6));
+}
+
+.p04-seat__ring {
+  fill: rgba(245, 240, 227, 0.92);
+  stroke: #b3321f;
+  stroke-width: 2;
+  stroke-dasharray: 5 3;
+  animation: p04-seat-ring 1.4s linear infinite;
+  transform-origin: 20px 20px;
+}
+
+@keyframes p04-seat-ring {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.p04-seat__carbon {
+  fill: #1b1b1d;
+  stroke: #000000;
+  stroke-width: 0.6;
+}
+
+.p04-seat__pigtail {
+  stroke: #c2733f;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  fill: none;
+}
+
+/* ------------------------------------------------------------- Trims */
+
+.p04-trims {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  justify-items: center;
+  gap: 0.6cqw;
+}
+
+.p04-trim {
+  display: grid;
+  justify-items: center;
+  gap: 0.5cqw;
+}
+
+.p04-trim__label {
+  font-family: var(--hud-font-display, Georgia, serif);
+  font-size: 0.74em;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #3a2c1a;
+}
+
+.p04-knob {
+  width: 9.6cqw;
+  min-width: 48px;
+  aspect-ratio: 1;
+}
+
+.p04-knob::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.p04-knob .tk-knob__turn {
+  position: relative;
+  z-index: 2;
+}
+
+.p04-knob-art {
+  width: 100%;
+  height: 100%;
+  display: block;
+  filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.55));
+}
+
+.p04-knob-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Governor: a brass handwheel on a dark iron bonnet. */
+.p04-knob--governor::before {
+  inset: 22%;
+  background: radial-gradient(circle at 35% 30%, #6c727a, #2a2e33 70%);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+.p04-wheel__rim {
+  fill: none;
+  stroke: #b8902f;
+  stroke-width: 5.5;
+}
+
+.p04-wheel__rim-glint {
+  fill: none;
+  stroke: #f6e2a4;
+  stroke-width: 1.3;
+  stroke-dasharray: 34 117;
+  stroke-dashoffset: 52;
+  opacity: 0.85;
+}
+
+.p04-wheel__spoke {
+  fill: #c9a14a;
+  stroke: #5f4516;
+  stroke-width: 0.5;
+}
+
+.p04-wheel__hub {
+  fill: #d8b55e;
+  stroke: #5f4516;
+  stroke-width: 0.8;
+}
+
+.p04-wheel__nut {
+  fill: #5f4516;
+}
+
+.p04-wheel__index {
+  fill: #b3321f;
+  stroke: #4a0f08;
+  stroke-width: 0.6;
+}
+
+/* Field rheostat: a slate disc of brass studs under a bakelite wiper arm. */
+.p04-knob--field::before {
+  background:
+    radial-gradient(circle at 35% 28%, rgba(255, 255, 255, 0.14), transparent 55%),
+    radial-gradient(circle, #353d44 0 62%, #1b2025 100%);
+  box-shadow:
+    inset 0 0 0 0.35cqw #a8842f,
+    0 2px 4px rgba(0, 0, 0, 0.55);
+}
+
+.p04-stud {
+  fill: #c9a14a;
+  stroke: #4a3510;
+  stroke-width: 0.4;
+}
+
+.p04-stud.is-live {
+  fill: #fff0b8;
+  filter: drop-shadow(0 0 1.5px #ffd36e);
+}
+
+.p04-arm__blade {
+  fill: #cf7d45;
+  stroke: #5f2c10;
+  stroke-width: 0.6;
+}
+
+.p04-arm__shoe {
+  fill: #f0c99a;
+  stroke: #5f2c10;
+  stroke-width: 0.5;
+}
+
+.p04-arm__knob {
+  fill: #1d1410;
+  stroke: #000000;
+  stroke-width: 0.6;
+}
+
+.p04-arm__knob-top {
+  fill: #3a2a22;
+}
+
+.p04-arm__glint {
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 1.2;
+  stroke-linecap: round;
+  opacity: 0.6;
+}
+
+/* Brush rocker: an iron lever over an engraved brass quadrant. */
+.p04-knob--brush::before {
+  background:
+    repeating-linear-gradient(100deg, rgba(255, 255, 255, 0.07) 0 1px, transparent 1px 3px),
+    radial-gradient(circle at 35% 28%, #f6e2a4, #c9a14a 55%, #7d5c1f);
+  box-shadow:
+    inset 0 -2px 3px rgba(0, 0, 0, 0.35),
+    0 2px 4px rgba(0, 0, 0, 0.55);
+}
+
+.p04-tick {
+  stroke: #3b2a0c;
+  stroke-width: 0.9;
+  stroke-linecap: round;
+}
+
+.p04-rocker__lever {
+  fill: #4a4f55;
+  stroke: #15181b;
+  stroke-width: 0.6;
+}
+
+.p04-rocker__grip {
+  fill: #6b3420;
+  stroke: #26130a;
+  stroke-width: 0.6;
+}
+
+.p04-rocker__yoke {
+  fill: #5a6067;
+  stroke: #15181b;
+  stroke-width: 0.5;
+}
+
+.p04-rocker__carbon {
+  fill: #1b1b1d;
+  stroke: #000000;
+  stroke-width: 0.5;
+}
+
+/* ------------------------------------------------- Paralleling column */
+
+.p04-centre {
+  min-height: 0;
+  display: grid;
+  align-content: space-evenly;
+  justify-items: center;
+  gap: 0.6cqw;
+  padding: 1cqw 0.4cqw;
+  border-radius: 4px;
+  background: linear-gradient(180deg, rgba(60, 50, 40, 0.1), rgba(60, 50, 40, 0.2));
+  box-shadow:
+    inset 0 0 0 1px rgba(60, 50, 40, 0.35),
+    inset 0 2px 5px rgba(60, 50, 40, 0.25);
+}
+
+.p04-centre__plate {
+  font-size: 0.72em;
+  letter-spacing: 0.08em;
+}
+
+.p04-arcade,
+.p04-ready {
+  display: grid;
+  justify-items: center;
+  gap: 0.5cqw;
+}
+
+.p04-arcade__lamps {
+  display: flex;
+  gap: 1.1cqw;
+}
+
+.p04-arcade__label,
+.p04-ready__label {
+  font-family: var(--hud-font-display, Georgia, serif);
+  font-size: 0.68em;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-align: center;
+  color: #3a2c1a;
+}
+
+.p04-arcade.is-surge .p04-arcade__label {
+  color: #a3220f;
+  font-weight: 700;
+}
+
+.p04-parallel {
+  width: 10.4cqw;
+  min-width: 58px;
+  aspect-ratio: 80 / 104;
+}
+
+.p04-parallel__art {
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: visible;
+  filter: drop-shadow(0 3px 4px rgba(40, 30, 20, 0.55));
+}
+
+.p04-parallel__base {
+  fill: #2f373d;
+  stroke: #12161a;
+  stroke-width: 1;
+}
+
+.p04-parallel__base-glint {
+  fill: #ffffff;
+  opacity: 0.12;
+}
+
+.p04-parallel__jaw rect {
+  fill: #c2733f;
+  stroke: #5f2c10;
+  stroke-width: 0.8;
+}
+
+.p04-parallel__hinge {
+  fill: #b5662f;
+  stroke: #5f2c10;
+  stroke-width: 0.9;
+}
+
+.p04-parallel__pin {
+  fill: #2a1206;
+}
+
+.p04-parallel__blade {
+  transform-origin: 40px 82px;
+  transform: translateY(3px) scaleY(0.32) scaleX(1.12);
+  transition: transform 210ms cubic-bezier(0.5, 0, 0.3, 1.5);
+}
+
+.p04-parallel.is-closed .p04-parallel__blade {
+  transform: scaleY(1);
+}
+
+.p04-parallel.is-kick .p04-parallel__blade {
+  animation: p04-kick 620ms cubic-bezier(0.4, 0, 0.3, 1) both;
+}
+
+@keyframes p04-kick {
+  0% {
+    transform: translateY(3px) scaleY(0.32) scaleX(1.12);
+  }
+  26% {
+    transform: scaleY(1);
+  }
+  38% {
+    transform: translateX(-1.5px) scaleY(0.96);
+  }
+  46% {
+    transform: translateX(1.5px) scaleY(1);
+  }
+  100% {
+    transform: translateY(3px) scaleY(0.32) scaleX(1.12);
+  }
+}
+
+.p04-parallel__copper {
+  fill: #cf7d45;
+  stroke: #5f2c10;
+  stroke-width: 0.8;
+}
+
+.p04-parallel__bridge {
+  fill: #b5662f;
+  stroke: #5f2c10;
+  stroke-width: 0.7;
+}
+
+.p04-parallel__grip {
+  fill: #5c2a17;
+  stroke: #26100a;
+  stroke-width: 0.8;
+}
+
+.p04-parallel:hover:not(:disabled) .p04-parallel__grip {
+  fill: #7a3a20;
+}
+
+.p04-parallel__grip-glint {
+  fill: #e0a078;
+  opacity: 0.55;
+}
+
+.p04-centre__tag {
+  font-size: 0.76em;
+  transform: rotate(-2deg);
+}

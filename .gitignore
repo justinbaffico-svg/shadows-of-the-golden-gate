@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Build & TypeScript outputs
+dist/
+release/
+.wrangler/
+*.tsbuildinfo
+
+# Local SQLite saves & runtime caches
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+data/saves/
+
+# Local TTS cache and audition artifacts
+public/assets/voices/generated/
+.tts-cache/
+/tmp/tts-pilot/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & coverage
+logs/
+*.log
+npm-debug.log*
+coverage/
+
+# OS & Editor metadata
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json

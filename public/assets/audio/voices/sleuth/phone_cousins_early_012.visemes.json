@@ -1,0 +1,148 @@
+{
+  "lineId": "phone_cousins_early_012",
+  "speakerId": "sleuth",
+  "ttsContentHash": "76023a99c9aecb9a8b9668c09ba3e9296d96791e54da96c18ce99a2c3d30218e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "8eabf7592e75ed17e48871eb19b8dd6e591dfe401569a014732da82a6794397d",
+    "listCostUsd": 0.0026645,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-12-14T17:03:10.319Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I'm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 219,
+      "word": "staring",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 649,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 772,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1079,
+      "word": "plug",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1325,
+      "word": "fuses,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1632,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1816,
+      "word": "vertical",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2307,
+      "word": "risers,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2675,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2859,
+      "word": "five",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "double-throw",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3780,
+      "word": "copper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4148,
+      "word": "knife",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4455,
+      "word": "switches",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4946,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5069,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5621,
+      "word": "House's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6051,
+      "word": "cellar,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6419,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6603,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6910,
+      "word": "overload",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7401,
+      "word": "blows",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7708,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7831,
+      "word": "fuse.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8117,
+      "mouthShape": "REST"
+    }
+  ]
+}

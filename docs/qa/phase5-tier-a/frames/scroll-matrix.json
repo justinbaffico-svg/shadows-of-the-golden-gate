@@ -1,0 +1,4322 @@
+[
+  {
+    "puzzleId": "puzzle_01_victorian_fuse_box",
+    "viewport": "laptop",
+    "frames": {
+      "plain": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "brass_panel": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "marble_switchboard": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "iron_plate": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "paper_table": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "crt_glass": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_02_substation_sheave_tensioner",
+    "viewport": "laptop",
+    "frames": {
+      "plain": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "brass_panel": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "marble_switchboard": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "iron_plate": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "paper_table": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "crt_glass": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_03_cable_car_bell_rhythm",
+    "viewport": "laptop",
+    "frames": {
+      "plain": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "brass_panel": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "marble_switchboard": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "iron_plate": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "paper_table": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "crt_glass": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_04_1907_edison_dynamo_balancer",
+    "viewport": "laptop",
+    "frames": {
+      "plain": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "brass_panel": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "marble_switchboard": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "iron_plate": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "paper_table": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "crt_glass": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_05_keynote_rgb_searchlight",
+    "viewport": "laptop",
+    "frames": {
+      "plain": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "brass_panel": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "marble_switchboard": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "iron_plate": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "paper_table": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "crt_glass": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_06_alcatraz_powerhouse_manifold",
+    "viewport": "laptop",
+    "frames": {
+      "plain": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "brass_panel": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "marble_switchboard": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "iron_plate": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "paper_table": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "crt_glass": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_07_presidio_wigwag_cipher",
+    "viewport": "laptop",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 543,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 543,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 543,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 543,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 543,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 543,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_08_foghorn_acoustic_rangefinder",
+    "viewport": "laptop",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 630,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 630,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 630,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 630,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 630,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 630,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_09_columbiad_cannon_sight",
+    "viewport": "laptop",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 247,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 247,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 247,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 247,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 247,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 247,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_10_powder_magazine_escape",
+    "viewport": "laptop",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 322,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 322,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 322,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 322,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 322,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 322,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_11_1907_camera_obscura_alignment",
+    "viewport": "laptop",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 511,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 511,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 511,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 511,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 511,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 511,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_12_whispering_rotunda_resonance",
+    "viewport": "laptop",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 431,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 431,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 431,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 431,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 431,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 431,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_13_assay_balance_triad_vault",
+    "viewport": "laptop",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 933,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 933,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 933,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 933,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 933,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 933,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_14_pier43_chowder_matcha_rush",
+    "viewport": "laptop",
+    "frames": {
+      "plain": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "brass_panel": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "marble_switchboard": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "iron_plate": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "paper_table": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "crt_glass": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_15_stained_glass_transom",
+    "viewport": "laptop",
+    "frames": {
+      "plain": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "brass_panel": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "marble_switchboard": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "iron_plate": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "paper_table": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "crt_glass": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_16_gas_sconce_dumbwaiter_passage",
+    "viewport": "laptop",
+    "frames": {
+      "plain": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "brass_panel": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "marble_switchboard": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "iron_plate": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "paper_table": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "crt_glass": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_17_sutro_tide_sluice_wheel",
+    "viewport": "laptop",
+    "frames": {
+      "plain": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "brass_panel": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "marble_switchboard": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "iron_plate": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "paper_table": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "crt_glass": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_18_hacked_golden_gate_oracle",
+    "viewport": "laptop",
+    "frames": {
+      "plain": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "brass_panel": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "marble_switchboard": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "iron_plate": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "paper_table": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "crt_glass": {
+        "stage": false,
+        "stageV": 0,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_19_ais_transponder_spoof_trace",
+    "viewport": "laptop",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 907,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 907,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 907,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 907,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 907,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 907,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_20_wayfarer_lidar_forensics",
+    "viewport": "laptop",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 411,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 411,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 411,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 411,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 411,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 411,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_21_clipper_ship_safe",
+    "viewport": "laptop",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 591,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 591,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 591,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 591,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 591,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 591,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_22_deepfake_foghorn_spectrogram",
+    "viewport": "laptop",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 793,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 793,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 793,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 793,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 793,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 793,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_23_pythia_tensor_firewall",
+    "viewport": "laptop",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 381,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 381,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 381,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 381,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 381,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 381,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_24_midnight_bay_radar_navigation",
+    "viewport": "laptop",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 686,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 686,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 686,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 686,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 686,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 686,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 1016,
+          "height": 696
+        },
+        "stageBox": {
+          "width": 1012,
+          "height": 567
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_01_victorian_fuse_box",
+    "viewport": "mobile",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_02_substation_sheave_tensioner",
+    "viewport": "mobile",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_03_cable_car_bell_rhythm",
+    "viewport": "mobile",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 517
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 517
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 517
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 517
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 517
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 517
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_04_1907_edison_dynamo_balancer",
+    "viewport": "mobile",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_05_keynote_rgb_searchlight",
+    "viewport": "mobile",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_06_alcatraz_powerhouse_manifold",
+    "viewport": "mobile",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_07_presidio_wigwag_cipher",
+    "viewport": "mobile",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 928,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 928,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 928,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 928,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 928,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 928,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_08_foghorn_acoustic_rangefinder",
+    "viewport": "mobile",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 1109,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 1109,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 1109,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 1109,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 1109,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 1109,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_09_columbiad_cannon_sight",
+    "viewport": "mobile",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 387,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 387,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 387,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 387,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 387,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 387,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_10_powder_magazine_escape",
+    "viewport": "mobile",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 515,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 537
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 515,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 537
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 515,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 537
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 515,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 537
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 515,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 537
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 515,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 537
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_11_1907_camera_obscura_alignment",
+    "viewport": "mobile",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 730,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 730,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 730,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 730,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 730,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 730,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_12_whispering_rotunda_resonance",
+    "viewport": "mobile",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 416,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 416,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 416,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 416,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 416,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 416,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_13_assay_balance_triad_vault",
+    "viewport": "mobile",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 1691,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 517
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 1691,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 517
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 1691,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 517
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 1691,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 517
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 1691,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 517
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 1691,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 517
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_14_pier43_chowder_matcha_rush",
+    "viewport": "mobile",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_15_stained_glass_transom",
+    "viewport": "mobile",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 306,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 306,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 306,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 306,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 306,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 306,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_16_gas_sconce_dumbwaiter_passage",
+    "viewport": "mobile",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_17_sutro_tide_sluice_wheel",
+    "viewport": "mobile",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_18_hacked_golden_gate_oracle",
+    "viewport": "mobile",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 0,
+        "stageH": 266,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_19_ais_transponder_spoof_trace",
+    "viewport": "mobile",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 1182,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 1182,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 1182,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 1182,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 1182,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 1182,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_20_wayfarer_lidar_forensics",
+    "viewport": "mobile",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 942,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 942,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 942,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 942,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 942,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 942,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_21_clipper_ship_safe",
+    "viewport": "mobile",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 590,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 590,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 590,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 590,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 590,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 590,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_22_deepfake_foghorn_spectrogram",
+    "viewport": "mobile",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 1210,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 517
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 1210,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 517
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 1210,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 517
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 1210,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 517
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 1210,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 517
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 1210,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 517
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_23_pythia_tensor_firewall",
+    "viewport": "mobile",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 742,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 742,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 742,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 742,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 742,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 742,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 536
+        }
+      }
+    }
+  },
+  {
+    "puzzleId": "puzzle_24_midnight_bay_radar_navigation",
+    "viewport": "mobile",
+    "frames": {
+      "plain": {
+        "stage": true,
+        "stageV": 650,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "brass_panel": {
+        "stage": true,
+        "stageV": 650,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "marble_switchboard": {
+        "stage": true,
+        "stageV": 650,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "iron_plate": {
+        "stage": true,
+        "stageV": 650,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "paper_table": {
+        "stage": true,
+        "stageV": 650,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      },
+      "crt_glass": {
+        "stage": true,
+        "stageV": 650,
+        "stageH": 0,
+        "chrome": false,
+        "panel": {
+          "width": 366,
+          "height": 768
+        },
+        "stageBox": {
+          "width": 362,
+          "height": 555
+        }
+      }
+    }
+  }
+]

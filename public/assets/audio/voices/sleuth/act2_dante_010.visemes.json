@@ -1,0 +1,128 @@
+{
+  "lineId": "act2_dante_010",
+  "speakerId": "sleuth",
+  "ttsContentHash": "ba8169b6c8333edcd941bac03fa2837656780bf52aefa2391a9b105236bf873e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "40ce6ebb0d4491f4bf62a7b75398919b4795ec86c53dc4b7f3cdce635bcfdc1f",
+    "listCostUsd": 0.00077225,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:58:08.336Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Looks",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 333,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 571,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 809,
+      "word": "cousin's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1286,
+      "word": "sourdough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1823,
+      "word": "chowder",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2240,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2419,
+      "word": "cold-brew",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2896,
+      "word": "counter",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3313,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3432,
+      "word": "getting",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3849,
+      "word": "slammed.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4266,
+      "word": "Need",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4504,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "extra",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4921,
+      "word": "pair",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5159,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5278,
+      "word": "hands",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5576,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5695,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5874,
+      "word": "line?",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6152,
+      "mouthShape": "REST"
+    }
+  ]
+}

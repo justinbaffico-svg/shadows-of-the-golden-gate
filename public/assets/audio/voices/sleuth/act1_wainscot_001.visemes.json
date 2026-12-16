@@ -1,0 +1,118 @@
+{
+  "lineId": "act1_wainscot_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "3a1a2da87e89184e61f90fe06bfb5837414ca6c639efc11651e9e854eb459b57",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "180e99a58cf121aa21ff472bf74ced6ae4c2aa8fb153b6648ab189d0b5133209",
+    "listCostUsd": 0.00138525,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:57:57.424Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 345,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 655,
+      "word": "Eastlake",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1151,
+      "word": "gasolier",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "sconces",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "flank",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "drafty",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "section",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "redwood",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4003,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "wainscoting—right",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5367,
+      "word": "beside",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "hidden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "servant",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6731,
+      "word": "dumbwaiter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7351,
+      "word": "flue.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7639,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "lineId": "phone_cousins_late_109",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "fe17b26a650690003f42cdbfe413aa1e5b3e968093edcbfa68f962433774f04d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "cc338512b9c7dc4886c55ccb31bbd51ea7c32a065f5959ec7781cea10f6afdf2",
+    "listCostUsd": 0.00225325,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:12:22.052Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Miraculously,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 779,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 965,
+      "word": "Gingerbread",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "survived",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "great",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "1906",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "earthquake",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "barely",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4871,
+      "word": "cracked",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "pane—only",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "burn",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "waterline",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7041,
+      "word": "during",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7413,
+      "word": "electrical",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8033,
+      "word": "renovations",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8715,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8839,
+      "word": "September",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9397,
+      "word": "7,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9521,
+      "word": "1907,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9769,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9955,
+      "word": "very",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10203,
+      "word": "morning",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10637,
+      "word": "after",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10947,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11133,
+      "word": "Vance",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 11443,
+      "word": "hid",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11629,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11815,
+      "word": "Sea-Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12311,
+      "word": "Ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12559,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12931,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13117,
+      "word": "arcade",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13489,
+      "word": "machines",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13985,
+      "word": "carted",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14357,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 14543,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14667,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14853,
+      "word": "Wharf!",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 15203,
+      "mouthShape": "REST"
+    }
+  ]
+}

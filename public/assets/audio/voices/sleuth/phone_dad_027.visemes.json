@@ -1,0 +1,163 @@
+{
+  "lineId": "phone_dad_027",
+  "speakerId": "sleuth",
+  "ttsContentHash": "0cccc9db3d93640ffec4ce302fefbd0374c7169cf1ca18b4ab713cc4084d442a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "faa05690732ef8ead2b33f07861fb9f0c4780130c97036c92cd75ea2ec90c4a7",
+    "listCostUsd": 0.0017195,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:12:34.698Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I've",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 276,
+      "word": "got",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 457,
+      "word": "it,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 577,
+      "word": "Dad!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 758,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 939,
+      "word": "hacked",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1300,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1541,
+      "word": "automaton",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2083,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2264,
+      "word": "running",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2685,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2805,
+      "word": "custom",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3166,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3527,
+      "word": "AI",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3647,
+      "word": "board",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3948,
+      "word": "loaded",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4309,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4550,
+      "word": "Eleanor's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5092,
+      "word": "voice—can",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5574,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5755,
+      "word": "subpoena",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6719,
+      "word": "Autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7321,
+      "word": "Cruiser",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7742,
+      "word": "WF-905-SF",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8163,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8404,
+      "word": "12:04",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8645,
+      "word": "AM?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8805,
+      "mouthShape": "REST"
+    }
+  ]
+}

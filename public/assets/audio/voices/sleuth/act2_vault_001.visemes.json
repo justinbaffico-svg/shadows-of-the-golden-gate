@@ -1,0 +1,148 @@
+{
+  "lineId": "act2_vault_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "b32bf1a4ef7723bd47f81db2d8f55c2fc95ecc583cc759a593de4fc08d6fe47b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d6166ad0a27e856144595f19a2b162109a43c92a31b71ac1a1284cec49f3e4b8",
+    "listCostUsd": 0.001527,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T06:59:31.048Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Twelve-foot",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 668,
+      "word": "cast-iron",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1174,
+      "word": "sheaves",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1617,
+      "word": "spinning",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2123,
+      "word": "inches",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2503,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2756,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2883,
+      "word": "live",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3136,
+      "word": "600-volt",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3579,
+      "word": "DC",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3706,
+      "word": "traction",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4212,
+      "word": "busbar—and",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4781,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4971,
+      "word": "bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5161,
+      "word": "tide",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5414,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5541,
+      "word": "lapping",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5984,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6300,
+      "word": "against",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6743,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6933,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7186,
+      "word": "pilings.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7629,
+      "word": "Better",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8009,
+      "word": "tread",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8325,
+      "word": "carefully.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8934,
+      "mouthShape": "REST"
+    }
+  ]
+}

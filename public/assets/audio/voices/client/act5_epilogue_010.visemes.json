@@ -1,0 +1,193 @@
+{
+  "lineId": "act5_epilogue_010",
+  "speakerId": "client",
+  "ttsContentHash": "de33ca96231347fc096b39037b0654f4862c02ff80098478245c00dc4f395fff",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "18bbe2aed329b66dacbc712544250ba43dd77271b833081d594212aa8cfa8756",
+    "listCostUsd": 0.002208,
+    "truePeakDbtp": -3,
+    "synthesizedAtIso": "2026-11-16T07:03:50.135Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Best",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 288,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 415,
+      "word": "all,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 605,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 795,
+      "word": "National",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1301,
+      "word": "Park",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1554,
+      "word": "Service",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1997,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2124,
+      "word": "opening",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2567,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2694,
+      "word": "permanent",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3263,
+      "word": "joint",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3579,
+      "word": "exhibit",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4022,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4402,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4655,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4971,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5161,
+      "word": "Alcatraz—honoring",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "both",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6426,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6869,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7185,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7754,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7944,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8134,
+      "word": "brilliant",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8703,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8956,
+      "word": "electrical",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9589,
+      "word": "engineer",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10095,
+      "word": "who",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10285,
+      "word": "outfoxed",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10791,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10918,
+      "word": "syndicate,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11487,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11677,
+      "word": "Vance!",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 12033,
+      "mouthShape": "REST"
+    }
+  ]
+}

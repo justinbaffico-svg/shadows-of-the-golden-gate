@@ -1,0 +1,21 @@
+{
+  "id": "A3",
+  "shots": [
+    {
+      "id": "act-card",
+      "kind": "CARD",
+      "syncLineIds": [],
+      "durationMs": 2500,
+      "text": "Act III \u2014 Ghosts of Point Lobos",
+      "style": "act",
+      "audioCue": "music_stem_04_fort_point_undertow"
+    }
+  ],
+  "handoff": {
+    "mode": "gameplay"
+  },
+  "trigger": {
+    "kind": "act",
+    "id": "act3_started"
+  }
+}

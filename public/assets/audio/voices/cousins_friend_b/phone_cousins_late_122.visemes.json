@@ -1,0 +1,243 @@
+{
+  "lineId": "phone_cousins_late_122",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "750ab6a53fa18b929144280ceb8986294b44f548db47a4fac8a44e1d25f59146",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ef0c734a7c807ba7d264d50951524c9ef05e88bc6296afc08113489f9f88e590",
+    "listCostUsd": 0.00214975,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:12:22.927Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Long",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 281,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 649,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1140,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1324,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1447,
+      "word": "federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1877,
+      "word": "prison,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2245,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2429,
+      "word": "U.S.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2552,
+      "word": "Army",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2798,
+      "word": "Corps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3228,
+      "word": "Engineers",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3780,
+      "word": "built",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4087,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4210,
+      "word": "three-story",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4824,
+      "word": "brick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5131,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5438,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5622,
+      "word": "fortress",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6113,
+      "word": "there",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6420,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6543,
+      "word": "1859—when",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7034,
+      "word": "they",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7280,
+      "word": "poured",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7648,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7832,
+      "word": "concrete",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8323,
+      "word": "'Broadway'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8937,
+      "word": "cellhouse",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9489,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9612,
+      "word": "1909,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9858,
+      "word": "they",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10104,
+      "word": "left",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10350,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10534,
+      "word": "entire",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10902,
+      "word": "lower",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11209,
+      "word": "brick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11516,
+      "word": "Citadel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11946,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12130,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12314,
+      "word": "tidal",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12621,
+      "word": "moat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12867,
+      "word": "intact",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13235,
+      "word": "underneath!",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 13889,
+      "mouthShape": "REST"
+    }
+  ]
+}

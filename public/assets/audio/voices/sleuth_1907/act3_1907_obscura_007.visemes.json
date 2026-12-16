@@ -1,0 +1,133 @@
+{
+  "lineId": "act3_1907_obscura_007",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "b196f90d1776b994495aa97def126ef717d7cb7411e4ff49d76e1786ca6cc919",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "4293af20bf33c3623189d45928448b9388218cfae8f223d170adb4289eaecb96",
+    "listCostUsd": 0.00095725,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T06:59:43.635Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Wait—glass",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 561,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 795,
+      "word": "shattered",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1321,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1555,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1672,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1847,
+      "word": "mezzanine!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2373,
+      "word": "Those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2665,
+      "word": "Barbary",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3074,
+      "word": "Ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3308,
+      "word": "men",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3483,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3658,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4009,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4184,
+      "word": "upper",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4476,
+      "word": "hall.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4710,
+      "word": "Back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4944,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5178,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5295,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5470,
+      "word": "Arcade",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5821,
+      "word": "Promenade—now!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6563,
+      "mouthShape": "REST"
+    }
+  ]
+}

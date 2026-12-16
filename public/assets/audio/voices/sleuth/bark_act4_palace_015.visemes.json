@@ -1,0 +1,153 @@
+{
+  "lineId": "bark_act4_palace_015",
+  "speakerId": "sleuth",
+  "ttsContentHash": "e0aa20eabb1f728c2ddc17a9b5fb82bdb3256380501d23488f24857a4e52f4b6",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b84aa23e58dad7b36e94f5d027627260ab8d8a95408a06b7586517f141d1644f",
+    "listCostUsd": 0.0017415,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:06:33.552Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Pure",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 281,
+      "word": "mechanical",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 895,
+      "word": "brilliance—four",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1754,
+      "word": "sympathetic",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2429,
+      "word": "steel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2736,
+      "word": "tuning",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3104,
+      "word": "forks",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3411,
+      "word": "coupled",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3841,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3964,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4087,
+      "word": "counterweighted",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5008,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5315,
+      "word": "pawl.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5561,
+      "word": "Only",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5807,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5991,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6298,
+      "word": "four-bounce",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6912,
+      "word": "rotunda",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7342,
+      "word": "chord",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7649,
+      "word": "could",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7956,
+      "word": "trip",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8202,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8386,
+      "word": "four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8632,
+      "word": "forks",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8939,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9062,
+      "word": "order.",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9409,
+      "mouthShape": "REST"
+    }
+  ]
+}

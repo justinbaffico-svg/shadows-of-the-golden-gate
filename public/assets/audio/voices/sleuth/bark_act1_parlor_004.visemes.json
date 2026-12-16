@@ -1,0 +1,133 @@
+{
+  "lineId": "bark_act1_parlor_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "02db4829541562257ad92115d1b19f281054bfcfcb0a8ab025f1c8a0041ccfba",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d8660c304a602b04060b1e2b28aeeb9a6ef658ef306fff5d15a2b826ac1016d0",
+    "listCostUsd": 0.00099275,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:06:07.686Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Now",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 217,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 460,
+      "word": "cellar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 825,
+      "word": "power",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1129,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1251,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1494,
+      "word": "on,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1616,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1738,
+      "word": "faint",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2042,
+      "word": "solenoid",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2528,
+      "word": "hums",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2771,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3136,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3318,
+      "word": "redwood",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3743,
+      "word": "paneling",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4229,
+      "word": "whenever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4715,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4837,
+      "word": "turn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5080,
+      "word": "these",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5384,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5688,
+      "word": "gasolier",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6174,
+      "word": "keys!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6457,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "lineId": "bark_act3_1907_cliff_004",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "c2985cebe17db820781f745ea3a8a50beaf203e877e82231af9d58a26e937c43",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "fb54944e8efd66026a1bf99c010b534f24a26ad8ddd6016bd160ba7a17a54a02",
+    "listCostUsd": 0.00097425,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:05:38.852Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Empty",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 348,
+      "word": "till",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 599,
+      "word": "drawers",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1037,
+      "word": "set",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1225,
+      "word": "open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1476,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1664,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1852,
+      "word": "renovation",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2478,
+      "word": "closure.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2916,
+      "word": "Let",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3104,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3417,
+      "word": "waterfront",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4043,
+      "word": "thieves",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4481,
+      "word": "waste",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4794,
+      "word": "ten",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4982,
+      "word": "minutes",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5420,
+      "word": "prying",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5796,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5921,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6109,
+      "word": "dining-room",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6735,
+      "word": "safe.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7026,
+      "mouthShape": "REST"
+    }
+  ]
+}

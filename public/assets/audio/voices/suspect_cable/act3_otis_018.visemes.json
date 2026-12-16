@@ -1,0 +1,253 @@
+{
+  "lineId": "act3_otis_018",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "1fa4bc2ea1291e20e2d47f216e6c428e939d62579891589b70039f8d473c6867",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b0e91aba2401462411a5a3f3ab8e5d3534324edcfb11385eb1dde0c82380ddb5",
+    "listCostUsd": 0.00211675,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:02:11.547Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Keep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 296,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 557,
+      "word": "circuit",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1014,
+      "word": "board",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1340,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1536,
+      "word": "evidence,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2058,
+      "word": "Nancy—and",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2580,
+      "word": "keep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2841,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3102,
+      "word": "Sea-Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3624,
+      "word": "Ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3885,
+      "word": "zipped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4277,
+      "word": "tight",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4603,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4734,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4995,
+      "word": "coat.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5256,
+      "word": "Mira's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5648,
+      "word": "throwing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6170,
+      "word": "some",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6431,
+      "word": "big",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6627,
+      "word": "flashy",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7019,
+      "word": "night",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7345,
+      "word": "keynote",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7802,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8128,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8324,
+      "word": "Palace",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8716,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8847,
+      "word": "Fine",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9108,
+      "word": "Arts",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9369,
+      "word": "rotunda,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9826,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10022,
+      "word": "if",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10153,
+      "word": "she",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10349,
+      "word": "realizes",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10871,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11067,
+      "word": "beat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11328,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11524,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11655,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11851,
+      "word": "ring,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12112,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12308,
+      "word": "fog's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 12634,
+      "word": "gonna",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12960,
+      "word": "get",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13156,
+      "word": "mighty",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13548,
+      "word": "crowded.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14045,
+      "mouthShape": "REST"
+    }
+  ]
+}

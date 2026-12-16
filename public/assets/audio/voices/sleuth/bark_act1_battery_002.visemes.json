@@ -1,0 +1,163 @@
+{
+  "lineId": "bark_act1_battery_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "fb4dc8b2152df4e82070a3d9d599b659c69e3d602bdac88be3bc042b36374a63",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0b86192c3e43ae805493d7589a39ed03855ed4c254448404d066995ce1fc21f1",
+    "listCostUsd": 0.0013955,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:04:01.242Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Listen",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 419,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 547,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 803,
+      "word": "deep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1059,
+      "word": "B-flat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1379,
+      "word": "boom",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1635,
+      "word": "echoing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2082,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2274,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2466,
+      "word": "bridge's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2977,
+      "word": "south",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3297,
+      "word": "tower,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3617,
+      "word": "answered",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4128,
+      "word": "seconds",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4575,
+      "word": "later",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4895,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5023,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5215,
+      "word": "higher",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5599,
+      "word": "mid-span",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6046,
+      "word": "double",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6430,
+      "word": "blast.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6750,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6942,
+      "word": "whole",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7262,
+      "word": "strait",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7646,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7774,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7902,
+      "word": "acoustic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8413,
+      "word": "map.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8645,
+      "mouthShape": "REST"
+    }
+  ]
+}

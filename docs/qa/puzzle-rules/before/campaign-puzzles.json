@@ -1,0 +1,97 @@
+[
+  {
+    "n": 2,
+    "mode": "amateur",
+    "view": "panel",
+    "hotspot": "hotspot_3e_puzzle_substation_sheave_tensioner",
+    "focus": "hotspot_3e_puzzle_substation_sheave_tensioner",
+    "watchLog": false,
+    "conversionTable": false,
+    "hazard": {
+      "failure": false,
+      "cinematic": null,
+      "solved": false
+    }
+  },
+  {
+    "n": 2,
+    "mode": "master",
+    "view": "panel",
+    "hotspot": "hotspot_3e_puzzle_substation_sheave_tensioner",
+    "focus": "hotspot_3e_puzzle_substation_sheave_tensioner",
+    "watchLog": false,
+    "conversionTable": false,
+    "hazard": {
+      "failure": true,
+      "cinematic": "S1",
+      "solved": false
+    },
+    "retried": true
+  },
+  {
+    "n": 11,
+    "mode": "amateur",
+    "view": "panel",
+    "hotspot": "hotspot_5b2_camera_obscura_puzzle",
+    "focus": "hotspot_5b2_camera_obscura_puzzle",
+    "watchLog": false,
+    "conversionTable": false,
+    "afterReload": {
+      "active": null,
+      "phase": "playing",
+      "zone": "zone_5b2_1907_camera_obscura"
+    },
+    "guesses": 14,
+    "campaignAward": true,
+    "savedBeforePeerExit": true,
+    "savedAfterPeerExit": false
+  },
+  {
+    "n": 11,
+    "mode": "master",
+    "view": "panel",
+    "hotspot": "hotspot_5b2_camera_obscura_puzzle",
+    "focus": "hotspot_5b2_camera_obscura_puzzle",
+    "watchLog": false,
+    "conversionTable": false,
+    "afterReload": {
+      "active": null,
+      "phase": "playing",
+      "zone": "zone_5b2_1907_camera_obscura"
+    },
+    "guesses": 14,
+    "campaignAward": true,
+    "savedBeforePeerExit": true,
+    "savedAfterPeerExit": false
+  },
+  {
+    "n": 15,
+    "mode": "amateur",
+    "view": "panel",
+    "hotspot": "hotspot_1d_puzzle_15_stained_glass_transom",
+    "focus": "hotspot_1d_puzzle_15_stained_glass_transom",
+    "watchLog": false,
+    "conversionTable": false,
+    "touchBounds": [
+      -79,
+      -32
+    ],
+    "canTap": false,
+    "holdingAfterReset": true
+  },
+  {
+    "n": 15,
+    "mode": "master",
+    "view": "panel",
+    "hotspot": "hotspot_1d_puzzle_15_stained_glass_transom",
+    "focus": "hotspot_1d_puzzle_15_stained_glass_transom",
+    "watchLog": false,
+    "conversionTable": false,
+    "touchBounds": [
+      -79,
+      -32
+    ],
+    "canTap": false,
+    "holdingAfterReset": true
+  }
+]

@@ -1,0 +1,138 @@
+{
+  "lineId": "act5_fail_fuse_002",
+  "speakerId": "suspect_victorian",
+  "ttsContentHash": "0f17f6a1c00f7ac6641f1c658d68ecdfa6ebf4c4076605c5ac15617ae7848b57",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "328902eeafbf4a47a2714b21451d5019730738bbe4af58d58f495fc837cf9c48",
+    "listCostUsd": 0.00125475,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:03:56.133Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "WHAT",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 263,
+      "word": "did",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 434,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 605,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 833,
+      "word": "do",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 947,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1061,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1175,
+      "word": "pre-1906",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1573,
+      "word": "porcelain",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2085,
+      "word": "panel?!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2369,
+      "word": "Do",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2483,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2654,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2882,
+      "word": "any",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3053,
+      "word": "idea",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3281,
+      "word": "what",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3509,
+      "word": "hand-blown",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4021,
+      "word": "Edison",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4362,
+      "word": "plug",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4590,
+      "word": "fuses",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4874,
+      "word": "cost",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5102,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5216,
+      "word": "eBay?!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5484,
+      "mouthShape": "REST"
+    }
+  ]
+}

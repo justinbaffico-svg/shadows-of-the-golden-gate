@@ -1,0 +1,248 @@
+{
+  "lineId": "phone_cousins_late_044",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "204a73e992cb00c32fac7e56d21798b2d702483b8b4facb52d86a4d01dd00b56",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c6d9790db7c34a78eb109bf8da32949dfed6a41f2904be8497b45e179e957d38",
+    "listCostUsd": 0.0041355,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-12-14T17:07:11.124Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 158,
+      "word": "32-foot",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 526,
+      "word": "diesel",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 894,
+      "word": "harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1262,
+      "word": "launch",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1630,
+      "word": "tops",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1876,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2060,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2183,
+      "word": "18",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2306,
+      "word": "knots—so",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2736,
+      "word": "any",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2920,
+      "word": "AIS",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3104,
+      "word": "leg",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3288,
+      "word": "leaping",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3718,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4086,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4270,
+      "word": "bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4454,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4577,
+      "word": "42",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4700,
+      "word": "knots",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5007,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5314,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5498,
+      "word": "Coast",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5805,
+      "word": "Guard",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6112,
+      "word": "wake",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6358,
+      "word": "book",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6604,
+      "word": "logs",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6850,
+      "word": "zero",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7096,
+      "word": "wake",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7342,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7465,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7588,
+      "word": "software-defined",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8509,
+      "word": "radio",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8816,
+      "word": "ghost!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9123,
+      "word": "Scale",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9430,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9614,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9921,
+      "word": "receiver",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10412,
+      "word": "signal-strength",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11271,
+      "word": "circles",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11701,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11824,
+      "word": "triangulate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12499,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12683,
+      "word": "shore",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12990,
+      "word": "transmitter.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13705,
+      "mouthShape": "REST"
+    }
+  ]
+}

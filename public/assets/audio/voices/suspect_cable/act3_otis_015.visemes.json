@@ -1,0 +1,173 @@
+{
+  "lineId": "act3_otis_015",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "6efea66d8befa9cd2d02e44f5d680438a3b8dbe896ed86b595b46c4844f9924c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c886693d51a279dab9f53cbfa7f04765d532aaba00b725a2783b17c8c90c71c8",
+    "listCostUsd": 0.0014775,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:02:09.354Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Dazzle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 415,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 605,
+      "word": "little",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 985,
+      "word": "cyclops",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1428,
+      "word": "camera",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1808,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2061,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2314,
+      "word": "prism,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2630,
+      "word": "scramble",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3136,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3326,
+      "word": "Silicon",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3769,
+      "word": "Valley",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4149,
+      "word": "riddle",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4529,
+      "word": "brain,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4845,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5035,
+      "word": "dial",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5288,
+      "word": "Miss",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5541,
+      "word": "Ada's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5857,
+      "word": "five",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6110,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6426,
+      "word": "cams.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6679,
+      "word": "I'll",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6932,
+      "word": "watch",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7248,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7438,
+      "word": "boardwalk",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8007,
+      "word": "door",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8260,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8387,
+      "word": "nobody",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8767,
+      "word": "bothers",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9210,
+      "word": "you!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9440,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,492 @@
+{
+  "tier": "laptop",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "shots": [
+    {
+      "levelId": "level_7_alcatraz",
+      "zoneId": "zone_7a_alcatraz_powerhouse",
+      "shot": "01-wide",
+      "time": "night",
+      "eye": [
+        0.36,
+        1.62,
+        6.51
+      ],
+      "look": [
+        -19.34,
+        5.98,
+        -23.65
+      ],
+      "subject": null,
+      "file": "level_7_alcatraz/7a_alcatraz_powerhouse-01-wide-night.jpg",
+      "triangles": 95408,
+      "drawCalls": 117,
+      "errors": []
+    },
+    {
+      "levelId": "level_7_alcatraz",
+      "zoneId": "zone_7a_alcatraz_powerhouse",
+      "shot": "02-sight-a",
+      "time": "night",
+      "eye": [
+        -58.2,
+        10.62,
+        -86.2
+      ],
+      "look": [
+        28.89,
+        1.3,
+        9.47
+      ],
+      "subject": null,
+      "file": "level_7_alcatraz/7a_alcatraz_powerhouse-02-sight-a-night.jpg",
+      "triangles": 95920,
+      "drawCalls": 119,
+      "errors": []
+    },
+    {
+      "levelId": "level_7_alcatraz",
+      "zoneId": "zone_7a_alcatraz_powerhouse",
+      "shot": "03-sight-b",
+      "time": "night",
+      "eye": [
+        28.89,
+        1.62,
+        9.47
+      ],
+      "look": [
+        -58.2,
+        10.3,
+        -86.2
+      ],
+      "subject": null,
+      "file": "level_7_alcatraz/7a_alcatraz_powerhouse-03-sight-b-night.jpg",
+      "triangles": 97784,
+      "drawCalls": 119,
+      "errors": []
+    },
+    {
+      "levelId": "level_7_alcatraz",
+      "zoneId": "zone_7a_alcatraz_powerhouse",
+      "shot": "04-cross",
+      "time": "night",
+      "eye": [
+        -11.14,
+        1.62,
+        21.14
+      ],
+      "look": [
+        -19.34,
+        5.98,
+        -23.65
+      ],
+      "subject": null,
+      "file": "level_7_alcatraz/7a_alcatraz_powerhouse-04-cross-night.jpg",
+      "triangles": 95420,
+      "drawCalls": 118,
+      "errors": []
+    },
+    {
+      "levelId": "level_7_alcatraz",
+      "zoneId": "zone_7a_alcatraz_powerhouse",
+      "shot": "05-junction",
+      "time": "night",
+      "eye": [
+        -12.52,
+        1.98,
+        -7.96
+      ],
+      "look": [
+        -11.05,
+        0.51,
+        -9.1
+      ],
+      "subject": null,
+      "file": "level_7_alcatraz/7a_alcatraz_powerhouse-05-junction-night.jpg",
+      "triangles": 73214,
+      "drawCalls": 75,
+      "errors": []
+    },
+    {
+      "levelId": "level_7_alcatraz",
+      "zoneId": "zone_7a_alcatraz_powerhouse",
+      "shot": "06-door",
+      "time": "night",
+      "eye": [
+        -34.2,
+        10.62,
+        -49.2
+      ],
+      "look": [
+        -32,
+        10.1,
+        -51.3
+      ],
+      "subject": "cellhouse_door",
+      "file": "level_7_alcatraz/7a_alcatraz_powerhouse-06-door-night.jpg",
+      "triangles": 80964,
+      "drawCalls": 81,
+      "errors": []
+    },
+    {
+      "levelId": "level_7_alcatraz",
+      "zoneId": "zone_7a_alcatraz_powerhouse",
+      "shot": "07-wide",
+      "time": "day",
+      "eye": [
+        0.36,
+        1.62,
+        6.51
+      ],
+      "look": [
+        -19.34,
+        5.98,
+        -23.65
+      ],
+      "subject": null,
+      "file": "level_7_alcatraz/7a_alcatraz_powerhouse-07-wide-day.jpg",
+      "triangles": 95032,
+      "drawCalls": 114,
+      "errors": []
+    },
+    {
+      "levelId": "level_7_alcatraz",
+      "zoneId": "zone_7a_alcatraz_powerhouse",
+      "shot": "08-sight-a",
+      "time": "day",
+      "eye": [
+        -58.2,
+        10.62,
+        -86.2
+      ],
+      "look": [
+        28.89,
+        1.3,
+        9.47
+      ],
+      "subject": null,
+      "file": "level_7_alcatraz/7a_alcatraz_powerhouse-08-sight-a-day.jpg",
+      "triangles": 95544,
+      "drawCalls": 116,
+      "errors": []
+    },
+    {
+      "levelId": "level_7_alcatraz",
+      "zoneId": "zone_7b_cellhouse_broadway",
+      "shot": "01-wide",
+      "time": "night",
+      "eye": [
+        -32.22,
+        10.62,
+        -54.54
+      ],
+      "look": [
+        -30.2,
+        10.3,
+        -66.48
+      ],
+      "subject": null,
+      "file": "level_7_alcatraz/7b_cellhouse_broadway-01-wide-night.jpg",
+      "triangles": 99541,
+      "drawCalls": 77,
+      "errors": []
+    },
+    {
+      "levelId": "level_7_alcatraz",
+      "zoneId": "zone_7b_cellhouse_broadway",
+      "shot": "02-sight-a",
+      "time": "night",
+      "eye": [
+        -22.96,
+        10.62,
+        -79.51
+      ],
+      "look": [
+        -40.71,
+        10.3,
+        -52.12
+      ],
+      "subject": null,
+      "file": "level_7_alcatraz/7b_cellhouse_broadway-02-sight-a-night.jpg",
+      "triangles": 97801,
+      "drawCalls": 75,
+      "errors": []
+    },
+    {
+      "levelId": "level_7_alcatraz",
+      "zoneId": "zone_7b_cellhouse_broadway",
+      "shot": "03-sight-b",
+      "time": "night",
+      "eye": [
+        -40.71,
+        10.62,
+        -52.12
+      ],
+      "look": [
+        -22.96,
+        10.3,
+        -79.51
+      ],
+      "subject": null,
+      "file": "level_7_alcatraz/7b_cellhouse_broadway-03-sight-b-night.jpg",
+      "triangles": 99709,
+      "drawCalls": 78,
+      "errors": []
+    },
+    {
+      "levelId": "level_7_alcatraz",
+      "zoneId": "zone_7b_cellhouse_broadway",
+      "shot": "04-cross",
+      "time": "night",
+      "eye": [
+        -40.71,
+        10.62,
+        -79.51
+      ],
+      "look": [
+        -30.2,
+        10.3,
+        -66.48
+      ],
+      "subject": null,
+      "file": "level_7_alcatraz/7b_cellhouse_broadway-04-cross-night.jpg",
+      "triangles": 98209,
+      "drawCalls": 80,
+      "errors": []
+    },
+    {
+      "levelId": "level_7_alcatraz",
+      "zoneId": "zone_7b_cellhouse_broadway",
+      "shot": "05-junction",
+      "time": "night",
+      "eye": [
+        -33.35,
+        10.62,
+        -68.98
+      ],
+      "look": [
+        -35.15,
+        9.15,
+        -68.98
+      ],
+      "subject": null,
+      "file": "level_7_alcatraz/7b_cellhouse_broadway-05-junction-night.jpg",
+      "triangles": 95905,
+      "drawCalls": 57,
+      "errors": []
+    },
+    {
+      "levelId": "level_7_alcatraz",
+      "zoneId": "zone_7b_cellhouse_broadway",
+      "shot": "06-door",
+      "time": "night",
+      "eye": [
+        -34.27,
+        10.62,
+        -53.29
+      ],
+      "look": [
+        -32,
+        10.1,
+        -51.3
+      ],
+      "subject": "cellhouse_door",
+      "file": "level_7_alcatraz/7b_cellhouse_broadway-06-door-night.jpg",
+      "triangles": 73533,
+      "drawCalls": 54,
+      "errors": []
+    },
+    {
+      "levelId": "level_7_alcatraz",
+      "zoneId": "zone_7b_cellhouse_broadway",
+      "shot": "07-wide",
+      "time": "day",
+      "eye": [
+        -32.22,
+        10.62,
+        -54.54
+      ],
+      "look": [
+        -30.2,
+        10.3,
+        -66.48
+      ],
+      "subject": null,
+      "file": "level_7_alcatraz/7b_cellhouse_broadway-07-wide-day.jpg",
+      "triangles": 99539,
+      "drawCalls": 76,
+      "errors": []
+    },
+    {
+      "levelId": "level_7_alcatraz",
+      "zoneId": "zone_7b_cellhouse_broadway",
+      "shot": "08-sight-a",
+      "time": "day",
+      "eye": [
+        -22.96,
+        10.62,
+        -79.51
+      ],
+      "look": [
+        -40.71,
+        10.3,
+        -52.12
+      ],
+      "subject": null,
+      "file": "level_7_alcatraz/7b_cellhouse_broadway-08-sight-a-day.jpg",
+      "triangles": 97799,
+      "drawCalls": 74,
+      "errors": []
+    },
+    {
+      "levelId": "level_7_alcatraz",
+      "zoneId": "zone_7c_brick_citadel_vault",
+      "shot": "01-wide",
+      "time": "night",
+      "eye": [
+        -31.78,
+        5.12,
+        -74.25
+      ],
+      "look": [
+        -34.09,
+        4.8,
+        -80.75
+      ],
+      "subject": null,
+      "file": "level_7_alcatraz/7c_brick_citadel_vault-01-wide-night.jpg",
+      "triangles": 23062,
+      "drawCalls": 50,
+      "errors": []
+    },
+    {
+      "levelId": "level_7_alcatraz",
+      "zoneId": "zone_7c_brick_citadel_vault",
+      "shot": "02-sight-a",
+      "time": "night",
+      "eye": [
+        -40,
+        5.12,
+        -89.6
+      ],
+      "look": [
+        -29.13,
+        4.8,
+        -72.65
+      ],
+      "subject": null,
+      "file": "level_7_alcatraz/7c_brick_citadel_vault-02-sight-a-night.jpg",
+      "triangles": 23498,
+      "drawCalls": 58,
+      "errors": []
+    },
+    {
+      "levelId": "level_7_alcatraz",
+      "zoneId": "zone_7c_brick_citadel_vault",
+      "shot": "03-sight-b",
+      "time": "night",
+      "eye": [
+        -29.13,
+        5.12,
+        -72.65
+      ],
+      "look": [
+        -40,
+        4.8,
+        -89.6
+      ],
+      "subject": null,
+      "file": "level_7_alcatraz/7c_brick_citadel_vault-03-sight-b-night.jpg",
+      "triangles": 23062,
+      "drawCalls": 50,
+      "errors": []
+    },
+    {
+      "levelId": "level_7_alcatraz",
+      "zoneId": "zone_7c_brick_citadel_vault",
+      "shot": "04-cross",
+      "time": "night",
+      "eye": [
+        -28.7,
+        5.12,
+        -89.6
+      ],
+      "look": [
+        -34.09,
+        4.8,
+        -80.75
+      ],
+      "subject": null,
+      "file": "level_7_alcatraz/7c_brick_citadel_vault-04-cross-night.jpg",
+      "triangles": 24102,
+      "drawCalls": 55,
+      "errors": []
+    },
+    {
+      "levelId": "level_7_alcatraz",
+      "zoneId": "zone_7c_brick_citadel_vault",
+      "shot": "05-junction",
+      "time": "night",
+      "eye": [
+        -34.8,
+        5.12,
+        -80.05
+      ],
+      "look": [
+        -36.6,
+        3.65,
+        -80
+      ],
+      "subject": null,
+      "file": "level_7_alcatraz/7c_brick_citadel_vault-05-junction-night.jpg",
+      "triangles": 19216,
+      "drawCalls": 35,
+      "errors": []
+    },
+    {
+      "levelId": "level_7_alcatraz",
+      "zoneId": "zone_7c_brick_citadel_vault",
+      "shot": "07-wide",
+      "time": "day",
+      "eye": [
+        -31.78,
+        5.12,
+        -74.25
+      ],
+      "look": [
+        -34.09,
+        4.8,
+        -80.75
+      ],
+      "subject": null,
+      "file": "level_7_alcatraz/7c_brick_citadel_vault-07-wide-day.jpg",
+      "triangles": 23062,
+      "drawCalls": 50,
+      "errors": []
+    },
+    {
+      "levelId": "level_7_alcatraz",
+      "zoneId": "zone_7c_brick_citadel_vault",
+      "shot": "08-sight-a",
+      "time": "day",
+      "eye": [
+        -40,
+        5.12,
+        -89.6
+      ],
+      "look": [
+        -29.13,
+        4.8,
+        -72.65
+      ],
+      "subject": null,
+      "file": "level_7_alcatraz/7c_brick_citadel_vault-08-sight-a-day.jpg",
+      "triangles": 23498,
+      "drawCalls": 58,
+      "errors": []
+    }
+  ]
+}

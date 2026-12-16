@@ -1,0 +1,143 @@
+{
+  "lineId": "act3_1907_dynamo_005",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "e6a1204511f93b1ab1eb3e73e5fa29fb47c78cc2f369478d0fa2dafd219df6d2",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "7321e95737997310a875b60918297ec6e13a46c6e2c4ea69bb29e7e252308f39",
+    "listCostUsd": 0.001146,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:59:40.624Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Watch",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 339,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 521,
+      "word": "commutator",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1129,
+      "word": "lead",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1372,
+      "word": "angle—zero",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1919,
+      "word": "sparking",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2405,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2527,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2709,
+      "word": "brush",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3013,
+      "word": "line,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3256,
+      "word": "match",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3560,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3742,
+      "word": "voltages",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4228,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4593,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4775,
+      "word": "marble",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5140,
+      "word": "bridge,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5505,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5687,
+      "word": "throw",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5991,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "central",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6598,
+      "word": "knife",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6902,
+      "word": "switch",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7267,
+      "word": "clean!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7611,
+      "mouthShape": "REST"
+    }
+  ]
+}

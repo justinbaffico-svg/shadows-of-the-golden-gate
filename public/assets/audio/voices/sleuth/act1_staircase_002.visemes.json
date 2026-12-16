@@ -1,0 +1,153 @@
+{
+  "lineId": "act1_staircase_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "bec34ae4a97636911cafda0f0d1431c3b8fe759ea54ffb2866231814b1098fa2",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c64313359b6df8fe9ba2cb181f4772fa0fc73d734763299337ec5a20c4363479",
+    "listCostUsd": 0.0022135,
+    "truePeakDbtp": -4.7,
+    "synthesizedAtIso": "2026-11-16T06:46:03.503Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Better",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 419,
+      "word": "not",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 611,
+      "word": "mess",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 867,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1123,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1379,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1699,
+      "word": "someone's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2274,
+      "word": "watching.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2785,
+      "word": "Julian",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3169,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3297,
+      "word": "standing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3808,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4128,
+      "word": "feet",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4384,
+      "word": "outside",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4831,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5023,
+      "word": "hall",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5279,
+      "word": "pocket",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5663,
+      "word": "door—he'd",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6174,
+      "word": "hear",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6430,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6622,
+      "word": "closet",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7006,
+      "word": "latch",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7326,
+      "word": "click",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7646,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7774,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7902,
+      "word": "heartbeat.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8517,
+      "mouthShape": "REST"
+    }
+  ]
+}

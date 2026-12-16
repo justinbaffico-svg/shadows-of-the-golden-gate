@@ -1,0 +1,163 @@
+{
+  "lineId": "bark_act3_1907_cliff_006",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "cc500300368377bc92fd2d0c29fbbc509ff979157ff42d9eed7f8f6b21207eb6",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "aa78807fad19cefac665ebed91d1e4cf4548832878ef6b2bcece3b01e0a96162",
+    "listCostUsd": 0.001279,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:05:39.646Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "'The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 288,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 668,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 921,
+      "word": "Oracle'—her",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1554,
+      "word": "five",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1807,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2123,
+      "word": "cam",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2313,
+      "word": "spindles",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2819,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3009,
+      "word": "oiled",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3325,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3515,
+      "word": "waiting,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3958,
+      "word": "but",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4148,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4275,
+      "word": "cannot",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4655,
+      "word": "lock",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4908,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5098,
+      "word": "escapement",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5731,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6047,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6174,
+      "word": "read",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6427,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6617,
+      "word": "cutter's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7123,
+      "word": "prime-tooth",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7756,
+      "word": "code",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8009,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8262,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8452,
+      "word": "turret.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8872,
+      "mouthShape": "REST"
+    }
+  ]
+}

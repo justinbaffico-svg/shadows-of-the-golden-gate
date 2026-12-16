@@ -1,0 +1,148 @@
+{
+  "lineId": "phone_cousins_early_037",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "0f351b5c3ac871837515405c8a8ecdcfed31aa5495e40fdab5e5d61d43b62465",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "abc2aa787992d51dd20d32517f6ef91f089fdec403d2223aa014de6e9cddbfee",
+    "listCostUsd": 0.0022675,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-12-14T17:04:03.795Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Don't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 345,
+      "word": "rush",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 593,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 779,
+      "word": "syncopated",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "rest",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1771,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "middle!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "Watch",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2825,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "pendulum",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "around",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "handle—strike",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5491,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "each",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5863,
+      "word": "beat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "marker",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "rather",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "than",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "mashing",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7537,
+      "word": "early.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7887,
+      "mouthShape": "REST"
+    }
+  ]
+}

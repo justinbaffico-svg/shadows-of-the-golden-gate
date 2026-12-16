@@ -1,0 +1,108 @@
+{
+  "lineId": "phone_nate_065",
+  "speakerId": "partner",
+  "ttsContentHash": "3d6ef77a70b8ce1e3159769f35b84a532e6b4bfa892acfbc9053eb2483071122",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a96ce0cb4916532c44e0b94abbd30d7aca836c37383e17d97c6972a31b148ca0",
+    "listCostUsd": 0.000703,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:12:57.824Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 158,
+      "word": "hear",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 404,
+      "word": "Pacific",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 834,
+      "word": "surf",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1080,
+      "word": "crashing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1571,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1755,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1878,
+      "word": "Lands",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2185,
+      "word": "End!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2369,
+      "word": "What's",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2737,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2921,
+      "word": "next",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3167,
+      "word": "engineering",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3842,
+      "word": "angle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4149,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4272,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4518,
+      "word": "list?",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4804,
+      "mouthShape": "REST"
+    }
+  ]
+}

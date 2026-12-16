@@ -1,0 +1,168 @@
+{
+  "lineId": "act3_1907_dynamo_006",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "6a94ba3c6560f53de1d7e908df0040079e1c5888ee7539c63e2215bf589ab8fb",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5ff974c070e6fec903837317024f12848a260e925d50bfca54252ff661a86b8b",
+    "listCostUsd": 0.00132,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-11-16T06:59:41.174Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Crown",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 336,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 637,
+      "word": "unmarked",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1119,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1239,
+      "word": "salt",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1480,
+      "word": "spray.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1781,
+      "word": "Up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1901,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2082,
+      "word": "spiral",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2443,
+      "word": "service",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2864,
+      "word": "stair",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3165,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3285,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3466,
+      "word": "Eighth-Story",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4128,
+      "word": "Camera",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4489,
+      "word": "Obscura—Captain",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5332,
+      "word": "Forsyth's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5874,
+      "word": "revenue",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6295,
+      "word": "cutter",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6656,
+      "word": "won't",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6957,
+      "word": "hold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7198,
+      "word": "station",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7619,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7800,
+      "word": "Seal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8041,
+      "word": "Rocks",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8342,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8462,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8703,
+      "word": "gale",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8944,
+      "word": "forever!",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9405,
+      "mouthShape": "REST"
+    }
+  ]
+}

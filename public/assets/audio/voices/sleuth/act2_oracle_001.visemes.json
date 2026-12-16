@@ -1,0 +1,168 @@
+{
+  "lineId": "act2_oracle_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "e5226ea7f8a01b3c7abd7f49657c8f86345c5a9d82aa08700667fed709e5d1e2",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "726cdff8a18fa88319f2c582e628f48e403999ea2390dad241ebdc0c7af803d4",
+    "listCostUsd": 0.0018705,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T06:58:47.780Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 288,
+      "word": "on...",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 415,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 731,
+      "word": "plate",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1047,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1174,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1427,
+      "word": "mahogany",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1933,
+      "word": "booth",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2249,
+      "word": "reads",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2565,
+      "word": "'SUTRO",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2945,
+      "word": "CLIFF",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3261,
+      "word": "HOUSE",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3577,
+      "word": "ARCADE",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3957,
+      "word": "—",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4084,
+      "word": "THE",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4274,
+      "word": "GOLDEN",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4654,
+      "word": "GATE",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4907,
+      "word": "ORACLE,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5287,
+      "word": "1907.'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5603,
+      "word": "That's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5983,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6489,
+      "word": "machine",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6932,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7185,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7375,
+      "word": "scorched",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7881,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8387,
+      "word": "archive",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8830,
+      "word": "scans.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9186,
+      "mouthShape": "REST"
+    }
+  ]
+}

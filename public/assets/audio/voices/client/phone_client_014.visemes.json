@@ -1,0 +1,158 @@
+{
+  "lineId": "phone_client_014",
+  "speakerId": "client",
+  "ttsContentHash": "1001f441a7bac4453968d54567012a487bf167a16472a043adad43fc3e448c1c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b2e8a763ed68a64c80a6586ef9c7f3c1a3d34decfb533b1be6cad845abe892c1",
+    "listCostUsd": 0.00181975,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:08:01.334Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "When",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 299,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 497,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1091,
+      "word": "burned",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1487,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1619,
+      "word": "1906,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1883,
+      "word": "his",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "granddaughter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2938,
+      "word": "entrusted",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3532,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3730,
+      "word": "second",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4126,
+      "word": "ring's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4522,
+      "word": "defense",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4984,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5116,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5314,
+      "word": "dearest",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5776,
+      "word": "friend—brilliant",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6765,
+      "word": "electrical",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7425,
+      "word": "drafter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7887,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8085,
+      "word": "Vance",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8415,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8613,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8745,
+      "word": "Adolph",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9141,
+      "word": "Sutro's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9603,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9933,
+      "word": "House.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10303,
+      "mouthShape": "REST"
+    }
+  ]
+}

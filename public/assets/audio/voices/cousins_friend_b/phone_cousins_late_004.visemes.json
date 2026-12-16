@@ -1,0 +1,208 @@
+{
+  "lineId": "phone_cousins_late_004",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "6cc0ccacc9db5338f8e76e6c10023a6551da945f97ec153b1c315153b1c868e3",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f8ba18d1ddcecc623ad7438132258d09d63bddb36ea409fc58505ce3d4284a57",
+    "listCostUsd": 0.003329,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-12-14T17:05:23.235Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Step",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 281,
+      "word": "three:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 588,
+      "word": "crank",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 895,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1141,
+      "word": "3",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1264,
+      "word": "open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1510,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1633,
+      "word": "draw",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1879,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2063,
+      "word": "Cave",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2309,
+      "word": "Threshold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2861,
+      "word": "Pool",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3107,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3353,
+      "word": "below",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3660,
+      "word": "1.5",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3783,
+      "word": "feet,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4029,
+      "word": "dog",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4213,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4459,
+      "word": "4",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4582,
+      "word": "shut",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4828,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5196,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5380,
+      "word": "Pacific",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5810,
+      "word": "swell",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6117,
+      "word": "rebounds,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6608,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6792,
+      "word": "release",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7222,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7406,
+      "word": "heavy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7713,
+      "word": "cave",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7959,
+      "word": "latch—the",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8450,
+      "word": "basalt",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8818,
+      "word": "sea-cave",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9248,
+      "word": "archway",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9678,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9801,
+      "word": "wide",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10047,
+      "word": "open!",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10333,
+      "mouthShape": "REST"
+    }
+  ]
+}

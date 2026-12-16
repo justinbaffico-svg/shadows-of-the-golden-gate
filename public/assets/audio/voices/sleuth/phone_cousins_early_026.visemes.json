@@ -1,0 +1,133 @@
+{
+  "lineId": "phone_cousins_early_026",
+  "speakerId": "sleuth",
+  "ttsContentHash": "78f0f269f196bbf71c77aee0b4fc12ec264f2549aba7b7b53bec88a5fd4f45c8",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "6edd6ad845f06a300a0523b550ff0bf79c8cb5aa7a2f47342920dfcf8a5b1b03",
+    "listCostUsd": 0.00128175,
+    "truePeakDbtp": -3,
+    "synthesizedAtIso": "2026-11-16T07:08:30.255Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 158,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 465,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 956,
+      "word": "let",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1140,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "examine",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1693,
+      "word": "torn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1939,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2185,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2492,
+      "word": "Lobos",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2799,
+      "word": "telegraph",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3351,
+      "word": "strips",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3719,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3842,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3965,
+      "word": "lightbox",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4456,
+      "word": "alongside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5008,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5131,
+      "word": "Union",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5438,
+      "word": "Signal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5806,
+      "word": "Corps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6113,
+      "word": "Wig-Wag",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6481,
+      "word": "disc.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6767,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "lineId": "phone_cousins_late_060",
+  "speakerId": "sleuth",
+  "ttsContentHash": "472f63924d1d6c22a7086ae8a75ceffeeff052b47c59c92dfe05b2240704e363",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "300db187f8deef20b8b3f812d67e97abe93a892f235b738ac725e5aa72bf36e8",
+    "listCostUsd": 0.00127775,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:09:54.117Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 158,
+      "word": "brought",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 588,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 772,
+      "word": "1:30",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 956,
+      "word": "AM",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1079,
+      "word": "harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1447,
+      "word": "voicemail",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1999,
+      "word": "drive",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2306,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2552,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2675,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2798,
+      "word": "forensics",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3350,
+      "word": "workbench—it",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4025,
+      "word": "sounds",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4393,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4639,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4885,
+      "word": "Prof.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5131,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5561,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6113,
+      "word": "ordering",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6604,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6727,
+      "word": "boat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6973,
+      "word": "run",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7157,
+      "word": "past",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7403,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7649,
+      "word": "Point!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7996,
+      "mouthShape": "REST"
+    }
+  ]
+}

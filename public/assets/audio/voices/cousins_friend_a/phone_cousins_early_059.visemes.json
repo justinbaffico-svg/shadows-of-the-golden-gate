@@ -1,0 +1,138 @@
+{
+  "lineId": "phone_cousins_early_059",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "c20fea92bf01f88957bb336a70260b9f886647dc196894881602a344ee36bbbf",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "68b94d3ee23b56e7244534dc70a15e0f1a926e7e2e9b86e7e9750e7adf1c13ba",
+    "listCostUsd": 0.00134625,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:09:17.748Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 278,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 703,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 885,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1189,
+      "word": "bore-sight",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1736,
+      "word": "crosshair—it'll",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2587,
+      "word": "frame",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2891,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3013,
+      "word": "single",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3378,
+      "word": "granite",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3803,
+      "word": "ashlar",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4168,
+      "word": "stone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4472,
+      "word": "carved",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4837,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5080,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5202,
+      "word": "mason's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5627,
+      "word": "compass-rose",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6296,
+      "word": "keystone",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6782,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7025,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7147,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7329,
+      "word": "courtyard",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7876,
+      "word": "seawall!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8341,
+      "mouthShape": "REST"
+    }
+  ]
+}

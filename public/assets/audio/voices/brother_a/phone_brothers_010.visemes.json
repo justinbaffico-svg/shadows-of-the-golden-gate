@@ -1,0 +1,303 @@
+{
+  "lineId": "phone_brothers_010",
+  "speakerId": "brother_a",
+  "ttsContentHash": "38a21bc395250d142a1483ca3ea5afad61316b7879ab5fe1b33397f628d29e41",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "91c06f61d2d938d04987a250845245d1229c6e782fcba67b4912935ddbd22a3b",
+    "listCostUsd": 0.0022405,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-12-14T17:16:05.456Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Translate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 587,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 771,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1078,
+      "word": "Flying",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1446,
+      "word": "Cloud",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1753,
+      "word": "watch-log",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2244,
+      "word": "entries",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2674,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2797,
+      "word": "order:",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3104,
+      "word": "spin",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3350,
+      "word": "Port-Left",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3841,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3964,
+      "word": "3",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4087,
+      "word": "(Six",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4271,
+      "word": "Bells",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4578,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4701,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4885,
+      "word": "Middle",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5253,
+      "word": "Watch,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5560,
+      "word": "00:00",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5806,
+      "word": "plus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6052,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6359,
+      "word": "hours),",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6666,
+      "word": "Starboard-Right",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7525,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7648,
+      "word": "10",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7771,
+      "word": "(Four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8017,
+      "word": "Bells",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8324,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8447,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8631,
+      "word": "Forenoon",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9122,
+      "word": "Watch,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9429,
+      "word": "08:00",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9675,
+      "word": "plus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9921,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10105,
+      "word": "hours),",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10412,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10596,
+      "word": "Port-Left",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11087,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11210,
+      "word": "22",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11333,
+      "word": "(Four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 11579,
+      "word": "Bells",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11886,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 12009,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12193,
+      "word": "First",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 12500,
+      "word": "Watch,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12807,
+      "word": "20:00",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13053,
+      "word": "plus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13299,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13483,
+      "word": "hours),",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13790,
+      "word": "seating",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14220,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14404,
+      "word": "tumbler",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14834,
+      "word": "after",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15141,
+      "word": "each",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15387,
+      "word": "stop!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15673,
+      "mouthShape": "REST"
+    }
+  ]
+}

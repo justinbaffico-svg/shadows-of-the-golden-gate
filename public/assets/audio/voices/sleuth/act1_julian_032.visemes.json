@@ -1,0 +1,148 @@
+{
+  "lineId": "act1_julian_032",
+  "speakerId": "sleuth",
+  "ttsContentHash": "6451d41fa0976891c0b8ea5a084ac8b2040f66932e0e10f27d61922cfeeb4b1a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "113b7c796a804cf5c56940cc7923554328601a100ffd046ad52393f468c7d40a",
+    "listCostUsd": 0.0026115,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T06:43:04.097Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Drop",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 291,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 483,
+      "word": "preservationist",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1442,
+      "word": "speech,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1826,
+      "word": "Julian.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2210,
+      "word": "You",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2402,
+      "word": "unhooked",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2913,
+      "word": "Prof.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3169,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3616,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4319,
+      "word": "cellar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4703,
+      "word": "reed",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4959,
+      "word": "sensor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5343,
+      "word": "yourself",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5854,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6046,
+      "word": "hauled",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6430,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6622,
+      "word": "1886",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6878,
+      "word": "moldings",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7389,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7581,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7709,
+      "word": "North",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8029,
+      "word": "Beach",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8349,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8541,
+      "word": "cash.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8837,
+      "mouthShape": "REST"
+    }
+  ]
+}

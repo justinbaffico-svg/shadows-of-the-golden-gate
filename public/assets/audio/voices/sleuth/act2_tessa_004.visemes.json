@@ -1,0 +1,173 @@
+{
+  "lineId": "act2_tessa_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "4f6d339594582da719b5b6eeff8e3d9ef6e50ae96d2fa3d05968ff1816ec8e77",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "329bbecfe7f1ea6a8d725c1316dc1b249f2e6fa368d9c31cda2c7d5b33f7fd3c",
+    "listCostUsd": 0.00189525,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T06:59:20.897Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 221,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 345,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 531,
+      "word": "Battery",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 965,
+      "word": "Overlook,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1833,
+      "word": "Signal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "Corps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "plaque",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "lists",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "312-degree",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "traverse",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4561,
+      "word": "plus-7.5-degree",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "elevation",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5863,
+      "word": "labeled",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "'BASTION",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6793,
+      "word": "SOUTH",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "TIER.'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7413,
+      "word": "Still",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7723,
+      "word": "sure",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7971,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8405,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8715,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9397,
+      "word": "Triad",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9707,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9831,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10079,
+      "word": "folklore?",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10615,
+      "mouthShape": "REST"
+    }
+  ]
+}

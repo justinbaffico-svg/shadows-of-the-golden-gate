@@ -1,0 +1,233 @@
+{
+  "lineId": "phone_brothers_016",
+  "speakerId": "brother_b",
+  "ttsContentHash": "207719ea633f5667219c4f9eae1256b9ea141a723444400e8bbce87156ee8bd1",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a585ea2efdad1357943909b945e2646768edce8fea18330c3b32b3ebb0c23709",
+    "listCostUsd": 0.0037925,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-12-14T17:02:36.058Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Push",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 276,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 396,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 516,
+      "word": "Throttle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 998,
+      "word": "4",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1118,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1299,
+      "word": "crab",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1540,
+      "word": "Port",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1781,
+      "word": "-10",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1901,
+      "word": "degrees",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2322,
+      "word": "west",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2563,
+      "word": "(two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2744,
+      "word": "five-degree",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3346,
+      "word": "clicks",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3707,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3827,
+      "word": "port)",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4068,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4188,
+      "word": "cancel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4549,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4730,
+      "word": "eastward",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5212,
+      "word": "tidal",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5513,
+      "word": "set,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5694,
+      "word": "holding",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6115,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6296,
+      "word": "center",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6657,
+      "word": "lane",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6898,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7380,
+      "word": "north",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7681,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8102,
+      "word": "Bell",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8343,
+      "word": "Buoys",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8644,
+      "word": "B1,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8764,
+      "word": "B2,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8884,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9065,
+      "word": "B3",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9185,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9486,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9727,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9908,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10390,
+      "word": "Powerhouse",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10992,
+      "word": "Service",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11413,
+      "word": "Dock!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11694,
+      "mouthShape": "REST"
+    }
+  ]
+}

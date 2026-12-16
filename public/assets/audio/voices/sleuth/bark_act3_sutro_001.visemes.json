@@ -1,0 +1,113 @@
+{
+  "lineId": "bark_act3_sutro_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "260c923ff5725a7fff018478174db6e8d5d2b92fab8812c58d0efdc470296df6",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "3207f4c86bdb5f7f5f7dfbbf742d75e0ebfa894ad3abfbcec4f1cfbc2104d2b1",
+    "listCostUsd": 0.0009795,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-11-16T07:06:23.801Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Seal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 283,
+      "word": "Rocks",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 593,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 903,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "whitewater—no",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "wonder",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "19th-century",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "ships",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "needed",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "Lobos",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4499,
+      "word": "semaphore",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "lookouts",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5553,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5677,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "fog.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6151,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "summary": {
+    "runs": 0,
+    "quickRuns": 1,
+    "errors": [],
+    "openedWithinLimit": "0/0",
+    "a5": {
+      "rule": "deviceRect extent along the view's narrow axis (height on landscape, width on portrait) >= 35 %, centre within 10 % of the view centre on both axes (Free Roam runs)",
+      "pass": "1/1",
+      "passAmongPlannedDollies": "1/1",
+      "failing": []
+    },
+    "a6": {
+      "pass": "0/0"
+    },
+    "a7": {
+      "pass": "0/0",
+      "failing": []
+    },
+    "openedWithinLimitQuick": "1/1"
+  },
+  "results": [
+    {
+      "puzzleId": "puzzle_17_sutro_tide_sluice_wheel",
+      "hotspotId": "hotspot_5a3_sutro_sluice_drain_channel",
+      "zoneId": "zone_5a3_basalt_sea_cave",
+      "mode": "free",
+      "viewport": "laptop",
+      "dollyPlanned": true,
+      "quick": true,
+      "settleMs": 352.69999998807907,
+      "openedWithinLimit": true,
+      "deviceRect": {
+        "left": 453.3307837661704,
+        "top": 226.43802049985072,
+        "width": 373.33843246765923,
+        "height": 275.8221586883755
+      },
+      "a5": {
+        "limitingAxis": "height",
+        "fill": 0.3830863315116326,
+        "heightFraction": 0.3830863315116326,
+        "widthFraction": 0.2916706503653588,
+        "centreOffsetX": 0,
+        "centreOffsetY": 0.00604041645005348,
+        "pass": true
+      }
+    }
+  ]
+}

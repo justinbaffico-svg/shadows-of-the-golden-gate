@@ -1,0 +1,158 @@
+{
+  "lineId": "act5_epilogue_018",
+  "speakerId": "brother_a",
+  "ttsContentHash": "99b672178966acc22d47f1456feecab50337d45c62ea3e9581b0d383abd64500",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "38d583ddbbdffb2bfc8bba6b0fceeea1c32bd9c37271668cddcdfa4ab587d9f2",
+    "listCostUsd": 0.00113825,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:03:50.672Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Leo",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 217,
+      "word": "Harper",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 582,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 764,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 886,
+      "word": "owe",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1068,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1250,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1432,
+      "word": "too,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1614,
+      "word": "Nancy—your",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2161,
+      "word": "terminal",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2647,
+      "word": "dump",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2890,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3133,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3315,
+      "word": "Palace",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3680,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3923,
+      "word": "cracked",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4348,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4652,
+      "word": "West",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4895,
+      "word": "Coast",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5199,
+      "word": "antiquities",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5868,
+      "word": "shell",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6172,
+      "word": "buyers",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6537,
+      "word": "we've",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6841,
+      "word": "been",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7084,
+      "word": "chasing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7509,
+      "word": "since",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7813,
+      "word": "Seattle!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8278,
+      "mouthShape": "REST"
+    }
+  ]
+}

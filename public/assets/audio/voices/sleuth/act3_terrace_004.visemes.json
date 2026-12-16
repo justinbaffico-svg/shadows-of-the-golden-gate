@@ -1,0 +1,83 @@
+{
+  "lineId": "act3_terrace_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "ee8d7f1126a15b7adfa383abf3c7c7c3383fb56cfbad43bada70432371452020",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "1ed98bbd09b9d3f8ede77078be44592a641929ef3c51845eb83fb4f14b1f3f71",
+    "listCostUsd": 0.00067575,
+    "truePeakDbtp": -3.2,
+    "synthesizedAtIso": "2026-11-16T07:02:27.124Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 342,
+      "word": "see",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 526,
+      "word": "how",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 710,
+      "word": "Adolph",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1078,
+      "word": "Sutro",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1385,
+      "word": "engineered",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1999,
+      "word": "these",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2306,
+      "word": "tidal",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2613,
+      "word": "pools",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2920,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3166,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3289,
+      "word": "1896.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3575,
+      "mouthShape": "REST"
+    }
+  ]
+}

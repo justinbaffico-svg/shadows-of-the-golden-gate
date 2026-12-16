@@ -1,0 +1,213 @@
+{
+  "lineId": "act1_tessa_031",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "1ca5ea6d0e1e5efdade708258a9ece3b4e0dae3dd15cc7a8e656e5a4ba9b5a5b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a2c68aa64fad3325d217a69ea57c89154b227e7db641f5f4e4275623e4395abb",
+    "listCostUsd": 0.0021015,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:57:52.157Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Fourteen",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 517,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 999,
+      "word": "Trust",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1300,
+      "word": "utility",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1721,
+      "word": "SUVs",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1962,
+      "word": "carry",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2263,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2504,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2805,
+      "word": "federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3226,
+      "word": "roof",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3467,
+      "word": "transponder",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4129,
+      "word": "rack,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4370,
+      "word": "Nancy,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4671,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4852,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5033,
+      "word": "motor-pool",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5575,
+      "word": "logbook",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5996,
+      "word": "stays",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "locked",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6658,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6778,
+      "word": "curatorial",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7380,
+      "word": "custody.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7801,
+      "word": "Unless",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8162,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8343,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8584,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8704,
+      "word": "federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9125,
+      "word": "warrant—or",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9667,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9787,
+      "word": "actual",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10148,
+      "word": "archaeological",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10991,
+      "word": "emergency",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11533,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11653,
+      "word": "park",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11894,
+      "word": "shoreline—this",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12677,
+      "word": "conversation",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13399,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13519,
+      "word": "over.",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 13800,
+      "mouthShape": "REST"
+    }
+  ]
+}

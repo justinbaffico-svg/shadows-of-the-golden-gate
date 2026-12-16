@@ -1,0 +1,2286 @@
+{
+  "1280x720": [
+    {
+      "puzzleId": "puzzle_01_victorian_fuse_box",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1016,
+        696
+      ],
+      "stageBox": [
+        1012,
+        567
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 28,
+      "file": "shots-after/1280x720-01.jpg"
+    },
+    {
+      "puzzleId": "puzzle_02_substation_sheave_tensioner",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1016,
+        696
+      ],
+      "stageBox": [
+        1012,
+        567
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 23,
+      "file": "shots-after/1280x720-02.jpg"
+    },
+    {
+      "puzzleId": "puzzle_03_cable_car_bell_rhythm",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1016,
+        696
+      ],
+      "stageBox": [
+        1012,
+        567
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 13,
+      "file": "shots-after/1280x720-03.jpg"
+    },
+    {
+      "puzzleId": "puzzle_04_1907_edison_dynamo_balancer",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1016,
+        696
+      ],
+      "stageBox": [
+        1012,
+        567
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 12,
+      "file": "shots-after/1280x720-04.jpg"
+    },
+    {
+      "puzzleId": "puzzle_05_keynote_rgb_searchlight",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1016,
+        696
+      ],
+      "stageBox": [
+        1012,
+        567
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 38,
+      "file": "shots-after/1280x720-05.jpg"
+    },
+    {
+      "puzzleId": "puzzle_06_alcatraz_powerhouse_manifold",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1016,
+        696
+      ],
+      "stageBox": [
+        1012,
+        567
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 17,
+      "file": "shots-after/1280x720-06.jpg"
+    },
+    {
+      "puzzleId": "puzzle_07_presidio_wigwag_cipher",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1016,
+        696
+      ],
+      "stageBox": [
+        1012,
+        567
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 0,
+      "file": "shots-after/1280x720-07.jpg"
+    },
+    {
+      "puzzleId": "puzzle_08_foghorn_acoustic_rangefinder",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1016,
+        696
+      ],
+      "stageBox": [
+        1012,
+        567
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 0,
+      "file": "shots-after/1280x720-08.jpg"
+    },
+    {
+      "puzzleId": "puzzle_09_columbiad_cannon_sight",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1016,
+        696
+      ],
+      "stageBox": [
+        1012,
+        567
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 0,
+      "file": "shots-after/1280x720-09.jpg"
+    },
+    {
+      "puzzleId": "puzzle_10_powder_magazine_escape",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1016,
+        696
+      ],
+      "stageBox": [
+        1012,
+        567
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 0,
+      "file": "shots-after/1280x720-10.jpg"
+    },
+    {
+      "puzzleId": "puzzle_11_1907_camera_obscura_alignment",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1016,
+        696
+      ],
+      "stageBox": [
+        1012,
+        567
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 0,
+      "file": "shots-after/1280x720-11.jpg"
+    },
+    {
+      "puzzleId": "puzzle_12_whispering_rotunda_resonance",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1016,
+        696
+      ],
+      "stageBox": [
+        1012,
+        567
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 0,
+      "file": "shots-after/1280x720-12.jpg"
+    },
+    {
+      "puzzleId": "puzzle_13_assay_balance_triad_vault",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1016,
+        696
+      ],
+      "stageBox": [
+        1012,
+        567
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 0,
+      "file": "shots-after/1280x720-13.jpg"
+    },
+    {
+      "puzzleId": "puzzle_14_pier43_chowder_matcha_rush",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1016,
+        696
+      ],
+      "stageBox": [
+        1012,
+        567
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 21,
+      "file": "shots-after/1280x720-14.jpg"
+    },
+    {
+      "puzzleId": "puzzle_15_stained_glass_transom",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1016,
+        696
+      ],
+      "stageBox": [
+        1012,
+        567
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 9,
+      "file": "shots-after/1280x720-15.jpg"
+    },
+    {
+      "puzzleId": "puzzle_16_gas_sconce_dumbwaiter_passage",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1016,
+        696
+      ],
+      "stageBox": [
+        1012,
+        567
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 12,
+      "file": "shots-after/1280x720-16.jpg"
+    },
+    {
+      "puzzleId": "puzzle_17_sutro_tide_sluice_wheel",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1016,
+        696
+      ],
+      "stageBox": [
+        1012,
+        567
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 39,
+      "file": "shots-after/1280x720-17.jpg"
+    },
+    {
+      "puzzleId": "puzzle_18_hacked_golden_gate_oracle",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1016,
+        696
+      ],
+      "stageBox": [
+        1012,
+        567
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 6,
+      "file": "shots-after/1280x720-18.jpg"
+    },
+    {
+      "puzzleId": "puzzle_19_ais_transponder_spoof_trace",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1016,
+        696
+      ],
+      "stageBox": [
+        1012,
+        567
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 0,
+      "file": "shots-after/1280x720-19.jpg"
+    },
+    {
+      "puzzleId": "puzzle_20_wayfarer_lidar_forensics",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1016,
+        696
+      ],
+      "stageBox": [
+        1012,
+        567
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 0,
+      "file": "shots-after/1280x720-20.jpg"
+    },
+    {
+      "puzzleId": "puzzle_21_clipper_ship_safe",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1016,
+        696
+      ],
+      "stageBox": [
+        1012,
+        567
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 0,
+      "file": "shots-after/1280x720-21.jpg"
+    },
+    {
+      "puzzleId": "puzzle_22_deepfake_foghorn_spectrogram",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1016,
+        696
+      ],
+      "stageBox": [
+        1012,
+        567
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 0,
+      "file": "shots-after/1280x720-22.jpg"
+    },
+    {
+      "puzzleId": "puzzle_23_pythia_tensor_firewall",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1016,
+        696
+      ],
+      "stageBox": [
+        1012,
+        567
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 0,
+      "file": "shots-after/1280x720-23.jpg"
+    },
+    {
+      "puzzleId": "puzzle_24_midnight_bay_radar_navigation",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1016,
+        696
+      ],
+      "stageBox": [
+        1012,
+        567
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 0,
+      "file": "shots-after/1280x720-24.jpg"
+    }
+  ],
+  "1440x900": [
+    {
+      "puzzleId": "puzzle_01_victorian_fuse_box",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1152,
+        768
+      ],
+      "stageBox": [
+        1148,
+        639
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 28,
+      "file": "shots-after/1440x900-01.jpg"
+    },
+    {
+      "puzzleId": "puzzle_02_substation_sheave_tensioner",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1152,
+        768
+      ],
+      "stageBox": [
+        1148,
+        639
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 23,
+      "file": "shots-after/1440x900-02.jpg"
+    },
+    {
+      "puzzleId": "puzzle_03_cable_car_bell_rhythm",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1152,
+        768
+      ],
+      "stageBox": [
+        1148,
+        639
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 13,
+      "file": "shots-after/1440x900-03.jpg"
+    },
+    {
+      "puzzleId": "puzzle_04_1907_edison_dynamo_balancer",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1152,
+        768
+      ],
+      "stageBox": [
+        1148,
+        639
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 12,
+      "file": "shots-after/1440x900-04.jpg"
+    },
+    {
+      "puzzleId": "puzzle_05_keynote_rgb_searchlight",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1152,
+        768
+      ],
+      "stageBox": [
+        1148,
+        639
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 38,
+      "file": "shots-after/1440x900-05.jpg"
+    },
+    {
+      "puzzleId": "puzzle_06_alcatraz_powerhouse_manifold",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1152,
+        768
+      ],
+      "stageBox": [
+        1148,
+        639
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 17,
+      "file": "shots-after/1440x900-06.jpg"
+    },
+    {
+      "puzzleId": "puzzle_07_presidio_wigwag_cipher",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1152,
+        768
+      ],
+      "stageBox": [
+        1148,
+        639
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 0,
+      "file": "shots-after/1440x900-07.jpg"
+    },
+    {
+      "puzzleId": "puzzle_08_foghorn_acoustic_rangefinder",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1152,
+        768
+      ],
+      "stageBox": [
+        1148,
+        639
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 0,
+      "file": "shots-after/1440x900-08.jpg"
+    },
+    {
+      "puzzleId": "puzzle_09_columbiad_cannon_sight",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1152,
+        768
+      ],
+      "stageBox": [
+        1148,
+        639
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 0,
+      "file": "shots-after/1440x900-09.jpg"
+    },
+    {
+      "puzzleId": "puzzle_10_powder_magazine_escape",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1152,
+        768
+      ],
+      "stageBox": [
+        1148,
+        639
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 0,
+      "file": "shots-after/1440x900-10.jpg"
+    },
+    {
+      "puzzleId": "puzzle_11_1907_camera_obscura_alignment",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1152,
+        768
+      ],
+      "stageBox": [
+        1148,
+        639
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 0,
+      "file": "shots-after/1440x900-11.jpg"
+    },
+    {
+      "puzzleId": "puzzle_12_whispering_rotunda_resonance",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1152,
+        768
+      ],
+      "stageBox": [
+        1148,
+        639
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 0,
+      "file": "shots-after/1440x900-12.jpg"
+    },
+    {
+      "puzzleId": "puzzle_13_assay_balance_triad_vault",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1152,
+        768
+      ],
+      "stageBox": [
+        1148,
+        639
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 0,
+      "file": "shots-after/1440x900-13.jpg"
+    },
+    {
+      "puzzleId": "puzzle_14_pier43_chowder_matcha_rush",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1152,
+        768
+      ],
+      "stageBox": [
+        1148,
+        639
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 20,
+      "file": "shots-after/1440x900-14.jpg"
+    },
+    {
+      "puzzleId": "puzzle_15_stained_glass_transom",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1152,
+        768
+      ],
+      "stageBox": [
+        1148,
+        639
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 9,
+      "file": "shots-after/1440x900-15.jpg"
+    },
+    {
+      "puzzleId": "puzzle_16_gas_sconce_dumbwaiter_passage",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1152,
+        768
+      ],
+      "stageBox": [
+        1148,
+        639
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 12,
+      "file": "shots-after/1440x900-16.jpg"
+    },
+    {
+      "puzzleId": "puzzle_17_sutro_tide_sluice_wheel",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1152,
+        768
+      ],
+      "stageBox": [
+        1148,
+        639
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 39,
+      "file": "shots-after/1440x900-17.jpg"
+    },
+    {
+      "puzzleId": "puzzle_18_hacked_golden_gate_oracle",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1152,
+        768
+      ],
+      "stageBox": [
+        1148,
+        639
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 6,
+      "file": "shots-after/1440x900-18.jpg"
+    },
+    {
+      "puzzleId": "puzzle_19_ais_transponder_spoof_trace",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1152,
+        768
+      ],
+      "stageBox": [
+        1148,
+        639
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 0,
+      "file": "shots-after/1440x900-19.jpg"
+    },
+    {
+      "puzzleId": "puzzle_20_wayfarer_lidar_forensics",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1152,
+        768
+      ],
+      "stageBox": [
+        1148,
+        639
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 0,
+      "file": "shots-after/1440x900-20.jpg"
+    },
+    {
+      "puzzleId": "puzzle_21_clipper_ship_safe",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1152,
+        768
+      ],
+      "stageBox": [
+        1148,
+        639
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 0,
+      "file": "shots-after/1440x900-21.jpg"
+    },
+    {
+      "puzzleId": "puzzle_22_deepfake_foghorn_spectrogram",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1152,
+        768
+      ],
+      "stageBox": [
+        1148,
+        639
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 0,
+      "file": "shots-after/1440x900-22.jpg"
+    },
+    {
+      "puzzleId": "puzzle_23_pythia_tensor_firewall",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1152,
+        768
+      ],
+      "stageBox": [
+        1148,
+        639
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 0,
+      "file": "shots-after/1440x900-23.jpg"
+    },
+    {
+      "puzzleId": "puzzle_24_midnight_bay_radar_navigation",
+      "fails": false,
+      "cut": [],
+      "clip": [],
+      "nClip": 0,
+      "v": 0,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        1152,
+        768
+      ],
+      "stageBox": [
+        1148,
+        639
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 0,
+      "file": "shots-after/1440x900-24.jpg"
+    }
+  ],
+  "390x844": [
+    {
+      "puzzleId": "puzzle_01_victorian_fuse_box",
+      "fails": false,
+      "cut": [
+        "div.tk-root+106/-14",
+        "div.tk-footer+106/-14",
+        "p.tk-telegraph+61/-14",
+        "span.tk-telegraph__line+57/-30",
+        "p.tk-controls+106/-14"
+      ],
+      "clip": [],
+      "nClip": 0,
+      "v": 120,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        366,
+        768
+      ],
+      "stageBox": [
+        362,
+        536
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 28,
+      "file": "shots-after/390x844-01.jpg"
+    },
+    {
+      "puzzleId": "puzzle_02_substation_sheave_tensioner",
+      "fails": false,
+      "cut": [
+        "div.tk-root+106/-14",
+        "button.tk-ctl+-396/1",
+        "div.tk-footer+106/-14",
+        "p.tk-telegraph+61/-14",
+        "span.tk-telegraph__line+57/-30",
+        "p.tk-controls+106/-14"
+      ],
+      "clip": [],
+      "nClip": 0,
+      "v": 120,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        366,
+        768
+      ],
+      "stageBox": [
+        362,
+        536
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 23,
+      "file": "shots-after/390x844-02.jpg"
+    },
+    {
+      "puzzleId": "puzzle_03_cable_car_bell_rhythm",
+      "fails": false,
+      "cut": [
+        "div.tk-root+93/-14",
+        "div.tk-board+3/-14",
+        "div.tk-footer+93/-14",
+        "p.tk-telegraph+48/-120",
+        "span.tk-telegraph__line+35/-136",
+        "p.tk-controls+93/-14"
+      ],
+      "clip": [],
+      "nClip": 0,
+      "v": 107,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        366,
+        768
+      ],
+      "stageBox": [
+        362,
+        517
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 13,
+      "file": "shots-after/390x844-03.jpg"
+    },
+    {
+      "puzzleId": "puzzle_04_1907_edison_dynamo_balancer",
+      "fails": false,
+      "cut": [
+        "div.tk-root+107/-14",
+        "div.tk-footer+107/-14",
+        "p.tk-telegraph+42/-14",
+        "span.tk-telegraph__line+38/-30",
+        "p.tk-controls+107/-14"
+      ],
+      "clip": [],
+      "nClip": 0,
+      "v": 121,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        366,
+        768
+      ],
+      "stageBox": [
+        362,
+        555
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 12,
+      "file": "shots-after/390x844-04.jpg"
+    },
+    {
+      "puzzleId": "puzzle_05_keynote_rgb_searchlight",
+      "fails": false,
+      "cut": [
+        "div.tk-root+85/-14",
+        "div.tk-footer+85/-14",
+        "p.tk-telegraph+61/-14",
+        "span.tk-telegraph__line+57/-30",
+        "p.tk-controls+85/-32"
+      ],
+      "clip": [],
+      "nClip": 0,
+      "v": 99,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        366,
+        768
+      ],
+      "stageBox": [
+        362,
+        536
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 38,
+      "file": "shots-after/390x844-05.jpg"
+    },
+    {
+      "puzzleId": "puzzle_06_alcatraz_powerhouse_manifold",
+      "fails": false,
+      "cut": [
+        "div.tk-root+146/-14",
+        "div.tk-footer+146/-14",
+        "p.tk-telegraph+81/-14",
+        "span.tk-telegraph__line+77/-30",
+        "p.tk-controls+146/-14"
+      ],
+      "clip": [],
+      "nClip": 0,
+      "v": 160,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        366,
+        768
+      ],
+      "stageBox": [
+        362,
+        536
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 17,
+      "file": "shots-after/390x844-06.jpg"
+    },
+    {
+      "puzzleId": "puzzle_07_presidio_wigwag_cipher",
+      "fails": false,
+      "cut": [
+        "div.hist-workbench+914/-14",
+        "div.hist-lightbox+130/-28",
+        "div.+120/-38",
+        "button.hist-part+120/-38",
+        "span.hist-grain+35/-81",
+        "code.+57/-102"
+      ],
+      "clip": [],
+      "nClip": 0,
+      "v": 928,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        366,
+        768
+      ],
+      "stageBox": [
+        362,
+        536
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [
+        "p.hist-instructions:13.0",
+        "small.:12.5",
+        "span.hist-grain:10.0",
+        "code.:13.0",
+        "span.:13.0",
+        "small.:10.8",
+        "strong.:13.0",
+        "small.:13.3"
+      ],
+      "nTiny": 20,
+      "nArt": 0,
+      "file": "shots-after/390x844-07.jpg"
+    },
+    {
+      "puzzleId": "puzzle_08_foghorn_acoustic_rangefinder",
+      "fails": false,
+      "cut": [
+        "div.hist-workbench+1094/-14",
+        "div.hist-row+236/-28",
+        "button.hist-part+79/-192",
+        "strong.+65/-210",
+        "button.hist-part+79/-48",
+        "strong.+65/-74"
+      ],
+      "clip": [],
+      "nClip": 0,
+      "v": 1109,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        366,
+        768
+      ],
+      "stageBox": [
+        362,
+        555
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [
+        "p.hist-instructions:13.0",
+        "button.hist-part:13.0",
+        "strong.:13.0",
+        "span.:13.0"
+      ],
+      "nTiny": 9,
+      "nArt": 0,
+      "file": "shots-after/390x844-08.jpg"
+    },
+    {
+      "puzzleId": "puzzle_09_columbiad_cannon_sight",
+      "fails": false,
+      "cut": [
+        "div.hist-workbench+373/-14",
+        "div.hist-row+249/-28",
+        "button.hist-part+53/-101",
+        "b.+39/-155",
+        "button.hist-part+129/-101",
+        "b.+115/-155"
+      ],
+      "clip": [],
+      "nClip": 0,
+      "v": 387,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        366,
+        768
+      ],
+      "stageBox": [
+        362,
+        536
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [
+        "p.hist-instructions:13.0",
+        "strong.:13.0",
+        "span.:13.0",
+        "button.hist-part:13.0",
+        "b.:13.0"
+      ],
+      "nTiny": 8,
+      "nArt": 0,
+      "file": "shots-after/390x844-09.jpg"
+    },
+    {
+      "puzzleId": "puzzle_10_powder_magazine_escape",
+      "fails": false,
+      "cut": [
+        "div.hist-workbench+501/-14",
+        "div.hist-row+141/-28",
+        "button.hist-part+64/-195",
+        "b.+50/-232",
+        "button.hist-part+64/-53",
+        "b.+50/-100"
+      ],
+      "clip": [],
+      "nClip": 0,
+      "v": 515,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        366,
+        768
+      ],
+      "stageBox": [
+        362,
+        537
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [
+        "p.hist-instructions:13.0",
+        "button.hist-part:13.0",
+        "b.:13.0",
+        "span.:13.0"
+      ],
+      "nTiny": 14,
+      "nArt": 0,
+      "file": "shots-after/390x844-10.jpg"
+    },
+    {
+      "puzzleId": "puzzle_11_1907_camera_obscura_alignment",
+      "fails": false,
+      "cut": [
+        "div.hist-workbench+716/-14",
+        "div.hist-row+358/-28",
+        "button.hist-part+137/-194",
+        "span.hist-dial__face+82/-207",
+        "span.hist-dial__needle+51/-249",
+        "span.hist-dial__hub+47/-242"
+      ],
+      "clip": [],
+      "nClip": 0,
+      "v": 730,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        366,
+        768
+      ],
+      "stageBox": [
+        362,
+        555
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [
+        "p.hist-instructions:13.0",
+        "strong.:13.0",
+        "span.:13.0",
+        "button.hist-part:13.0"
+      ],
+      "nTiny": 14,
+      "nArt": 0,
+      "file": "shots-after/390x844-11.jpg"
+    },
+    {
+      "puzzleId": "puzzle_12_whispering_rotunda_resonance",
+      "fails": false,
+      "cut": [
+        "div.hist-workbench+402/-14",
+        "div.hist-rotunda+32/-28",
+        "svg.+25/-28",
+        "button.hist-part+11/-144",
+        "div.hist-row+278/-28",
+        "button.hist-part+160/-229"
+      ],
+      "clip": [],
+      "nClip": 0,
+      "v": 416,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        366,
+        768
+      ],
+      "stageBox": [
+        362,
+        555
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [
+        "p.hist-instructions:13.0",
+        "small.:9.0",
+        "b.:13.0",
+        "button.hist-part:13.0"
+      ],
+      "nTiny": 22,
+      "nArt": 0,
+      "file": "shots-after/390x844-12.jpg"
+    },
+    {
+      "puzzleId": "puzzle_13_assay_balance_triad_vault",
+      "fails": false,
+      "cut": [
+        "div.hist-workbench+1677/-14",
+        "div.hist-row+429/-28",
+        "div.hist-scale+83/-42",
+        "svg.+77/-42",
+        "div.hist-cylinder+294/-116",
+        "svg.+251/-116"
+      ],
+      "clip": [
+        "div.hist-row+6",
+        "button.hist-part+8",
+        "button.hist-part+8",
+        "button.hist-part+8",
+        "button.hist-part+8",
+        "button.hist-part+8"
+      ],
+      "nClip": 9,
+      "v": 1691,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        366,
+        768
+      ],
+      "stageBox": [
+        362,
+        517
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [
+        "p.hist-instructions:13.0",
+        "small.:13.3",
+        "span.:13.0",
+        "small.:10.8",
+        "button.hist-part:13.0",
+        "strong.:13.0"
+      ],
+      "nTiny": 29,
+      "nArt": 0,
+      "file": "shots-after/390x844-13.jpg"
+    },
+    {
+      "puzzleId": "puzzle_14_pier43_chowder_matcha_rush",
+      "fails": false,
+      "cut": [
+        "div.tk-root+126/-14",
+        "div.tk-footer+126/-14",
+        "p.tk-telegraph+81/-14",
+        "span.tk-telegraph__line+77/-30",
+        "p.tk-controls+126/-14"
+      ],
+      "clip": [],
+      "nClip": 0,
+      "v": 140,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        366,
+        768
+      ],
+      "stageBox": [
+        362,
+        536
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 21,
+      "file": "shots-after/390x844-14.jpg"
+    },
+    {
+      "puzzleId": "puzzle_15_stained_glass_transom",
+      "fails": true,
+      "cut": [
+        "div.tk-root+107/-14",
+        "div.tk-footer+107/-14",
+        "p.tk-telegraph+42/-14",
+        "span.tk-telegraph__line+38/-30",
+        "p.tk-controls+107/-14"
+      ],
+      "clip": [],
+      "nClip": 0,
+      "v": 121,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        366,
+        768
+      ],
+      "stageBox": [
+        362,
+        555
+      ],
+      "small": [
+        "button.tk-ctl[49x24]sunburst ros",
+        "button.tk-ctl[37x42]inner wedge ",
+        "button.tk-ctl[49x28]inner wedge ",
+        "button.tk-ctl[29x32]middle pane ",
+        "button.tk-ctl[36x36]middle pane ",
+        "button.tk-ctl[35x33]middle pane ",
+        "button.tk-ctl[33x26]middle pane ",
+        "button.tk-ctl[32x42]arch bevel 1",
+        "button.tk-ctl[42x45]arch bevel 2",
+        "button.tk-ctl[45x38]arch bevel 3",
+        "button.tk-ctl[44x26]arch bevel 4",
+        "button.tk-ctl[45x38]arch bevel 5"
+      ],
+      "nSmall": 18,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 9,
+      "file": "shots-after/390x844-15.jpg"
+    },
+    {
+      "puzzleId": "puzzle_16_gas_sconce_dumbwaiter_passage",
+      "fails": false,
+      "cut": [
+        "div.tk-root+107/-14",
+        "div.tk-footer+107/-14",
+        "p.tk-telegraph+62/-14",
+        "span.tk-telegraph__line+58/-30",
+        "p.tk-controls+107/-14"
+      ],
+      "clip": [],
+      "nClip": 0,
+      "v": 121,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        366,
+        768
+      ],
+      "stageBox": [
+        362,
+        555
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 12,
+      "file": "shots-after/390x844-16.jpg"
+    },
+    {
+      "puzzleId": "puzzle_17_sutro_tide_sluice_wheel",
+      "fails": false,
+      "cut": [
+        "div.tk-root+66/-14",
+        "div.tk-footer+66/-14",
+        "p.tk-telegraph+42/-14",
+        "span.tk-telegraph__line+38/-30",
+        "p.tk-controls+66/-23"
+      ],
+      "clip": [],
+      "nClip": 0,
+      "v": 80,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        366,
+        768
+      ],
+      "stageBox": [
+        362,
+        555
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 39,
+      "file": "shots-after/390x844-17.jpg"
+    },
+    {
+      "puzzleId": "puzzle_18_hacked_golden_gate_oracle",
+      "fails": false,
+      "cut": [
+        "div.tk-root+106/-14",
+        "div.tk-footer+106/-14",
+        "p.tk-telegraph+61/-14",
+        "span.tk-telegraph__line+57/-30",
+        "p.tk-controls+106/-14"
+      ],
+      "clip": [],
+      "nClip": 0,
+      "v": 120,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        366,
+        768
+      ],
+      "stageBox": [
+        362,
+        536
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [],
+      "nTiny": 0,
+      "nArt": 6,
+      "file": "shots-after/390x844-18.jpg"
+    },
+    {
+      "puzzleId": "puzzle_19_ais_transponder_spoof_trace",
+      "fails": false,
+      "cut": [
+        "section.tech-rig+1178/-14",
+        "div.tech-ledger+270/-28",
+        "table.+165/-38",
+        "tbody.+165/-38",
+        "tr.+4/-38",
+        "td.+4/-271"
+      ],
+      "clip": [],
+      "nClip": 0,
+      "v": 1192,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        366,
+        768
+      ],
+      "stageBox": [
+        362,
+        555
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [
+        "header.tech-nameplate:12.0",
+        "span.:12.0",
+        "b.:12.0",
+        "th.:12.0",
+        "td.:12.0",
+        "p.:12.0",
+        "label.:13.0",
+        "strong.:12.0"
+      ],
+      "nTiny": 33,
+      "nArt": 0,
+      "file": "shots-after/390x844-19.jpg"
+    },
+    {
+      "puzzleId": "puzzle_20_wayfarer_lidar_forensics",
+      "fails": false,
+      "cut": [
+        "section.tech-rig+937/-14",
+        "div.tech-ledger+66/-28",
+        "div.tech-row+118/-28",
+        "button.tech-button+118/-165",
+        "span.tech-badge+113/-43",
+        "div.tech-row+545/-28"
+      ],
+      "clip": [],
+      "nClip": 0,
+      "v": 951,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        366,
+        768
+      ],
+      "stageBox": [
+        362,
+        536
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [
+        "header.tech-nameplate:12.0",
+        "span.:12.0",
+        "div.tech-ledger:12.0",
+        "label.:13.0",
+        "strong.:12.0"
+      ],
+      "nTiny": 12,
+      "nArt": 0,
+      "file": "shots-after/390x844-20.jpg"
+    },
+    {
+      "puzzleId": "puzzle_21_clipper_ship_safe",
+      "fails": false,
+      "cut": [
+        "section.tech-rig+586/-14",
+        "div.tech-ledger+125/-28",
+        "table.+115/-38",
+        "thead.+22/-38",
+        "tr.+22/-38",
+        "th.+22/-204"
+      ],
+      "clip": [],
+      "nClip": 0,
+      "v": 600,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        366,
+        768
+      ],
+      "stageBox": [
+        362,
+        555
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [
+        "header.tech-nameplate:12.0",
+        "span.:12.0",
+        "b.:12.0",
+        "p.:12.0",
+        "th.:12.0",
+        "td.:12.0"
+      ],
+      "nTiny": 19,
+      "nArt": 0,
+      "file": "shots-after/390x844-21.jpg"
+    },
+    {
+      "puzzleId": "puzzle_22_deepfake_foghorn_spectrogram",
+      "fails": false,
+      "cut": [
+        "section.tech-rig+1197/-14",
+        "div.tech-ledger+200/-28",
+        "p.+51/-38",
+        "p.+79/-38",
+        "p.+106/-38",
+        "p.+154/-38"
+      ],
+      "clip": [],
+      "nClip": 0,
+      "v": 1211,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        366,
+        768
+      ],
+      "stageBox": [
+        362,
+        517
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [
+        "header.tech-nameplate:12.0",
+        "span.:12.0",
+        "div.tech-ledger:12.0",
+        "p.:12.0",
+        "label.:13.0",
+        "strong.:12.0"
+      ],
+      "nTiny": 17,
+      "nArt": 0,
+      "file": "shots-after/390x844-22.jpg"
+    },
+    {
+      "puzzleId": "puzzle_23_pythia_tensor_firewall",
+      "fails": false,
+      "cut": [
+        "section.tech-rig+678/-14",
+        "div.tech-ledger+75/-28",
+        "p.+10/-38",
+        "p.+57/-38",
+        "div.tech-grid+342/-28",
+        "button.tech-button+165/-187"
+      ],
+      "clip": [],
+      "nClip": 0,
+      "v": 692,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        366,
+        768
+      ],
+      "stageBox": [
+        362,
+        536
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [
+        "header.tech-nameplate:12.0",
+        "span.:12.0",
+        "b.:12.0",
+        "p.:12.0"
+      ],
+      "nTiny": 6,
+      "nArt": 0,
+      "file": "shots-after/390x844-23.jpg"
+    },
+    {
+      "puzzleId": "puzzle_24_midnight_bay_radar_navigation",
+      "fails": false,
+      "cut": [
+        "section.tech-rig+645/-14",
+        "div.tech-ledger+76/-28",
+        "p.+10/-38",
+        "p.+58/-38",
+        "div.tech-row+435/-28",
+        "button.tech-button+167/-208"
+      ],
+      "clip": [],
+      "nClip": 0,
+      "v": 659,
+      "h": 0,
+      "panelV": 0,
+      "panelH": 0,
+      "docH": 0,
+      "headerVisible": true,
+      "footerVisible": true,
+      "panel": [
+        366,
+        768
+      ],
+      "stageBox": [
+        362,
+        555
+      ],
+      "small": [],
+      "nSmall": 0,
+      "tiny": [
+        "header.tech-nameplate:12.0",
+        "span.:12.0",
+        "b.:12.0",
+        "p.:12.0",
+        "label.:13.0",
+        "strong.:12.0"
+      ],
+      "nTiny": 8,
+      "nArt": 0,
+      "file": "shots-after/390x844-24.jpg"
+    }
+  ]
+}

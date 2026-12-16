@@ -1,0 +1,243 @@
+{
+  "lineId": "phone_cousins_early_044",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "83400bad369ada2d4e3d5452a810ea9a7144598d03caed562b9b0c3fb4d23650",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ea0b493452f9f5170abf3d897424e1b9dde40d5bc68bc4faab015b7dbe786a80",
+    "listCostUsd": 0.004031,
+    "truePeakDbtp": -2.8,
+    "synthesizedAtIso": "2026-12-14T17:04:13.066Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Trip",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 283,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 469,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 779,
+      "word": "auxiliary",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "feeder",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1709,
+      "word": "relays",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "ascending",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "order",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "busbar",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "load",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4003,
+      "word": "drops",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "zero",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4685,
+      "word": "amps,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4933,
+      "word": "then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5429,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "main",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5863,
+      "word": "disconnect.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "For",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6669,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "cable",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7165,
+      "word": "rig,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7351,
+      "word": "engage",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7723,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8033,
+      "word": "odd",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8219,
+      "word": "idler",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8529,
+      "word": "sheaves",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8963,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9149,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9335,
+      "word": "proper",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9707,
+      "word": "pulley",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10079,
+      "word": "ratio",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10389,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10575,
+      "word": "raise",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10885,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11071,
+      "word": "hydraulic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11629,
+      "word": "counterweight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12435,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12807,
+      "word": "throwing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13303,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13489,
+      "word": "clutch!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13901,
+      "mouthShape": "REST"
+    }
+  ]
+}

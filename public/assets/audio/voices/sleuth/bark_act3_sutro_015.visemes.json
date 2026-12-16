@@ -1,0 +1,128 @@
+{
+  "lineId": "bark_act3_sutro_015",
+  "speakerId": "sleuth",
+  "ttsContentHash": "fb7b8d588cf6629b2c8fd8b7bce19301b2d5a82e193a5d4695b1ebaf20fe9663",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "43dba1f412a175165ef8aa46872dbe6a2b8a73aba0365a06bdaecca540967de6",
+    "listCostUsd": 0.00107525,
+    "truePeakDbtp": -2.6,
+    "synthesizedAtIso": "2026-11-16T07:06:28.683Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 278,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 400,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 582,
+      "word": "tiny",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 825,
+      "word": "'A.V.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1007,
+      "word": "1907'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1311,
+      "word": "punch",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1615,
+      "word": "mark",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1858,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1980,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2162,
+      "word": "fifth",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2466,
+      "word": "cam",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2648,
+      "word": "spindle—the",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3256,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3560,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3864,
+      "word": "escapement",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4472,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4594,
+      "word": "set",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4776,
+      "word": "as",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4898,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5080,
+      "word": "Vance!",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5424,
+      "mouthShape": "REST"
+    }
+  ]
+}

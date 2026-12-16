@@ -1,0 +1,153 @@
+{
+  "lineId": "act2_dante_019",
+  "speakerId": "suspect_wharf",
+  "ttsContentHash": "8473b3478fc32b42921fe98198514b453ff3619a9260eaf850cf282f9619c035",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "47a849ff2d4dfcb75604f87110f33cabf46ed0578cc9c7f03d1b9b8c605bb95d",
+    "listCostUsd": 0.00102125,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T06:58:17.100Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Damn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 271,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 566,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 684,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 861,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 979,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1156,
+      "word": "porch!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1451,
+      "word": "Someone's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1982,
+      "word": "been",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2218,
+      "word": "spoofing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2690,
+      "word": "Castellano",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3280,
+      "word": "Bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3457,
+      "word": "Shipping",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3929,
+      "word": "boat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4165,
+      "word": "transponders",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4874,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4992,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5169,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5523,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5759,
+      "word": "shipping",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6231,
+      "word": "channel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6644,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6762,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6939,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7057,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7234,
+      "word": "morning.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7687,
+      "mouthShape": "REST"
+    }
+  ]
+}

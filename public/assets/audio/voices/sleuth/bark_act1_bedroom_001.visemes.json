@@ -1,0 +1,148 @@
+{
+  "lineId": "bark_act1_bedroom_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "8e32e03798fb653cbfc8e48548ceae4f2561036e9dfa1f74a94069cd07349318",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "245e47caea3ebf936a549ed2e5381ed7e89c520afc4d033295049f6a9930dd9f",
+    "listCostUsd": 0.0014045,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:04:06.031Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 158,
+      "word": "twin-bell",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 649,
+      "word": "1890s",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 956,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "alarm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1570,
+      "word": "clock—still",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2184,
+      "word": "accurate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2675,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2798,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2982,
+      "word": "minute",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3350,
+      "word": "once",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3596,
+      "word": "wound.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3903,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4026,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4210,
+      "word": "use",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4394,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4640,
+      "word": "anytime",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5070,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5193,
+      "word": "rest",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5439,
+      "word": "between",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5869,
+      "word": "foggy",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6176,
+      "word": "daytime",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6606,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6790,
+      "word": "gaslit",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7158,
+      "word": "night!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7505,
+      "mouthShape": "REST"
+    }
+  ]
+}

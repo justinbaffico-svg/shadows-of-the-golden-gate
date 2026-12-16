@@ -1,0 +1,168 @@
+{
+  "lineId": "phone_client_017",
+  "speakerId": "sleuth",
+  "ttsContentHash": "e343587f4845dc45ebe308b8a86793bebd751ae1f0588c5b5c6b144e56322a5a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9f0dc774273acccfdb7e44747912ccd187f9b1666b37da36837e050bf20b8a71",
+    "listCostUsd": 0.00147625,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:09:00.732Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Eleanor,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 456,
+      "word": "brace",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 757,
+      "word": "yourself—'The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1479,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1840,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "Oracle'",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2502,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2743,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2863,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3044,
+      "word": "Wharf",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3345,
+      "word": "Penny",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3646,
+      "word": "Arcade",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4007,
+      "word": "tracked",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4428,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4548,
+      "word": "face",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4789,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4970,
+      "word": "warned",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5331,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5451,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5632,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5813,
+      "word": "case",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6054,
+      "word": "using",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6355,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6475,
+      "word": "eerie",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6776,
+      "word": "clone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7077,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7197,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7438,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7739,
+      "word": "voice!",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8080,
+      "mouthShape": "REST"
+    }
+  ]
+}

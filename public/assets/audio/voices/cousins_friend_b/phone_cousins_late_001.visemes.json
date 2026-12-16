@@ -1,0 +1,188 @@
+{
+  "lineId": "phone_cousins_late_001",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "1984218b3d0d1e417c602be23cf61562005fadb8f85e2195cbd25657f445e19b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "002fc4f349b696babab2bee383a9f5961eff974dd9b24317a7aded9fd52be74b",
+    "listCostUsd": 0.0015515,
+    "truePeakDbtp": -2.8,
+    "synthesizedAtIso": "2026-11-16T07:09:30.188Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Check",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 342,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 526,
+      "word": "1896",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 772,
+      "word": "Sutro",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1079,
+      "word": "Baths",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1386,
+      "word": "capacity",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1877,
+      "word": "plaque",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2245,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2368,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2491,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2675,
+      "word": "terrace",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "first,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3412,
+      "word": "Nancy—if",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3842,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4026,
+      "word": "dump",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4272,
+      "word": "inland",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4640,
+      "word": "basins",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5008,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5499,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5745,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5868,
+      "word": "full",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6114,
+      "word": "West",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6360,
+      "word": "Seawall",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6790,
+      "word": "Pool,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7036,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7220,
+      "word": "Pacific",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7650,
+      "word": "swell",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7957,
+      "word": "backs",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8264,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8571,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8817,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9001,
+      "word": "six-foot",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9431,
+      "word": "cofferdam!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10023,
+      "mouthShape": "REST"
+    }
+  ]
+}

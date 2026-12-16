@@ -1,0 +1,213 @@
+{
+  "lineId": "act3_lidar_call_011",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "464f55dc303e7b090965b15802320ae419e542cf1473fb594e37c26d1c4c484f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "11ca26eac2c9ec868fea2e5d3ef4dee85e548ab63feb7e93858e3e603d662cef",
+    "listCostUsd": 0.00226925,
+    "truePeakDbtp": -2.9,
+    "synthesizedAtIso": "2026-11-16T07:00:02.196Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Airborne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 512,
+      "word": "water",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 810,
+      "word": "droplets",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1287,
+      "word": "return",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1645,
+      "word": "weak,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1883,
+      "word": "diffuse",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2300,
+      "word": "laser",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2598,
+      "word": "echoes,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2956,
+      "word": "whereas",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3373,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3671,
+      "word": "cases,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3969,
+      "word": "silver",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4327,
+      "word": "cufflinks,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4864,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5043,
+      "word": "steel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5341,
+      "word": "roof",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5579,
+      "word": "racks",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5877,
+      "word": "bounce",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "crisp",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6533,
+      "word": "high-intensity",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7308,
+      "word": "spikes!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7666,
+      "word": "Slide",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7964,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8143,
+      "word": "Intensity",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8680,
+      "word": "Threshold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9217,
+      "word": "notch",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9515,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9634,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9932,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10111,
+      "word": "mist",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10349,
+      "word": "dissolves,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10886,
+      "word": "then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11124,
+      "word": "orbit",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11422,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11601,
+      "word": "3D",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11720,
+      "word": "view",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 11958,
+      "word": "around",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12316,
+      "word": "00:04:18.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12714,
+      "mouthShape": "REST"
+    }
+  ]
+}

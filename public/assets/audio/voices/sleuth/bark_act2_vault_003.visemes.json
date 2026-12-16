@@ -1,0 +1,118 @@
+{
+  "lineId": "bark_act2_vault_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "13dd43281ef9992914842df416f96f7ea811c8de353c063f6fa12af757f5ae02",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "7bc9db1798ca7493e51da1f6b7b0b9e61af90974f1397180f6773aa655a8333c",
+    "listCostUsd": 0.00130875,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:06:19.451Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Custom",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 407,
+      "word": "915-megahertz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1151,
+      "word": "LoRa",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "mesh",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "relay—same",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "clean",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "matte-black",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "solder",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "mask",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "as",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "Silicon",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "Valley",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4685,
+      "word": "hardware",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "prototypes,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "aimed",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6607,
+      "word": "toward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7165,
+      "word": "Marina.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7577,
+      "mouthShape": "REST"
+    }
+  ]
+}

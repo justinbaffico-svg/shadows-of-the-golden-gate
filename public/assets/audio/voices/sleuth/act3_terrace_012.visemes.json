@@ -1,0 +1,128 @@
+{
+  "lineId": "act3_terrace_012",
+  "speakerId": "sleuth",
+  "ttsContentHash": "9a134f32262a1fc8511028b430f6d21d82d33ee1c0a3630c98190b43babd7936",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e39f1e46b83222b442091450c8399301d0bece2e4ab27133ab67c6481529bc14",
+    "listCostUsd": 0.001468,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:02:34.542Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Oof—solid",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 541,
+      "word": "1896",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 794,
+      "word": "foundry",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1237,
+      "word": "iron,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1490,
+      "word": "stamped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1933,
+      "word": "'SUTRO",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2313,
+      "word": "GATE",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2566,
+      "word": "NO.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2693,
+      "word": "4'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2820,
+      "word": "around",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3200,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3390,
+      "word": "hub,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3580,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3833,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3960,
+      "word": "square",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4340,
+      "word": "center",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4720,
+      "word": "socket",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5100,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5353,
+      "word": "isn't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5669,
+      "word": "rusted",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6049,
+      "word": "through.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6532,
+      "mouthShape": "REST"
+    }
+  ]
+}

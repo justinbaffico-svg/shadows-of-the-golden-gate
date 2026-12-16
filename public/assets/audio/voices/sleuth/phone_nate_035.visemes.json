@@ -1,0 +1,103 @@
+{
+  "lineId": "phone_nate_035",
+  "speakerId": "sleuth",
+  "ttsContentHash": "fb995eea3a3a5113c696b8fe57510c3f1aae6222faafc913692d347c6e5712cf",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f23c2cbe83059507839674fe7e6faedf1418ab8fafa80052af4f1fd2254ba068",
+    "listCostUsd": 0.00068025,
+    "truePeakDbtp": -2.6,
+    "synthesizedAtIso": "2026-11-16T07:12:47.811Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Okay,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 278,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 400,
+      "word": "see",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 582,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 764,
+      "word": "general",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1189,
+      "word": "idea—can",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1614,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1796,
+      "word": "narrow",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2161,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2404,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2586,
+      "word": "next",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2829,
+      "word": "step",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3072,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3315,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3437,
+      "word": "little",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3802,
+      "word": "more?",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4085,
+      "mouthShape": "REST"
+    }
+  ]
+}

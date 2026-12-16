@@ -1,0 +1,148 @@
+{
+  "lineId": "bark_act1_cellar_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "816348d697194dff3c536160e0a8e613c8163dfcdc60d326709eef6c87b9a482",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e9c6e6b2a026102afcd814f5ff01d529425ee9e6df783d962dc3d0ac63ea0319",
+    "listCostUsd": 0.0013275,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:04:06.364Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 342,
+      "word": "branch",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 710,
+      "word": "circuit",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1140,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "balanced",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1754,
+      "word": "cleanly",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2184,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2307,
+      "word": "110",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2491,
+      "word": "volts—not",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2982,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "single",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3473,
+      "word": "hot",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3657,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3964,
+      "word": "fuse,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4210,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4394,
+      "word": "both",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4640,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4824,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5192,
+      "word": "sconces",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5622,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5806,
+      "word": "dumbwaiter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6420,
+      "word": "hoist",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6727,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6973,
+      "word": "live",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7219,
+      "word": "current.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7689,
+      "mouthShape": "REST"
+    }
+  ]
+}

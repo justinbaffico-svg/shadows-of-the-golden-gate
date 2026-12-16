@@ -1,0 +1,108 @@
+{
+  "lineId": "bark_act5_alcatraz_006",
+  "speakerId": "sleuth",
+  "ttsContentHash": "359091646388f086aaf9d251752cfe056ddaf861ebfef8ad532081e0d465c5bc",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "7de14abb63b94b003edb2730271279e80314729bd7bd11d31c2ba964c7380dee",
+    "listCostUsd": 0.0010495,
+    "truePeakDbtp": -2.9,
+    "synthesizedAtIso": "2026-11-16T07:06:37.795Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Walking",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 492,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 753,
+      "word": "deserted",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "Cellhouse",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1862,
+      "word": "Broadway",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2384,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "midnight...",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3037,
+      "word": "Every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3363,
+      "word": "footstep",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3885,
+      "word": "rings",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4211,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4407,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4733,
+      "word": "tiers",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5059,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5190,
+      "word": "cold",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5451,
+      "word": "steel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5777,
+      "word": "bars.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6078,
+      "mouthShape": "REST"
+    }
+  ]
+}

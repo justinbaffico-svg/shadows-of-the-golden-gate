@@ -1,0 +1,138 @@
+{
+  "lineId": "bark_act3_sutro_013",
+  "speakerId": "sleuth",
+  "ttsContentHash": "f31e8b3aae2d17b930b6de7f07799385cb66f8dd455368a478ae75b02e40e818",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f710c60ee5cf3e1e7efb967437c79f9b1e106cb3fba80a6e9e2d2f87626804dc",
+    "listCostUsd": 0.001037,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:06:28.676Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 345,
+      "word": "seventh",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 779,
+      "word": "swell",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "turns",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "west",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1833,
+      "word": "opening",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "tunnel",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "natural",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "pipe",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4065,
+      "word": "organ.",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "Better",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "finish",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5243,
+      "word": "work",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5491,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5863,
+      "word": "high",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "tide",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6359,
+      "word": "returns.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6833,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "shots": [
+    {
+      "file": "ingame-before-palace-15m-front-day-laptop.jpg",
+      "level": "level_6_palace",
+      "zone": "zone_6a_lagoon_pavilion",
+      "name": "palace-15m-front",
+      "eye": [
+        14.5,
+        1.62,
+        3.5
+      ],
+      "look": [
+        4.2,
+        0.8,
+        14.6
+      ],
+      "time": "day",
+      "tier": "laptop",
+      "triangles": 202282,
+      "drawCalls": 131,
+      "errors": []
+    },
+    {
+      "file": "ingame-before-palace-15m-front-night-laptop.jpg",
+      "level": "level_6_palace",
+      "zone": "zone_6a_lagoon_pavilion",
+      "name": "palace-15m-front",
+      "eye": [
+        14.5,
+        1.62,
+        3.5
+      ],
+      "look": [
+        4.2,
+        0.8,
+        14.6
+      ],
+      "time": "night",
+      "tier": "laptop",
+      "triangles": 202608,
+      "drawCalls": 132,
+      "errors": []
+    },
+    {
+      "file": "ingame-before-palace-7m-day-laptop.jpg",
+      "level": "level_6_palace",
+      "zone": "zone_6a_lagoon_pavilion",
+      "name": "palace-7m",
+      "eye": [
+        9,
+        1.62,
+        9.5
+      ],
+      "look": [
+        4.2,
+        0.8,
+        14.6
+      ],
+      "time": "day",
+      "tier": "laptop",
+      "triangles": 201870,
+      "drawCalls": 127,
+      "errors": []
+    }
+  ]
+}

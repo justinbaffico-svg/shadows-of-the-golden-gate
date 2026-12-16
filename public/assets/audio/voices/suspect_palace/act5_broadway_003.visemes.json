@@ -1,0 +1,193 @@
+{
+  "lineId": "act5_broadway_003",
+  "speakerId": "suspect_palace",
+  "ttsContentHash": "52882b6a572a6d237d19064ac235971edec6652ad331bc779c09250a5673f3b3",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "7efa9aa807bd9d7af0eda1413ddaf815c2a5f5a956ab3abde33b9fe4b7fa735d",
+    "listCostUsd": 0.0016545,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:03:36.908Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 325,
+      "word": "hijacked",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 789,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 905,
+      "word": "own",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1079,
+      "word": "security",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1543,
+      "word": "quadcopter",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2122,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2238,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2412,
+      "word": "Palace",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2760,
+      "word": "sub-plinth,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3281,
+      "word": "snatched",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3745,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3919,
+      "word": "Sentinel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4383,
+      "word": "Ring,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4615,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4789,
+      "word": "marched",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5195,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5311,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5427,
+      "word": "here",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5659,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5775,
+      "word": "flare-pistol",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6412,
+      "word": "point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6702,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6876,
+      "word": "second",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7224,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7340,
+      "word": "handed",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7688,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7920,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8094,
+      "word": "OCR",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8268,
+      "word": "translation",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8905,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9021,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9427,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10064,
+      "word": "vault!",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10394,
+      "mouthShape": "REST"
+    }
+  ]
+}

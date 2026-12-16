@@ -1,0 +1,278 @@
+{
+  "lineId": "act5_broadway_008",
+  "speakerId": "suspect_palace",
+  "ttsContentHash": "628b26a8f43d03cf49d6cd2a846212619f175a5d24cc0324927310debab8ccbf",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "13a1a4661766eb617e4554989252a876661e4bfad9d98e4635242247a80b6570",
+    "listCostUsd": 0.0029005,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:03:37.321Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Fine—yes!",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 448,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 802,
+      "word": "AI's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1038,
+      "word": "ground-truth",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1688,
+      "word": "heritage",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2160,
+      "word": "model",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2455,
+      "word": "hallucinated",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3164,
+      "word": "half",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3400,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3577,
+      "word": "investor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4049,
+      "word": "demo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4285,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4580,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4698,
+      "word": "hit",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4875,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5052,
+      "word": "Vance's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5465,
+      "word": "real",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5701,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5937,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6232,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6527,
+      "word": "scraps!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6881,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6999,
+      "word": "needed",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7353,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7471,
+      "word": "live",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7707,
+      "word": "treasure",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8179,
+      "word": "miracle",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8592,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8710,
+      "word": "save",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8946,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9123,
+      "word": "sixty-million-dollar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10186,
+      "word": "Series",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10540,
+      "word": "B,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10658,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10776,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10894,
+      "word": "turned",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11248,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11425,
+      "word": "Wharf's",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11838,
+      "word": "antique",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12251,
+      "word": "Oracle",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 12605,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12841,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 13018,
+      "word": "encrypted",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13549,
+      "word": "dead-drop",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14021,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14198,
+      "word": "synthesized",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14848,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15084,
+      "word": "1:30",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15261,
+      "word": "AM",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15379,
+      "word": "harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15733,
+      "word": "call.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 16009,
+      "mouthShape": "REST"
+    }
+  ]
+}

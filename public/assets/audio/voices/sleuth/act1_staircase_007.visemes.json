@@ -1,0 +1,278 @@
+{
+  "lineId": "act1_staircase_007",
+  "speakerId": "sleuth",
+  "ttsContentHash": "bb16683edcd3e02deccfd868ba8f16ed039735ceaadf89a11b319cd01a31ea84",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "8bf86558ca46def7c3bde681ef3674c26d078497095a26114240fbf504abefc0",
+    "listCostUsd": 0.0028015,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:57:23.925Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Jackpot",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 456,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 576,
+      "word": "Eleanor's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1118,
+      "word": "hidden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1479,
+      "word": "niche!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1780,
+      "word": "Here's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2141,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2261,
+      "word": "ornate",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2622,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2923,
+      "word": "key",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3104,
+      "word": "tagged",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3465,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3646,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3827,
+      "word": "turret",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4188,
+      "word": "rolltop",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4609,
+      "word": "desk,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4850,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4970,
+      "word": "all-access",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5512,
+      "word": "SF",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5632,
+      "word": "Bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5813,
+      "word": "Heritage",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6295,
+      "word": "&",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6415,
+      "word": "EV",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6535,
+      "word": "Transit",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6956,
+      "word": "Pass,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7197,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7378,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7559,
+      "word": "torn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7800,
+      "word": "western",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8221,
+      "word": "half",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8462,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8582,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9003,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9304,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9966,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10207,
+      "word": "Harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10568,
+      "word": "Defense",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10989,
+      "word": "Map—annotated",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11711,
+      "word": "'Triangle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12253,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 12373,
+      "word": "Fire:",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 12614,
+      "word": "Bastion,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13035,
+      "word": "Sea-Cliff,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13517,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13698,
+      "word": "Sentinel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14180,
+      "word": "Rings",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 14481,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14601,
+      "word": "unseal",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 14962,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15143,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15625,
+      "word": "Citadel!'",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 16147,
+      "mouthShape": "REST"
+    }
+  ]
+}

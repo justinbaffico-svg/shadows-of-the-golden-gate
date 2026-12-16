@@ -1,0 +1,128 @@
+{
+  "lineId": "bark_act1_bunker_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "8c6c0e628952df56362bc6cc7395726a8e5afc914f21ccfb7a50f53871a88210",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "206e4ae118713f139fd1cbc4a567e5f397cb5e73f2e8a33b95fe19f8ea655ea5",
+    "listCostUsd": 0.00137825,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:04:06.369Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Wooden",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 411,
+      "word": "crates",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 787,
+      "word": "stenciled",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1351,
+      "word": "'PANAMA-PACIFIC",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2228,
+      "word": "EXPOSITION",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2854,
+      "word": "—",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2979,
+      "word": "1915",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3230,
+      "word": "ACOUSTIC",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3731,
+      "word": "EXHIBITS'",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4295,
+      "word": "alongside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4859,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5360,
+      "word": "endowment",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5924,
+      "word": "ledgers",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6362,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6613,
+      "word": "never",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6926,
+      "word": "made",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7177,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7302,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7553,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7741,
+      "word": "public",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8117,
+      "word": "catalog.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8595,
+      "mouthShape": "REST"
+    }
+  ]
+}

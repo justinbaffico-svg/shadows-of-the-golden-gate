@@ -1,0 +1,103 @@
+{
+  "lineId": "act1_staircase_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "6670fc58c86e94443293e939f0eaacc5acb3f2fdeffd6a73ad75b4b10600d406",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "4cc27a23fc122cb487de6c6d5d95dc05fc6e9af3420142e5246eafa27d374cde",
+    "listCostUsd": 0.0017485,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T06:44:08.382Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 345,
+      "word": "see",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 531,
+      "word": "how",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 717,
+      "word": "fast",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 965,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1151,
+      "word": "fussy",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "preservationist",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "investigates",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "phantom",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "cellar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "dumbwaiter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5367,
+      "word": "shaft...",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5717,
+      "mouthShape": "REST"
+    }
+  ]
+}

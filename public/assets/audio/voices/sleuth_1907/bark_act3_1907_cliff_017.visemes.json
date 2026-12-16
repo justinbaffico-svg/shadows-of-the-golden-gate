@@ -1,0 +1,128 @@
+{
+  "lineId": "bark_act3_1907_cliff_017",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "a63aeb14981e0f271ab36a4d65a2d866861ae83591f5f84f7f65e7e5f455f370",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "387444a5fee8c8a75e2ae53689c2f2bb449bcbf053c8317f4ac9f098750bbf77",
+    "listCostUsd": 0.001123,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:06:23.820Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Listen",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 423,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 552,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 810,
+      "word": "gale",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1068,
+      "word": "howling",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1520,
+      "word": "past",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1778,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1972,
+      "word": "eighth-story",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2682,
+      "word": "spire—two",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3199,
+      "word": "hundred",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3651,
+      "word": "feet",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3909,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4426,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4684,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4942,
+      "word": "foaming",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5394,
+      "word": "surf",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5652,
+      "word": "if",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5781,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5910,
+      "word": "shingle",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6362,
+      "word": "lets",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6620,
+      "word": "go.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6789,
+      "mouthShape": "REST"
+    }
+  ]
+}

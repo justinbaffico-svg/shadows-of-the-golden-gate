@@ -1,0 +1,138 @@
+{
+  "lineId": "act1_cellar_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "65645e955f32894ccf00f30892597b6171f2dcc072a2c2333e67c08c5affa273",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9b066f8eecafb9e66fb01de3610642e68845c07c745ca5677940930ba15fe4cd",
+    "listCostUsd": 0.00232,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:38:46.030Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Amps",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 281,
+      "word": "equal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 588,
+      "word": "watts",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 895,
+      "word": "divided",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1325,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1448,
+      "word": "110",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1632,
+      "word": "volts.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1939,
+      "word": "Let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2246,
+      "word": "seat",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2492,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2676,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2983,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3290,
+      "word": "fuses",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3597,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3781,
+      "word": "throw",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4088,
+      "word": "these",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4395,
+      "word": "copper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4763,
+      "word": "knife",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5070,
+      "word": "switches",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5561,
+      "word": "without",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5991,
+      "word": "popping",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6544,
+      "word": "filament.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7075,
+      "mouthShape": "REST"
+    }
+  ]
+}

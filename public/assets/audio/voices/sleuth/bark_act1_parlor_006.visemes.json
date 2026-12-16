@@ -1,0 +1,153 @@
+{
+  "lineId": "bark_act1_parlor_006",
+  "speakerId": "sleuth",
+  "ttsContentHash": "7c804f017195f4cbdb4a16700cf1fecf86ae5e7bb5f78de713b6909a5db6c942",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "369d44aea21e210e8c4de9389ba17e2903ebdbd957bd62dd4d36b33192b0b611",
+    "listCostUsd": 0.00107025,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:06:07.703Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Better",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 403,
+      "word": "not",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 587,
+      "word": "mess",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 833,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1079,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1325,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1632,
+      "word": "someone's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2184,
+      "word": "watching.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2675,
+      "word": "Julian",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3043,
+      "word": "has",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3227,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3350,
+      "word": "contractor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3964,
+      "word": "padlock",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4394,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4517,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4701,
+      "word": "basement",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5192,
+      "word": "door—better",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5806,
+      "word": "talk",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6052,
+      "word": "him",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6236,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6482,
+      "word": "letting",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6912,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7035,
+      "word": "inspect",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7465,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7649,
+      "word": "fuse",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7895,
+      "word": "panel.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8242,
+      "mouthShape": "REST"
+    }
+  ]
+}

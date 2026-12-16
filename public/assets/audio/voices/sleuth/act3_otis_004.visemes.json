@@ -1,0 +1,173 @@
+{
+  "lineId": "act3_otis_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "10041f6e31ab575d0276ac3bcd3ca8422cf03bef56ae5826ec07be3531aee4be",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "2901b3022078d50b6fec2522fb53ad866df8573b939bc0fb77841d0c09111c9f",
+    "listCostUsd": 0.001533,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:00:16.060Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 219,
+      "word": "eight-story",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 833,
+      "word": "Victorian",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1385,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1692,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1999,
+      "word": "burned",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2367,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2490,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2674,
+      "word": "waterline",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3226,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3410,
+      "word": "morning",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3840,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3963,
+      "word": "September",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4515,
+      "word": "7th,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4699,
+      "word": "1907—yet",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5129,
+      "word": "'The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5375,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5743,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5989,
+      "word": "Oracle'",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6419,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6542,
+      "word": "standing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7033,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7340,
+      "word": "here",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7586,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7709,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7955,
+      "word": "45",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8078,
+      "word": "without",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8508,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8631,
+      "word": "scorch",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8999,
+      "word": "mark.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9285,
+      "mouthShape": "REST"
+    }
+  ]
+}

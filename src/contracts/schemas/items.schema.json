@@ -1,0 +1,172 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "itemId": {
+      "type": "string",
+      "enum": [
+        "item_silver_trident_cufflink",
+        "item_glass_fuses_set",
+        "item_iron_sash_weights",
+        "item_rolltop_desk_key",
+        "item_sf_clipper_transit_pass",
+        "item_ordnance_map_half_a",
+        "item_wigwag_cipher_disc",
+        "item_fort_point_ordnance_pass",
+        "item_silver_wharf_quarters",
+        "item_coco_fog_crisp_bar",
+        "item_brass_bell_charm",
+        "item_otis_substation_wrench",
+        "item_rogue_lora_transceiver",
+        "item_helmholtz_resonator_gauge",
+        "item_wooden_elevation_quoins",
+        "item_artifact_bastion_ring",
+        "item_civil_war_ramrod_hook_kit",
+        "item_rusted_sluice_valve_wheel",
+        "item_ada_copper_stereoscope",
+        "item_1907_commutator_brush_set",
+        "item_1907_meniscus_lens",
+        "item_1907_sea_cliff_ring",
+        "item_otis_cabinet_hex_key",
+        "item_infrared_prism_mirror",
+        "item_artifact_sea_cliff_ring",
+        "item_wayfarer_lidar_capture_drive",
+        "item_crissy_field_ordnance_ledger_key",
+        "item_pier43_fog_bell_mallet",
+        "item_cloned_voicemail_microcassette",
+        "item_1915_scintillator_color_gobos",
+        "item_1915_brass_exposition_chimes",
+        "item_artifact_sentinel_ring",
+        "item_powerhouse_synchroscope_fuse",
+        "item_broadway_citadel_hatch_key",
+        "item_1854_octagonal_gold_slugs"
+      ]
+    },
+    "definition": {
+      "type": "object",
+      "properties": {
+        "itemId": {
+          "type": "string",
+          "enum": [
+            "item_silver_trident_cufflink",
+            "item_glass_fuses_set",
+            "item_iron_sash_weights",
+            "item_rolltop_desk_key",
+            "item_sf_clipper_transit_pass",
+            "item_ordnance_map_half_a",
+            "item_wigwag_cipher_disc",
+            "item_fort_point_ordnance_pass",
+            "item_silver_wharf_quarters",
+            "item_coco_fog_crisp_bar",
+            "item_brass_bell_charm",
+            "item_otis_substation_wrench",
+            "item_rogue_lora_transceiver",
+            "item_helmholtz_resonator_gauge",
+            "item_wooden_elevation_quoins",
+            "item_artifact_bastion_ring",
+            "item_civil_war_ramrod_hook_kit",
+            "item_rusted_sluice_valve_wheel",
+            "item_ada_copper_stereoscope",
+            "item_1907_commutator_brush_set",
+            "item_1907_meniscus_lens",
+            "item_1907_sea_cliff_ring",
+            "item_otis_cabinet_hex_key",
+            "item_infrared_prism_mirror",
+            "item_artifact_sea_cliff_ring",
+            "item_wayfarer_lidar_capture_drive",
+            "item_crissy_field_ordnance_ledger_key",
+            "item_pier43_fog_bell_mallet",
+            "item_cloned_voicemail_microcassette",
+            "item_1915_scintillator_color_gobos",
+            "item_1915_brass_exposition_chimes",
+            "item_artifact_sentinel_ring",
+            "item_powerhouse_synchroscope_fuse",
+            "item_broadway_citadel_hatch_key",
+            "item_1854_octagonal_gold_slugs"
+          ]
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "key_tool",
+            "electrical_part",
+            "historical_artifact",
+            "triad_ring",
+            "forensic_media",
+            "currency_collectible",
+            "throwback_1907"
+          ]
+        },
+        "era": {
+          "type": "string",
+          "enum": [
+            "1907",
+            "2026"
+          ]
+        },
+        "foundInZoneId": {
+          "type": "string",
+          "enum": [
+            "zone_1a_parlor",
+            "zone_1b_turret_library",
+            "zone_1c_guest_bedroom",
+            "zone_1d_cellar_workshop",
+            "zone_1e_hidden_staircase",
+            "zone_2a_military_archive",
+            "zone_2b_battery_overlook",
+            "zone_2c_plotting_bunker",
+            "zone_3a_cable_turnaround",
+            "zone_3b_pier43_boardwalk",
+            "zone_3c_penny_arcade",
+            "zone_3d_chandlery_office",
+            "zone_3e_cable_sheave_vault",
+            "zone_4a_fort_courtyard",
+            "zone_4b_powder_magazine",
+            "zone_4c_barbette_roof",
+            "zone_4d_counterscarp_gallery",
+            "zone_5a1_lands_end_terrace",
+            "zone_5a2_sutro_baths_ruins",
+            "zone_5a3_basalt_sea_cave",
+            "zone_5b1_1907_ocean_parlor",
+            "zone_5b2_1907_camera_obscura",
+            "zone_5b3_1907_edison_dynamo",
+            "zone_6a_lagoon_pavilion",
+            "zone_6b_whispering_rotunda",
+            "zone_6c_sub_plinth_chamber",
+            "zone_7a_alcatraz_powerhouse",
+            "zone_7b_cellhouse_broadway",
+            "zone_7c_brick_citadel_vault"
+          ]
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "inspectionDescription": {
+          "type": "string",
+          "minLength": 1
+        },
+        "isReusable": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "itemId",
+        "category",
+        "era",
+        "foundInZoneId",
+        "displayName",
+        "inspectionDescription",
+        "isReusable"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "itemId",
+    "definition"
+  ],
+  "additionalProperties": false,
+  "$id": "https://shadows-golden-gate.local/schemas/items.schema.json",
+  "title": "ItemContracts"
+}

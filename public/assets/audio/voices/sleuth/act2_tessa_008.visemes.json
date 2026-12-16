@@ -1,0 +1,138 @@
+{
+  "lineId": "act2_tessa_008",
+  "speakerId": "sleuth",
+  "ttsContentHash": "19893b98300dc73f395036662e45691beb7a69bfed0f986b9d632eea8549c3fb",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "68b0a9c09940ca535a6bfff149c5c8efd1bc5596a8f072cf4689dff015d01677",
+    "listCostUsd": 0.00099275,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:59:26.931Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Gravity",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 469,
+      "word": "doesn't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 903,
+      "word": "sprint",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1523,
+      "word": "granite",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "stairs",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "when",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2701,
+      "word": "hears",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "rattle",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "latch.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4003,
+      "word": "Who",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "else",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "checked",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4871,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "Casemate",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5677,
+      "word": "Tier",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "II",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6049,
+      "word": "pass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "today?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6647,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "lineId": "phone_nate_034",
+  "speakerId": "sleuth",
+  "ttsContentHash": "b71b73b04bc7f6cb71a288ee5285fe9de5b74bbb3ab7516c019a15fa9549b768",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "8165696078fc1e207ac91d8c472a5af8b59eeb06f91cfa6a12877096bcf81d9d",
+    "listCostUsd": 0.0013915,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:12:48.226Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "In",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 158,
+      "word": "Ada's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 465,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 711,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1018,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1325,
+      "word": "notes,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1632,
+      "word": "once",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1878,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2062,
+      "word": "meniscus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2553,
+      "word": "lens",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2799,
+      "word": "reaches",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3229,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3413,
+      "word": "eighth-story",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4088,
+      "word": "turret,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4456,
+      "word": "how",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4640,
+      "word": "do",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4763,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4947,
+      "word": "focus",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5254,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5377,
+      "word": "giant",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5684,
+      "word": "Victorian",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6236,
+      "word": "Camera",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6604,
+      "word": "Obscura",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7034,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7157,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7280,
+      "word": "storm?",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7627,
+      "mouthShape": "REST"
+    }
+  ]
+}

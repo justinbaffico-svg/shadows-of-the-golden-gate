@@ -1,0 +1,238 @@
+{
+  "lineId": "phone_dad_007",
+  "speakerId": "dad",
+  "ttsContentHash": "b49d31236197ad4be21b13b35ccb3a1acbd9611dcbdd90153e1806bbe6b3f604",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0e063819c97b61da3fb94499a985d9256de6c77e4670cf844685263bd4e14030",
+    "listCostUsd": 0.0022745,
+    "truePeakDbtp": -3,
+    "synthesizedAtIso": "2026-11-16T07:12:27.762Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Stay",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 278,
+      "word": "calm,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 521,
+      "word": "Nancy—remember",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1311,
+      "word": "Archimedes!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1919,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2041,
+      "word": "lead-core",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2527,
+      "word": "counterfeit",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3196,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3378,
+      "word": "be",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3500,
+      "word": "filed",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3804,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3926,
+      "word": "match",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4230,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4352,
+      "word": "1854",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4595,
+      "word": "slug's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4960,
+      "word": "weight",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5325,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5447,
+      "word": "air,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5629,
+      "word": "because",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6054,
+      "word": "weight",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6419,
+      "word": "alone",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6723,
+      "word": "ignores",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7148,
+      "word": "density.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7573,
+      "word": "Lead",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7816,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7938,
+      "word": "much",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8181,
+      "word": "less",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8424,
+      "word": "dense",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8728,
+      "word": "than",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8971,
+      "word": "California",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9579,
+      "word": "gold,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9822,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9944,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10066,
+      "word": "fake",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10309,
+      "word": "slug",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10552,
+      "word": "has",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10734,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10856,
+      "word": "be",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10978,
+      "word": "bulkier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11403,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11585,
+      "word": "displace",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12071,
+      "word": "MORE",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12314,
+      "word": "water!",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12658,
+      "mouthShape": "REST"
+    }
+  ]
+}

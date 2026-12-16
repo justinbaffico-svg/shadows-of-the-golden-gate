@@ -1,0 +1,228 @@
+{
+  "lineId": "phone_brothers_015",
+  "speakerId": "brother_a",
+  "ttsContentHash": "878aac7f002ba52acf7f46ca49b693fa6660a5efb1054e68b57ebab471157b05",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "764b79bbeba9e6e2fe468ee1053df7c00ce43d4c6af061c3215372b3e46b5744",
+    "listCostUsd": 0.0029235,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-12-14T17:01:48.771Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Keep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 278,
+      "word": "brisk",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 582,
+      "word": "forward",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1007,
+      "word": "headway",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1432,
+      "word": "instead",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1857,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1979,
+      "word": "dawdling—at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2587,
+      "word": "low",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2769,
+      "word": "speed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3255,
+      "word": "eastward",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3741,
+      "word": "drift",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4045,
+      "word": "shoves",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4410,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4592,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4774,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4956,
+      "word": "center",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5321,
+      "word": "channel!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5746,
+      "word": "Angle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6050,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6293,
+      "word": "helm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6536,
+      "word": "slightly",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7022,
+      "word": "port-west",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7508,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7630,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7873,
+      "word": "true",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8116,
+      "word": "ground",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8481,
+      "word": "track",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8785,
+      "word": "threads",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9210,
+      "word": "cleanly",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9635,
+      "word": "north",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9939,
+      "word": "between",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10364,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10546,
+      "word": "western",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10971,
+      "word": "searchlight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11640,
+      "word": "arc",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11822,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12004,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12186,
+      "word": "eastern",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12611,
+      "word": "patrol",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12976,
+      "word": "sweep.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13320,
+      "mouthShape": "REST"
+    }
+  ]
+}

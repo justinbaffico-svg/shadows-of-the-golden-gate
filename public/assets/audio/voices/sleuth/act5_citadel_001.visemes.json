@@ -1,0 +1,168 @@
+{
+  "lineId": "act5_citadel_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "407a6ecae155639a4bb7d009b2479577413f0f96f93ba837aaa06ea4c60b0f59",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0424684407f09a74d6dac67689d0fd713328529ee148fd554804bb68f9e73a8d",
+    "listCostUsd": 0.00240225,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:03:42.812Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Incredible...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 661,
+      "word": "An",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 786,
+      "word": "entire",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1162,
+      "word": "1859",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1413,
+      "word": "red-brick",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1914,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2227,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2415,
+      "word": "fortress",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2916,
+      "word": "preserved",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3480,
+      "word": "whole",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3793,
+      "word": "underneath",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4419,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4607,
+      "word": "concrete",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5108,
+      "word": "prison",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5484,
+      "word": "floor—complete",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6298,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6549,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6674,
+      "word": "dry",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6862,
+      "word": "moat,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7113,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7364,
+      "word": "gunports,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7865,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8053,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8491,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8804,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9493,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9744,
+      "word": "Columbiad",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10308,
+      "word": "Treasury",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10809,
+      "word": "Door!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11100,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "atlasWidth": 768,
+  "atlasHeight": 1920,
+  "tiles": {
+    "barbary-note": [560, 8, 200, 260],
+    "dynamo-chart": [8, 387, 376, 282],
+    "trestle-blueprint": [8, 8, 544, 371],
+    "dray-tag": [560, 1401, 200, 140],
+    "oracle-dray-tag": [392, 1633, 176, 110],
+    "magda-slate": [336, 677, 376, 245],
+    "switch-nameplate": [8, 1303, 752, 90],
+    "weston-dial-live": [392, 387, 200, 200],
+    "weston-dial-dead": [8, 1401, 200, 200],
+    "dynamo-plate-no1": [392, 1751, 176, 64],
+    "dynamo-plate-no2": [392, 1823, 176, 64],
+    "sketchbook-left": [600, 387, 160, 224],
+    "sketchbook-right": [392, 1401, 160, 224],
+    "register-left": [216, 1401, 168, 224],
+    "register-right": [216, 1633, 168, 224],
+    "register-no-sale": [336, 930, 176, 59],
+    "seacave-board": [8, 1005, 376, 188],
+    "plate-tower-stair": [392, 1005, 368, 80],
+    "plate-engine-stair": [392, 1093, 368, 80],
+    "azimuth-arc": [8, 1609, 200, 200],
+    "oracle-marquee": [8, 1201, 752, 94],
+    "table-signal-grid": [8, 677, 320, 320]
+  }
+}

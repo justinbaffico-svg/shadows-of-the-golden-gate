@@ -1,0 +1,188 @@
+{
+  "lineId": "act1_staircase_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "2f116c5845b846c8c174bc100fbc437ec06304f80306e68a59b303f3442e466f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "36b4a4f87a51e4445500fd9eea7d72cdd4095c1a567ccffe269c9938d499e07f",
+    "listCostUsd": 0.001852,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T06:57:21.358Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "An",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 162,
+      "word": "1886",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 415,
+      "word": "spiral",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 795,
+      "word": "servant",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1238,
+      "word": "staircase",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1807,
+      "word": "tucked",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2187,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2503,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2883,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "redwood",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3516,
+      "word": "chimney",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3959,
+      "word": "breast!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4339,
+      "word": "Up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4466,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4656,
+      "word": "turn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4909,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5036,
+      "word": "Eleanor's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5605,
+      "word": "hidden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5985,
+      "word": "study",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6301,
+      "word": "niche—and",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6807,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7123,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7503,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7693,
+      "word": "narrow",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8073,
+      "word": "landing",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8516,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8643,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8833,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9086,
+      "word": "hatch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9402,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9529,
+      "word": "Julian's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10035,
+      "word": "blueprint",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10604,
+      "word": "closet.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11024,
+      "mouthShape": "REST"
+    }
+  ]
+}

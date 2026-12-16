@@ -1,0 +1,133 @@
+{
+  "lineId": "bark_act5_alcatraz_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "667fdd5ba1d965ee6f600fcd948612462139603b51b25f627dc3430c1a7be1ec",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "8cfb98ad9ff9da2874383c25f252264d64a5394cfc45aba3de8e03e09261d2c0",
+    "listCostUsd": 0.00126475,
+    "truePeakDbtp": -3.1,
+    "synthesizedAtIso": "2026-11-16T07:06:33.844Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 159,
+      "word": "need",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 407,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 593,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 903,
+      "word": "key—or",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "very",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "clever",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "mechanism—to",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "this.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "auxiliary",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "diesel",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "busbar",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "missing",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5367,
+      "word": "four-hundred-amp",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "copper-ferrule",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7041,
+      "word": "cartridge",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7599,
+      "word": "fuse.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7887,
+      "mouthShape": "REST"
+    }
+  ]
+}

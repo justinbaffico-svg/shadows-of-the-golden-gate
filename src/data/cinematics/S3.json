@@ -1,0 +1,33 @@
+{
+  "id": "S3",
+  "treeId": "tree_act5_fail_midnight_radar_shoal",
+  "startNodeId": "fail_radar_crossing",
+  "nodeIds": [
+    "fail_radar_crossing"
+  ],
+  "shots": [
+    {
+      "id": "hazard",
+      "kind": "ENGINE",
+      "syncLineIds": [
+        "act5_fail_radar_001",
+        "act5_fail_radar_002"
+      ],
+      "durationMs": "line",
+      "zoneId": "zone_7a_alcatraz_powerhouse",
+      "cameraNode": "node_7a_radar_helm",
+      "move": "hold",
+      "letterbox": false,
+      "audioCue": "sfx_radar_crt_ping",
+      "fadeIn": {
+        "color": "flash",
+        "ms": 200
+      },
+      "nodeId": "fail_radar_crossing"
+    }
+  ],
+  "handoff": {
+    "mode": "secondChance"
+  },
+  "maxDurationMs": 6000
+}

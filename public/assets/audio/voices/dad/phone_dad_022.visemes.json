@@ -1,0 +1,238 @@
+{
+  "lineId": "phone_dad_022",
+  "speakerId": "dad",
+  "ttsContentHash": "db6615bf4f2ef57bb65721e8d57175105d9c53adc3dca934580442c779dbc1fd",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "37eca3cd51b69d52ce3c2af5af3be7cfbe7c6d2ecc444e631bc2c0a70c73bfcc",
+    "listCostUsd": 0.00215325,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:12:33.264Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Still,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 358,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 616,
+      "word": "closely",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1068,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1197,
+      "word": "his",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1391,
+      "word": "timestamps,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2037,
+      "word": "Nancy.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2360,
+      "word": "Petty",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2683,
+      "word": "molding",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "theft",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3458,
+      "word": "pays",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3716,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3910,
+      "word": "surety",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4298,
+      "word": "sharks",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4686,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4880,
+      "word": "thousand",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5397,
+      "word": "dollars",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5849,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5978,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6107,
+      "word": "time—it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6495,
+      "word": "doesn't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6947,
+      "word": "hire",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7205,
+      "word": "high-tech",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7722,
+      "word": "sabotage",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8239,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8368,
+      "word": "crack",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8691,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8949,
+      "word": "Signal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9337,
+      "word": "Corps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9660,
+      "word": "ciphers.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10112,
+      "word": "Press",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10435,
+      "word": "him",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10629,
+      "word": "hard,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10887,
+      "word": "then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11145,
+      "word": "see",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11339,
+      "word": "who",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11533,
+      "word": "walked",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11921,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12373,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12567,
+      "word": "door",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12825,
+      "word": "he",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12954,
+      "word": "left",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 13212,
+      "word": "unguarded.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 13833,
+      "mouthShape": "REST"
+    }
+  ]
+}

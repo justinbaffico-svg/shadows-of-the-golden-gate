@@ -1,0 +1,178 @@
+{
+  "lineId": "phone_client_026",
+  "speakerId": "sleuth",
+  "ttsContentHash": "d83a4e9bf75e2be53a813ea2ca74ccd833b7cc1ac0767ccbd57a6bc03305dd24",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ff1f7e4253b33136eca2843a5a7cdb6363d2489b11a875c231919a1febb90bde",
+    "listCostUsd": 0.0014165,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:09:02.079Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I've",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 273,
+      "word": "got",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 452,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 631,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 810,
+      "word": "proof,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1108,
+      "word": "Eleanor—Dr.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1645,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1943,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2420,
+      "word": "staged",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2778,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3016,
+      "word": "break-in",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3433,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3552,
+      "word": "cover",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3850,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3969,
+      "word": "endowment",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4506,
+      "word": "audit,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4804,
+      "word": "partnered",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5341,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5579,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5817,
+      "word": "Bellamy,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6234,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6413,
+      "word": "now",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6592,
+      "word": "they're",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7009,
+      "word": "heading",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7426,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7605,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7784,
+      "word": "buried",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8142,
+      "word": "1859",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8380,
+      "word": "Citadel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8797,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8916,
+      "word": "Alcatraz!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9433,
+      "mouthShape": "REST"
+    }
+  ]
+}

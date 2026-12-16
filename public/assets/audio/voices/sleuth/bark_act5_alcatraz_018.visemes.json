@@ -1,0 +1,148 @@
+{
+  "lineId": "bark_act5_alcatraz_018",
+  "speakerId": "sleuth",
+  "ttsContentHash": "72fefcde4ea4bf664855c3cd52061209e1096231c3bfe37167ae112775b80f64",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d37089bdd14b05df6ddb189d004bc15139d37a984cdee04cacd2aed7bb57d258",
+    "listCostUsd": 0.0015,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:06:38.907Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Steaming",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 526,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 772,
+      "word": "43",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 895,
+      "word": "sourdough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1447,
+      "word": "chowder,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1877,
+      "word": "Eleanor's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2429,
+      "word": "Earl",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2675,
+      "word": "Grey,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2921,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3228,
+      "word": "whole",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3535,
+      "word": "ribbon-tied",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4149,
+      "word": "box",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4333,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4456,
+      "word": "Coco",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4702,
+      "word": "Fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4886,
+      "word": "Sourdough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5438,
+      "word": "Crisp",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5745,
+      "word": "Bars",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5991,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "Otis.",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "Best",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6729,
+      "word": "case",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6975,
+      "word": "wrap-up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7343,
+      "word": "ever.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7629,
+      "mouthShape": "REST"
+    }
+  ]
+}

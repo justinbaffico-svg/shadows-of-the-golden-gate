@@ -1,0 +1,173 @@
+{
+  "lineId": "act4_mira_025",
+  "speakerId": "suspect_palace",
+  "ttsContentHash": "18e4e7d555a304546fc274baa1ae7ba5034cff5dc6b5a9ba6a8b1ea46ed60bb2",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "fd640698e80326d374a29816540720c6cad6efac3aa617332aea0bd9ac4b1813",
+    "listCostUsd": 0.00132825,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:03:29.633Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "...You",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 209,
+      "word": "bypassed",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 673,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 789,
+      "word": "custom",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1137,
+      "word": "silicon",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1543,
+      "word": "XOR",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1717,
+      "word": "firewall",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2181,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2297,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2587,
+      "word": "nine",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2819,
+      "word": "moves?",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3109,
+      "word": "Do",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3225,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3399,
+      "word": "want",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3747,
+      "word": "principal",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4268,
+      "word": "security",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4732,
+      "word": "grant,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5022,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5138,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5312,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5486,
+      "word": "determined",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6065,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6181,
+      "word": "torch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6471,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6587,
+      "word": "sixty-million-dollar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7630,
+      "word": "Series",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7978,
+      "word": "B",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8094,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8442,
+      "word": "midnight?!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8946,
+      "mouthShape": "REST"
+    }
+  ]
+}

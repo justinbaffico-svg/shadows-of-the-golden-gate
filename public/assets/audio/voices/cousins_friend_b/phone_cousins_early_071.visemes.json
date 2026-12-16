@@ -1,0 +1,128 @@
+{
+  "lineId": "phone_cousins_early_071",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "af4ae58804b8c4897628d8a7a9442169cfaefbc43ca11baec7b84959f4d6ee1b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "73b1ffb80db6511c18e050cf4a352ec379dcae9fa47076b67c857297c57fcb5b",
+    "listCostUsd": 0.00091175,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:09:23.681Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Bea",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 219,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 403,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 526,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 772,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 956,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1079,
+      "word": "speaker",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1509,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1816,
+      "word": "I'm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2000,
+      "word": "soldering",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2552,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2675,
+      "word": "directional",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3350,
+      "word": "antenna",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3780,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4026,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4149,
+      "word": "router—what's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4886,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5070,
+      "word": "latest",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5438,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5561,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6113,
+      "word": "House?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6460,
+      "mouthShape": "REST"
+    }
+  ]
+}

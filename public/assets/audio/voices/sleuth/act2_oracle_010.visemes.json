@@ -1,0 +1,138 @@
+{
+  "lineId": "act2_oracle_010",
+  "speakerId": "sleuth",
+  "ttsContentHash": "7a9a23ca23de9b7dca20930b1b13ea3e8d8c61bc49d1f63bcbb709e0a79e7202",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "2f19426c59f525642024a05c66ff9f37c5b154b2ab3cf36950f46e0eef30b9b2",
+    "listCostUsd": 0.001083,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T06:58:50.943Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Let",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 221,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 345,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 655,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 841,
+      "word": "cabinet",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "apron.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "Whoever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "wired",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "AI",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "camera",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "machine",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "guarding",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5243,
+      "word": "something",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "hidden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6545,
+      "word": "it.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6709,
+      "mouthShape": "REST"
+    }
+  ]
+}

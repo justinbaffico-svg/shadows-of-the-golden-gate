@@ -1,0 +1,383 @@
+{
+  "lineId": "act3_terrace_002",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "1d4ee3ead264c7884ad8d0966e6acfcfd86f8d6253c342f801099c668c656795",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d3a36db31e74fc2c7f51c150f43f8e421b1f5fe27644f9c34cf717b5246b73c0",
+    "listCostUsd": 0.00297825,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:02:26.298Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Nancy,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 336,
+      "word": "glad",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 577,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 697,
+      "word": "caught",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1058,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1239,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1359,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1540,
+      "word": "line.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1781,
+      "word": "Rangers",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2202,
+      "word": "noted",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2503,
+      "word": "fresh",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2804,
+      "word": "copper-wire",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3406,
+      "word": "marks",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3707,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3827,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4068,
+      "word": "Point's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4489,
+      "word": "Tier",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4730,
+      "word": "II",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4850,
+      "word": "grate,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5151,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5271,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5512,
+      "word": "temporary",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6054,
+      "word": "casemate",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6536,
+      "word": "pass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6777,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6897,
+      "word": "revoked",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7318,
+      "word": "effective",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7860,
+      "word": "immediately—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8703,
+      "word": "don't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9004,
+      "word": "bother",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9365,
+      "word": "stopping",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9847,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9967,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10148,
+      "word": "archive",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10569,
+      "word": "tonight;",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10990,
+      "word": "I'm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11171,
+      "word": "catching",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11653,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11834,
+      "word": "park",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12075,
+      "word": "service",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12496,
+      "word": "evening",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12917,
+      "word": "launch",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 13278,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13398,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13880,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 14121,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14302,
+      "word": "manual",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14663,
+      "word": "1934",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14904,
+      "word": "cell-detention",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15687,
+      "word": "key...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15868,
+      "word": "sorry,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 16169,
+      "word": "reading",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 16590,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16771,
+      "word": "wrong",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 17072,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 17373,
+      "word": "tag",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 17554,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 17735,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 17916,
+      "word": "curatorial",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 18518,
+      "word": "rack—the",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 18939,
+      "word": "hygrometer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 19541,
+      "word": "logger",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 19902,
+      "word": "kit",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 20083,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 20264,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 20445,
+      "word": "dampness",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 20927,
+      "word": "audit.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 21228,
+      "word": "Stay",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 21469,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 21650,
+      "word": "closed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 22011,
+      "word": "coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 22432,
+      "word": "masonry.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 22893,
+      "mouthShape": "REST"
+    }
+  ]
+}

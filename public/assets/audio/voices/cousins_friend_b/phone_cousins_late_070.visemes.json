@@ -1,0 +1,183 @@
+{
+  "lineId": "phone_cousins_late_070",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "76ce04f3e6b17c6a692370dcc86507c60452cce53e3b174cd428838fa972c4b4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ea2a0c2d7dca941c7939140f418aa37db5293712f820a90c8664f9657300b7f4",
+    "listCostUsd": 0.003833,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-12-14T17:08:35.918Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Read",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 276,
+      "word": "each",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 517,
+      "word": "packet's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 999,
+      "word": "four-bit",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1420,
+      "word": "target",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1781,
+      "word": "checksum",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2263,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2624,
+      "word": "inputs",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2985,
+      "word": "00,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "01,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3225,
+      "word": "10,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3345,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3526,
+      "word": "11,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3646,
+      "word": "Nancy!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3947,
+      "word": "Every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4248,
+      "word": "gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4489,
+      "word": "has",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4670,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4851,
+      "word": "own",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5032,
+      "word": "four-bit",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5453,
+      "word": "fingerprint—for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6296,
+      "word": "instance,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6778,
+      "word": "XOR",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6959,
+      "word": "outputs",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7380,
+      "word": "0110,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7621,
+      "word": "NAND",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7862,
+      "word": "outputs",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8283,
+      "word": "1110,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8524,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8705,
+      "word": "OR",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8825,
+      "word": "outputs",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9246,
+      "word": "0111!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9527,
+      "mouthShape": "REST"
+    }
+  ]
+}

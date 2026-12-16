@@ -1,0 +1,163 @@
+{
+  "lineId": "doc_1864_triad_memo_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "7e5501a77a93aacd2592f11bf7a80e0c965c3c2e3fe910436ecb0597aa52ed42",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "16041bba582d55c9b9e20f4e40dac667e9310c07105cfe9edf8a20f84afc2f91",
+    "listCostUsd": 0.002023,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:06:44.164Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Listen",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 415,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 542,
+      "word": "this:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 795,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 922,
+      "word": "1864,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1175,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1618,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1934,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2503,
+      "word": "sealed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2883,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3010,
+      "word": "emergency",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3579,
+      "word": "Union",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3895,
+      "word": "gold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4148,
+      "word": "reserve",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4591,
+      "word": "beneath",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5034,
+      "word": "Alcatraz's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5667,
+      "word": "brick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5983,
+      "word": "Citadel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6426,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6616,
+      "word": "split",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6932,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7122,
+      "word": "lock",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7375,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7755,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8071,
+      "word": "rings—Bastion,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8830,
+      "word": "Sea-Cliff,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9336,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9526,
+      "word": "Sentinel.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10072,
+      "mouthShape": "REST"
+    }
+  ]
+}

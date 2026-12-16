@@ -1,0 +1,123 @@
+{
+  "lineId": "bark_act3_sutro_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "2fb7676518210093cdf2128a502daa21bac04cf9efc7dc82a2ae326719d0086a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "82a74c9f71e7661993272bf62d67ba4c4130aa76a8407465879fffec594cdfc1",
+    "listCostUsd": 0.0014505,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:06:24.176Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Adolph",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 411,
+      "word": "Sutro's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 849,
+      "word": "eight-story",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1475,
+      "word": "Victorian",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2039,
+      "word": "chateau",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2477,
+      "word": "survived",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2978,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3166,
+      "word": "1906",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3417,
+      "word": "earthquake",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4043,
+      "word": "intact—only",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4669,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4794,
+      "word": "burn",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5045,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5296,
+      "word": "during",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5672,
+      "word": "electrical",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6298,
+      "word": "renovations",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6987,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7112,
+      "word": "September",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7676,
+      "word": "7th,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7864,
+      "word": "1907.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8155,
+      "mouthShape": "REST"
+    }
+  ]
+}

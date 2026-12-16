@@ -1,0 +1,218 @@
+{
+  "lineId": "phone_cousins_late_030",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "8672b9e355ceaa3a0ef8f1f883bb1c9d0647974184f2ee69bb42b4232dbe37c3",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c7cec8e7c2be00ff80135df3e2c6bbab19a6bbcbfe1e8e12cc9a4724b137d05a",
+    "listCostUsd": 0.003462,
+    "truePeakDbtp": -2.6,
+    "synthesizedAtIso": "2026-12-14T17:06:34.591Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Keep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 283,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 469,
+      "word": "intensity",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "dial",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1833,
+      "word": "mid-range",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "sweet",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "spot",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "neither",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "nor",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "solid",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "echoes",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4499,
+      "word": "drop",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "out,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4933,
+      "word": "then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "scrub",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5491,
+      "word": "forward",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "six-second",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7041,
+      "word": "capture—each",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7723,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7847,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8033,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8343,
+      "word": "exhibits",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8839,
+      "word": "appears",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9273,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9397,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9583,
+      "word": "own",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9769,
+      "word": "separate",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10265,
+      "word": "moment",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10637,
+      "word": "along",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10947,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11133,
+      "word": "alley",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11443,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11629,
+      "word": "curb!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11917,
+      "mouthShape": "REST"
+    }
+  ]
+}

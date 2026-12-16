@@ -1,0 +1,403 @@
+{
+  "lineId": "act2_dante_018",
+  "speakerId": "suspect_wharf",
+  "ttsContentHash": "7bbdd2a07150b5e5d29eceab48c9199326ac1fc21cd1e3083de0a998affd9b5c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "92df96971f08cf0be261728e9595ea59225e00268d8eed77595d000cf3e73949",
+    "listCostUsd": 0.003067,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:58:16.655Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 158,
+      "word": "wear",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 404,
+      "word": "oilskin",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 834,
+      "word": "cuffs",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1141,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1264,
+      "word": "night",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1571,
+      "word": "charters,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2062,
+      "word": "not",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2246,
+      "word": "dress",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2553,
+      "word": "silver.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2921,
+      "word": "Somebody",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3412,
+      "word": "wants",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3719,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3903,
+      "word": "police",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4271,
+      "word": "staring",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4701,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4824,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5070,
+      "word": "43",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5193,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5316,
+      "word": "they",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5562,
+      "word": "don't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5869,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6115,
+      "word": "toward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "Pacific",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6913,
+      "word": "Heights",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7343,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7466,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7650,
+      "word": "Marina.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8018,
+      "word": "Here—take",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8509,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8632,
+      "word": "Coco",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8878,
+      "word": "Fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9062,
+      "word": "Sourdough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9614,
+      "word": "Crisp",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9921,
+      "word": "Bar",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10105,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10289,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10473,
+      "word": "counter",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10903,
+      "word": "rack",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11149,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11272,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11456,
+      "word": "house.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11763,
+      "word": "Keep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12009,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12255,
+      "word": "blood",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12562,
+      "word": "sugar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12869,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12992,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 13299,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13483,
+      "word": "figure",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 13851,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 14035,
+      "word": "who's",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 14342,
+      "word": "framing",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 14772,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14895,
+      "word": "family—and",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 15447,
+      "word": "if",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15570,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15754,
+      "word": "cross",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 16061,
+      "word": "paths",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 16368,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 16614,
+      "word": "old",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 16798,
+      "word": "Otis",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 17044,
+      "word": "'Grip'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 17412,
+      "word": "Kowalski",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 17903,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 18026,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 18210,
+      "word": "turntable,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 18762,
+      "word": "he",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 18885,
+      "word": "practically",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 19560,
+      "word": "trades",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 19928,
+      "word": "wrenches",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 20419,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 20603,
+      "word": "dark",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 20849,
+      "word": "chocolate",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 21401,
+      "word": "sourdough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 21953,
+      "word": "crunch.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 22361,
+      "mouthShape": "REST"
+    }
+  ]
+}

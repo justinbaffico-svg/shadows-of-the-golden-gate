@@ -1,0 +1,123 @@
+{
+  "lineId": "phone_nate_057",
+  "speakerId": "partner",
+  "ttsContentHash": "dc8e628e0957c2179ba4a2027e43f2c4898b204fefccea1fdecbb61a87f99932",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "3efa7c3bb234ad121e35ff1bc210c599c8adb94fb5c5f79d7bd1a7256969d119",
+    "listCostUsd": 0.0008845,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:12:54.102Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Guilty",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 407,
+      "word": "as",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 531,
+      "word": "charged!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 965,
+      "word": "I've",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "got",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1523,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1833,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "engineering",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2701,
+      "word": "manuals",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "spread",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "kitchen",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4809,
+      "word": "table—what",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5367,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5553,
+      "word": "we",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5677,
+      "word": "looking",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "at?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6275,
+      "mouthShape": "REST"
+    }
+  ]
+}

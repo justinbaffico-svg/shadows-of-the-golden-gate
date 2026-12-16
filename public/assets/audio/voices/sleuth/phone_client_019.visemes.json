@@ -1,0 +1,138 @@
+{
+  "lineId": "phone_client_019",
+  "speakerId": "sleuth",
+  "ttsContentHash": "aa96f996e92b787422cebc1cbc2b02c01ff0543ae8f2cd84dc5ae4de64a14f33",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "1ebe662957ce9341476e61bc6c4d594b551b53af8b0568613753b1165d9df067",
+    "listCostUsd": 0.00138075,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:09:00.718Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Quick",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 342,
+      "word": "verification,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1079,
+      "word": "Eleanor:",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1509,
+      "word": "Dante",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1816,
+      "word": "says",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2062,
+      "word": "someone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2492,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2738,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2984,
+      "word": "voice",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3291,
+      "word": "phoned",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3659,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3905,
+      "word": "43",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4028,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4151,
+      "word": "1:30",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4335,
+      "word": "AM",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4458,
+      "word": "ordering",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4949,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5072,
+      "word": "emergency",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5624,
+      "word": "boat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5870,
+      "word": "run",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6054,
+      "word": "past",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6300,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6546,
+      "word": "Point.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6893,
+      "mouthShape": "REST"
+    }
+  ]
+}

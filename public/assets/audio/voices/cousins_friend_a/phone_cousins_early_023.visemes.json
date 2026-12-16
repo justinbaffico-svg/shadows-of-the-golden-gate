@@ -1,0 +1,198 @@
+{
+  "lineId": "phone_cousins_early_023",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "44e01b649c88c31b6a528b44e2e4e5039a1fbfa100d6997b67ff99b592dcc1e1",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f25ecb1d8e2a3c233cb6c1d49ae8076a78d48a59aae55d42343f913ebe4174d7",
+    "listCostUsd": 0.00136975,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T07:08:30.281Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Oooh,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 276,
+      "word": "check",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 577,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 818,
+      "word": "Detective",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1360,
+      "word": "Notebook",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1842,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2083,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2264,
+      "word": "crime",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2565,
+      "word": "scene",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2866,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2986,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3528,
+      "word": "House!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3829,
+      "word": "Didn't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4190,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4371,
+      "word": "empty",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4672,
+      "word": "velvet",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5033,
+      "word": "mount",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5334,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5635,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5816,
+      "word": "stolen",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6177,
+      "word": "Columbiad",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6719,
+      "word": "sight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7020,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7261,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7381,
+      "word": "single",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7742,
+      "word": "Union",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8043,
+      "word": "Signal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8404,
+      "word": "Corps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8705,
+      "word": "index",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9006,
+      "word": "letter",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9367,
+      "word": "engraved",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9849,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9969,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10150,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10451,
+      "word": "plaque?",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10852,
+      "mouthShape": "REST"
+    }
+  ]
+}

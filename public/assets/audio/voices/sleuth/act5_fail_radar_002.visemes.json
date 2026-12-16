@@ -1,0 +1,153 @@
+{
+  "lineId": "act5_fail_radar_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "f931d4c057131237b8883dc31048b27bcbc2d0a48e6f619580f7f2cbf6a84729",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d31ed74c8d3cd8557857a525da1bd55b70bec504933c3e9c454962b8fc8ba06f",
+    "listCostUsd": 0.002167,
+    "truePeakDbtp": -2.6,
+    "synthesizedAtIso": "2026-12-14T17:01:32.372Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "There",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 333,
+      "word": "goes",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 571,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 750,
+      "word": "harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1108,
+      "word": "siren!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1406,
+      "word": "Next",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1644,
+      "word": "pass,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1882,
+      "word": "ten",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2061,
+      "word": "degrees",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2478,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2597,
+      "word": "port",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2835,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3014,
+      "word": "throttle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3491,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3610,
+      "word": "four.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3848,
+      "word": "Keep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4086,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4265,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4563,
+      "word": "buoy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4801,
+      "word": "pings",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5099,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5337,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5516,
+      "word": "middle",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5874,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5993,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6172,
+      "word": "scope.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6510,
+      "mouthShape": "REST"
+    }
+  ]
+}

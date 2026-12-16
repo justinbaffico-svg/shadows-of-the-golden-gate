@@ -1,0 +1,233 @@
+{
+  "lineId": "phone_dad_008",
+  "speakerId": "dad",
+  "ttsContentHash": "1777f7b5380d9aec2a3a4df0deb5ce55443d8ceae4a2f1168c219bcf799282dc",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0b5db0c1c62d56525090b3c33db5a43862699bf54130a095ae60ddaa3b2d5634",
+    "listCostUsd": 0.00228275,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:12:28.205Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Dip",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 217,
+      "word": "each",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 460,
+      "word": "octagonal",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1007,
+      "word": "ingot",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1311,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1554,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1736,
+      "word": "graduated",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2283,
+      "word": "water",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2587,
+      "word": "cylinder",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3255,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3377,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3559,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3741,
+      "word": "watch",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4045,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4227,
+      "word": "meniscus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4713,
+      "word": "rise",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4956,
+      "word": "against",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5381,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5806,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6475,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6718,
+      "word": "specific-gravity",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7630,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7934,
+      "word": "plate—seven",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8542,
+      "word": "honest",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8907,
+      "word": "gold-electrum",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9636,
+      "word": "slugs",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9940,
+      "word": "will",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10183,
+      "word": "displace",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10669,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10851,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11155,
+      "word": "same",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11398,
+      "word": "compact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11823,
+      "word": "volume,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 12188,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12492,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12674,
+      "word": "single",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13039,
+      "word": "gilded",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13404,
+      "word": "counterfeit",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14073,
+      "word": "rises",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 14377,
+      "word": "noticeably",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 14985,
+      "word": "higher!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15390,
+      "mouthShape": "REST"
+    }
+  ]
+}

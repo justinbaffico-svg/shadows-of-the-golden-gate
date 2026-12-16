@@ -1,0 +1,183 @@
+{
+  "lineId": "doc_2026_wiring_tags_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "45d44ed68335176db2a5fa647eebcaedf6a2037a351ad33ea66e7dff3775cd9f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "3c9c80d29333cb38e0493a1714c914223123dc45e7b049b71e958caa6cba69ee",
+    "listCostUsd": 0.00201675,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:06:52.250Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "At",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 158,
+      "word": "110",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 342,
+      "word": "volts,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 649,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 833,
+      "word": "1,650-watt",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1324,
+      "word": "dumbwaiter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1938,
+      "word": "motor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2245,
+      "word": "pulls",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2552,
+      "word": "fifteen",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2982,
+      "word": "amps",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3228,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3596,
+      "word": "startup",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4026,
+      "word": "surge—so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4456,
+      "word": "combining",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5008,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5131,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5377,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5561,
+      "word": "sixteen-amp",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6175,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6543,
+      "word": "sconces",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6973,
+      "word": "pops",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7219,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7342,
+      "word": "twenty-amp",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7894,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8201,
+      "word": "fuse",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8447,
+      "word": "instantly.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8999,
+      "word": "It",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9122,
+      "word": "needs",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9429,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9613,
+      "word": "dedicated",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10165,
+      "word": "thirty-amp",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10717,
+      "word": "branch.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11125,
+      "mouthShape": "REST"
+    }
+  ]
+}

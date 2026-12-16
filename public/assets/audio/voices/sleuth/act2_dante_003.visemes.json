@@ -1,0 +1,98 @@
+{
+  "lineId": "act2_dante_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "f1ee1c7f7fb589d49387376adc79f78489c8fd880c4bd034d1e0f7e2fcfeb251",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "fc158187c06bcf3f2ac58fed3f507b35c0795352f240f9b69d11f95d0a098a56",
+    "listCostUsd": 0.00072875,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T06:58:06.004Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Julian",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 400,
+      "word": "Croft",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 704,
+      "word": "says",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 947,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1129,
+      "word": "were",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1372,
+      "word": "arguing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1797,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2040,
+      "word": "Professor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2587,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3134,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3256,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3438,
+      "word": "porch",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3742,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4046,
+      "word": "days",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4289,
+      "word": "ago.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4511,
+      "mouthShape": "REST"
+    }
+  ]
+}

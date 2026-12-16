@@ -1,0 +1,88 @@
+{
+  "lineId": "act3_lidar_scrub_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "ed80feb05b2ae5da38d97262fc5235abe9820b4d9d5701bc8947323039093cc1",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "99e9a628e63d2ad33e7ff5a9b928aa8cfcdbec1f292ef209c3e698576c17106c",
+    "listCostUsd": 0.00087625,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:00:03.235Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Filtering",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 572,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 751,
+      "word": "low-intensity",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1466,
+      "word": "fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1645,
+      "word": "scatter...",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2062,
+      "word": "Wait—look",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2539,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2658,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2837,
+      "word": "tradesman's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3493,
+      "word": "alley",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3791,
+      "word": "gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4029,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4148,
+      "word": "00:04:18!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4546,
+      "mouthShape": "REST"
+    }
+  ]
+}

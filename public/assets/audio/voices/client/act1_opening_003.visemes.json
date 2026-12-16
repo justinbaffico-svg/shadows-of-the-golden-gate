@@ -1,0 +1,188 @@
+{
+  "lineId": "act1_opening_003",
+  "speakerId": "client",
+  "ttsContentHash": "e840f0124169a7da4f411383b1f49e13d27c67ed6ce16719fb01c2c0c76a67dc",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "cb1fcbb1f411e7477648eba225a8a85d6fb1991b124700bd0bbeb779f07f1603",
+    "listCostUsd": 0.003668,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-11-16T06:43:10.305Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Someone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 502,
+      "word": "else",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 769,
+      "word": "already",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1236,
+      "word": "knows",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1569,
+      "word": "what",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1836,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2169,
+      "word": "sealed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2569,
+      "word": "beneath",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3036,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3236,
+      "word": "bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3436,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "1864.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3836,
+      "word": "Keep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4103,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4370,
+      "word": "wits",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4637,
+      "word": "about",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4970,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5170,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5303,
+      "word": "#714",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5503,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6103,
+      "word": "House...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6436,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6636,
+      "word": "Francisco's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7369,
+      "word": "fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7569,
+      "word": "hides",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7902,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8035,
+      "word": "great",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8368,
+      "word": "deal",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8635,
+      "word": "more",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8902,
+      "word": "than",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9169,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9369,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9769,
+      "word": "Gate.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10076,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "lineId": "act1_turret_009",
+  "speakerId": "sleuth",
+  "ttsContentHash": "20135393642934b536beefde8fd9a1f455cb93f504cde9e71d00d99caa0eb29d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "54f2ab5603b5f14167fe28d762d6997569f3676e98a7d84125d2fd180fe88fe0",
+    "listCostUsd": 0.0051775,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T18:18:58.468Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 283,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 407,
+      "word": "timestamp",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 965,
+      "word": "00:04:18—four",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "minutes",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "blackout.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "spinning-LiDAR",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "Autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4995,
+      "word": "EV",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "logged",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5491,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "automated",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "three-point",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6793,
+      "word": "turn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7041,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7165,
+      "word": "Steiner",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7599,
+      "word": "Street",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7971,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8281,
+      "word": "past",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8529,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8715,
+      "word": "tradesman's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9397,
+      "word": "alley!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9707,
+      "word": "Even",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9955,
+      "word": "if",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10079,
+      "word": "fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10265,
+      "word": "blinded",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10699,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11009,
+      "word": "ordinary",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11505,
+      "word": "doorbell",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12001,
+      "word": "camera",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12373,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 12497,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12683,
+      "word": "block,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12993,
+      "word": "905-nanometer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13737,
+      "word": "laser",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 14047,
+      "word": "LiDAR",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 14357,
+      "word": "sees",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14605,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15101,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15535,
+      "word": "mist.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 15823,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "version": "Option B final: peninsula, roads and parks",
+  "width": 1600,
+  "height": 900,
+  "coordinateOrigin": "top-left",
+  "radiusDefinition": "Conservative circular containment of annotated destination bounds, not hit-target radii. Houses exclude the broad Alamo Square lawn; fort excludes bridge; Presidio excludes surrounding forest; Cliff House excludes bluff. Lagoon and island included.",
+  "spacingExceptions": [
+    {
+      "ids": [
+        "loc_5a_cliff_ruins",
+        "loc_5b_1907_cliff_house"
+      ],
+      "reason": "User explicitly preferred the neighbouring real-world geography over the original 220 px separation."
+    }
+  ],
+  "landmarks": [
+    {
+      "number": 1,
+      "id": "loc_1_victorian",
+      "name": "Alamo Square / Painted Ladies",
+      "x": 1065,
+      "y": 677,
+      "radius": 210,
+      "bounds": [
+        873,
+        597,
+        1250,
+        747
+      ],
+      "label": [
+        1190,
+        520,
+        260,
+        70
+      ]
+    },
+    {
+      "number": 2,
+      "id": "loc_4_fort_point",
+      "name": "Fort Point",
+      "x": 375,
+      "y": 235,
+      "radius": 90,
+      "bounds": [
+        298,
+        197,
+        448,
+        271
+      ],
+      "label": [
+        520,
+        165,
+        260,
+        70
+      ]
+    },
+    {
+      "number": 3,
+      "id": "loc_2_presidio",
+      "name": "The Presidio",
+      "x": 620,
+      "y": 378,
+      "radius": 160,
+      "bounds": [
+        475,
+        319,
+        758,
+        432
+      ],
+      "label": [
+        485,
+        440,
+        260,
+        70
+      ]
+    },
+    {
+      "number": 4,
+      "id": "loc_6_palace_fine_arts",
+      "name": "Palace of Fine Arts",
+      "x": 950,
+      "y": 350,
+      "radius": 165,
+      "bounds": [
+        811,
+        262,
+        1045,
+        430
+      ],
+      "label": [
+        805,
+        445,
+        260,
+        70
+      ]
+    },
+    {
+      "number": 5,
+      "id": "loc_3_wharf",
+      "name": "Fisherman's Wharf / Pier 43",
+      "x": 1335,
+      "y": 365,
+      "radius": 255,
+      "bounds": [
+        1120,
+        246,
+        1555,
+        488
+      ],
+      "label": [
+        1120,
+        405,
+        260,
+        70
+      ]
+    },
+    {
+      "number": 6,
+      "id": "loc_7_alcatraz",
+      "name": "Alcatraz",
+      "x": 1310,
+      "y": 145,
+      "radius": 180,
+      "bounds": [
+        1137,
+        97,
+        1470,
+        194
+      ],
+      "label": [
+        1115,
+        195,
+        260,
+        70
+      ]
+    },
+    {
+      "number": 7,
+      "id": "loc_5a_cliff_ruins",
+      "name": "Lands End / Sutro Baths ruins",
+      "x": 130,
+      "y": 550,
+      "radius": 85,
+      "bounds": [
+        57,
+        513,
+        198,
+        588
+      ],
+      "label": [
+        305,
+        510,
+        260,
+        70
+      ]
+    },
+    {
+      "number": 8,
+      "id": "loc_5b_1907_cliff_house",
+      "name": "Cliff House, 1907",
+      "x": 210,
+      "y": 575,
+      "radius": 115,
+      "bounds": [
+        134,
+        496,
+        290,
+        638
+      ],
+      "label": [
+        305,
+        590,
+        260,
+        70
+      ]
+    }
+  ]
+}

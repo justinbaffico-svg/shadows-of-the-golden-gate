@@ -1,0 +1,273 @@
+{
+  "lineId": "phone_brothers_032",
+  "speakerId": "brother_a",
+  "ttsContentHash": "e3dd983a7832b9e5329236e04227b6f314982906aa5ee92d9f4269029c18299f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5e58be8c60b056a4871bbe0c5a78f12e9f103bd7ec743f8538666d5a6f1be9ab",
+    "listCostUsd": 0.00219025,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:07:02.485Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "In",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 159,
+      "word": "1851,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 407,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 593,
+      "word": "Flying",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 965,
+      "word": "Cloud's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "celebrated",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "Marblehead",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "navigator",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "guided",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "extreme",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "clipper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "around",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4995,
+      "word": "freezing",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5491,
+      "word": "Cape",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "Horn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5987,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "New",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "York",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6669,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6793,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7537,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7661,
+      "word": "89",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7785,
+      "word": "days",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8033,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8219,
+      "word": "8",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8343,
+      "word": "hours—a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8715,
+      "word": "sailing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9149,
+      "word": "record",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9521,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9769,
+      "word": "stood",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10079,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10265,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10513,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10637,
+      "word": "century!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11071,
+      "word": "Half",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11319,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11505,
+      "word": "old",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11691,
+      "word": "Wharf",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12001,
+      "word": "families",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 12497,
+      "word": "still",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12807,
+      "word": "toast",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13117,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13303,
+      "word": "chartwork",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13861,
+      "word": "whenever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 14357,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14543,
+      "word": "fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 14729,
+      "word": "rolls",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 15039,
+      "word": "in.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15203,
+      "mouthShape": "REST"
+    }
+  ]
+}

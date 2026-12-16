@@ -1,0 +1,248 @@
+{
+  "lineId": "phone_cousins_early_087",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "e1870e5c00fc800fadc61fe94e30e864a133d92769f56e97b016ae4c4b35f65a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "6d6e2221640a025d9bbfa15c47eac310bd9746b9bbc4075b79db097efb0600a5",
+    "listCostUsd": 0.002298,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:09:30.105Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Ooh,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 217,
+      "word": "read",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 460,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 582,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 764,
+      "word": "MAC",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 946,
+      "word": "prefix",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1311,
+      "word": "stamped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1736,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1858,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2040,
+      "word": "shielding...",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2587,
+      "word": "Got",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2769,
+      "word": "it!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2891,
+      "word": "That's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3256,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3378,
+      "word": "directional",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4047,
+      "word": "915",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4229,
+      "word": "MHz",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4411,
+      "word": "LoRa",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4654,
+      "word": "hop",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4836,
+      "word": "configured",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5444,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5566,
+      "word": "bounce",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5931,
+      "word": "line-of-sight",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6600,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6965,
+      "word": "Aquatic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7390,
+      "word": "Park",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7633,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8119,
+      "word": "west",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8362,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8605,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8787,
+      "word": "Marina",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9152,
+      "word": "District—right",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9942,
+      "word": "where",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10246,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10611,
+      "word": "AI's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10854,
+      "word": "keynote",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11279,
+      "word": "pavilion",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11765,
+      "word": "sits",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12008,
+      "word": "beside",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12373,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12555,
+      "word": "Palace",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12920,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 13042,
+      "word": "Fine",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 13285,
+      "word": "Arts",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13528,
+      "word": "lagoon!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 13933,
+      "mouthShape": "REST"
+    }
+  ]
+}

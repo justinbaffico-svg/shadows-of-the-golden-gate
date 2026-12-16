@@ -1,0 +1,108 @@
+{
+  "lineId": "act3_seacave_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "daa4d7260ad4c55e6ae074a1b412337452665db3b511c927f94b3b0f2a2e694c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "89245f55335bf9867eb5708c7f029bcead5c843a7daca3452e24b900f8b38496",
+    "listCostUsd": 0.0008795,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:02:12.086Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 223,
+      "word": "Bastion",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 661,
+      "word": "Ring's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1037,
+      "word": "outer",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1350,
+      "word": "keyway",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1726,
+      "word": "matches",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2164,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2352,
+      "word": "recessed",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2853,
+      "word": "bronze",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3229,
+      "word": "toggle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3605,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3730,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3981,
+      "word": "lid.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4169,
+      "word": "Let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4482,
+      "word": "open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4733,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4858,
+      "word": "carefully.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5462,
+      "mouthShape": "REST"
+    }
+  ]
+}

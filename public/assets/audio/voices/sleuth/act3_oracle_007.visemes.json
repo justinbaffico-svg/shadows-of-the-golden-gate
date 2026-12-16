@@ -1,0 +1,213 @@
+{
+  "lineId": "act3_oracle_007",
+  "speakerId": "sleuth",
+  "ttsContentHash": "088ea24b587bc1f323cc83ba3d06739e264cb0b00fd737e18eab4a1eb38212d8",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a9989678fab0c064933000d8a0c894de145f9d30174b1aa059e5336abe9253b5",
+    "listCostUsd": 0.001502,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:00:13.488Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 216,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 336,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 757,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1058,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1720,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2021,
+      "word": "Triad",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2322,
+      "word": "rings",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2623,
+      "word": "recovered:",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3165,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3346,
+      "word": "Bastion",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3767,
+      "word": "Ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4008,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4370,
+      "word": "Sea-Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4852,
+      "word": "Ring.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5093,
+      "word": "Now",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5274,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5394,
+      "word": "should",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5755,
+      "word": "head",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5996,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6357,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6899,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7200,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7381,
+      "word": "check",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7682,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7802,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8043,
+      "word": "Dad",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8224,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8405,
+      "word": "Frankie",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8826,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8946,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9187,
+      "word": "Steiner",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9608,
+      "word": "Street",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9969,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10451,
+      "word": "Autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11053,
+      "word": "subpoena!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11575,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "lineId": "act3_oracle_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "2dec8fa04260babdc56578ca000e3c301475afe9d9a59472edb8b2e1647599c6",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0f10470f2cf36982597ff0a7948a4ddc05ab57f20329323ca7f2ea96f261e760",
+    "listCostUsd": 0.0006445,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:00:11.826Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Keep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 278,
+      "word": "staring",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 703,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 946,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1189,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1493,
+      "word": "eye",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1675,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1857,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2039,
+      "word": "want—you're",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2647,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2829,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2951,
+      "word": "quarters",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3437,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3619,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3801,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3923,
+      "word": "tricks.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4328,
+      "mouthShape": "REST"
+    }
+  ]
+}

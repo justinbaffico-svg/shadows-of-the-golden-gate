@@ -1,0 +1,198 @@
+{
+  "lineId": "act5_epilogue_014",
+  "speakerId": "dad",
+  "ttsContentHash": "5eb2592068ea198d9fc8d5ecd029a04b38103bbbf8040a251af23fb933d199f2",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "974cc28d5c4db88e2f89320e8a2b9da292dfab5d447f213dfd51900c819e1c4a",
+    "listCostUsd": 0.001884,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:03:50.910Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Nancy,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 355,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 483,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 739,
+      "word": "saw",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 931,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1123,
+      "word": "morning",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1570,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1762,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2337,
+      "word": "wire!",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2593,
+      "word": "Only",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2849,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2977,
+      "word": "daughter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3488,
+      "word": "could",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3808,
+      "word": "turn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4064,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4192,
+      "word": "Victorian",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4767,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5151,
+      "word": "break-in",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5598,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5854,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5982,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6302,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6494,
+      "word": "treasury",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7005,
+      "word": "recovery",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7516,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7836,
+      "word": "Alcatraz.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8347,
+      "word": "Come",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8603,
+      "word": "home",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8859,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8987,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9179,
+      "word": "piece—dinner's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10010,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10138,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10266,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10394,
+      "word": "Riverview.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11009,
+      "mouthShape": "REST"
+    }
+  ]
+}

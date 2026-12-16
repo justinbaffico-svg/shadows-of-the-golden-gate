@@ -1,0 +1,178 @@
+{
+  "lineId": "doc_2026_steiner_sighting_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "cb84a1fb5e8d0b65347f62ecb363f543dbd4888f114c595ca0873358b06bc6ae",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e71cbf7dd19f1cfae5da3bd9b8799373667854583bf3239fa79db07792c01474",
+    "listCostUsd": 0.0036825,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T17:56:55.048Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Normal",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 396,
+      "word": "doorbell",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 878,
+      "word": "cameras",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1299,
+      "word": "only",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1540,
+      "word": "caught",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1901,
+      "word": "white",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2202,
+      "word": "fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2383,
+      "word": "during",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2744,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2925,
+      "word": "blackout,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3407,
+      "word": "but",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3588,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3708,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4190,
+      "word": "Autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4792,
+      "word": "cruiser",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5213,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5454,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5574,
+      "word": "360-degree",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6116,
+      "word": "905-nanometer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6838,
+      "word": "LiDAR",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7139,
+      "word": "dome",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7380,
+      "word": "made",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7621,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7741,
+      "word": "three-point",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8343,
+      "word": "turn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8584,
+      "word": "outside",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9005,
+      "word": "#714",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9186,
+      "word": "Steiner",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9607,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9727,
+      "word": "12:04",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9968,
+      "word": "AM!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10128,
+      "mouthShape": "REST"
+    }
+  ]
+}

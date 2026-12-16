@@ -1,0 +1,223 @@
+{
+  "lineId": "act5_citadel_006",
+  "speakerId": "sleuth",
+  "ttsContentHash": "abde4145cce8da2ba40f59da8572f8b20892bb0042a280c5ba4903bfa7dfab22",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5d871e32952830f3019fa2955e8ebfb546fc1be99f70fb4508b393e7a728f58c",
+    "listCostUsd": 0.0022255,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:03:42.779Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Archimedes",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 631,
+      "word": "never",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 929,
+      "word": "lies:",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1167,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1286,
+      "word": "lead-or-tungsten",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2121,
+      "word": "core",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2359,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2597,
+      "word": "matches",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3014,
+      "word": "fifty",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3312,
+      "word": "dollars",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3729,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3848,
+      "word": "1854",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4086,
+      "word": "California",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4682,
+      "word": "gold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4920,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5039,
+      "word": "air",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5218,
+      "word": "has",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5397,
+      "word": "lower",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5695,
+      "word": "density—so",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6232,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6351,
+      "word": "displaces",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6888,
+      "word": "extra",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7186,
+      "word": "milliliters",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7842,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7961,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8140,
+      "word": "cylinder!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8617,
+      "word": "Out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8796,
+      "word": "goes",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9034,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9213,
+      "word": "fake",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9451,
+      "word": "slug,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9689,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9868,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9987,
+      "word": "go",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10106,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10285,
+      "word": "Bastion,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10702,
+      "word": "Sea-Cliff,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11179,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11358,
+      "word": "Sentinel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11835,
+      "word": "Rings!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12173,
+      "mouthShape": "REST"
+    }
+  ]
+}

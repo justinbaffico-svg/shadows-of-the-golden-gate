@@ -1,0 +1,173 @@
+{
+  "lineId": "act4_bunker_015",
+  "speakerId": "sleuth",
+  "ttsContentHash": "377c390bbcceb5a4de33aab7e836e7ac565c473bab4e1adb3a8274a1a8e4158b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "84da7a36bcb7a6ac76498cd730d5f611363243cc6e8f544ef65327cfe5268de6",
+    "listCostUsd": 0.001383,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:02:44.640Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I'd",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 221,
+      "word": "better",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 593,
+      "word": "get",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 779,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1151,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1709,
+      "word": "House,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "wind",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "bedroom",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "clock",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "nightfall,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4065,
+      "word": "check",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "both",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4871,
+      "word": "43",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4995,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5553,
+      "word": "AI's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "Palace",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "Fine",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6545,
+      "word": "Arts",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6793,
+      "word": "keynote",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7227,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7537,
+      "word": "cover",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7847,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7971,
+      "word": "darkness.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8507,
+      "mouthShape": "REST"
+    }
+  ]
+}

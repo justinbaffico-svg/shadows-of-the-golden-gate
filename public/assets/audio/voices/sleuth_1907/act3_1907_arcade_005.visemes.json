@@ -1,0 +1,278 @@
+{
+  "lineId": "act3_1907_arcade_005",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "6d9e8c2195fb97e490b9189d6083d7c5219dcb92341502dda0e8b2b3266b907a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "1b6c15cefbd5e34a0d0c3626f32d6782398ab27c99d9e86f093445813eda8c6d",
+    "listCostUsd": 0.00251375,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:59:34.785Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Now",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 233,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 497,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 695,
+      "word": "cliffside",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1289,
+      "word": "stair",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1619,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1883,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2411,
+      "word": "Lobos",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2741,
+      "word": "basalt",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3137,
+      "word": "tunnel",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3533,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3665,
+      "word": "seal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3929,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4193,
+      "word": "stereoscope",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4919,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5117,
+      "word": "diary",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5447,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5843,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6041,
+      "word": "copper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6437,
+      "word": "dispatch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6965,
+      "word": "chest—and",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7493,
+      "word": "leave",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7823,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8021,
+      "word": "spare",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8351,
+      "word": "cabinet",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8813,
+      "word": "wrench",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9209,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9341,
+      "word": "young",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9671,
+      "word": "Magda",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10001,
+      "word": "Kowalski's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10661,
+      "word": "keeping.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11123,
+      "word": "Even",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11387,
+      "word": "if",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11519,
+      "word": "flames",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 11915,
+      "word": "take",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12179,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12509,
+      "word": "tower",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12839,
+      "word": "tomorrow...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13367,
+      "word": "whoever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 13829,
+      "word": "opens",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 14159,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14423,
+      "word": "box",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14621,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 14819,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15017,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15611,
+      "word": "heirs,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15941,
+      "word": "finish",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 16337,
+      "word": "what",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 16601,
+      "word": "we",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 16733,
+      "word": "guarded.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 17235,
+      "mouthShape": "REST"
+    }
+  ]
+}

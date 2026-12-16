@@ -1,0 +1,178 @@
+{
+  "lineId": "doc_2026_dante_ais_log_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "f7cff14fecb196ea86e93f1dd3f9649fed8ad2734c42d49fedcd7da65ec7f7e8",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "246173df08e25ccfa451ca4530cec640186dd24ae0c258a38c6c178f42729024",
+    "listCostUsd": 0.00156775,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:06:51.226Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Dante",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 339,
+      "word": "Castellano",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 947,
+      "word": "wasn't",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1312,
+      "word": "lying—no",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1737,
+      "word": "diesel",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2102,
+      "word": "harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2467,
+      "word": "launch",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2832,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3014,
+      "word": "jump",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3257,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3622,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3804,
+      "word": "bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3986,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4108,
+      "word": "four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4351,
+      "word": "minutes",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4776,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4898,
+      "word": "forty-two",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5384,
+      "word": "knots!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5688,
+      "word": "Those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5992,
+      "word": "fake",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "AIS",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6417,
+      "word": "tracks",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6782,
+      "word": "triangulate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7451,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7937,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8059,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8241,
+      "word": "Palace",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8606,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8728,
+      "word": "Fine",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8971,
+      "word": "Arts",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9214,
+      "word": "lagoon.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9619,
+      "mouthShape": "REST"
+    }
+  ]
+}

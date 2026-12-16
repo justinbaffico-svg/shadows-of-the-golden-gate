@@ -1,0 +1,368 @@
+/*
+ * Tier B (docs/12 section 3.1): the slim strip that replaces the panel while a puzzle's 3D
+ * mechanism is in the scene, and the Mobile edge vignette that stands in for depth of field.
+ * The canvas stays live and clickable everywhere outside the strip.
+ */
+
+.nd-world-strip {
+  position: absolute;
+  inset: auto 0 0 0;
+  display: flex;
+  justify-content: center;
+  padding:
+    0
+    max(12px, var(--nd-safe-right, 0px))
+    calc(max(12px, var(--nd-safe-bottom, 0px)) + var(--nd-bottom-reserve, 0px))
+    max(12px, var(--nd-safe-left, 0px));
+  z-index: 20;
+  pointer-events: none;
+  box-sizing: border-box;
+}
+
+/*
+ * One fixed height whatever is shown (collapsed or full control row, short or long caption), so
+ * the camera framing above it never moves. Laptop: at most 22% of a 720 px screen.
+ */
+.nd-world-strip .nd-world-strip__panel {
+  pointer-events: auto;
+  width: min(62rem, 100%);
+  max-height: none;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 4px;
+  padding: 7px 12px 8px;
+  animation: nd-world-strip-in 320ms var(--hud-ease-out, ease-out) backwards;
+  /* Quieter than a panel: the mechanism is the subject. */
+  background-color: rgba(18, 12, 9, 0.78);
+  backdrop-filter: blur(3px);
+}
+
+.nd-world-strip[data-presentation="closing"] .nd-world-strip__panel,
+.nd-world-strip[data-presentation="returning"] .nd-world-strip__panel {
+  animation: nd-world-strip-out 180ms ease-in forwards;
+}
+
+.nd-world-strip__header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 2px 12px;
+}
+
+.nd-world-strip .nd-world-strip__title {
+  min-width: 0;
+  font-size: 1rem;
+}
+
+.nd-world-strip__details {
+  grid-area: 2 / 1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 2px 12px;
+}
+
+.nd-world-strip__rule,
+.nd-world-strip__plate {
+  margin: 0;
+  min-width: 0;
+}
+
+.nd-world-strip__rule {
+  font-size: 0.8rem;
+}
+
+.nd-world-strip__plate {
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+
+.nd-world-strip .nd-world-strip__back {
+  grid-area: 1 / 2 / span 2;
+  min-height: 44px;
+  font-size: 0.8rem;
+  padding: 0 10px;
+}
+
+/* Two lines reserved, never more. */
+.nd-world-strip__caption {
+  margin: 0;
+  height: 2.6em;
+  font-size: 0.95rem;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.nd-world-strip__row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  height: 44px;
+}
+
+/* The control list: one scrolling row (keys and the controller scroll the focused one in). */
+.nd-world-strip__controls {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 6px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  height: 44px;
+}
+
+.nd-world-strip__controls::-webkit-scrollbar {
+  display: none;
+}
+
+.nd-world-strip .nd-world-strip__control {
+  flex: 0 0 auto;
+  height: 44px;
+  min-width: 44px;
+  max-width: 24rem;
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 1px;
+  padding: 0 12px;
+  line-height: 1.15;
+}
+
+.nd-world-strip__label,
+.nd-world-strip__state {
+  max-width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.nd-world-strip__label {
+  font-size: 0.86rem;
+}
+
+.nd-world-strip__state {
+  font-size: 0.74rem;
+  opacity: 0.78;
+}
+
+/* Collapsed (mouse or touch on the device): only the control last touched shows; the rest stay
+   in the focus order and the screen-reader list. */
+.nd-world-strip .nd-world-strip__control--tucked {
+  position: absolute;
+  width: 1px;
+  min-width: 0;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  border: 0;
+  white-space: nowrap;
+}
+
+.nd-world-strip[data-expanded="false"] .nd-world-strip__control:not(.nd-world-strip__control--tucked) {
+  max-width: 100%;
+  box-shadow: none;
+}
+
+.nd-world-strip__actions {
+  flex: 0 0 auto;
+  flex-wrap: nowrap;
+}
+
+.nd-world-strip .nd-world-strip__actions .nd-btn {
+  height: 44px;
+  padding: 0 12px;
+  font-size: 0.82rem;
+  white-space: nowrap;
+}
+
+/* Hint cards and dev buttons float above the strip; they never change its height. */
+.nd-world-strip__above {
+  position: absolute;
+  bottom: 100%;
+  left: max(12px, var(--nd-safe-left, 0px));
+  right: max(12px, var(--nd-safe-right, 0px));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding-bottom: 8px;
+  pointer-events: none;
+}
+
+.nd-world-strip__above:empty {
+  display: none;
+}
+
+.nd-world-strip__above > * {
+  pointer-events: auto;
+  width: min(62rem, 100%);
+  box-sizing: border-box;
+}
+
+.nd-world-strip__above > .nd-card {
+  max-height: calc(30vh / var(--nd-ui-scale, 1));
+  overflow: auto;
+  background: rgba(18, 12, 9, 0.9);
+}
+
+.nd-world-strip__above > .nd-card p {
+  margin: 0.2em 0;
+}
+
+.nd-world-strip__dev {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.nd-world-strip__dev .nd-btn {
+  height: 30px;
+  font-size: 0.72rem;
+}
+
+@media (max-width: 640px) {
+  .nd-world-strip .nd-world-strip__panel {
+    grid-template-rows: auto auto auto;
+    padding: 6px 8px 8px;
+    gap: 5px;
+  }
+  .nd-world-strip__header {
+    gap: 8px;
+  }
+  .nd-world-strip .nd-world-strip__title {
+    font-size: 0.95rem;
+  }
+  /* Kept for screen readers; the phone shows the caption instead. */
+  .nd-world-strip__details {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .nd-world-strip .nd-world-strip__back {
+    grid-row: 1;
+    height: 44px;
+  }
+  .nd-world-strip__caption {
+    font-size: 0.86rem;
+  }
+  /* Controls on one row, Hint / Reset / view on the next. */
+  .nd-world-strip__row {
+    height: auto;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 5px;
+  }
+  .nd-world-strip__controls {
+    flex: 0 0 44px;
+  }
+  .nd-world-strip__actions {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+  }
+  .nd-world-strip .nd-world-strip__actions .nd-btn {
+    justify-content: center;
+    padding: 0 6px;
+  }
+  .nd-world-strip__above > .nd-card {
+    max-height: calc(26vh / var(--nd-ui-scale, 1));
+  }
+}
+
+[data-ui-narrow="true"] .nd-world-strip .nd-world-strip__panel {
+  grid-template-rows: auto auto auto;
+  padding: 6px 8px 8px;
+  gap: 5px;
+}
+[data-ui-narrow="true"] .nd-world-strip__header {
+  gap: 8px;
+}
+[data-ui-narrow="true"] .nd-world-strip .nd-world-strip__title {
+  font-size: 0.95rem;
+}
+[data-ui-narrow="true"] .nd-world-strip__details {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+[data-ui-narrow="true"] .nd-world-strip .nd-world-strip__back {
+  grid-row: 1;
+  height: 44px;
+}
+[data-ui-narrow="true"] .nd-world-strip__caption {
+  font-size: 0.86rem;
+}
+[data-ui-narrow="true"] .nd-world-strip__row {
+  height: auto;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 5px;
+}
+[data-ui-narrow="true"] .nd-world-strip__controls {
+  flex: 0 0 44px;
+}
+[data-ui-narrow="true"] .nd-world-strip__actions {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+}
+[data-ui-narrow="true"] .nd-world-strip .nd-world-strip__actions .nd-btn {
+  justify-content: center;
+  padding: 0 6px;
+}
+[data-ui-narrow="true"] .nd-world-strip__above > .nd-card {
+  max-height: calc(26vh / var(--nd-ui-scale, 1));
+}
+
+/* Mobile has no depth of field: darken the screen edges around the mechanism instead. */
+.nd-viewport[data-world-stage="live"][data-graphics-tier="mobile"]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 50% 42%, rgba(4, 7, 10, 0) 38%, rgba(4, 7, 10, 0.62) 100%);
+  z-index: 1;
+}
+
+@keyframes nd-world-strip-in {
+  from {
+    opacity: 0;
+    transform: translateY(1.5rem);
+  }
+}
+
+@keyframes nd-world-strip-out {
+  to {
+    opacity: 0;
+    transform: translateY(1.5rem);
+  }
+}
+
+/* The game's Reduce Motion setting: the strip appears and leaves with no slide. */
+.nd-world-strip[data-reduce-motion="true"] .nd-world-strip__panel {
+  animation-duration: 1ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nd-world-strip__panel,
+  .nd-world-strip[data-presentation="closing"] .nd-world-strip__panel {
+    animation-duration: 1ms;
+  }
+}

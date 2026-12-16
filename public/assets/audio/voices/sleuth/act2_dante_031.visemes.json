@@ -1,0 +1,138 @@
+{
+  "lineId": "act2_dante_031",
+  "speakerId": "sleuth",
+  "ttsContentHash": "d9d88118a1a7ba6b112292ca2c7a3027578efb7228fc62884bc9e969280a3263",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "df5268595443e5004ea64b63fcf3204a13771a564e161e50ab49e53d025eb787",
+    "listCostUsd": 0.00120175,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T06:58:25.123Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Cadence,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 469,
+      "word": "breath",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 841,
+      "word": "pauses,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "everything—Otis",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "spotted",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "AI",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "camera",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "wired",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4003,
+      "word": "mannequin's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4685,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4995,
+      "word": "eye.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "You",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5367,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5863,
+      "word": "you've",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "heard",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6545,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6793,
+      "word": "voice",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "too,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7289,
+      "word": "Dante.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7639,
+      "mouthShape": "REST"
+    }
+  ]
+}

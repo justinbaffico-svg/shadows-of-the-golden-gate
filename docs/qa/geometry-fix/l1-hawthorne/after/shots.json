@@ -1,0 +1,849 @@
+{
+  "tier": "laptop",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "shots": [
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1a_parlor",
+      "shot": "01-wide",
+      "time": "day",
+      "eye": [
+        0.22,
+        1.62,
+        3.42
+      ],
+      "look": [
+        1,
+        -0.14,
+        -5.34
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1a_parlor-01-wide-day.jpg",
+      "triangles": 183854,
+      "drawCalls": 124,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1a_parlor",
+      "shot": "02-sight-a",
+      "time": "day",
+      "eye": [
+        -15.37,
+        0.03,
+        -19.37
+      ],
+      "look": [
+        7.04,
+        1.3,
+        10.04
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1a_parlor-02-sight-a-day.jpg",
+      "triangles": 185718,
+      "drawCalls": 133,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1a_parlor",
+      "shot": "03-sight-b",
+      "time": "day",
+      "eye": [
+        7.04,
+        1.62,
+        10.04
+      ],
+      "look": [
+        -15.37,
+        -0.29,
+        -19.37
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1a_parlor-03-sight-b-day.jpg",
+      "triangles": 185550,
+      "drawCalls": 132,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1a_parlor",
+      "shot": "04-cross",
+      "time": "day",
+      "eye": [
+        12.63,
+        0.03,
+        -19.37
+      ],
+      "look": [
+        1,
+        -0.14,
+        -5.34
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1a_parlor-04-cross-day.jpg",
+      "triangles": 185718,
+      "drawCalls": 133,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1a_parlor",
+      "shot": "05-junction",
+      "time": "day",
+      "eye": [
+        0.99,
+        1.62,
+        -2.68
+      ],
+      "look": [
+        0.99,
+        0.15,
+        -4.5
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1a_parlor-05-junction-day.jpg",
+      "triangles": 178299,
+      "drawCalls": 95,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1a_parlor",
+      "shot": "06-door",
+      "time": "day",
+      "eye": [
+        5.19,
+        5.58,
+        1.4
+      ],
+      "look": [
+        5.75,
+        5.06,
+        4.18
+      ],
+      "subject": "bedroom_door_1c",
+      "file": "level_1_hawthorne_house/1a_parlor-06-door-day.jpg",
+      "triangles": 204169,
+      "drawCalls": 129,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1a_parlor",
+      "shot": "07-wide",
+      "time": "night",
+      "eye": [
+        0.22,
+        1.62,
+        3.42
+      ],
+      "look": [
+        1,
+        -0.14,
+        -5.34
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1a_parlor-07-wide-night.jpg",
+      "triangles": 184336,
+      "drawCalls": 125,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1a_parlor",
+      "shot": "08-sight-a",
+      "time": "night",
+      "eye": [
+        -15.37,
+        0.03,
+        -19.37
+      ],
+      "look": [
+        7.04,
+        1.3,
+        10.04
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1a_parlor-08-sight-a-night.jpg",
+      "triangles": 186200,
+      "drawCalls": 134,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1b_turret_library",
+      "shot": "01-wide",
+      "time": "day",
+      "eye": [
+        -0.13,
+        5.58,
+        2.23
+      ],
+      "look": [
+        -0.13,
+        5.26,
+        0.09
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1b_turret_library-01-wide-day.jpg",
+      "triangles": 146491,
+      "drawCalls": 119,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1b_turret_library",
+      "shot": "02-sight-a",
+      "time": "day",
+      "eye": [
+        3.45,
+        5.58,
+        -3.49
+      ],
+      "look": [
+        -1.56,
+        5.26,
+        2.95
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1b_turret_library-02-sight-a-day.jpg",
+      "triangles": 159737,
+      "drawCalls": 148,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1b_turret_library",
+      "shot": "03-sight-b",
+      "time": "day",
+      "eye": [
+        -1.56,
+        5.58,
+        2.95
+      ],
+      "look": [
+        3.45,
+        5.26,
+        -3.49
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1b_turret_library-03-sight-b-day.jpg",
+      "triangles": 150807,
+      "drawCalls": 122,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1b_turret_library",
+      "shot": "04-cross",
+      "time": "day",
+      "eye": [
+        -2.99,
+        5.58,
+        -3.49
+      ],
+      "look": [
+        -0.13,
+        5.26,
+        0.09
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1b_turret_library-04-cross-day.jpg",
+      "triangles": 160039,
+      "drawCalls": 151,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1b_turret_library",
+      "shot": "05-junction",
+      "time": "day",
+      "eye": [
+        -0.13,
+        5.58,
+        2.23
+      ],
+      "look": [
+        -0.13,
+        4.11,
+        4
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1b_turret_library-05-junction-day.jpg",
+      "triangles": 155841,
+      "drawCalls": 127,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1b_turret_library",
+      "shot": "06-door",
+      "time": "day",
+      "eye": [
+        1.3,
+        5.58,
+        2.95
+      ],
+      "look": [
+        4,
+        5.06,
+        4.06
+      ],
+      "subject": "connecting_door_1b_1c",
+      "file": "level_1_hawthorne_house/1b_turret_library-06-door-day.jpg",
+      "triangles": 156467,
+      "drawCalls": 132,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1b_turret_library",
+      "shot": "07-wide",
+      "time": "night",
+      "eye": [
+        -0.13,
+        5.58,
+        2.23
+      ],
+      "look": [
+        -0.13,
+        5.26,
+        0.09
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1b_turret_library-07-wide-night.jpg",
+      "triangles": 146965,
+      "drawCalls": 119,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1b_turret_library",
+      "shot": "08-sight-a",
+      "time": "night",
+      "eye": [
+        3.45,
+        5.58,
+        -3.49
+      ],
+      "look": [
+        -1.56,
+        5.26,
+        2.95
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1b_turret_library-08-sight-a-night.jpg",
+      "triangles": 160211,
+      "drawCalls": 148,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1c_guest_bedroom",
+      "shot": "01-wide",
+      "time": "day",
+      "eye": [
+        4.18,
+        5.58,
+        10.23
+      ],
+      "look": [
+        4.82,
+        5.26,
+        8.33
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1c_guest_bedroom-01-wide-day.jpg",
+      "triangles": 154423,
+      "drawCalls": 147,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1c_guest_bedroom",
+      "shot": "02-sight-a",
+      "time": "day",
+      "eye": [
+        7.35,
+        5.58,
+        5.17
+      ],
+      "look": [
+        1.02,
+        5.26,
+        10.86
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1c_guest_bedroom-02-sight-a-day.jpg",
+      "triangles": 149039,
+      "drawCalls": 125,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1c_guest_bedroom",
+      "shot": "03-sight-b",
+      "time": "day",
+      "eye": [
+        1.02,
+        5.58,
+        10.86
+      ],
+      "look": [
+        7.35,
+        5.26,
+        5.17
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1c_guest_bedroom-03-sight-b-day.jpg",
+      "triangles": 153447,
+      "drawCalls": 146,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1c_guest_bedroom",
+      "shot": "04-cross",
+      "time": "day",
+      "eye": [
+        6.08,
+        5.58,
+        10.23
+      ],
+      "look": [
+        4.82,
+        5.26,
+        8.33
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1c_guest_bedroom-04-cross-day.jpg",
+      "triangles": 155199,
+      "drawCalls": 155,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1c_guest_bedroom",
+      "shot": "05-junction",
+      "time": "day",
+      "eye": [
+        4.82,
+        5.58,
+        9.6
+      ],
+      "look": [
+        4.82,
+        4.11,
+        11.44
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1c_guest_bedroom-05-junction-day.jpg",
+      "triangles": 131375,
+      "drawCalls": 94,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1c_guest_bedroom",
+      "shot": "06-door",
+      "time": "day",
+      "eye": [
+        4.82,
+        5.58,
+        7.07
+      ],
+      "look": [
+        5.75,
+        5.06,
+        4.18
+      ],
+      "subject": "bedroom_door_1c",
+      "file": "level_1_hawthorne_house/1c_guest_bedroom-06-door-day.jpg",
+      "triangles": 152825,
+      "drawCalls": 138,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1c_guest_bedroom",
+      "shot": "07-wide",
+      "time": "night",
+      "eye": [
+        4.18,
+        5.58,
+        10.23
+      ],
+      "look": [
+        4.82,
+        5.26,
+        8.33
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1c_guest_bedroom-07-wide-night.jpg",
+      "triangles": 154897,
+      "drawCalls": 147,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1c_guest_bedroom",
+      "shot": "08-sight-a",
+      "time": "night",
+      "eye": [
+        7.35,
+        5.58,
+        5.17
+      ],
+      "look": [
+        1.02,
+        5.26,
+        10.86
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1c_guest_bedroom-08-sight-a-night.jpg",
+      "triangles": 149513,
+      "drawCalls": 125,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1d_cellar_workshop",
+      "shot": "01-wide",
+      "time": "day",
+      "eye": [
+        -5.09,
+        -1.08,
+        2.82
+      ],
+      "look": [
+        -5.09,
+        -1.4,
+        0.01
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1d_cellar_workshop-01-wide-day.jpg",
+      "triangles": 97338,
+      "drawCalls": 86,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1d_cellar_workshop",
+      "shot": "02-sight-a",
+      "time": "day",
+      "eye": [
+        -2.28,
+        -1.08,
+        -3.5
+      ],
+      "look": [
+        -6.35,
+        -1.4,
+        8.14
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1d_cellar_workshop-02-sight-a-day.jpg",
+      "triangles": 98502,
+      "drawCalls": 90,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1d_cellar_workshop",
+      "shot": "03-sight-b",
+      "time": "day",
+      "eye": [
+        -6.35,
+        -1.08,
+        8.14
+      ],
+      "look": [
+        -2.28,
+        -1.4,
+        -3.5
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1d_cellar_workshop-03-sight-b-day.jpg",
+      "triangles": 100990,
+      "drawCalls": 101,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1d_cellar_workshop",
+      "shot": "04-cross",
+      "time": "day",
+      "eye": [
+        -8.6,
+        -1.08,
+        -2.09
+      ],
+      "look": [
+        -5.09,
+        -1.4,
+        0.01
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1d_cellar_workshop-04-cross-day.jpg",
+      "triangles": 100458,
+      "drawCalls": 97,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1d_cellar_workshop",
+      "shot": "05-junction",
+      "time": "day",
+      "eye": [
+        -4.39,
+        -1.08,
+        2.12
+      ],
+      "look": [
+        -4.77,
+        -2.55,
+        3.84
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1d_cellar_workshop-05-junction-day.jpg",
+      "triangles": 93612,
+      "drawCalls": 69,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1d_cellar_workshop",
+      "shot": "06-door",
+      "time": "day",
+      "eye": [
+        -2.28,
+        -1.08,
+        0.71
+      ],
+      "look": [
+        -4.71,
+        1.1,
+        2.55
+      ],
+      "subject": "cellar_door_1d",
+      "file": "level_1_hawthorne_house/1d_cellar_workshop-06-door-day.jpg",
+      "triangles": 94588,
+      "drawCalls": 75,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1d_cellar_workshop",
+      "shot": "07-wide",
+      "time": "night",
+      "eye": [
+        -5.09,
+        -1.08,
+        2.82
+      ],
+      "look": [
+        -5.09,
+        -1.4,
+        0.01
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1d_cellar_workshop-07-wide-night.jpg",
+      "triangles": 97338,
+      "drawCalls": 86,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1d_cellar_workshop",
+      "shot": "08-sight-a",
+      "time": "night",
+      "eye": [
+        -2.28,
+        -1.08,
+        -3.5
+      ],
+      "look": [
+        -6.35,
+        -1.4,
+        8.14
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1d_cellar_workshop-08-sight-a-night.jpg",
+      "triangles": 98502,
+      "drawCalls": 90,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1e_hidden_staircase",
+      "shot": "01-wide",
+      "time": "day",
+      "eye": [
+        -5.3,
+        1.62,
+        -2.3
+      ],
+      "look": [
+        -8.8,
+        1.3,
+        -1.3
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1e_hidden_staircase-01-wide-day.jpg",
+      "triangles": 77152,
+      "drawCalls": 51,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1e_hidden_staircase",
+      "shot": "02-sight-a",
+      "time": "day",
+      "eye": [
+        -8.8,
+        1.62,
+        -1.3
+      ],
+      "look": [
+        -5.3,
+        1.3,
+        -2.8
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1e_hidden_staircase-02-sight-a-day.jpg",
+      "triangles": 85053,
+      "drawCalls": 90,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1e_hidden_staircase",
+      "shot": "03-sight-b",
+      "time": "day",
+      "eye": [
+        -5.3,
+        1.62,
+        -2.8
+      ],
+      "look": [
+        -8.8,
+        1.3,
+        -1.3
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1e_hidden_staircase-03-sight-b-day.jpg",
+      "triangles": 77152,
+      "drawCalls": 51,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1e_hidden_staircase",
+      "shot": "04-cross",
+      "time": "day",
+      "eye": [
+        -5.3,
+        1.62,
+        -0.8
+      ],
+      "look": [
+        -6.8,
+        1.3,
+        -1.8
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1e_hidden_staircase-04-cross-day.jpg",
+      "triangles": 79564,
+      "drawCalls": 55,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1e_hidden_staircase",
+      "shot": "05-junction",
+      "time": "day",
+      "eye": [
+        -6.8,
+        1.62,
+        -2.3
+      ],
+      "look": [
+        -6.8,
+        0.15,
+        -4.1
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1e_hidden_staircase-05-junction-day.jpg",
+      "triangles": 78880,
+      "drawCalls": 56,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1e_hidden_staircase",
+      "shot": "06-door",
+      "time": "day",
+      "eye": [
+        -8.8,
+        1.62,
+        -1.3
+      ],
+      "look": [
+        -9.66,
+        -1.6,
+        2.7
+      ],
+      "subject": "hidden_cellar_door_1e",
+      "file": "level_1_hawthorne_house/1e_hidden_staircase-06-door-day.jpg",
+      "triangles": 79356,
+      "drawCalls": 53,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1e_hidden_staircase",
+      "shot": "07-wide",
+      "time": "night",
+      "eye": [
+        -5.3,
+        1.62,
+        -2.3
+      ],
+      "look": [
+        -8.8,
+        1.3,
+        -1.3
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1e_hidden_staircase-07-wide-night.jpg",
+      "triangles": 77152,
+      "drawCalls": 51,
+      "errors": []
+    },
+    {
+      "levelId": "level_1_hawthorne_house",
+      "zoneId": "zone_1e_hidden_staircase",
+      "shot": "08-sight-a",
+      "time": "night",
+      "eye": [
+        -8.8,
+        1.62,
+        -1.3
+      ],
+      "look": [
+        -5.3,
+        1.3,
+        -2.8
+      ],
+      "subject": null,
+      "file": "level_1_hawthorne_house/1e_hidden_staircase-08-sight-a-night.jpg",
+      "triangles": 85053,
+      "drawCalls": 90,
+      "errors": []
+    }
+  ]
+}

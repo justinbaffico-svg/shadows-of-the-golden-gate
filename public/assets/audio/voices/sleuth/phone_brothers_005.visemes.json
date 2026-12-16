@@ -1,0 +1,138 @@
+{
+  "lineId": "phone_brothers_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "cf89d5211cd5354de61a36b421d907284a8d4a4e282f69d2416038c20bed0e69",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "500fc1124671ce9ec572852b1d90fcbbb135d94d51ca5e48ab596f44f228c76c",
+    "listCostUsd": 0.002519,
+    "truePeakDbtp": -3.5,
+    "synthesizedAtIso": "2026-11-16T17:51:52.435Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Grant",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 342,
+      "word": "&",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 465,
+      "word": "Leo",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 649,
+      "word": "Harper,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1017,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "43",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1386,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1509,
+      "word": "crawling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2000,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2246,
+      "word": "chowder",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2676,
+      "word": "tourists",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3167,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3351,
+      "word": "afternoon—how",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4088,
+      "word": "do",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4211,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4334,
+      "word": "get",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4518,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4641,
+      "word": "clean",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4948,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5194,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5562,
+      "word": "Dante's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5992,
+      "word": "locked",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6360,
+      "word": "chandlery?",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6952,
+      "mouthShape": "REST"
+    }
+  ]
+}

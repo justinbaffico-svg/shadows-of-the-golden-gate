@@ -1,0 +1,188 @@
+{
+  "lineId": "phone_cousins_early_043",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "9e2f33803d0d2f808467dee5078607ed9de81fa5698a473b550ceb1ece9bc473",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "2b9906db2b36b851a12eb65498ee7d1cc3fe238e793ee06d04ee0d776df3d5de",
+    "listCostUsd": 0.0030565,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-12-14T17:04:10.829Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Whoa,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 276,
+      "word": "hands",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 577,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 758,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 939,
+      "word": "main",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1180,
+      "word": "600V",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1421,
+      "word": "knife",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1722,
+      "word": "disconnect",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2324,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2625,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2806,
+      "word": "traction",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3288,
+      "word": "load",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3529,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3649,
+      "word": "shed,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3890,
+      "word": "Nancy!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4191,
+      "word": "Pulling",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4612,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4732,
+      "word": "live",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4973,
+      "word": "DC",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5093,
+      "word": "busbar",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5454,
+      "word": "knife",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5755,
+      "word": "switch",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6116,
+      "word": "draws",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6417,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6537,
+      "word": "massive",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6958,
+      "word": "plasma",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7319,
+      "word": "arc—step",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7740,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7981,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8162,
+      "word": "auxiliary",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8704,
+      "word": "feeder",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9065,
+      "word": "relays",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9426,
+      "word": "first!",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9767,
+      "mouthShape": "REST"
+    }
+  ]
+}

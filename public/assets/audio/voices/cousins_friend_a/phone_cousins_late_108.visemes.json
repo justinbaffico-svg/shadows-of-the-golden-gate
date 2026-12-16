@@ -1,0 +1,193 @@
+{
+  "lineId": "phone_cousins_late_108",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "40b6c78bc606553b5210096f2eae6f694f29e88cb38e7fb07cd466f77bd5450d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "4c5d8503a8d8964d797a45cf38183549db76d8ae514fc168981b5b4cf7bd3335",
+    "listCostUsd": 0.002188,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:12:22.033Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "In",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 157,
+      "word": "1896,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 400,
+      "word": "former",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 765,
+      "word": "mayor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1069,
+      "word": "Adolph",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1434,
+      "word": "Sutro",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1738,
+      "word": "built",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2042,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2164,
+      "word": "seven-pool",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2711,
+      "word": "glass-roofed",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3380,
+      "word": "swimming",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3866,
+      "word": "palace",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4231,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4535,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4778,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4960,
+      "word": "Lands",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5264,
+      "word": "End",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5446,
+      "word": "rocks,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5750,
+      "word": "beside",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6115,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "eight-story",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6845,
+      "word": "French-château",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7574,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7878,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8182,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8425,
+      "word": "spires,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8790,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8912,
+      "word": "arcade",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9277,
+      "word": "promenade,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9824,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10006,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10128,
+      "word": "turret",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10493,
+      "word": "Camera",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10858,
+      "word": "Obscura!",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11323,
+      "mouthShape": "REST"
+    }
+  ]
+}

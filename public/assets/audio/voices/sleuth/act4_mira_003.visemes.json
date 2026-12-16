@@ -1,0 +1,133 @@
+{
+  "lineId": "act4_mira_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "937ef803f0d28c79bccb6f141bbbcf713620e21788eb96e2449e57e7a48b82b6",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ab045095d561dad51c42310398e49bcc3e7eebea68e5c13c11fedc166c73b6eb",
+    "listCostUsd": 0.0010015,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:02:51.774Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "You",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 221,
+      "word": "already",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 655,
+      "word": "know",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 903,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "name,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "Mira.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1523,
+      "word": "Should",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "be",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "flattered,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2701,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2825,
+      "word": "does",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "AI",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "run",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "facial",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "recognition",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4809,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4933,
+      "word": "half",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5491,
+      "word": "Francisco?",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6089,
+      "mouthShape": "REST"
+    }
+  ]
+}

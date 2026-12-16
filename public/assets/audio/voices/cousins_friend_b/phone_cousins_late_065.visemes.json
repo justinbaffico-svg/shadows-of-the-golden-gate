@@ -1,0 +1,203 @@
+{
+  "lineId": "phone_cousins_late_065",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "6ca1abbf3fb844883df20ad4c5a82621f9da5153b926eadfcb674a9a2601805b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "8362ae9518fa49f389fd364565a555cf382bbd3d0d15a565f05ba6077e2f60c2",
+    "listCostUsd": 0.0039325,
+    "truePeakDbtp": -2.6,
+    "synthesizedAtIso": "2026-12-14T17:08:21.893Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Match",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 348,
+      "word": "Maybeck's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 912,
+      "word": "1915",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1163,
+      "word": "Scintillator",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1915,
+      "word": "chart",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2228,
+      "word": "column",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2604,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2729,
+      "word": "column:",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "project",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3543,
+      "word": "Red",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3731,
+      "word": "plus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3982,
+      "word": "Amber",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4295,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4546,
+      "word": "outer",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4859,
+      "word": "Columns",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5297,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5422,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5610,
+      "word": "VI",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5735,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5923,
+      "word": "Terra",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6236,
+      "word": "Cotta",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6549,
+      "word": "Dawn,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6800,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6988,
+      "word": "project",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7426,
+      "word": "Amber,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7739,
+      "word": "Emerald,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8177,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8365,
+      "word": "Cobalt",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8741,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8992,
+      "word": "Columns",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9430,
+      "word": "II",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9555,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9743,
+      "word": "IV",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9868,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10056,
+      "word": "Gilded",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10432,
+      "word": "Ivory.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10785,
+      "mouthShape": "REST"
+    }
+  ]
+}

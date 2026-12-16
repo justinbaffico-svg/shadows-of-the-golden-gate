@@ -1,0 +1,163 @@
+{
+  "lineId": "bark_act1_cellar_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "b5c730ef502c36f0eb7593830fc01f7bf15b2b01155ec1f4beb4d0dda066acdb",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "642e097293982ede3dc93937da31c225eceacbbac9c6c7a99d4e26e7182cc198",
+    "listCostUsd": 0.00160275,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:04:06.738Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Porcelain",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 599,
+      "word": "insulators,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1225,
+      "word": "five",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1476,
+      "word": "double-throw",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2165,
+      "word": "copper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2541,
+      "word": "knife",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2854,
+      "word": "switches,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3355,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3543,
+      "word": "six",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3731,
+      "word": "Edison",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4107,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4420,
+      "word": "fuse",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4671,
+      "word": "sockets",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5109,
+      "word": "rated",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5422,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5610,
+      "word": "110",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5798,
+      "word": "volts.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "Whoever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6549,
+      "word": "killed",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6925,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7113,
+      "word": "house",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7426,
+      "word": "lights",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7802,
+      "word": "knew",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8053,
+      "word": "their",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8366,
+      "word": "way",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8554,
+      "word": "around",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8930,
+      "word": "antique",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9368,
+      "word": "wiring.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9784,
+      "mouthShape": "REST"
+    }
+  ]
+}

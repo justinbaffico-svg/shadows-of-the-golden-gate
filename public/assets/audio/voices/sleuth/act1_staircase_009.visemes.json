@@ -1,0 +1,243 @@
+{
+  "lineId": "act1_staircase_009",
+  "speakerId": "sleuth",
+  "ttsContentHash": "a2d74f0e5b498478b0ec19ee2b0efaaf8b8ddc7187a5673d1a2144bb45a1f568",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "1ab70b3976168386fbdc8d835b3c8a7bd79fd416f53bf489750aaca78ec8d56c",
+    "listCostUsd": 0.0049725,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T06:44:16.760Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 221,
+      "word": "rolled",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 593,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 965,
+      "word": "Julian's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "blueprint",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "tube...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "Napa",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "lawsuit",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "debt",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "notices",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "cash",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4065,
+      "word": "pawn",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "receipts",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4809,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "North",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5367,
+      "word": "Beach",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5677,
+      "word": "Architectural",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "Salvage",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6917,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "1880s",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7413,
+      "word": "redwood",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7847,
+      "word": "crown",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8157,
+      "word": "moldings,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8653,
+      "word": "dated",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8963,
+      "word": "9:45",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9149,
+      "word": "PM",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9273,
+      "word": "last",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9521,
+      "word": "night!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9831,
+      "word": "No",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9955,
+      "word": "wonder",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10327,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10513,
+      "word": "cellar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10885,
+      "word": "alarm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11195,
+      "word": "sensor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11567,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11753,
+      "word": "disabled—Julian",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12621,
+      "word": "has",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12807,
+      "word": "some",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13055,
+      "word": "serious",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13489,
+      "word": "explaining",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14109,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14233,
+      "word": "do",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14357,
+      "word": "upstairs.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 14893,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "B2",
+  "shots": [
+    {
+      "id": "grate-slam",
+      "kind": "ENGINE",
+      "syncLineIds": [],
+      "durationMs": 1000,
+      "zoneId": "zone_4b_powder_magazine",
+      "cameraNode": "node_4b_magazine_iron_grate",
+      "move": "cut",
+      "propCues": [
+        {
+          "prop": "prop-magazine_iron_grate",
+          "action": "slam"
+        }
+      ],
+      "effects": [
+        "shakeSmall"
+      ],
+      "audioCue": "sfx_munition_grate_slam",
+      "standees": [
+        {
+          "characterId": "hooded_slicker",
+          "pose": "slicker_slam_grate",
+          "at": "node_4b_magazine_iron_grate"
+        }
+      ]
+    }
+  ],
+  "handoff": {
+    "mode": "gameplay",
+    "zoneId": "zone_4b_powder_magazine",
+    "cameraNode": "node_4b_copper_ordnance_bench"
+  },
+  "trigger": {
+    "kind": "flag",
+    "id": "trapped_in_fort_point_magazine"
+  }
+}

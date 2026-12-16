@@ -1,0 +1,123 @@
+{
+  "lineId": "act2_oracle_005",
+  "speakerId": "automaton_oracle",
+  "ttsContentHash": "9e3b4215dd0156050b35df3f8e561e51a319e88e1f7efd74c632abdca262aae1",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "900d95319b2e865a3396ce22f6fa4eaff3f2c1c6607d46ea526819217f28c78a",
+    "listCostUsd": 0.00153275,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T06:58:48.643Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Curiosity",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 655,
+      "word": "burned",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1068,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1619,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1963,
+      "word": "once,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2239,
+      "word": "Nancy...",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2583,
+      "word": "Catch",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2927,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3134,
+      "word": "next",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3410,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3961,
+      "word": "Autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4650,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4926,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5064,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5271,
+      "word": "airport—before",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6167,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6374,
+      "word": "tide",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6650,
+      "word": "comes",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6994,
+      "word": "in.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7172,
+      "mouthShape": "REST"
+    }
+  ]
+}

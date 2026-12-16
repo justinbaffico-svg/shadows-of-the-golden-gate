@@ -1,0 +1,158 @@
+{
+  "lineId": "phone_cousins_early_063",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "395976a74b6431625784edd0e2b128e763d12080c3471348a11542e160f225b0",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0ca2fd8a519358d1fad32b639bbfaf61f0ae0ad022e3691d26c8d1d7e96d1158",
+    "listCostUsd": 0.001048,
+    "truePeakDbtp": -2.9,
+    "synthesizedAtIso": "2026-11-16T07:09:19.295Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "What?!",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 271,
+      "word": "Someone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 684,
+      "word": "followed",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1156,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1333,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1569,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1805,
+      "word": "Point?!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2100,
+      "word": "Stay",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2336,
+      "word": "away",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2572,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2808,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2985,
+      "word": "main",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3221,
+      "word": "bars",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3457,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3752,
+      "word": "their",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4047,
+      "word": "footsteps",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4578,
+      "word": "fade—look",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5050,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5168,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5286,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5463,
+      "word": "narrow",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5817,
+      "word": "brick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6112,
+      "word": "ventilation",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6762,
+      "word": "embrasure",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7293,
+      "word": "above",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7588,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7765,
+      "word": "door!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8041,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "lineId": "act2_battery_006",
+  "speakerId": "sleuth",
+  "ttsContentHash": "719ec02db0ef27a10d4902e89417130cf2a138a2f1006ed00b0c1dc4046101b0",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "7ebeed9cee6fe601c0d894d5b47b124e339bc0d8900fadc3dd8cc6cdf8042d50",
+    "listCostUsd": 0.00198175,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T06:58:04.229Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 223,
+      "word": "tucked",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 599,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 975,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1226,
+      "word": "weatherproof",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1978,
+      "word": "rangefinder",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2667,
+      "word": "recess",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3043,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3168,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3293,
+      "word": "tunable",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3731,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4044,
+      "word": "Helmholtz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4608,
+      "word": "acoustic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5109,
+      "word": "gauge.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5422,
+      "word": "With",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5673,
+      "word": "zero-visibility",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6550,
+      "word": "fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6738,
+      "word": "swirling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7239,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7552,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7740,
+      "word": "bridge,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8116,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8241,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8429,
+      "word": "isolate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8867,
+      "word": "each",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9118,
+      "word": "foghorn's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9682,
+      "word": "fundamental",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10371,
+      "word": "pitch",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10684,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10809,
+      "word": "verify",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 11185,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11310,
+      "word": "true",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11561,
+      "word": "bearing.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12039,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "lineId": "act1_cellar_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "31b7cd59eb185305d4383d4c76587e7bf8cd47a3e282db6d50664b96959fc7e8",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "4d146f24ed3e54c39e650bb085fedbfb7f27b2054f39922e16de408d6cf16b4e",
+    "listCostUsd": 0.002481,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T06:40:03.588Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Power's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 456,
+      "word": "humming",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 877,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 997,
+      "word": "both",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1238,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1419,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1780,
+      "word": "sconces",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2201,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2382,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2563,
+      "word": "hoist",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2864,
+      "word": "motor—and",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3346,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3466,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3707,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3888,
+      "word": "portrait",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4370,
+      "word": "valve",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4671,
+      "word": "angles",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5032,
+      "word": "plus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5273,
+      "word": "these",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5574,
+      "word": "calibrated",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6176,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6417,
+      "word": "sash",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6658,
+      "word": "weights!",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7119,
+      "mouthShape": "REST"
+    }
+  ]
+}

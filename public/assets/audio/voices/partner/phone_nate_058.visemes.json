@@ -1,0 +1,173 @@
+{
+  "lineId": "phone_nate_058",
+  "speakerId": "partner",
+  "ttsContentHash": "b51ad1354e3b24fec6758e1ac74a2997fb71dc35d6d2d247efbdd1c917214a6b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e97b269136fe6d36f39d3aa8e041c0517301c81924f5fe4bebdf88c185e36775",
+    "listCostUsd": 0.00147325,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:12:54.529Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Army",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 278,
+      "word": "surgeon",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 703,
+      "word": "Albert",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1068,
+      "word": "J.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1190,
+      "word": "Myer",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1433,
+      "word": "invented",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1919,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2041,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2345,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2710,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2892,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3196,
+      "word": "War!",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3378,
+      "word": "One",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3560,
+      "word": "four-foot",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4046,
+      "word": "flag—or",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4411,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4533,
+      "word": "kerosene",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5019,
+      "word": "flying-torch",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5688,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5810,
+      "word": "night—waved",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6418,
+      "word": "left",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6661,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6783,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7087,
+      "word": "could",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7391,
+      "word": "spell",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7695,
+      "word": "anything",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8181,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8546,
+      "word": "miles",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8850,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8972,
+      "word": "water.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9316,
+      "mouthShape": "REST"
+    }
+  ]
+}

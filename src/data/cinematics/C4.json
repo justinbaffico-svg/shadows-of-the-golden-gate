@@ -1,0 +1,111 @@
+{
+  "id": "C4",
+  "treeId": "act3_sea_cave_stereoscope_transition",
+  "startNodeId": "seacave_thunder_dissolve_1907",
+  "nodeIds": [
+    "seacave_thunder_dissolve_1907"
+  ],
+  "shots": [
+    {
+      "id": "raise-stereoscope",
+      "kind": "ENGINE",
+      "syncLineIds": [],
+      "durationMs": 1500,
+      "zoneId": "zone_5a3_basalt_sea_cave",
+      "cameraNode": "node_5a3_stereoscope_shelf",
+      "move": "push",
+      "meters": 0.3,
+      "effects": [
+        "stereoscopeMask"
+      ],
+      "propCues": [
+        {
+          "prop": "prop-brass_stereoscope",
+          "action": "raise_to_camera"
+        }
+      ]
+    },
+    {
+      "id": "silver-plate-blooms",
+      "kind": "PANEL",
+      "syncLineIds": [
+        "act3_seacave_009"
+      ],
+      "durationMs": "line",
+      "panelId": "P10_1907_cliff_house_storm_plate",
+      "kenBurns": {
+        "from": {
+          "x": 50,
+          "y": 50,
+          "scale": 1
+        },
+        "to": {
+          "x": 50,
+          "y": 50,
+          "scale": 1.08
+        }
+      },
+      "variant": "monochrome",
+      "colorBloomMs": 2000,
+      "effects": [
+        "stereoscopeMask"
+      ],
+      "nodeId": "seacave_thunder_dissolve_1907"
+    },
+    {
+      "id": "september-sixth",
+      "kind": "CARD",
+      "syncLineIds": [],
+      "durationMs": 2500,
+      "text": "September 6, 1907 \u2014 The Cliff House",
+      "style": "chapter",
+      "panelId": "P10_1907_cliff_house_storm_plate",
+      "audioCue": "music_stem_05_1907_wax_cylinder_waltz"
+    },
+    {
+      "id": "storm-windows",
+      "kind": "ENGINE",
+      "syncLineIds": [],
+      "durationMs": 700,
+      "zoneId": "zone_5b1_1907_ocean_parlor",
+      "cameraNode": "node_5b1_storm_bay_windows",
+      "move": "cut",
+      "fadeIn": {
+        "color": "flash",
+        "ms": 350
+      },
+      "effects": [
+        "lightning",
+        "theme:1907"
+      ],
+      "audioCue": "amb_1907_cliff_house_thunder_gaslight"
+    },
+    {
+      "id": "ada-arrives",
+      "kind": "ENGINE",
+      "syncLineIds": [
+        "act3_1907_bridge_001"
+      ],
+      "durationMs": "line",
+      "zoneId": "zone_5b1_1907_ocean_parlor",
+      "cameraNode": "node_5b1_parlor_entry",
+      "move": "glide",
+      "effects": [
+        "theme:1907"
+      ],
+      "standees": [
+        {
+          "characterId": "prowler_silhouette",
+          "pose": "prowler_window",
+          "at": "node_5b1_storm_bay_windows"
+        }
+      ],
+      "nodeId": "seacave_thunder_dissolve_1907"
+    }
+  ],
+  "handoff": {
+    "mode": "gameplay",
+    "zoneId": "zone_5b1_1907_ocean_parlor",
+    "cameraNode": "node_5b1_parlor_entry"
+  }
+}

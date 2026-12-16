@@ -1,0 +1,88 @@
+{
+  "lineId": "act3_1907_dynamo_004",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "2b59fb217d9ae9cc5b6b018d2e2a69b594a366657c8cbdc18aa577624e0050f3",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "7944202e1cea5c5e79d7f3d399290bd3f88de1a4fe0eee2bb65ba04c11aa0e5b",
+    "listCostUsd": 0.00073425,
+    "truePeakDbtp": -4.1,
+    "synthesizedAtIso": "2026-11-16T06:59:40.371Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Mind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 286,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 474,
+      "word": "uninsulated",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1163,
+      "word": "copper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1539,
+      "word": "busbars—115",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2165,
+      "word": "volts",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2478,
+      "word": "DC",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2603,
+      "word": "bites",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2916,
+      "word": "harder",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3292,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3417,
+      "word": "damp",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3668,
+      "word": "sea",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3856,
+      "word": "air.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4084,
+      "mouthShape": "REST"
+    }
+  ]
+}

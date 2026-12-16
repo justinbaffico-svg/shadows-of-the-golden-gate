@@ -1,0 +1,303 @@
+{
+  "lineId": "phone_brothers_031",
+  "speakerId": "brother_b",
+  "ttsContentHash": "e9afa63424c6b6cba836b6f9e479b78522e460e681b8836a9b8666047f549293",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9edde45e5f8e721c3b31ec24a4ab233202ffd0c500d9fe645ab78886141986c4",
+    "listCostUsd": 0.00265125,
+    "truePeakDbtp": -2.6,
+    "synthesizedAtIso": "2026-11-16T07:07:03.555Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "When",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 276,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 457,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 758,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1059,
+      "word": "burned",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1420,
+      "word": "empty-handed,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2082,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2263,
+      "word": "Bellamy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2684,
+      "word": "branch",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3045,
+      "word": "testified",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3587,
+      "word": "against",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4008,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "dockworkers,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4851,
+      "word": "laundered",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5393,
+      "word": "their",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5694,
+      "word": "fortune",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6115,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6476,
+      "word": "Pacific",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6897,
+      "word": "Heights",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7318,
+      "word": "society,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7739,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7920,
+      "word": "left",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8161,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8342,
+      "word": "Castellanos",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9004,
+      "word": "holding",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9425,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9606,
+      "word": "smuggling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10148,
+      "word": "rap",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10329,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10510,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10630,
+      "word": "hundred",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11051,
+      "word": "years!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11352,
+      "word": "Before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11713,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11894,
+      "word": "write",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12195,
+      "word": "Dante",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12496,
+      "word": "off,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 12677,
+      "word": "check",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12978,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13219,
+      "word": "43's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13460,
+      "word": "night",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 13761,
+      "word": "dispatch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14243,
+      "word": "records",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 14664,
+      "word": "yourself—someone",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15567,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 15808,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15928,
+      "word": "long",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 16169,
+      "word": "memory",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 16530,
+      "word": "might",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 16831,
+      "word": "be",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 16951,
+      "word": "recycling",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 17493,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 17613,
+      "word": "old",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 17794,
+      "word": "family",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 18155,
+      "word": "scapegoat.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 18737,
+      "mouthShape": "REST"
+    }
+  ]
+}

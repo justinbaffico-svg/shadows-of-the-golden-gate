@@ -1,0 +1,208 @@
+{
+  "lineId": "act2_oracle_020",
+  "speakerId": "sleuth",
+  "ttsContentHash": "4399b4143fe68bcbfe59aa1f7ef317c206caf43d791abe81374f02557170841c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "32a12f2dd85b985fb1c52324741a234c980c476b04fe56bd1267c59bfe85f3ba",
+    "listCostUsd": 0.0022735,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T06:59:00.972Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 283,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 655,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 841,
+      "word": "apron—two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "centuries",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "engineering",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2701,
+      "word": "stacked",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "top",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "each",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "other.",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "Up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4561,
+      "word": "top",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4871,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4995,
+      "word": "custom",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5367,
+      "word": "neural",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "vision",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "PCB",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6545,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6669,
+      "word": "850-nanometer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7413,
+      "word": "infrared",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7909,
+      "word": "LED",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8095,
+      "word": "ring,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8343,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8529,
+      "word": "underneath",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9149,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9273,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9397,
+      "word": "five-spindle",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10079,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10327,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10637,
+      "word": "cam-gear",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11071,
+      "word": "lock.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11359,
+      "mouthShape": "REST"
+    }
+  ]
+}

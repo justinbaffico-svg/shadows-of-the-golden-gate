@@ -1,0 +1,329 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "zoneId": {
+      "type": "string",
+      "enum": [
+        "zone_1a_parlor",
+        "zone_1b_turret_library",
+        "zone_1c_guest_bedroom",
+        "zone_1d_cellar_workshop",
+        "zone_1e_hidden_staircase",
+        "zone_2a_military_archive",
+        "zone_2b_battery_overlook",
+        "zone_2c_plotting_bunker",
+        "zone_3a_cable_turnaround",
+        "zone_3b_pier43_boardwalk",
+        "zone_3c_penny_arcade",
+        "zone_3d_chandlery_office",
+        "zone_3e_cable_sheave_vault",
+        "zone_4a_fort_courtyard",
+        "zone_4b_powder_magazine",
+        "zone_4c_barbette_roof",
+        "zone_4d_counterscarp_gallery",
+        "zone_5a1_lands_end_terrace",
+        "zone_5a2_sutro_baths_ruins",
+        "zone_5a3_basalt_sea_cave",
+        "zone_5b1_1907_ocean_parlor",
+        "zone_5b2_1907_camera_obscura",
+        "zone_5b3_1907_edison_dynamo",
+        "zone_6a_lagoon_pavilion",
+        "zone_6b_whispering_rotunda",
+        "zone_6c_sub_plinth_chamber",
+        "zone_7a_alcatraz_powerhouse",
+        "zone_7b_cellhouse_broadway",
+        "zone_7c_brick_citadel_vault"
+      ]
+    },
+    "definition": {
+      "type": "object",
+      "properties": {
+        "zoneId": {
+          "type": "string",
+          "enum": [
+            "zone_1a_parlor",
+            "zone_1b_turret_library",
+            "zone_1c_guest_bedroom",
+            "zone_1d_cellar_workshop",
+            "zone_1e_hidden_staircase",
+            "zone_2a_military_archive",
+            "zone_2b_battery_overlook",
+            "zone_2c_plotting_bunker",
+            "zone_3a_cable_turnaround",
+            "zone_3b_pier43_boardwalk",
+            "zone_3c_penny_arcade",
+            "zone_3d_chandlery_office",
+            "zone_3e_cable_sheave_vault",
+            "zone_4a_fort_courtyard",
+            "zone_4b_powder_magazine",
+            "zone_4c_barbette_roof",
+            "zone_4d_counterscarp_gallery",
+            "zone_5a1_lands_end_terrace",
+            "zone_5a2_sutro_baths_ruins",
+            "zone_5a3_basalt_sea_cave",
+            "zone_5b1_1907_ocean_parlor",
+            "zone_5b2_1907_camera_obscura",
+            "zone_5b3_1907_edison_dynamo",
+            "zone_6a_lagoon_pavilion",
+            "zone_6b_whispering_rotunda",
+            "zone_6c_sub_plinth_chamber",
+            "zone_7a_alcatraz_powerhouse",
+            "zone_7b_cellhouse_broadway",
+            "zone_7c_brick_citadel_vault"
+          ]
+        },
+        "catalogIndex": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 29
+        },
+        "zoneCode": {
+          "type": "string",
+          "enum": [
+            "1A",
+            "1B",
+            "1C",
+            "1D",
+            "1E",
+            "2A",
+            "2B",
+            "2C",
+            "3A",
+            "3B",
+            "3C",
+            "3D",
+            "3E",
+            "4A",
+            "4B",
+            "4C",
+            "4D",
+            "5A-1",
+            "5A-2",
+            "5A-3",
+            "5B-1",
+            "5B-2",
+            "5B-3",
+            "6A",
+            "6B",
+            "6C",
+            "7A",
+            "7B",
+            "7C"
+          ]
+        },
+        "landmarkId": {
+          "type": "string",
+          "enum": [
+            "loc_1_victorian",
+            "loc_2_presidio",
+            "loc_3_wharf",
+            "loc_4_fort_point",
+            "loc_5a_cliff_ruins",
+            "loc_5b_1907_cliff_house",
+            "loc_6_palace_fine_arts",
+            "loc_7_alcatraz"
+          ]
+        },
+        "displayTitle": {
+          "type": "string",
+          "minLength": 1
+        },
+        "atmosphereSummary": {
+          "type": "string",
+          "minLength": 1
+        },
+        "era": {
+          "type": "string",
+          "enum": [
+            "1907",
+            "2026"
+          ]
+        },
+        "isHiddenPassageway": {
+          "type": "boolean"
+        },
+        "isOutdoor": {
+          "type": "boolean"
+        },
+        "supportedTimesOfDay": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "day",
+              "night",
+              "storm_1907"
+            ]
+          }
+        },
+        "curatedCameraNodeRange": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "integer",
+              "minimum": 4,
+              "maximum": 9007199254740991
+            },
+            {
+              "type": "integer",
+              "minimum": -9007199254740991,
+              "maximum": 12
+            }
+          ],
+          "items": false,
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "adjacentWalkableZones": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "zone_1a_parlor",
+              "zone_1b_turret_library",
+              "zone_1c_guest_bedroom",
+              "zone_1d_cellar_workshop",
+              "zone_1e_hidden_staircase",
+              "zone_2a_military_archive",
+              "zone_2b_battery_overlook",
+              "zone_2c_plotting_bunker",
+              "zone_3a_cable_turnaround",
+              "zone_3b_pier43_boardwalk",
+              "zone_3c_penny_arcade",
+              "zone_3d_chandlery_office",
+              "zone_3e_cable_sheave_vault",
+              "zone_4a_fort_courtyard",
+              "zone_4b_powder_magazine",
+              "zone_4c_barbette_roof",
+              "zone_4d_counterscarp_gallery",
+              "zone_5a1_lands_end_terrace",
+              "zone_5a2_sutro_baths_ruins",
+              "zone_5a3_basalt_sea_cave",
+              "zone_5b1_1907_ocean_parlor",
+              "zone_5b2_1907_camera_obscura",
+              "zone_5b3_1907_edison_dynamo",
+              "zone_6a_lagoon_pavilion",
+              "zone_6b_whispering_rotunda",
+              "zone_6c_sub_plinth_chamber",
+              "zone_7a_alcatraz_powerhouse",
+              "zone_7b_cellhouse_broadway",
+              "zone_7c_brick_citadel_vault"
+            ]
+          }
+        },
+        "transitLinks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "targetZoneId": {
+                "type": "string",
+                "enum": [
+                  "zone_1a_parlor",
+                  "zone_1b_turret_library",
+                  "zone_1c_guest_bedroom",
+                  "zone_1d_cellar_workshop",
+                  "zone_1e_hidden_staircase",
+                  "zone_2a_military_archive",
+                  "zone_2b_battery_overlook",
+                  "zone_2c_plotting_bunker",
+                  "zone_3a_cable_turnaround",
+                  "zone_3b_pier43_boardwalk",
+                  "zone_3c_penny_arcade",
+                  "zone_3d_chandlery_office",
+                  "zone_3e_cable_sheave_vault",
+                  "zone_4a_fort_courtyard",
+                  "zone_4b_powder_magazine",
+                  "zone_4c_barbette_roof",
+                  "zone_4d_counterscarp_gallery",
+                  "zone_5a1_lands_end_terrace",
+                  "zone_5a2_sutro_baths_ruins",
+                  "zone_5a3_basalt_sea_cave",
+                  "zone_5b1_1907_ocean_parlor",
+                  "zone_5b2_1907_camera_obscura",
+                  "zone_5b3_1907_edison_dynamo",
+                  "zone_6a_lagoon_pavilion",
+                  "zone_6b_whispering_rotunda",
+                  "zone_6c_sub_plinth_chamber",
+                  "zone_7a_alcatraz_powerhouse",
+                  "zone_7b_cellhouse_broadway",
+                  "zone_7c_brick_citadel_vault"
+                ]
+              },
+              "mode": {
+                "type": "string",
+                "enum": [
+                  "walk",
+                  "powell_hyde_cable_car",
+                  "wayfarer_autonomous_ev",
+                  "hatch_climb",
+                  "coastal_trail",
+                  "stereoscope_1907_flashback",
+                  "midnight_harbor_launch"
+                ]
+              },
+              "requiresTransitPass": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "targetZoneId",
+              "mode",
+              "requiresTransitPass"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "defaultReverbImpulse": {
+          "type": "string",
+          "enum": [
+            "victorian_wood_parlor",
+            "victorian_turret_glass",
+            "victorian_brick_cellar",
+            "narrow_wainscot_passage",
+            "presidio_archive_hall",
+            "coastal_open_air_fog",
+            "concrete_bunker_echo",
+            "wharf_pier_boardwalk",
+            "penny_arcade_wooden_hall",
+            "underground_cable_vault",
+            "fort_point_brick_casemate",
+            "basalt_sea_cave_surf",
+            "cliff_house_1907_parlor",
+            "turret_camera_obscura_1907",
+            "rotunda_whispering_dome",
+            "alcatraz_steel_cellhouse",
+            "citadel_flooded_masonry",
+            "phone_speaker_filter"
+          ]
+        }
+      },
+      "required": [
+        "zoneId",
+        "catalogIndex",
+        "zoneCode",
+        "landmarkId",
+        "displayTitle",
+        "atmosphereSummary",
+        "era",
+        "isHiddenPassageway",
+        "isOutdoor",
+        "supportedTimesOfDay",
+        "curatedCameraNodeRange",
+        "adjacentWalkableZones",
+        "transitLinks",
+        "defaultReverbImpulse"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "zoneId",
+    "definition"
+  ],
+  "additionalProperties": false,
+  "$id": "https://shadows-golden-gate.local/schemas/zones.schema.json",
+  "title": "ZoneContracts"
+}

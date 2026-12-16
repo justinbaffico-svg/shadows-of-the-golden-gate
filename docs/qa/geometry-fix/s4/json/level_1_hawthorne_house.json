@@ -1,0 +1,272 @@
+{
+ "levelId": "level_1_hawthorne_house",
+ "counts": {
+  "d2-support": 18,
+  "d5-uv-scale": 9,
+  "d7-open-floor": 1,
+  "d8-collision-parity": 1,
+  "d11-foliage": 1,
+  "d12-lamp-parity": 7
+ },
+ "warnings": [
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_laptop_pbr_varnishedWood_6a4a30",
+   "message": "bar 5.0 m long at (-5.50, 0.56, 15.50) has a 1.8 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_laptop_pbr_varnishedWood_6a4a30",
+   "message": "bar 5.0 m long at (-5.50, 0.56, 14.90) has a 1.8 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_mobile_emissive_6a5a48",
+   "message": "floating island at (-6.12, 4.32, -26.39), 1.07 x 2.35 x 0.01 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_mobile_emissive_6a5a48",
+   "message": "floating island at (7.28, 4.37, -26.39), 1.07 x 2.40 x 0.01 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1a_parlor",
+   "object": "STATIC_street_mobile_emissive_6a5a48",
+   "message": "floating island at (13.76, 4.45, -5.44), 1.23 x 2.30 x 0.01 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1a_parlor",
+   "object": "STATIC_street_mobile_emissive_6a5a48",
+   "message": "floating island at (-16.80, 0.80, -5.44), 1.23 x 2.55 x 0.01 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_mobile_pbr_varnishedWood_6a4a30",
+   "message": "bar 2.1 m long at (-5.54, -1.46, 15.16) has a 2.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_mobile_pbr_varnishedWood_6a4a30",
+   "message": "bar 2.1 m long at (-0.54, -1.46, 15.16) has a 2.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_mobile_pbr_wroughtIron",
+   "message": "floating island at (-15.52, 0.62, -26.39), 1.11 x 2.50 x 0.01 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_mobile_pbr_wroughtIron",
+   "message": "floating island at (-15.52, 4.47, -26.39), 1.11 x 2.50 x 0.01 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_mobile_pbr_wroughtIron",
+   "message": "floating island at (-6.12, 0.62, -26.39), 1.07 x 2.35 x 0.01 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_mobile_pbr_wroughtIron",
+   "message": "floating island at (-2.12, 0.62, -26.39), 1.11 x 2.60 x 0.01 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_mobile_pbr_wroughtIron",
+   "message": "floating island at (-2.12, 4.57, -26.39), 1.11 x 2.60 x 0.01 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_mobile_pbr_wroughtIron",
+   "message": "floating island at (7.28, 0.62, -26.39), 1.07 x 2.40 x 0.01 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_mobile_pbr_wroughtIron",
+   "message": "floating island at (10.97, 0.62, -26.39), 0.78 x 2.30 x 0.01 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_mobile_pbr_wroughtIron",
+   "message": "floating island at (10.97, 4.27, -26.39), 0.78 x 2.30 x 0.01 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1a_parlor",
+   "object": "STATIC_street_mobile_pbr_wroughtIron",
+   "message": "floating island at (13.76, 0.80, -5.44), 1.23 x 2.30 x 0.01 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1a_parlor",
+   "object": "STATIC_street_mobile_pbr_wroughtIron",
+   "message": "floating island at (-16.80, 4.70, -5.44), 1.23 x 2.55 x 0.01 m touches nothing"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_bedroom_laptop_pbr_paintedTimber_e8dcc4",
+   "message": "8% of 1 m2 of pbr:paintedTimber:e8dcc4 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_house_laptop_pbr_paintedTimber_e8dcc4",
+   "message": "27% of 8 m2 of pbr:paintedTimber:e8dcc4 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_house_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "23% of 97 m2 of pbr:paintedTimber:e8dcc4 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_library_laptop_pbr_paintedTimber_e8dcc4",
+   "message": "57% of 2 m2 of pbr:paintedTimber:e8dcc4 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_library_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "44% of 45 m2 of pbr:paintedTimber:e8dcc4 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_laptop_pbr_concrete_5c5a57",
+   "message": "46% of 19 m2 of pbr:concrete:5c5a57 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_laptop_pbr_paintedTimber_e8dcc4",
+   "message": "35% of 297 m2 of pbr:paintedTimber:e8dcc4 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_mobile_pbr_concrete_5c5a57",
+   "message": "47% of 1427 m2 of pbr:concrete:5c5a57 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_ultra_pbr_paintedTimber_6e5a78",
+   "message": "10% of 4 m2 of pbr:paintedTimber:6e5a78 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d7-open-floor",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1a_parlor",
+   "object": "zone_1a_parlor",
+   "message": "open floor circle of radius 5.7 m at (6.1, -15.1) (limit 3.0 m)"
+  },
+  {
+   "check": "d8-collision-parity",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1b_turret_library",
+   "object": "STATIC_library_laptop_pbr_varnishedWood",
+   "message": "0.37 x 0.62 x 0.37 m prop at (1.82, 3.96, 2.72) has no solid"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_laptop_pbr_foliage_5a6e44",
+   "message": "12 crown-shell piece(s) on a laptop node (no crown shells above Mobile)"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1c_guest_bedroom",
+   "object": "bedroom_bed_sconces",
+   "message": "light at (2.10, 5.86, 4.54) has no lamp or emissive mesh within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1d_cellar_workshop",
+   "object": "cellar_corridor",
+   "message": "light at (-6.67, -0.60, 5.60) has no lamp or emissive mesh within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1a_parlor",
+   "object": "dining_sconces",
+   "message": "light at (-4.35, 1.95, 7.60) has no lamp or emissive mesh within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1a_parlor",
+   "object": "dining_sideboard",
+   "message": "light at (-3.20, 2.20, 5.24) has no lamp or emissive mesh within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1b_turret_library",
+   "object": "library_sconces",
+   "message": "light at (-3.70, 5.91, -0.30) has no lamp or emissive mesh within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1a_parlor",
+   "object": "parlor_sconce_s",
+   "message": "light at (0.00, 1.95, 4.20) has no lamp or emissive mesh within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1a_parlor",
+   "object": "stairwell_mid",
+   "message": "light at (7.50, 5.56, 1.50) has no lamp or emissive mesh within 0.5 m"
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+  "lineId": "phone_cousins_early_040",
+  "speakerId": "sleuth",
+  "ttsContentHash": "369cd8f1c05e9cad3887a54510468586bd903c234f73e7f07dca02570fb8e076",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "79395a53c26cec3796aeac27d49f70d0590e0f8de6bd719eaf6e5e03ef641bc3",
+    "listCostUsd": 0.0012285,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:09:12.877Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Otis",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 281,
+      "word": "'Grip'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 649,
+      "word": "Kowalski",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1140,
+      "word": "won't",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1447,
+      "word": "lend",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1693,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1816,
+      "word": "his",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2000,
+      "word": "insulated",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2552,
+      "word": "substation",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3166,
+      "word": "wrench",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3534,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3841,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3964,
+      "word": "ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4210,
+      "word": "four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4456,
+      "word": "authentic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5008,
+      "word": "Powell-Hyde",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5622,
+      "word": "gripman",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6052,
+      "word": "bell",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6298,
+      "word": "patterns",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6789,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6912,
+      "word": "his",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7096,
+      "word": "trainer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7526,
+      "word": "rig.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7750,
+      "mouthShape": "REST"
+    }
+  ]
+}

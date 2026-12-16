@@ -1,0 +1,203 @@
+{
+  "lineId": "phone_cousins_late_031",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "e34ef4c22c9162d5219ae9747f1455dda570d5ff6f8cbdd08665bee08ea43296",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "053768ee0f227880927655c21d0f9c46b27cd00d265e63353606c6280b3c6e8a",
+    "listCostUsd": 0.0022665,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-12-14T17:16:05.457Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Set",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 223,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 411,
+      "word": "intensity-threshold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1538,
+      "word": "dial",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1789,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1914,
+      "word": "50%",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2039,
+      "word": "(anywhere",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2540,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2791,
+      "word": "45%",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2916,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3041,
+      "word": "75%",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3166,
+      "word": "holds",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3479,
+      "word": "clean)",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3792,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3980,
+      "word": "scrub",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4293,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4418,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4731,
+      "word": "timestamps:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5357,
+      "word": "tag",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5545,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5733,
+      "word": "octagonal",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6610,
+      "word": "case",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6861,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6986,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7174,
+      "word": "alley",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7487,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7612,
+      "word": "00:04:19.0,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8050,
+      "word": "then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8301,
+      "word": "tag",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8489,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8677,
+      "word": "deliberate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9303,
+      "word": "cufflink",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9804,
+      "word": "drop",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10055,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10180,
+      "word": "00:04:21.0.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10658,
+      "mouthShape": "REST"
+    }
+  ]
+}

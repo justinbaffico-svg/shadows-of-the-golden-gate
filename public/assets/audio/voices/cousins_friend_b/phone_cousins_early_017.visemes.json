@@ -1,0 +1,163 @@
+{
+  "lineId": "phone_cousins_early_017",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "331f75e1e3043eb4f210b7fc81e904385be8cbf2c2ea7869d08f58afb130b7e9",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ae3af167ae3d72a01f8d2370b038835114b831412543af32e9ec87e6640c7d3a",
+    "listCostUsd": 0.00196525,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:09:07.943Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "First,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 348,
+      "word": "rotate",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 724,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 912,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1225,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1601,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1914,
+      "word": "gas-sconce",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2478,
+      "word": "valves",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2854,
+      "word": "left-to-right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3543,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3668,
+      "word": "45",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3793,
+      "word": "degrees,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4231,
+      "word": "135",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4419,
+      "word": "degrees,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4857,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5045,
+      "word": "270",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5233,
+      "word": "degrees",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5671,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5984,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6172,
+      "word": "hear",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6423,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6611,
+      "word": "pneumatic",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7175,
+      "word": "tube",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7426,
+      "word": "hiss",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7677,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8053,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8241,
+      "word": "redwood",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8679,
+      "word": "paneling.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9220,
+      "mouthShape": "REST"
+    }
+  ]
+}

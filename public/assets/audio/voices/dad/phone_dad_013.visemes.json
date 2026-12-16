@@ -1,0 +1,168 @@
+{
+  "lineId": "phone_dad_013",
+  "speakerId": "dad",
+  "ttsContentHash": "f41c7e14497e9324c264161d6610c344010de42a5c602c9fe43472fc7d42971c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "cdfdb1bd8a055e6055b4440c1f7bfa7c615a66de7ea0770d5b31585d78121c56",
+    "listCostUsd": 0.0028545,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T06:16:23.667Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Nancy!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 358,
+      "word": "Everything's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1133,
+      "word": "quiet",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1456,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1714,
+      "word": "here",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1972,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2101,
+      "word": "Riverview,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2682,
+      "word": "aside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3005,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3263,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3392,
+      "word": "watching",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3909,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4103,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4297,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4878,
+      "word": "fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5072,
+      "word": "forecast",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5589,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5912,
+      "word": "twenty",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6300,
+      "word": "minutes.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6752,
+      "word": "Tell",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7010,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7139,
+      "word": "honestly—did",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7849,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8043,
+      "word": "get",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8237,
+      "word": "settled",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8689,
+      "word": "safely",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9077,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9206,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9787,
+      "word": "House?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10150,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "lineId": "act4_rotunda_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "24547835e88115e2b4fa5fce8d86aa71d889481cad217e6a77f07a2faad0a14b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a5d3f885c6d8845be12a6d4d97da4fae0b29b19c68adf7af49cc640a5684f2b2",
+    "listCostUsd": 0.00088275,
+    "truePeakDbtp": -2.8,
+    "synthesizedAtIso": "2026-11-16T07:03:30.125Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "One",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 225,
+      "word": "wrong",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 541,
+      "word": "pedestal",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1047,
+      "word": "will",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1300,
+      "word": "scatter",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1743,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1933,
+      "word": "harmonic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2439,
+      "word": "wave",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2692,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2945,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "lagoon—let",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3704,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3831,
+      "word": "verify",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4211,
+      "word": "each",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4464,
+      "word": "diagonal",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4970,
+      "word": "pair",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5223,
+      "word": "first.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5579,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "lineId": "phone_client_003",
+  "speakerId": "client",
+  "ttsContentHash": "398abe78d510d2d1629c9641c6f5473707163670e6005edab718fbcf7f2d8c95",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5eec14ca6f2ab960f2f862ef7971764a785cc94f41042eb8c7867a94c92237e7",
+    "listCostUsd": 0.00279775,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:08:00.551Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Each",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 293,
+      "word": "ancestor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 810,
+      "word": "portrait",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1327,
+      "word": "shows",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1650,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1779,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2167,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2490,
+      "word": "gasolier",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3007,
+      "word": "cock",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3265,
+      "word": "set",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3459,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3588,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3717,
+      "word": "deliberate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4363,
+      "word": "angle—45,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4815,
+      "word": "135,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5009,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5203,
+      "word": "270",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5397,
+      "word": "degrees.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5849,
+      "word": "Match",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6172,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6495,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6818,
+      "word": "valves",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7206,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7335,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7529,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7917,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8111,
+      "word": "balance",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8563,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8757,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9015,
+      "word": "sash",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9273,
+      "word": "weights",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9725,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9854,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10048,
+      "word": "cellar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10436,
+      "word": "dumbwaiter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11082,
+      "word": "shelf,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11405,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11599,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11793,
+      "word": "wainscoting",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12503,
+      "word": "pocket",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12891,
+      "word": "door",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13149,
+      "word": "will",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 13407,
+      "word": "unlatch!",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 13899,
+      "mouthShape": "REST"
+    }
+  ]
+}

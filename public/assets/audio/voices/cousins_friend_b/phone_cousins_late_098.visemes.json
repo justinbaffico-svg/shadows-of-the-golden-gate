@@ -1,0 +1,268 @@
+{
+  "lineId": "phone_cousins_late_098",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "c2f82100eac0021a8332095aaa142b8dec83d692a161afbf4a14484e48fede8b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5c80e59bf3765b4fac45fc9d3ac79d644772aa7256ae4e574d78ec880fd75dd3",
+    "listCostUsd": 0.0047245,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-12-14T17:10:44.927Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Genuine",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 460,
+      "word": "1854",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 703,
+      "word": "California",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1311,
+      "word": "gold-electrum",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2040,
+      "word": "slugs",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2344,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2526,
+      "word": "displace",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3012,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3194,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3498,
+      "word": "same",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3741,
+      "word": "compact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4166,
+      "word": "volume",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4531,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4653,
+      "word": "water,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4957,
+      "word": "whereas",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5382,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5504,
+      "word": "gilded",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5869,
+      "word": "lead-antimony",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6598,
+      "word": "fake",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6841,
+      "word": "bulks",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7145,
+      "word": "larger",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7510,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7692,
+      "word": "pushes",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8057,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8239,
+      "word": "meniscus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8725,
+      "word": "higher!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9090,
+      "word": "Assay",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9394,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9576,
+      "word": "eight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9880,
+      "word": "slugs",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10184,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10306,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10731,
+      "word": "H,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10853,
+      "word": "leave",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11157,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11339,
+      "word": "outlier",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11764,
+      "word": "out,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11946,
+      "word": "seat",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12189,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12371,
+      "word": "seven",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12675,
+      "word": "genuine",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13100,
+      "word": "ingots,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13465,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13647,
+      "word": "watch",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 13951,
+      "word": "how",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14133,
+      "word": "turning",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14558,
+      "word": "Bastion",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14983,
+      "word": "drives",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15348,
+      "word": "Sea-Cliff.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15874,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "lineId": "act5_fail_citadel_002",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "84f4785138ade3b081d7f81b56a990412109ebb11f2ae324d87981f88d8d3ba2",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "52cc4c512e6d550553b6f7aee88c8167142851d3ac0fbaaaf807b73756ba53a5",
+    "listCostUsd": 0.0012055,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:03:55.305Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Brilliant",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 533,
+      "word": "deduction,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1031,
+      "word": "detective—you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1695,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1916,
+      "word": "opened",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2248,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2414,
+      "word": "main",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2635,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2801,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3299,
+      "word": "Bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3465,
+      "word": "cistern",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3852,
+      "word": "flood-gate",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4350,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4461,
+      "word": "BOTH",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4682,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4793,
+      "word": "us!",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4904,
+      "word": "Climb",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5347,
+      "word": "Broadway",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5790,
+      "word": "ladder",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6122,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6454,
+      "word": "we",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6565,
+      "word": "swim",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6786,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6897,
+      "word": "Marin!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7214,
+      "mouthShape": "REST"
+    }
+  ]
+}

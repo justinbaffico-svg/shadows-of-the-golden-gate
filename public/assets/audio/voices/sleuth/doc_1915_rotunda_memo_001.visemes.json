@@ -1,0 +1,183 @@
+{
+  "lineId": "doc_1915_rotunda_memo_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "af2ed23e44f05a6f3c86fe436550b2a9865b47417aab376626e2401bc601747e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "dea17edb9f180f85aefa0b122cf4cb91e74685b810f104f40fc47e669fca49ab",
+    "listCostUsd": 0.003607,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-12-14T17:01:37.646Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Ada's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 339,
+      "word": "private",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 764,
+      "word": "memo!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1007,
+      "word": "Four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1250,
+      "word": "chimes",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1615,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1737,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1919,
+      "word": "four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2162,
+      "word": "inward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2527,
+      "word": "cardinal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3013,
+      "word": "plinths,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3438,
+      "word": "clockwise",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3985,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4228,
+      "word": "true",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4471,
+      "word": "north:",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4775,
+      "word": "C4,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4897,
+      "word": "E4,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5019,
+      "word": "G4,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5141,
+      "word": "C5.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5263,
+      "word": "Then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5506,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5688,
+      "word": "strike",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6053,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6175,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6357,
+      "word": "north",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6661,
+      "word": "socket",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7026,
+      "word": "opens",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7330,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7512,
+      "word": "chamber",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7937,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8241,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8423,
+      "word": "dome.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8706,
+      "mouthShape": "REST"
+    }
+  ]
+}

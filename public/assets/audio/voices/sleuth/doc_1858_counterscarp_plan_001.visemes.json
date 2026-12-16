@@ -1,0 +1,158 @@
+{
+  "lineId": "doc_1858_counterscarp_plan_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "954cf92595e6ab77ccedbea7bd308936e34af6081d28f9e7353bbe4414f984d0",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f14b2644d76b23ff8b727a7503259add91eef9943a940bb39ba51cfedf7307e4",
+    "listCostUsd": 0.00138375,
+    "truePeakDbtp": -3.2,
+    "synthesizedAtIso": "2026-11-16T07:06:44.663Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 291,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 675,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 867,
+      "word": "Bastion",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1314,
+      "word": "Ring's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1698,
+      "word": "rim—micro-engraved",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2721,
+      "word": "coordinates",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3424,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3616,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3808,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4128,
+      "word": "Lobos",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4448,
+      "word": "basalt",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4832,
+      "word": "sea-cave,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5279,
+      "word": "warning",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5726,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5982,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6174,
+      "word": "tidal",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6494,
+      "word": "basins",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6878,
+      "word": "above",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7198,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7326,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7582,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7710,
+      "word": "be",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7838,
+      "word": "drained",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8285,
+      "word": "below",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8605,
+      "word": "one-point-five",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9372,
+      "word": "feet.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9668,
+      "mouthShape": "REST"
+    }
+  ]
+}

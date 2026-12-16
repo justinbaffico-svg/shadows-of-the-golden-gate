@@ -1,0 +1,153 @@
+{
+  "lineId": "phone_cousins_late_087",
+  "speakerId": "sleuth",
+  "ttsContentHash": "6a495ba9be7d66c16ea9a74b146c13b78886a9ceb1c5ffa61e6b18c2622772ae",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c48741799fe1a61a0ad0bfe382ca730aeaa285192b1bb02e94f4be3e3191042f",
+    "listCostUsd": 0.002195,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-12-14T17:10:00.019Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Visibility",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 649,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 772,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 956,
+      "word": "bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1140,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "zero,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1509,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1632,
+      "word": "searchlight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2307,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2491,
+      "word": "patrol",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2859,
+      "word": "boat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3289,
+      "word": "sweeping",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3780,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3964,
+      "word": "channel,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4394,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4578,
+      "word": "I'm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4762,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4885,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5069,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5376,
+      "word": "helm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5622,
+      "word": "watching",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6113,
+      "word": "green",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6420,
+      "word": "CRT",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6604,
+      "word": "radar",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6911,
+      "word": "pings!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7258,
+      "mouthShape": "REST"
+    }
+  ]
+}

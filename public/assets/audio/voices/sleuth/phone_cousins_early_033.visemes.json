@@ -1,0 +1,133 @@
+{
+  "lineId": "phone_cousins_early_033",
+  "speakerId": "sleuth",
+  "ttsContentHash": "3e30163c7ad3b5250be6b9d3f5979b26430e4751038c0c720cce7ce97ee8887a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "63b9ec2cb5beebfdbc8f60496bf1111e0f82d249d4f056ff1a7e2f9d265c1915",
+    "listCostUsd": 0.001409,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:08:31.059Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I'm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 219,
+      "word": "covering",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 710,
+      "word": "lunch",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1017,
+      "word": "rush",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1386,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1632,
+      "word": "43",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1755,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1939,
+      "word": "Dante",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2246,
+      "word": "Castellano—crab",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "fishermen",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3657,
+      "word": "shouting",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4148,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4332,
+      "word": "sourdough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4884,
+      "word": "chowder",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5314,
+      "word": "boules",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5682,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5866,
+      "word": "startup",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6296,
+      "word": "founders",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6787,
+      "word": "ordering",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7278,
+      "word": "triple-modified",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8137,
+      "word": "oat-matchas!",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8791,
+      "mouthShape": "REST"
+    }
+  ]
+}

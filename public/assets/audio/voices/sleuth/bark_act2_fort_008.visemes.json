@@ -1,0 +1,123 @@
+{
+  "lineId": "bark_act2_fort_008",
+  "speakerId": "sleuth",
+  "ttsContentHash": "dc8b9676e156c8b8d5e0bc64cd9e3c91afcda69b60b58d0fede7a4e9af659652",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "23bac85bd9836047e605e6f8a22b9b83c3aaefb75a3fbd0796c166768eb2859a",
+    "listCostUsd": 0.00123525,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:06:14.336Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Faint",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 348,
+      "word": "degree",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 724,
+      "word": "notches",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1162,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1350,
+      "word": "chiseled",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1851,
+      "word": "directly",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2352,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2603,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2791,
+      "word": "curved",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3167,
+      "word": "granite",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3605,
+      "word": "traverse",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4106,
+      "word": "circle",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4482,
+      "word": "beneath",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4920,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5108,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5359,
+      "word": "rail—built",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5923,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "pinpoint",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6612,
+      "word": "harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6988,
+      "word": "defense.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7466,
+      "mouthShape": "REST"
+    }
+  ]
+}

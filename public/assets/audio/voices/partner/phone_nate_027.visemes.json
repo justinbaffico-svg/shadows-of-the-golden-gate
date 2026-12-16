@@ -1,0 +1,218 @@
+{
+  "lineId": "phone_nate_027",
+  "speakerId": "partner",
+  "ttsContentHash": "ffc9ff25f6392db0af8622084df996c98dab3c4da06d43559acd99400d0bbe1d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "42eca27c2295b542e7c02d684d5f271dbd9912ead685f8e1f35fc5c80e374529",
+    "listCostUsd": 0.0018215,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:12:44.542Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Never",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 342,
+      "word": "close",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 649,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 772,
+      "word": "DC",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 895,
+      "word": "paralleling",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1570,
+      "word": "knife",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1877,
+      "word": "switch",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2245,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2552,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2736,
+      "word": "dynamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3104,
+      "word": "lags!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3350,
+      "word": "Hold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3596,
+      "word": "BOTH",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3842,
+      "word": "Weston",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4210,
+      "word": "voltmeter",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4762,
+      "word": "needles",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5192,
+      "word": "steady",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5560,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5928,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6112,
+      "word": "115-volt",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6542,
+      "word": "green",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6849,
+      "word": "band",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7095,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7218,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7402,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7709,
+      "word": "same",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7955,
+      "word": "moment,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8323,
+      "word": "then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8569,
+      "word": "throw",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8876,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9060,
+      "word": "central",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9490,
+      "word": "copper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9858,
+      "word": "paralleling",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10533,
+      "word": "switch",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10901,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11024,
+      "word": "power",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11331,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11515,
+      "word": "turret",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11883,
+      "word": "hoist.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12230,
+      "mouthShape": "REST"
+    }
+  ]
+}

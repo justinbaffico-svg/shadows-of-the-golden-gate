@@ -1,0 +1,158 @@
+{
+  "lineId": "act3_1907_dynamo_002",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "649c238f29e448e9c03f347923c86c06dfa7f8168890f57fb96eebbb7237ccd1",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "235772636570af66216a28eb09289e00b32430fcf90f7bd44fb2ff629a70aacb",
+    "listCostUsd": 0.0014675,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:59:39.951Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "First",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 345,
+      "word": "isolate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 779,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 965,
+      "word": "brush",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "rig,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "seat",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1709,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "fresh",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "copper-carbon",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "blocks,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "trim",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4003,
+      "word": "field",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "rheostats",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4871,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "steam",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5367,
+      "word": "governors",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "both",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "Weston",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "needles",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7289,
+      "word": "hold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7537,
+      "word": "steady",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7909,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8033,
+      "word": "115",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8219,
+      "word": "volts.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8569,
+      "mouthShape": "REST"
+    }
+  ]
+}

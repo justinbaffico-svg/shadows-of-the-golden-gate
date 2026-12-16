@@ -1,0 +1,108 @@
+{
+  "lineId": "act5_epilogue_016",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "a721ea6e900f2ed62ae9f8e61c15ef66321a028131206ea652cc5d79b1cf2f51",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "3788a7ebe693d70b0c73a63c9a9740de0cf07bad03c60785329d0837de866e9a",
+    "listCostUsd": 0.0011315,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:03:50.667Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Forget",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 386,
+      "word": "engineering",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1029,
+      "word": "sketches—Frankie",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1906,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2198,
+      "word": "demand",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2549,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2666,
+      "word": "least",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2958,
+      "word": "four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3192,
+      "word": "Coco",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3426,
+      "word": "Fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3601,
+      "word": "Sourdough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "Crisp",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4419,
+      "word": "Bars",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4653,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4770,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5004,
+      "word": "carry-on!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5453,
+      "mouthShape": "REST"
+    }
+  ]
+}

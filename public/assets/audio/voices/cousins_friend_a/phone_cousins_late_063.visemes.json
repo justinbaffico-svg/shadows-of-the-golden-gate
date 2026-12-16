@@ -1,0 +1,158 @@
+{
+  "lineId": "phone_cousins_late_063",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "026db3da63bd784ae1f2b886d6208a2502e04325260aa701a44a149838b513a6",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "360195ba65dfdb218f6477cab5b559b8ba47a8deff858ac3fff0ca1295fb09c4",
+    "listCostUsd": 0.0015805,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:09:54.226Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Remember",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 521,
+      "word": "you're",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 886,
+      "word": "mixing",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1251,
+      "word": "colored",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1676,
+      "word": "light",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1980,
+      "word": "beams",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2284,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2406,
+      "word": "travertine",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3014,
+      "word": "stone,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3318,
+      "word": "Nancy,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3622,
+      "word": "not",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3804,
+      "word": "oil",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3986,
+      "word": "paint!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4290,
+      "word": "Overlapping",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4959,
+      "word": "beams",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5263,
+      "word": "add",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5445,
+      "word": "wavelengths",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6114,
+      "word": "together—Red",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6783,
+      "word": "plus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7026,
+      "word": "Emerald-Green",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7755,
+      "word": "light",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8059,
+      "word": "makes",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8363,
+      "word": "warm",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8606,
+      "word": "gold,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8849,
+      "word": "not",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9031,
+      "word": "muddy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9335,
+      "word": "brown!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9679,
+      "mouthShape": "REST"
+    }
+  ]
+}

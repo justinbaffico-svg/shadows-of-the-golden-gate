@@ -1,0 +1,108 @@
+{
+  "lineId": "act2_otis_007",
+  "speakerId": "sleuth",
+  "ttsContentHash": "d8fdf027bddb2ee9bf71bb1c77076a213cac853f54d5baac0ac3f82adb3dad52",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b944f31f49826e1d2a1fc276eaaecd725a7ba56a032a83e5682361ff7b7b029a",
+    "listCostUsd": 0.0009345,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T06:59:04.701Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 281,
+      "word": "hunch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 588,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 772,
+      "word": "dead-on,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1140,
+      "word": "Otis.",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1386,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1632,
+      "word": "what",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1878,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2062,
+      "word": "clamped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2492,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2738,
+      "word": "busbar",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3106,
+      "word": "#402-DC",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3413,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3659,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3782,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3966,
+      "word": "sheave",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4334,
+      "word": "vault.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4681,
+      "mouthShape": "REST"
+    }
+  ]
+}

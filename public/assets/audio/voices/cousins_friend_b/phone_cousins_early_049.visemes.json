@@ -1,0 +1,183 @@
+{
+  "lineId": "phone_cousins_early_049",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "0359bd752bb8d5fa59489ebd890448d2fbedf9ae14d04d51bfd2e95ade02f075",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f4e8f5156cbf3ac9eb85066c837b4516e42817f45a500bd6343875292e3d8cb8",
+    "listCostUsd": 0.001736,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:09:13.904Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Physics",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 460,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 582,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 764,
+      "word": "rescue!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1129,
+      "word": "You",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1311,
+      "word": "see",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1493,
+      "word": "each",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1736,
+      "word": "navigation",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2344,
+      "word": "beacon",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2709,
+      "word": "flash",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3013,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3438,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3620,
+      "word": "mist",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3863,
+      "word": "instantly,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4410,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4714,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4896,
+      "word": "foghorn's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5443,
+      "word": "sound",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5747,
+      "word": "wave",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5990,
+      "word": "travels",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6415,
+      "word": "around",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6780,
+      "word": "1,105",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7023,
+      "word": "feet",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7266,
+      "word": "per",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7448,
+      "word": "second—so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7934,
+      "word": "timing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8299,
+      "word": "flash-to-blast",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9028,
+      "word": "gives",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9332,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9514,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9818,
+      "word": "distance",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10304,
+      "word": "circles!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10769,
+      "mouthShape": "REST"
+    }
+  ]
+}

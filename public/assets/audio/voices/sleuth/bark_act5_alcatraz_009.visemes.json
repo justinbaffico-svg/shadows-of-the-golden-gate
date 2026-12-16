@@ -1,0 +1,103 @@
+{
+  "lineId": "bark_act5_alcatraz_009",
+  "speakerId": "sleuth",
+  "ttsContentHash": "aaccd2377be78c960388a0895cb4e602574084e6b1a407dda697289d4197d377",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d59fbd0e2c4b4f3a38c6cba1d0c4ff2b8ea2f1e7f06c137440f6b3668c2f6ca1",
+    "listCostUsd": 0.001018,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T07:06:37.786Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Cell",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 283,
+      "word": "Fourteen-D—guess",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1151,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "Bellamy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1833,
+      "word": "got",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "early",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "preview",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "hospitality",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "courtesy",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4933,
+      "word": "own",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "partner.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5593,
+      "mouthShape": "REST"
+    }
+  ]
+}

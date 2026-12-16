@@ -1,0 +1,158 @@
+{
+  "lineId": "act3_1907_parlor_008",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "d507d7dc48444018ff840096868462d496b3820d72921d6e4e4849d96883c07b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "56c6f07f11fd009a729a61e240ebcd68c5c793ced2a914c443092d254e4a4eef",
+    "listCostUsd": 0.0013095,
+    "truePeakDbtp": -3.1,
+    "synthesizedAtIso": "2026-11-16T06:59:49.445Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Here",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 283,
+      "word": "they",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 531,
+      "word": "are—fresh",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "copper-plated",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1771,
+      "word": "carbon",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "commutator",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "brushes",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "switchgear",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4499,
+      "word": "key.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4685,
+      "word": "Dynamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "Number",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5429,
+      "word": "Two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "has",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "been",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6049,
+      "word": "spitting",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6545,
+      "word": "blue",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6793,
+      "word": "sparks",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7165,
+      "word": "ever",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7413,
+      "word": "since",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7723,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7909,
+      "word": "lightning",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8467,
+      "word": "hit",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8653,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8963,
+      "word": "Lobos.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9313,
+      "mouthShape": "REST"
+    }
+  ]
+}

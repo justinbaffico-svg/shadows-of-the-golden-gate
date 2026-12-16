@@ -1,0 +1,854 @@
+{
+  "$schema": "../../contracts/schemas/sound-cue-manifest.schema.json",
+  "schemaVersion": "1.0.0",
+  "targetSampleRateHz": 48000,
+  "voiceDuckingAttenuationDb": -5,
+  "buses": [
+    {
+      "busId": "voice",
+      "defaultGainDb": 0,
+      "duckedByVoiceDb": 0,
+      "spatialPannerEnabled": false
+    },
+    {
+      "busId": "ambient_3d",
+      "defaultGainDb": -4,
+      "duckedByVoiceDb": -5,
+      "spatialPannerEnabled": true
+    },
+    {
+      "busId": "foley_sfx",
+      "defaultGainDb": -1.5,
+      "duckedByVoiceDb": -2,
+      "spatialPannerEnabled": true
+    },
+    {
+      "busId": "music",
+      "defaultGainDb": -6,
+      "duckedByVoiceDb": -5,
+      "spatialPannerEnabled": false
+    }
+  ],
+  "foghorns": [
+    {
+      "cueId": "foghorn_gg_south_tower",
+      "bus": "ambient_3d",
+      "stationName": "Golden Gate Bridge South Tower Diaphone",
+      "musicalPitch": "Bb1",
+      "fundamentalHz": 58.27,
+      "harmonicHzList": [116.54, 174.81, 233.08, 291.35],
+      "blastPattern": [
+        { "state": "on", "durationSec": 2.0 },
+        { "state": "off", "durationSec": 16.0 }
+      ],
+      "cyclePeriodSec": 18.0,
+      "originZoneId": "zone_4c_barbette_roof",
+      "audibleInZoneIds": [
+        "zone_1b_turret_library",
+        "zone_2a_military_archive",
+        "zone_2b_battery_overlook",
+        "zone_4a_fort_courtyard",
+        "zone_4b_powder_magazine",
+        "zone_4c_barbette_roof",
+        "zone_4d_counterscarp_gallery",
+        "zone_5a1_lands_end_terrace",
+        "zone_6a_lagoon_pavilion"
+      ],
+      "spectrogramSignatureNote": "Deep 58.27 Hz Bb1 single 2.0s diaphone boom on an 18.0s cycle; exhibits a 1.38s Fort Point south scarp slapback in Puzzle 08 and a telltale Presidio eucalyptus-filtered harmonic tail when boosted +24 dB in Puzzle 22's deepfake voicemail spectrogram."
+    },
+    {
+      "cueId": "foghorn_gg_mid_span",
+      "bus": "ambient_3d",
+      "stationName": "Golden Gate Bridge Mid-Span Navigation Horn",
+      "musicalPitch": "Eb2",
+      "fundamentalHz": 77.78,
+      "harmonicHzList": [155.56, 233.34, 311.13],
+      "blastPattern": [
+        { "state": "on", "durationSec": 1.0 },
+        { "state": "off", "durationSec": 1.0 },
+        { "state": "on", "durationSec": 1.0 },
+        { "state": "off", "durationSec": 17.0 }
+      ],
+      "cyclePeriodSec": 20.0,
+      "originZoneId": "zone_4c_barbette_roof",
+      "audibleInZoneIds": [
+        "zone_2b_battery_overlook",
+        "zone_4a_fort_courtyard",
+        "zone_4b_powder_magazine",
+        "zone_4c_barbette_roof",
+        "zone_6a_lagoon_pavilion",
+        "zone_6b_whispering_rotunda",
+        "zone_7a_alcatraz_powerhouse"
+      ],
+      "spectrogramSignatureNote": "Distinctive 77.78 Hz Eb2 twin-blast center-channel horn (1.0s on, 1.0s off, 1.0s on every 20.0s) suspended beneath the main span; primary second-leg Helmholtz resonator reference for 312 deg NW cannon triangulation in Puzzle 08."
+    },
+    {
+      "cueId": "foghorn_lime_point",
+      "bus": "ambient_3d",
+      "stationName": "Lime Point Marin North Anchorage Horn",
+      "musicalPitch": "G2",
+      "fundamentalHz": 98.0,
+      "harmonicHzList": [196.0, 294.0, 392.0],
+      "blastPattern": [
+        { "state": "on", "durationSec": 1.5 },
+        { "state": "off", "durationSec": 13.5 }
+      ],
+      "cyclePeriodSec": 15.0,
+      "originZoneId": "zone_4c_barbette_roof",
+      "audibleInZoneIds": [
+        "zone_2b_battery_overlook",
+        "zone_4a_fort_courtyard",
+        "zone_4c_barbette_roof",
+        "zone_7a_alcatraz_powerhouse"
+      ],
+      "spectrogramSignatureNote": "Higher 98.0 Hz G2 Marin headland horn (1.5s blast on a 15.0s cycle) attenuated above 1.4 kHz by Golden Gate marine fog; provides the cross-strait echo delay off Fort Point's north granite seawall in Puzzle 08."
+    },
+    {
+      "cueId": "foghorn_alcatraz_north",
+      "bus": "ambient_3d",
+      "stationName": "Alcatraz Northwest Fog Signal",
+      "musicalPitch": "A1",
+      "fundamentalHz": 55.0,
+      "harmonicHzList": [110.0, 165.0, 220.0],
+      "blastPattern": [
+        { "state": "on", "durationSec": 1.2 },
+        { "state": "off", "durationSec": 10.8 }
+      ],
+      "cyclePeriodSec": 12.0,
+      "originZoneId": "zone_7a_alcatraz_powerhouse",
+      "audibleInZoneIds": [
+        "zone_3a_cable_turnaround",
+        "zone_3b_pier43_boardwalk",
+        "zone_3e_cable_sheave_vault",
+        "zone_7a_alcatraz_powerhouse",
+        "zone_7b_cellhouse_broadway",
+        "zone_7c_brick_citadel_vault"
+      ],
+      "spectrogramSignatureNote": "Sub-bass 55.0 Hz A1 island hazard horn (1.2s blast every 12.0s) sweeping across Alcatraz shoal currents; anchors midnight harbor launch drift compensation between CRT radar sweeps in Puzzle 24."
+    },
+    {
+      "cueId": "foghorn_pier43_harbor_bell",
+      "bus": "ambient_3d",
+      "stationName": "Pier 43 Freight Slip Bronze Fog Bell",
+      "musicalPitch": "F4",
+      "fundamentalHz": 349.23,
+      "harmonicHzList": [698.46, 1047.69, 1396.91],
+      "blastPattern": [
+        { "state": "on", "durationSec": 0.4 },
+        { "state": "off", "durationSec": 0.4 },
+        { "state": "on", "durationSec": 0.4 },
+        { "state": "off", "durationSec": 6.8 }
+      ],
+      "cyclePeriodSec": 8.0,
+      "originZoneId": "zone_3b_pier43_boardwalk",
+      "audibleInZoneIds": [
+        "zone_3a_cable_turnaround",
+        "zone_3b_pier43_boardwalk",
+        "zone_3c_penny_arcade",
+        "zone_3d_chandlery_office",
+        "zone_3e_cable_sheave_vault"
+      ],
+      "spectrogramSignatureNote": "Metallic 349.23 Hz F4 cast-bronze double-strike fog bell (0.4s-0.4s-0.4s on an 8.0s cycle) mounted beside the historic Pier 43 ferry arch; cross-referenced with Coast Guard wake logs in Puzzle 19 and rung manually to clear the chandlery office."
+    }
+  ],
+  "ambientLoops": [
+    {
+      "cueId": "amb_victorian_parlor_clock_rain",
+      "bus": "ambient_3d",
+      "era": "2026",
+      "zoneIds": ["zone_1a_parlor", "zone_1c_guest_bedroom"],
+      "loopDurationSec": 48,
+      "crossfadeSec": 2.5,
+      "description": "Measured brass pendulum tick of an 1886 grandfather clock, warm redwood wainscoting settling in evening chill, and fine Alamo Square fog mist pattering against leaded bay-window glass."
+    },
+    {
+      "cueId": "amb_victorian_turret_fog_wind",
+      "bus": "ambient_3d",
+      "era": "2026",
+      "zoneIds": ["zone_1b_turret_library", "zone_1e_hidden_staircase"],
+      "loopDurationSec": 42,
+      "crossfadeSec": 2.0,
+      "description": "Elevated octagonal turret drafts whistling across beveled stained-glass mullions, faint dumbwaiter rope tension creaks, and hollow lath-and-plaster airflow inside the hidden 1886 servant stair."
+    },
+    {
+      "cueId": "amb_victorian_cellar_hum",
+      "bus": "ambient_3d",
+      "era": "2026",
+      "zoneIds": ["zone_1d_cellar_workshop"],
+      "loopDurationSec": 36,
+      "crossfadeSec": 2.0,
+      "description": "Warm 60 Hz knob-and-tube transformer hum, damp brick seismic foundation resonance, copper-foil glass bench ticks, and muffled footsteps transmitted through overhead heart-pine joists."
+    },
+    {
+      "cueId": "amb_presidio_archive_quiet",
+      "bus": "ambient_3d",
+      "era": "2026",
+      "zoneIds": ["zone_2a_military_archive", "zone_2c_plotting_bunker"],
+      "loopDurationSec": 54,
+      "crossfadeSec": 3.0,
+      "description": "Hushed 1860s Montgomery Barracks archival climate-control whisper, brass barometer clicks, parchment map-drawer settling, and low steel-door sub-harmonics inside the Signal Corps bunker."
+    },
+    {
+      "cueId": "amb_presidio_eucalyptus_wind_surf",
+      "bus": "ambient_3d",
+      "era": "2026",
+      "zoneIds": ["zone_2b_battery_overlook"],
+      "loopDurationSec": 60,
+      "crossfadeSec": 3.5,
+      "description": "Sighing Presidio blue-gum eucalyptus canopies dripping condensed marine fog onto concrete gun pits above booming Golden Gate narrows surf."
+    },
+    {
+      "cueId": "amb_wharf_boardwalk_sealions_chowder",
+      "bus": "ambient_3d",
+      "era": "2026",
+      "zoneIds": ["zone_3b_pier43_boardwalk", "zone_3d_chandlery_office"],
+      "loopDurationSec": 64,
+      "crossfadeSec": 3.0,
+      "description": "Lively Fisherman's Wharf waterfront texture blending distant Pier 39 barking sea lions, creaking creosote pilings, wheeling western gulls, and simmering sourdough chowder steam."
+    },
+    {
+      "cueId": "amb_cable_turnaround_rope_hum",
+      "bus": "ambient_3d",
+      "era": "2026",
+      "zoneIds": ["zone_3a_cable_turnaround"],
+      "loopDurationSec": 40,
+      "crossfadeSec": 2.0,
+      "description": "Continuous 9.5 mph metallic singing of the Powell-Hyde underground steel haulage cable beneath slotted iron rails, punctuated by timber turntable groans over Aquatic Park."
+    },
+    {
+      "cueId": "amb_penny_arcade_calliope_murmur",
+      "bus": "ambient_3d",
+      "era": "2026",
+      "zoneIds": ["zone_3c_penny_arcade"],
+      "loopDurationSec": 52,
+      "crossfadeSec": 2.5,
+      "description": "Uncanny blend of detuned 1900s pneumatic calliope air chests, brass escapement ticks, bevelled-glass cabinet reverberation, and covert 14 kHz edge-AI inductor whine."
+    },
+    {
+      "cueId": "amb_underground_sheave_machinery",
+      "bus": "ambient_3d",
+      "era": "2026",
+      "zoneIds": ["zone_3e_cable_sheave_vault"],
+      "loopDurationSec": 38,
+      "crossfadeSec": 2.0,
+      "description": "Thunderous low-end rotation of 12-foot cast-iron underground haulage sheaves, 600V DC traction busbar corona buzz, and dark bay tidewater slapping Gold Rush pilings."
+    },
+    {
+      "cueId": "amb_fort_point_bridge_girders_surf",
+      "bus": "ambient_3d",
+      "era": "2026",
+      "zoneIds": [
+        "zone_4a_fort_courtyard",
+        "zone_4b_powder_magazine",
+        "zone_4c_barbette_roof",
+        "zone_4d_counterscarp_gallery"
+      ],
+      "loopDurationSec": 68,
+      "crossfadeSec": 3.5,
+      "description": "Monumental aeolian steel chord of the overhead Golden Gate Bridge suspension belly paired with Pacific rollers exploding against 1853 granite seawalls and dripping brick casemates."
+    },
+    {
+      "cueId": "amb_sutro_ruins_pacific_swells",
+      "bus": "ambient_3d",
+      "era": "2026",
+      "zoneIds": ["zone_5a1_lands_end_terrace", "zone_5a2_sutro_baths_ruins"],
+      "loopDurationSec": 58,
+      "crossfadeSec": 3.0,
+      "description": "Roaring Seal Rocks whitewater breakers, salt-spray cliff gusts at Lands End, and swirling ebb-tide eddies draining through mossy concrete Sutro Baths sluice channels."
+    },
+    {
+      "cueId": "amb_sea_cave_echoing_tide",
+      "bus": "ambient_3d",
+      "era": "2026",
+      "zoneIds": ["zone_5a3_basalt_sea_cave"],
+      "loopDurationSec": 46,
+      "crossfadeSec": 2.5,
+      "description": "Subterranean Pacific surge compressing air down the 1896 Point Lobos basalt bore, accompanied by rhythmic mineral ceiling drips and hollow kelp-surge resonance."
+    },
+    {
+      "cueId": "amb_1907_cliff_house_thunder_gaslight",
+      "bus": "ambient_3d",
+      "era": "1907",
+      "zoneIds": ["zone_5b1_1907_ocean_parlor", "zone_5b2_1907_camera_obscura"],
+      "loopDurationSec": 56,
+      "crossfadeSec": 3.0,
+      "description": "September 6, 1907 squall rain lashing Victorian gingerbread bay windows 200 feet above foaming surf, sibilant coal-gas mantles, and rolling offshore Pacific thunder."
+    },
+    {
+      "cueId": "amb_1907_edison_dynamo_whine",
+      "bus": "ambient_3d",
+      "era": "1907",
+      "zoneIds": ["zone_5b3_1907_edison_dynamo"],
+      "loopDurationSec": 34,
+      "crossfadeSec": 1.8,
+      "description": "Whirring bipolar Edison DC brass flywheels, carbon-brush commutator hiss at 115 volts, marble switchboard relay clicks, and pressurized brass pneumatic-tube sighs."
+    },
+    {
+      "cueId": "amb_palace_lagoon_night_breeze",
+      "bus": "ambient_3d",
+      "era": "2026",
+      "zoneIds": [
+        "zone_6a_lagoon_pavilion",
+        "zone_6b_whispering_rotunda",
+        "zone_6c_sub_plinth_chamber"
+      ],
+      "loopDurationSec": 50,
+      "crossfadeSec": 2.8,
+      "description": "Mirror-calm Marina lagoon water lapping travertine colonnades, whisper-quiet server fan arrays beneath the keynote pavilion, and night fog drifting under the 1915 dome."
+    },
+    {
+      "cueId": "amb_alcatraz_midnight_fog_cistern",
+      "bus": "ambient_3d",
+      "era": "2026",
+      "zoneIds": [
+        "zone_7a_alcatraz_powerhouse",
+        "zone_7b_cellhouse_broadway",
+        "zone_7c_brick_citadel_vault"
+      ],
+      "loopDurationSec": 62,
+      "crossfadeSec": 3.2,
+      "description": "Ice-cold midnight bay wind moaning through rusted Alcatraz cellhouse bars above creeping tidal water echoing inside the buried 1859 Civil War brick Citadel moat."
+    }
+  ],
+  "musicStems": [
+    {
+      "cueId": "music_stem_01_fog_over_alamo",
+      "bus": "music",
+      "era": "2026",
+      "bpm": 76,
+      "timeSignature": "3/4",
+      "instrumentation": ["solo cello", "concert harp", "celesta", "bowed vibraphone"],
+      "moodTag": "parlor_mystery",
+      "activeInZones": [
+        "zone_1a_parlor",
+        "zone_1b_turret_library",
+        "zone_1c_guest_bedroom",
+        "zone_1d_cellar_workshop"
+      ]
+    },
+    {
+      "cueId": "music_stem_02_presidio_brass_archive",
+      "bus": "music",
+      "era": "2026",
+      "bpm": 84,
+      "timeSignature": "4/4",
+      "instrumentation": ["solo bassoon", "muted French horn", "pizzicato violas", "snare wire brush"],
+      "moodTag": "military_archive",
+      "activeInZones": ["zone_2a_military_archive", "zone_2b_battery_overlook"]
+    },
+    {
+      "cueId": "music_stem_03_wharf_tide_and_bells",
+      "bus": "music",
+      "era": "2026",
+      "bpm": 96,
+      "timeSignature": "4/4",
+      "instrumentation": ["muted vibraphone", "upright acoustic bass", "alto clarinet", "bronze bell harmonics"],
+      "moodTag": "wharf_waterfront",
+      "activeInZones": ["zone_3a_cable_turnaround", "zone_3b_pier43_boardwalk"]
+    },
+    {
+      "cueId": "music_stem_04_fort_point_undertow",
+      "bus": "music",
+      "era": "2026",
+      "bpm": 68,
+      "timeSignature": "5/4",
+      "instrumentation": ["sul ponticello cello ostinato", "contrabass", "waterphone", "soft timpani roll"],
+      "moodTag": "coastal_suspense",
+      "activeInZones": [
+        "zone_4a_fort_courtyard",
+        "zone_4b_powder_magazine",
+        "zone_4c_barbette_roof",
+        "zone_4d_counterscarp_gallery",
+        "zone_5a1_lands_end_terrace",
+        "zone_5a2_sutro_baths_ruins",
+        "zone_5a3_basalt_sea_cave"
+      ]
+    },
+    {
+      "cueId": "music_stem_05_1907_wax_cylinder_waltz",
+      "bus": "music",
+      "era": "1907",
+      "bpm": 108,
+      "timeSignature": "3/4",
+      "instrumentation": ["1907 tack parlor piano", "muted solo violin", "reed harmonium", "wax-cylinder horn warmth"],
+      "moodTag": "victorian_1907_throwback",
+      "activeInZones": [
+        "zone_5b1_1907_ocean_parlor",
+        "zone_5b2_1907_camera_obscura",
+        "zone_5b3_1907_edison_dynamo"
+      ]
+    },
+    {
+      "cueId": "music_stem_06_cerebral_valley_pulse",
+      "bus": "music",
+      "era": "2026",
+      "bpm": 102,
+      "timeSignature": "4/4",
+      "instrumentation": ["warm analog modular synth", "solo acoustic cello", "glass marimba", "sub-bass arpeggiator"],
+      "moodTag": "ai_tech_noir",
+      "activeInZones": [
+        "zone_3c_penny_arcade",
+        "zone_6a_lagoon_pavilion",
+        "zone_6b_whispering_rotunda"
+      ]
+    },
+    {
+      "cueId": "music_stem_07_snooping_in_the_dark",
+      "bus": "music",
+      "era": "2026",
+      "bpm": 92,
+      "timeSignature": "4/4",
+      "instrumentation": ["staccato cello pizzicato", "bass clarinet", "muted vibraphone", "antique clockwork tick"],
+      "moodTag": "stealth_snooping",
+      "activeInZones": [
+        "zone_1e_hidden_staircase",
+        "zone_2c_plotting_bunker",
+        "zone_3d_chandlery_office",
+        "zone_3e_cable_sheave_vault",
+        "zone_6c_sub_plinth_chamber"
+      ]
+    },
+    {
+      "cueId": "music_stem_08_citadel_rising_tide",
+      "bus": "music",
+      "era": "2026",
+      "bpm": 124,
+      "timeSignature": "6/8",
+      "instrumentation": ["urgent string quartet", "contrabassoon", "analog sub-pulse", "1915 tubular chimes"],
+      "moodTag": "citadel_finale",
+      "activeInZones": [
+        "zone_7a_alcatraz_powerhouse",
+        "zone_7b_cellhouse_broadway",
+        "zone_7c_brick_citadel_vault"
+      ]
+    }
+  ],
+  "reverbImpulses": [
+    {
+      "reverbId": "victorian_wood_parlor",
+      "rt60DecaySec": 0.72,
+      "preDelayMs": 14,
+      "highFreqDampingHz": 5400,
+      "defaultWetMix": 0.18,
+      "acousticCharacter": "Warm 1886 old-growth redwood wainscoting, horsehair upholstery, and heavy velvet bay-window draperies with intimate early reflections."
+    },
+    {
+      "reverbId": "victorian_turret_glass",
+      "rt60DecaySec": 0.85,
+      "preDelayMs": 16,
+      "highFreqDampingHz": 7200,
+      "defaultWetMix": 0.2,
+      "acousticCharacter": "Octagonal leaded-glass bay observatory with bright specular pane reflections and airy dome focus."
+    },
+    {
+      "reverbId": "victorian_brick_cellar",
+      "rt60DecaySec": 1.15,
+      "preDelayMs": 12,
+      "highFreqDampingHz": 3800,
+      "defaultWetMix": 0.26,
+      "acousticCharacter": "Low-ceilinged 19th-century seismic brick cellar, lime mortar arches, and exposed Douglas-fir floor joists."
+    },
+    {
+      "reverbId": "narrow_wainscot_passage",
+      "rt60DecaySec": 0.45,
+      "preDelayMs": 6,
+      "highFreqDampingHz": 3100,
+      "defaultWetMix": 0.22,
+      "acousticCharacter": "Boxy, claustrophobic lath-and-plaster smuggler spiral stair tucked tightly behind hollow parlor paneling."
+    },
+    {
+      "reverbId": "presidio_archive_hall",
+      "rt60DecaySec": 1.35,
+      "preDelayMs": 22,
+      "highFreqDampingHz": 6000,
+      "defaultWetMix": 0.21,
+      "acousticCharacter": "High-ceilinged 1860s red-brick Montgomery Barracks reading hall lined with glass ordnance cabinets and oak map chests."
+    },
+    {
+      "reverbId": "coastal_open_air_fog",
+      "rt60DecaySec": 1.6,
+      "preDelayMs": 38,
+      "highFreqDampingHz": 2800,
+      "defaultWetMix": 0.16,
+      "acousticCharacter": "Dense marine-layer open headland where wet San Francisco fog absorbs upper highs above diffuse cliffside slapback."
+    },
+    {
+      "reverbId": "concrete_bunker_echo",
+      "rt60DecaySec": 1.95,
+      "preDelayMs": 18,
+      "highFreqDampingHz": 4900,
+      "defaultWetMix": 0.34,
+      "acousticCharacter": "Unforgiving reinforced-concrete Signal Corps plotting casemate and sub-plinth transformer vault with sharp flutter."
+    },
+    {
+      "reverbId": "wharf_pier_boardwalk",
+      "rt60DecaySec": 0.9,
+      "preDelayMs": 26,
+      "highFreqDampingHz": 4600,
+      "defaultWetMix": 0.14,
+      "acousticCharacter": "Open creosote-timber wharf deck suspended over bay water with corrugated pier-shed early slap reflections."
+    },
+    {
+      "reverbId": "penny_arcade_wooden_hall",
+      "rt60DecaySec": 1.25,
+      "preDelayMs": 20,
+      "highFreqDampingHz": 6400,
+      "defaultWetMix": 0.24,
+      "acousticCharacter": "Lively tongue-and-groove waterfront pavilion crowded with bevelled-glass Victorian automaton cabinets."
+    },
+    {
+      "reverbId": "underground_cable_vault",
+      "rt60DecaySec": 2.3,
+      "preDelayMs": 24,
+      "highFreqDampingHz": 4100,
+      "defaultWetMix": 0.36,
+      "acousticCharacter": "Cavernous subterranean cast-iron sheave pit and brick powerhouse vault with metallic low-mid bloom."
+    },
+    {
+      "reverbId": "fort_point_brick_casemate",
+      "rt60DecaySec": 2.65,
+      "preDelayMs": 28,
+      "highFreqDampingHz": 3900,
+      "defaultWetMix": 0.38,
+      "acousticCharacter": "Vaulted 1853 Civil War brick casemate tiers, saltpetre masonry embrasures, and spiral granite stairwells."
+    },
+    {
+      "reverbId": "basalt_sea_cave_surf",
+      "rt60DecaySec": 3.1,
+      "preDelayMs": 32,
+      "highFreqDampingHz": 3300,
+      "defaultWetMix": 0.44,
+      "acousticCharacter": "Wet jagged Point Lobos headland sea-cave tunnel with booming tidal compression and dark decay tail."
+    },
+    {
+      "reverbId": "cliff_house_1907_parlor",
+      "rt60DecaySec": 1.1,
+      "preDelayMs": 18,
+      "highFreqDampingHz": 5800,
+      "defaultWetMix": 0.22,
+      "acousticCharacter": "Grand 1907 Victorian gingerbread ocean promenade with coffered timber ceilings, scaffolding planks, and panoramic storm glass."
+    },
+    {
+      "reverbId": "turret_camera_obscura_1907",
+      "rt60DecaySec": 0.95,
+      "preDelayMs": 12,
+      "highFreqDampingHz": 4700,
+      "defaultWetMix": 0.25,
+      "acousticCharacter": "Darkened circular eighth-story optical turret lined in black felt baffles beneath a focusing periscope dome."
+    },
+    {
+      "reverbId": "rotunda_whispering_dome",
+      "rt60DecaySec": 3.8,
+      "preDelayMs": 54,
+      "highFreqDampingHz": 7800,
+      "defaultWetMix": 0.46,
+      "acousticCharacter": "Soaring octagonal Palace of Fine Arts travertine dome exhibiting crisp 54ms diagonal parabolic whispering-gallery focus."
+    },
+    {
+      "reverbId": "alcatraz_steel_cellhouse",
+      "rt60DecaySec": 3.4,
+      "preDelayMs": 30,
+      "highFreqDampingHz": 6800,
+      "defaultWetMix": 0.42,
+      "acousticCharacter": "Stark three-tier concrete penitentiary Broadway aisle with ringing cold-rolled steel cell gratings."
+    },
+    {
+      "reverbId": "citadel_flooded_masonry",
+      "rt60DecaySec": 2.9,
+      "preDelayMs": 26,
+      "highFreqDampingHz": 3600,
+      "defaultWetMix": 0.45,
+      "acousticCharacter": "Subterranean 1859 Civil War brick fortress dry-moat and rising tidal cistern with resonant water reflections."
+    },
+    {
+      "reverbId": "phone_speaker_filter",
+      "rt60DecaySec": 0.12,
+      "preDelayMs": 2,
+      "highFreqDampingHz": 3400,
+      "defaultWetMix": 0.08,
+      "acousticCharacter": "Band-limited 300 Hz to 3.4 kHz smartphone speakerphone and marine VHF dispatch transceiver impulse."
+    }
+  ],
+  "foleySfx": [
+    {
+      "cueId": "sfx_floorboard_creak_02",
+      "bus": "foley_sfx",
+      "durationMs": 620,
+      "isPositional3d": true,
+      "dualSenseHapticSync": true,
+      "description": "1886 heart-pine parquet floorboard flexing over redwood sleepers when stepping near the Victorian parlor display case."
+    },
+    {
+      "cueId": "sfx_locked_latch_rattle",
+      "bus": "foley_sfx",
+      "durationMs": 480,
+      "isPositional3d": true,
+      "dualSenseHapticSync": true,
+      "description": "Tactile antique brass doorknob and mortise latch rattle preceding the sleuth's signature locked-door observation."
+    },
+    {
+      "cueId": "sfx_brass_key_unlock",
+      "bus": "foley_sfx",
+      "durationMs": 540,
+      "isPositional3d": true,
+      "dualSenseHapticSync": true,
+      "description": "Crisp Victorian warded brass key rotating a heavy deadbolt spring into its strike plate."
+    },
+    {
+      "cueId": "sfx_knife_switch_clunk",
+      "bus": "foley_sfx",
+      "durationMs": 390,
+      "isPositional3d": true,
+      "dualSenseHapticSync": true,
+      "description": "Heavy copper double-throw knife switch seating firmly into porcelain contact jaws in Puzzles 01, 04, and 06."
+    },
+    {
+      "cueId": "sfx_glass_fuse_blow",
+      "bus": "foley_sfx",
+      "durationMs": 310,
+      "isPositional3d": true,
+      "dualSenseHapticSync": true,
+      "description": "Sharp Edison screw-in glass fuse filament pop and ozone snap when a 110V branch exceeds rated amperage in Puzzle 01."
+    },
+    {
+      "cueId": "sfx_electric_arc_buzz",
+      "bus": "foley_sfx",
+      "durationMs": 1150,
+      "isPositional3d": true,
+      "dualSenseHapticSync": true,
+      "description": "Searing 600V DC blue traction arc flash across underground substation busbars during Puzzle 02 hazard state."
+    },
+    {
+      "cueId": "sfx_dumbwaiter_pulley_glide",
+      "bus": "foley_sfx",
+      "durationMs": 1850,
+      "isPositional3d": true,
+      "dualSenseHapticSync": true,
+      "description": "Braided hemp hoist rope and cast-iron sash counterweights gliding into half-floor alignment inside the parlor shaft in Puzzle 16."
+    },
+    {
+      "cueId": "sfx_pocket_door_rumble",
+      "bus": "foley_sfx",
+      "durationMs": 1600,
+      "isPositional3d": true,
+      "dualSenseHapticSync": true,
+      "description": "Concealed 1886 redwood wainscoting panel rolling open on sunken brass wheel tracks into the smuggler staircase."
+    },
+    {
+      "cueId": "sfx_telegraph_paper_rustle",
+      "bus": "foley_sfx",
+      "durationMs": 420,
+      "isPositional3d": false,
+      "dualSenseHapticSync": false,
+      "description": "Crisp 1864 cotton-rag Morse telegraph tape sliding across the illuminated Presidio archive glass table in Puzzle 07."
+    },
+    {
+      "cueId": "sfx_wigwag_disc_click",
+      "bus": "foley_sfx",
+      "durationMs": 190,
+      "isPositional3d": false,
+      "dualSenseHapticSync": true,
+      "description": "Precision detented brass cipher ring click on the Union Army Myer Wig-Wag wheel in Puzzle 07."
+    },
+    {
+      "cueId": "sfx_cable_car_bell_single",
+      "bus": "foley_sfx",
+      "durationMs": 780,
+      "isPositional3d": true,
+      "dualSenseHapticSync": true,
+      "description": "Authentic cast-bronze Powell-Hyde cable car single bell strike triggered by a quick cotton-cord tap in Puzzle 03."
+    },
+    {
+      "cueId": "sfx_cable_car_bell_double",
+      "bus": "foley_sfx",
+      "durationMs": 1100,
+      "isPositional3d": true,
+      "dualSenseHapticSync": true,
+      "description": "Authentic Gripman bell-cord hold-and-release double clang-clang resonance over Aquatic Park in Puzzle 03."
+    },
+    {
+      "cueId": "sfx_sourdough_timer_ding",
+      "bus": "foley_sfx",
+      "durationMs": 640,
+      "isPositional3d": true,
+      "dualSenseHapticSync": false,
+      "description": "Pier 43 sourdough deck-oven bell ping followed by a brisk espresso-wand steam burst during Puzzle 14 rush orders."
+    },
+    {
+      "cueId": "sfx_coin_slot_clink",
+      "bus": "foley_sfx",
+      "durationMs": 510,
+      "isPositional3d": true,
+      "dualSenseHapticSync": true,
+      "description": "Heavy silver Wharf quarter tumbling down a worn brass penny-arcade or Lands End coastal binocular chute."
+    },
+    {
+      "cueId": "sfx_oracle_servo_whir",
+      "bus": "foley_sfx",
+      "durationMs": 1350,
+      "isPositional3d": true,
+      "dualSenseHapticSync": true,
+      "description": "Uncanny micro-stepper servo gimbal whir layered over 1907 brass clockwork as the Golden Gate Oracle tracks the player."
+    },
+    {
+      "cueId": "sfx_cannon_traverse_crank",
+      "bus": "foley_sfx",
+      "durationMs": 1900,
+      "isPositional3d": true,
+      "dualSenseHapticSync": true,
+      "description": "Ten-inch Civil War Columbiad eccentric iron carriage wheels grinding across Fort Point's curved granite traverse arc in Puzzle 09."
+    },
+    {
+      "cueId": "sfx_munition_grate_slam",
+      "bus": "foley_sfx",
+      "durationMs": 1450,
+      "isPositional3d": true,
+      "dualSenseHapticSync": true,
+      "description": "Wrought-iron Fort Point powder-magazine gate slamming shut and heavy outer drop-bar wedging during the Act II ambush."
+    },
+    {
+      "cueId": "sfx_sluice_wheel_groan",
+      "bus": "foley_sfx",
+      "durationMs": 2100,
+      "isPositional3d": true,
+      "dualSenseHapticSync": true,
+      "description": "Salt-crusted Sutro Baths cast-iron sluice wheel wrenching open followed by Pacific tidewater surging between basins in Puzzle 17."
+    },
+    {
+      "cueId": "sfx_stereoscope_thunder_transition",
+      "bus": "foley_sfx",
+      "durationMs": 3600,
+      "isPositional3d": false,
+      "dualSenseHapticSync": true,
+      "description": "Point Lobos thunderclap, copper stereoscope shutter snap, and harmonic time-dissolve into September 6, 1907."
+    },
+    {
+      "cueId": "sfx_camera_obscura_lens_slide",
+      "bus": "foley_sfx",
+      "durationMs": 680,
+      "isPositional3d": true,
+      "dualSenseHapticSync": true,
+      "description": "Velvet-baffled brass meniscus lens vernier sliding into crisp optical focus inside the 1907 Cliff House turret in Puzzle 11."
+    },
+    {
+      "cueId": "sfx_safe_tumbler_click",
+      "bus": "foley_sfx",
+      "durationMs": 220,
+      "isPositional3d": true,
+      "dualSenseHapticSync": true,
+      "description": "Weighted Gold Rush brass combination dial dropping a lever tumbler into its gate behind the clipper painting in Puzzle 21."
+    },
+    {
+      "cueId": "sfx_exposition_chime_harmonic",
+      "bus": "foley_sfx",
+      "durationMs": 4200,
+      "isPositional3d": true,
+      "dualSenseHapticSync": true,
+      "description": "Four-stage 1915 Panama-Pacific bronze chime chord ricocheting diagonally across the Whispering Rotunda dome in Puzzle 12."
+    },
+    {
+      "cueId": "sfx_drone_strobe_ambush",
+      "bus": "foley_sfx",
+      "durationMs": 2400,
+      "isPositional3d": true,
+      "dualSenseHapticSync": true,
+      "description": "High-RPM carbon-fiber quad-rotor prop wash and blinding capacitor strobe burst during the Act IV Sentinel Ring ambush."
+    },
+    {
+      "cueId": "sfx_radar_crt_ping",
+      "bus": "foley_sfx",
+      "durationMs": 450,
+      "isPositional3d": false,
+      "dualSenseHapticSync": true,
+      "description": "Phosphor-green marine CRT radar sweep pulse echoing off Golden Gate bell buoys during the Puzzle 24 Alcatraz crossing."
+    },
+    {
+      "cueId": "sfx_synchroscope_breaker_lock",
+      "bus": "foley_sfx",
+      "durationMs": 1250,
+      "isPositional3d": true,
+      "dualSenseHapticSync": true,
+      "description": "Three-phase Alcatraz powerhouse air-blast breaker slamming into 12 o'clock synchronous phase lock in Puzzle 06."
+    },
+    {
+      "cueId": "sfx_gold_slug_water_plunge",
+      "bus": "foley_sfx",
+      "durationMs": 710,
+      "isPositional3d": true,
+      "dualSenseHapticSync": true,
+      "description": "Dense 1854 San Francisco Assay Office octagonal $50 gold slug plunging into the glass Archimedes cylinder in Puzzle 13."
+    },
+    {
+      "cueId": "sfx_triad_vault_interlock",
+      "bus": "foley_sfx",
+      "durationMs": 3200,
+      "isPositional3d": true,
+      "dualSenseHapticSync": true,
+      "description": "Monumental 1864 Columbiad brass-and-iron Triad rings meshing at 2:1 gear ratio to retract the Alcatraz Citadel treasury bolts."
+    },
+    {
+      "cueId": "sfx_phone_ring_vintage",
+      "bus": "foley_sfx",
+      "durationMs": 1500,
+      "isPositional3d": false,
+      "dualSenseHapticSync": true,
+      "description": "Sleuth smartphone outbound DTMF dial cadence and warm brass-marimba incoming lifeline ringtone."
+    },
+    {
+      "cueId": "sfx_notebook_pencil_jot",
+      "bus": "foley_sfx",
+      "durationMs": 520,
+      "isPositional3d": false,
+      "dualSenseHapticSync": false,
+      "description": "Quick 2B graphite pencil strokes logging a newly uncovered clue or cipher key into the Detective Notebook."
+    },
+    {
+      "cueId": "sfx_wayfarer_ev_glide",
+      "bus": "foley_sfx",
+      "durationMs": 1500,
+      "isPositional3d": false,
+      "dualSenseHapticSync": false,
+      "description": "Driverless electric robotaxi pulling away: a rising motor hum with a faint inverter whine over soft road noise, for the Wayfarer travel vignette."
+    },
+    {
+      "cueId": "sfx_coastal_trail_footsteps",
+      "bus": "foley_sfx",
+      "durationMs": 1500,
+      "isPositional3d": false,
+      "dualSenseHapticSync": false,
+      "description": "Four boot steps on a gritty coastal trail over one swell of distant surf, for the trail travel vignette."
+    },
+    {
+      "cueId": "sfx_puzzle_push_in_whoosh",
+      "bus": "foley_sfx",
+      "durationMs": 350,
+      "isPositional3d": false,
+      "dualSenseHapticSync": false,
+      "description": "Soft low cloth-and-air whoosh, rising slightly, as the camera pushes in to a puzzle device. Unpitched, sits under the ambient bed."
+    },
+    {
+      "cueId": "sfx_puzzle_panel_settle",
+      "bus": "foley_sfx",
+      "durationMs": 180,
+      "isPositional3d": false,
+      "dualSenseHapticSync": false,
+      "description": "Small weighted latch and brass clunk as the puzzle panel finishes scaling in. Quiet, no sharp transient."
+    },
+    {
+      "cueId": "sfx_puzzle_panel_release",
+      "bus": "foley_sfx",
+      "durationMs": 150,
+      "isPositional3d": false,
+      "dualSenseHapticSync": false,
+      "description": "Light unlatching release as the puzzle panel scales out, the settle reversed in feeling."
+    },
+    {
+      "cueId": "sfx_puzzle_camera_return_whoosh",
+      "bus": "foley_sfx",
+      "durationMs": 260,
+      "isPositional3d": false,
+      "dualSenseHapticSync": false,
+      "description": "Shorter, softer falling cloth-and-air whoosh as the camera returns to the player after a puzzle."
+    }
+  ]
+}

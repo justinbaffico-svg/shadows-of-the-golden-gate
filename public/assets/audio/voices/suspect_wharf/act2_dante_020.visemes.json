@@ -1,0 +1,253 @@
+{
+  "lineId": "act2_dante_020",
+  "speakerId": "suspect_wharf",
+  "ttsContentHash": "02a913bbe7bc7684b5cd5d2f748651b7e0d29111b05379ac6ee79403588d46e9",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "53d2bd563405ddd5549bcb4aa46500fbe04650bc02e5a877b70a28829d3b37c8",
+    "listCostUsd": 0.0023615,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T06:58:17.516Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 473,
+      "word": "has",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 661,
+      "word": "19th-century",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1350,
+      "word": "tidal-tunnel",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2039,
+      "word": "surveys",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2477,
+      "word": "nobody",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2853,
+      "word": "else",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3104,
+      "word": "owns—from",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3605,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4043,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4356,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5045,
+      "word": "harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5421,
+      "word": "defense",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5859,
+      "word": "files.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6172,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "asked",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6610,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6798,
+      "word": "which",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7111,
+      "word": "old",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7299,
+      "word": "coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7737,
+      "word": "coves",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8050,
+      "word": "deep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8301,
+      "word": "enough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8677,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8865,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8990,
+      "word": "thirty-foot",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9616,
+      "word": "launch",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9992,
+      "word": "don't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10305,
+      "word": "show",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10556,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10681,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10806,
+      "word": "modern",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11182,
+      "word": "NOAA",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11433,
+      "word": "charts.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11809,
+      "word": "She",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11997,
+      "word": "promised",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12498,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12623,
+      "word": "check",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12936,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13124,
+      "word": "cellar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13500,
+      "word": "safe...",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13751,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 14064,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14440,
+      "word": "somebody",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14941,
+      "word": "robbed",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 15317,
+      "word": "her.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15545,
+      "mouthShape": "REST"
+    }
+  ]
+}

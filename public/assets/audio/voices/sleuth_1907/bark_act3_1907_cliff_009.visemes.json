@@ -1,0 +1,143 @@
+{
+  "lineId": "bark_act3_1907_cliff_009",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "2c0e0be5a19c89db5a5a27bde6b78fc0ca860391ac5e1bd59b218e9d74d19248",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "09e77ff4545c90eaed0489c0edd1ef6fc4f02ae377e53a26e5a87724e7b1b562",
+    "listCostUsd": 0.0010605,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:05:39.860Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 221,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 531,
+      "word": "carrier",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 965,
+      "word": "holding",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "Camera",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "Obscura",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "meniscus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "lens",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "stalled",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "halfway",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "tube—no",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4809,
+      "word": "blower",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "pressure",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5677,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5987,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "parallel",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6669,
+      "word": "DC",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6793,
+      "word": "bus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "live.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7391,
+      "mouthShape": "REST"
+    }
+  ]
+}

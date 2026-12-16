@@ -1,0 +1,93 @@
+{
+  "lineId": "act5_epilogue_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "e21a76ebf38b774d089bc7c45fa0acf786ee6c44b1d4071e647984623391328b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "60c8b53b580ea3557b67f6e63b7c1bd67cf285d7aa9b6515674614da8ddfaf25",
+    "listCostUsd": 0.00064075,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:03:43.358Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Welcome",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 469,
+      "word": "home",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 717,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 965,
+      "word": "St.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "Mary's,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "Prof.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1709,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "Hawthorne.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2701,
+      "word": "How's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "sprained",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "wrist",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4003,
+      "word": "holding",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "up?",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4601,
+      "mouthShape": "REST"
+    }
+  ]
+}

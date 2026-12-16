@@ -1,0 +1,118 @@
+{
+  "lineId": "act1_julian_012",
+  "speakerId": "sleuth",
+  "ttsContentHash": "535c64fc353666bb58dae944598eebe34443a7acebecffe5379ab77e1cc7f02a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c96de0bddc43347461b8c2cc73d0dde31f22399494c70090c42348d2ef92f787",
+    "listCostUsd": 0.001959,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-11-16T06:40:11.716Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 278,
+      "word": "stained-glass",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1007,
+      "word": "fanlight",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1493,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1615,
+      "word": "pieced",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1980,
+      "word": "together",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2466,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2588,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2770,
+      "word": "cellar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "light",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3439,
+      "word": "table—not",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3925,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4047,
+      "word": "single",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4412,
+      "word": "ruby,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4655,
+      "word": "amber,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4959,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5081,
+      "word": "emerald",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5506,
+      "word": "border",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5871,
+      "word": "clashing.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6397,
+      "mouthShape": "REST"
+    }
+  ]
+}

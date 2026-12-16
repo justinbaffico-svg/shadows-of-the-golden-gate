@@ -1,0 +1,43 @@
+{
+  "id": "B3",
+  "shots": [
+    {
+      "id": "midnight-crossing",
+      "kind": "PANEL",
+      "syncLineIds": [],
+      "durationMs": 3000,
+      "panelId": "P21_launch_into_fog",
+      "kenBurns": {
+        "from": {
+          "x": 50,
+          "y": 50,
+          "scale": 1
+        },
+        "to": {
+          "x": 50,
+          "y": 50,
+          "scale": 1.08
+        }
+      },
+      "audioCue": "foghorn_alcatraz_north"
+    },
+    {
+      "id": "radar-helm",
+      "kind": "ENGINE",
+      "syncLineIds": [],
+      "durationMs": 700,
+      "zoneId": "zone_7a_alcatraz_powerhouse",
+      "cameraNode": "node_7a_radar_helm",
+      "move": "cut"
+    }
+  ],
+  "handoff": {
+    "mode": "gameplay",
+    "zoneId": "zone_7a_alcatraz_powerhouse",
+    "cameraNode": "node_7a_radar_helm"
+  },
+  "trigger": {
+    "kind": "dag",
+    "id": "act5_ally_with_dante_at_pier43"
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "lineId": "act3_terrace_008",
+  "speakerId": "sleuth",
+  "ttsContentHash": "ae76ab3e1bcadb4ba507dbac73e01bfacfe5cf649ad3cc671488491ab566467d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "27e02d19f4d292e257be79a9f16d58bdcc02add4699768ad4011cd9765e85baa",
+    "listCostUsd": 0.00167125,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T07:02:28.929Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Incredible.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 655,
+      "word": "Sutro's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "1896",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "bathhouse",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "used",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "ocean",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "swells",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2825,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "fill",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "seven",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "giant",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "pools",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "high",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4499,
+      "word": "tide,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4995,
+      "word": "drained",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5429,
+      "word": "them",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5677,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6359,
+      "word": "interconnected",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7227,
+      "word": "cast-iron",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7723,
+      "word": "sluice",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8095,
+      "word": "gates",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8405,
+      "word": "during",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8777,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8963,
+      "word": "ebb.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9189,
+      "mouthShape": "REST"
+    }
+  ]
+}

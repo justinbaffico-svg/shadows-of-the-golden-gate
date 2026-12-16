@@ -1,0 +1,58 @@
+{
+  "lineId": "act2_fort_021",
+  "speakerId": "sleuth",
+  "ttsContentHash": "76015363ec08f189469a17751d9fb7429d9de48801c5078bbe117678d46ffebd",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "272a2fd134275af4a13a496f69ed19a60658bdfac848610d1d36c79b4b69c368",
+    "listCostUsd": 0.00035325,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T06:58:45.122Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Eyes",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 286,
+      "word": "open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 537,
+      "word": "around",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 913,
+      "word": "these",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1226,
+      "word": "blind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1539,
+      "word": "brick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1852,
+      "word": "corners.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2330,
+      "mouthShape": "REST"
+    }
+  ]
+}

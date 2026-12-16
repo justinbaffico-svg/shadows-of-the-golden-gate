@@ -1,0 +1,148 @@
+{
+  "lineId": "act4_bunker_009",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "aaff96f9a4b1a2b9277bbc617ab8e889ffe5a9a077810fe9414b9487a5cbd6d9",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "7bea3475efac0a8bc88b8f18960899b64373dd888116262dd54e4c6a2b27de65",
+    "listCostUsd": 0.00120675,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:02:37.531Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 379,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 609,
+      "word": "Curatorial",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1183,
+      "word": "Desk,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1413,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1872,
+      "word": "speaking...",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2331,
+      "word": "What?",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2561,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2676,
+      "word": "rusted",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3020,
+      "word": "ten-inch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3422,
+      "word": "Parrott",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3824,
+      "word": "shell",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4111,
+      "word": "rolled",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4455,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4570,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4685,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4857,
+      "word": "Crissy",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5201,
+      "word": "Field",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5488,
+      "word": "kelp",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5718,
+      "word": "line",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5948,
+      "word": "near",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6178,
+      "word": "kids",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6408,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6580,
+      "word": "off-leash",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7039,
+      "word": "dogs?!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7309,
+      "mouthShape": "REST"
+    }
+  ]
+}

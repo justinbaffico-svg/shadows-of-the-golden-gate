@@ -1,0 +1,183 @@
+{
+  "lineId": "act3_terrace_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "f2b13712f462f872cbef07ee2444b911ab9f0f652dcd2ddbeb5f26babbe80ff7",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d8162a8a2e70351385ab0be30a468f364c3c7ecacf7e290e3bc44fa9739ec7b5",
+    "listCostUsd": 0.00163575,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:02:26.947Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 221,
+      "word": "hundred",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 655,
+      "word": "feet",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 903,
+      "word": "below",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "cypress",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "rail",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "sit",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "flooded",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "1896",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "Sutro",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "Baths",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "basins,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4933,
+      "word": "Lobos",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5243,
+      "word": "surf",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5491,
+      "word": "pounding",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5987,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "against",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6731,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6917,
+      "word": "outer",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7227,
+      "word": "seawall.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7661,
+      "word": "Let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7971,
+      "word": "take",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8219,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8343,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8591,
+      "word": "around",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8963,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9149,
+      "word": "terrace.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9623,
+      "mouthShape": "REST"
+    }
+  ]
+}

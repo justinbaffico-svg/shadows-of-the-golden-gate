@@ -1,0 +1,233 @@
+{
+  "lineId": "act1_tessa_029",
+  "speakerId": "sleuth",
+  "ttsContentHash": "69fa75ffcd3b191f7a570b5907292ccd75cd27b4c4249dc2b396423b46b5b20c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "1b78218be9a2aa8d4fe414f715c78aca5dab4b7b74e1461ff629402aafef7a42",
+    "listCostUsd": 0.00252375,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T06:57:50.842Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 278,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 400,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 643,
+      "word": "reconstructed",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1433,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1676,
+      "word": "margin",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2041,
+      "word": "line:",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2284,
+      "word": "'Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2527,
+      "word": "Vance,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2831,
+      "word": "Sutro",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "Estate",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3500,
+      "word": "Electrical",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4108,
+      "word": "Drafter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4533,
+      "word": "—",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4655,
+      "word": "wired",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4959,
+      "word": "escaped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5384,
+      "word": "cam",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5566,
+      "word": "housing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5991,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6356,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6538,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6903,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7146,
+      "word": "Oracle",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7511,
+      "word": "prior",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7815,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7937,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8241,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8545,
+      "word": "fire,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8788,
+      "word": "Sept",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9031,
+      "word": "6,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9153,
+      "word": "1907.'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9457,
+      "word": "Wait—didn't",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10065,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10247,
+      "word": "surviving",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10794,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11098,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11402,
+      "word": "penny-arcade",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12071,
+      "word": "machines",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12557,
+      "word": "move",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12800,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12922,
+      "word": "Fisherman's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 13591,
+      "word": "Wharf?!",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 13935,
+      "mouthShape": "REST"
+    }
+  ]
+}

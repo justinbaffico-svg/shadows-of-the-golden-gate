@@ -1,0 +1,183 @@
+{
+  "lineId": "act1_turret_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "b75ebec2beb1a203fb45d9a01d73acf00f0de31f76fca7910a49f20e293d3ff3",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "332785bd47282c503f40bd5c7a6f6f818cd9128642c52990dbacb4743d4b0864",
+    "listCostUsd": 0.00196875,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:57:53.924Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hmm...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 217,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 460,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 582,
+      "word": "that.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 825,
+      "word": "In",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 947,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1251,
+      "word": "single",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1616,
+      "word": "painting,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2102,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2284,
+      "word": "artist",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2649,
+      "word": "highlighted",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3318,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3440,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3744,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4109,
+      "word": "gasolier",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4595,
+      "word": "sconce",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4960,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5264,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5629,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5811,
+      "word": "sitter's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "shoulder—and",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6966,
+      "word": "each",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7209,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7513,
+      "word": "stopcock",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7999,
+      "word": "handle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8364,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8486,
+      "word": "painted",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8911,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9033,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9155,
+      "word": "crisp",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9459,
+      "word": "geometric",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10006,
+      "word": "angle!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10350,
+      "mouthShape": "REST"
+    }
+  ]
+}

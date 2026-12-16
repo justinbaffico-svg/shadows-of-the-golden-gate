@@ -1,0 +1,148 @@
+{
+  "lineId": "bark_act5_alcatraz_007",
+  "speakerId": "sleuth",
+  "ttsContentHash": "486faa2391e043c9d3346707d918047fa0335adaeb459207fa984e24dcac2791",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b6e96ac357ffa2185d4bc410a42acfd9754026eb0438a1332ebf8dff8a9c346e",
+    "listCostUsd": 0.00150375,
+    "truePeakDbtp": -3,
+    "synthesizedAtIso": "2026-11-16T07:06:38.178Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "It's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 283,
+      "word": "locked.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 655,
+      "word": "Right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 965,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "center",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1771,
+      "word": "concrete",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "Broadway",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "sits",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "wrought-iron",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "floor",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "grating",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4561,
+      "word": "older",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4871,
+      "word": "than",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "penitentiary",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6049,
+      "word": "itself—looking",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7351,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7599,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7847,
+      "word": "1859",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8095,
+      "word": "red",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8281,
+      "word": "brick!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8631,
+      "mouthShape": "REST"
+    }
+  ]
+}

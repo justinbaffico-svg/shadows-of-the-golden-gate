@@ -1,0 +1,233 @@
+{
+  "lineId": "act3_otis_013",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "d00b34a4bca975116c5b1bcf890cf6dfa5b6d7170f261d59c8f604b7a70e8774",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "2703de034cbce0598e559c2057e114253d568467d7917861a81fcc896521e6d9",
+    "listCostUsd": 0.0023875,
+    "truePeakDbtp": -2.8,
+    "synthesizedAtIso": "2026-11-16T07:02:08.447Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 227,
+      "word": "Oracle",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 611,
+      "word": "told",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 867,
+      "word": "fortunes",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1378,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1634,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1762,
+      "word": "Playland-at-the-Beach",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2913,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3360,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3552,
+      "word": "Depression,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4191,
+      "word": "moved",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4511,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4767,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5023,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5215,
+      "word": "concrete",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5726,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6046,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6366,
+      "word": "basement",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6877,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7005,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7197,
+      "word": "seventies,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7772,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7964,
+      "word": "rode",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8220,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8348,
+      "word": "flatbed",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8795,
+      "word": "truck",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9115,
+      "word": "here",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9371,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9499,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9691,
+      "word": "Wharf",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10011,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10139,
+      "word": "2002—all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10586,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10906,
+      "word": "carrying",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11417,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11545,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11801,
+      "word": "gold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12057,
+      "word": "cipher",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12441,
+      "word": "ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12697,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12825,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13017,
+      "word": "belly!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13377,
+      "mouthShape": "REST"
+    }
+  ]
+}

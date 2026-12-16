@@ -1,0 +1,2424 @@
+{
+  "schemaVersion": "1.0.0",
+  "speedOfSoundFogMetersPerSec": 340.3,
+  "zones": [
+    {
+      "zoneId": "zone_1a_parlor",
+      "zoneCode": "1A",
+      "landmarkId": "loc_1_victorian",
+      "era": "2026",
+      "isOutdoor": false,
+      "ambientLayers": {
+        "primary": {
+          "cueId": "amb_victorian_parlor_clock_rain",
+          "baseGainDb": -4.5,
+          "lowPassHz": 12500,
+          "highPassHz": 45,
+          "stereoWidth": 0.72
+        },
+        "secondary": {
+          "cueId": "amb_victorian_turret_fog_wind",
+          "baseGainDb": -15.0,
+          "lowPassHz": 1600,
+          "highPassHz": 120,
+          "spatialAnchorNote": "Subtle draft bleeding from the pocket door and grand stairwell."
+        }
+      },
+      "environmentCurves": {
+        "day": {
+          "ambientGainOffsetDb": -1.5,
+          "fogLowPassHz": 14000,
+          "fogDensityFactor": 0.35,
+          "windGustModulationDepth": 0.12
+        },
+        "night": {
+          "ambientGainOffsetDb": 1.0,
+          "fogLowPassHz": 9200,
+          "fogDensityFactor": 0.78,
+          "windGustModulationDepth": 0.28
+        },
+        "storm_1907": null
+      },
+      "positionalFoghorns": [],
+      "adaptiveMusic": {
+        "states": {
+          "exploration": "music_stem_01_fog_over_alamo",
+          "interrogation": "music_stem_01_fog_over_alamo",
+          "puzzle_closeup": "music_stem_01_fog_over_alamo",
+          "stealth_snooping": "music_stem_07_snooping_in_the_dark",
+          "climax": "music_stem_08_citadel_rising_tide"
+        },
+        "barSync": {
+          "quantizeTo": "bar",
+          "entryCrossfadeBars": 2,
+          "stateSwitchCrossfadeBeats": 4,
+          "closeupGainOffsetDb": -1.5,
+          "closeupLowPassHz": 13500
+        }
+      },
+      "reverbTransitions": {
+        "defaultReverbId": "victorian_wood_parlor",
+        "wetLevel": 0.09,
+        "dryLevel": 0.96,
+        "portals": [
+          {
+            "targetZoneId": "zone_1b_turret_library",
+            "targetReverbId": "victorian_turret_glass",
+            "crossfadeMs": 650,
+            "doorwayOcclusionLowPassHz": 4200
+          },
+          {
+            "targetZoneId": "zone_1c_guest_bedroom",
+            "targetReverbId": "victorian_wood_parlor",
+            "crossfadeMs": 550,
+            "doorwayOcclusionLowPassHz": 3800
+          },
+          {
+            "targetZoneId": "zone_1d_cellar_workshop",
+            "targetReverbId": "victorian_brick_cellar",
+            "crossfadeMs": 800,
+            "doorwayOcclusionLowPassHz": 2100
+          },
+          {
+            "targetZoneId": "zone_1e_hidden_staircase",
+            "targetReverbId": "narrow_wainscot_passage",
+            "crossfadeMs": 450,
+            "doorwayOcclusionLowPassHz": 1800
+          }
+        ]
+      }
+    },
+    {
+      "zoneId": "zone_1b_turret_library",
+      "zoneCode": "1B",
+      "landmarkId": "loc_1_victorian",
+      "era": "2026",
+      "isOutdoor": false,
+      "ambientLayers": {
+        "primary": {
+          "cueId": "amb_victorian_turret_fog_wind",
+          "baseGainDb": -4.0,
+          "lowPassHz": 13000,
+          "highPassHz": 55,
+          "stereoWidth": 0.84
+        },
+        "secondary": {
+          "cueId": "amb_victorian_parlor_clock_rain",
+          "baseGainDb": -14.5,
+          "lowPassHz": 2400,
+          "highPassHz": 90,
+          "spatialAnchorNote": "Distant grandfather clock tick rising up the Victorian turret landing."
+        }
+      },
+      "environmentCurves": {
+        "day": {
+          "ambientGainOffsetDb": -1.0,
+          "fogLowPassHz": 13500,
+          "fogDensityFactor": 0.42,
+          "windGustModulationDepth": 0.22
+        },
+        "night": {
+          "ambientGainOffsetDb": 1.5,
+          "fogLowPassHz": 8400,
+          "fogDensityFactor": 0.85,
+          "windGustModulationDepth": 0.4
+        },
+        "storm_1907": null
+      },
+      "positionalFoghorns": [
+        {
+          "cueId": "foghorn_gg_south_tower",
+          "azimuthDeg": 328,
+          "elevationDeg": 1,
+          "distanceMeters": 5400,
+          "attenuationGainDb": -26.0,
+          "fogLowPassCutoffHz": 420,
+          "echoDelayMs": 15870,
+          "puzzleAcousticRole": "Atmospheric distant Golden Gate diaphone drifting over Pacific Heights into the Alamo Square turret."
+        }
+      ],
+      "adaptiveMusic": {
+        "states": {
+          "exploration": "music_stem_01_fog_over_alamo",
+          "interrogation": "music_stem_01_fog_over_alamo",
+          "puzzle_closeup": "music_stem_01_fog_over_alamo",
+          "stealth_snooping": "music_stem_07_snooping_in_the_dark",
+          "climax": "music_stem_08_citadel_rising_tide"
+        },
+        "barSync": {
+          "quantizeTo": "bar",
+          "entryCrossfadeBars": 2,
+          "stateSwitchCrossfadeBeats": 4,
+          "closeupGainOffsetDb": -1.5,
+          "closeupLowPassHz": 14000
+        }
+      },
+      "reverbTransitions": {
+        "defaultReverbId": "victorian_turret_glass",
+        "wetLevel": 0.1,
+        "dryLevel": 0.96,
+        "portals": [
+          {
+            "targetZoneId": "zone_1a_parlor",
+            "targetReverbId": "victorian_wood_parlor",
+            "crossfadeMs": 650,
+            "doorwayOcclusionLowPassHz": 4200
+          },
+          {
+            "targetZoneId": "zone_1c_guest_bedroom",
+            "targetReverbId": "victorian_wood_parlor",
+            "crossfadeMs": 550,
+            "doorwayOcclusionLowPassHz": 3900
+          }
+        ]
+      }
+    },
+    {
+      "zoneId": "zone_1c_guest_bedroom",
+      "zoneCode": "1C",
+      "landmarkId": "loc_1_victorian",
+      "era": "2026",
+      "isOutdoor": false,
+      "ambientLayers": {
+        "primary": {
+          "cueId": "amb_victorian_parlor_clock_rain",
+          "baseGainDb": -6.0,
+          "lowPassHz": 11500,
+          "highPassHz": 50,
+          "stereoWidth": 0.65
+        },
+        "secondary": {
+          "cueId": "amb_victorian_turret_fog_wind",
+          "baseGainDb": -16.5,
+          "lowPassHz": 1800,
+          "highPassHz": 110,
+          "spatialAnchorNote": "Side-alley mist brushing the sash window above the forensics workbench."
+        }
+      },
+      "environmentCurves": {
+        "day": {
+          "ambientGainOffsetDb": -2.0,
+          "fogLowPassHz": 14000,
+          "fogDensityFactor": 0.3,
+          "windGustModulationDepth": 0.1
+        },
+        "night": {
+          "ambientGainOffsetDb": 0.5,
+          "fogLowPassHz": 9600,
+          "fogDensityFactor": 0.75,
+          "windGustModulationDepth": 0.24
+        },
+        "storm_1907": null
+      },
+      "positionalFoghorns": [],
+      "adaptiveMusic": {
+        "states": {
+          "exploration": "music_stem_01_fog_over_alamo",
+          "interrogation": "music_stem_01_fog_over_alamo",
+          "puzzle_closeup": "music_stem_06_cerebral_valley_pulse",
+          "stealth_snooping": "music_stem_07_snooping_in_the_dark",
+          "climax": "music_stem_08_citadel_rising_tide"
+        },
+        "barSync": {
+          "quantizeTo": "bar",
+          "entryCrossfadeBars": 2,
+          "stateSwitchCrossfadeBeats": 4,
+          "closeupGainOffsetDb": -3.5,
+          "closeupLowPassHz": 11000
+        }
+      },
+      "reverbTransitions": {
+        "defaultReverbId": "victorian_wood_parlor",
+        "wetLevel": 0.08,
+        "dryLevel": 0.97,
+        "portals": [
+          {
+            "targetZoneId": "zone_1a_parlor",
+            "targetReverbId": "victorian_wood_parlor",
+            "crossfadeMs": 550,
+            "doorwayOcclusionLowPassHz": 3800
+          },
+          {
+            "targetZoneId": "zone_1b_turret_library",
+            "targetReverbId": "victorian_turret_glass",
+            "crossfadeMs": 550,
+            "doorwayOcclusionLowPassHz": 3900
+          }
+        ]
+      }
+    },
+    {
+      "zoneId": "zone_1d_cellar_workshop",
+      "zoneCode": "1D",
+      "landmarkId": "loc_1_victorian",
+      "era": "2026",
+      "isOutdoor": false,
+      "ambientLayers": {
+        "primary": {
+          "cueId": "amb_victorian_cellar_hum",
+          "baseGainDb": -4.0,
+          "lowPassHz": 9500,
+          "highPassHz": 38,
+          "stereoWidth": 0.68
+        },
+        "secondary": {
+          "cueId": "amb_victorian_parlor_clock_rain",
+          "baseGainDb": -18.0,
+          "lowPassHz": 900,
+          "highPassHz": 70,
+          "spatialAnchorNote": "Muffled parlor floorboards and dumbwaiter shaft resonance overhead."
+        }
+      },
+      "environmentCurves": {
+        "day": {
+          "ambientGainOffsetDb": 0.0,
+          "fogLowPassHz": 9500,
+          "fogDensityFactor": 0.25,
+          "windGustModulationDepth": 0.05
+        },
+        "night": {
+          "ambientGainOffsetDb": 0.8,
+          "fogLowPassHz": 8200,
+          "fogDensityFactor": 0.45,
+          "windGustModulationDepth": 0.1
+        },
+        "storm_1907": null
+      },
+      "positionalFoghorns": [],
+      "adaptiveMusic": {
+        "states": {
+          "exploration": "music_stem_01_fog_over_alamo",
+          "interrogation": "music_stem_01_fog_over_alamo",
+          "puzzle_closeup": "music_stem_01_fog_over_alamo",
+          "stealth_snooping": "music_stem_07_snooping_in_the_dark",
+          "climax": "music_stem_08_citadel_rising_tide"
+        },
+        "barSync": {
+          "quantizeTo": "bar",
+          "entryCrossfadeBars": 2,
+          "stateSwitchCrossfadeBeats": 4,
+          "closeupGainOffsetDb": -2.0,
+          "closeupLowPassHz": 12000
+        }
+      },
+      "reverbTransitions": {
+        "defaultReverbId": "victorian_brick_cellar",
+        "wetLevel": 0.13,
+        "dryLevel": 0.95,
+        "portals": [
+          {
+            "targetZoneId": "zone_1a_parlor",
+            "targetReverbId": "victorian_wood_parlor",
+            "crossfadeMs": 800,
+            "doorwayOcclusionLowPassHz": 2100
+          },
+          {
+            "targetZoneId": "zone_1e_hidden_staircase",
+            "targetReverbId": "narrow_wainscot_passage",
+            "crossfadeMs": 500,
+            "doorwayOcclusionLowPassHz": 1750
+          }
+        ]
+      }
+    },
+    {
+      "zoneId": "zone_1e_hidden_staircase",
+      "zoneCode": "1E",
+      "landmarkId": "loc_1_victorian",
+      "era": "2026",
+      "isOutdoor": false,
+      "ambientLayers": {
+        "primary": {
+          "cueId": "amb_victorian_turret_fog_wind",
+          "baseGainDb": -5.5,
+          "lowPassHz": 6800,
+          "highPassHz": 65,
+          "stereoWidth": 0.42
+        },
+        "secondary": {
+          "cueId": "amb_victorian_cellar_hum",
+          "baseGainDb": -14.0,
+          "lowPassHz": 1200,
+          "highPassHz": 45,
+          "spatialAnchorNote": "Subterranean knob-and-tube hum rising up the hollow dumbwaiter flue."
+        }
+      },
+      "environmentCurves": {
+        "day": {
+          "ambientGainOffsetDb": -0.5,
+          "fogLowPassHz": 6800,
+          "fogDensityFactor": 0.3,
+          "windGustModulationDepth": 0.16
+        },
+        "night": {
+          "ambientGainOffsetDb": 1.2,
+          "fogLowPassHz": 5800,
+          "fogDensityFactor": 0.55,
+          "windGustModulationDepth": 0.3
+        },
+        "storm_1907": null
+      },
+      "positionalFoghorns": [],
+      "adaptiveMusic": {
+        "states": {
+          "exploration": "music_stem_07_snooping_in_the_dark",
+          "interrogation": "music_stem_01_fog_over_alamo",
+          "puzzle_closeup": "music_stem_07_snooping_in_the_dark",
+          "stealth_snooping": "music_stem_07_snooping_in_the_dark",
+          "climax": "music_stem_08_citadel_rising_tide"
+        },
+        "barSync": {
+          "quantizeTo": "half_bar",
+          "entryCrossfadeBars": 1,
+          "stateSwitchCrossfadeBeats": 2,
+          "closeupGainOffsetDb": -2.0,
+          "closeupLowPassHz": 11500
+        }
+      },
+      "reverbTransitions": {
+        "defaultReverbId": "narrow_wainscot_passage",
+        "wetLevel": 0.11,
+        "dryLevel": 0.96,
+        "portals": [
+          {
+            "targetZoneId": "zone_1a_parlor",
+            "targetReverbId": "victorian_wood_parlor",
+            "crossfadeMs": 450,
+            "doorwayOcclusionLowPassHz": 1800
+          },
+          {
+            "targetZoneId": "zone_1d_cellar_workshop",
+            "targetReverbId": "victorian_brick_cellar",
+            "crossfadeMs": 500,
+            "doorwayOcclusionLowPassHz": 1750
+          }
+        ]
+      }
+    },
+    {
+      "zoneId": "zone_2a_military_archive",
+      "zoneCode": "2A",
+      "landmarkId": "loc_2_presidio",
+      "era": "2026",
+      "isOutdoor": false,
+      "ambientLayers": {
+        "primary": {
+          "cueId": "amb_presidio_archive_quiet",
+          "baseGainDb": -5.0,
+          "lowPassHz": 13500,
+          "highPassHz": 50,
+          "stereoWidth": 0.76
+        },
+        "secondary": {
+          "cueId": "amb_presidio_eucalyptus_wind_surf",
+          "baseGainDb": -16.0,
+          "lowPassHz": 1400,
+          "highPassHz": 95,
+          "spatialAnchorNote": "Muffled Presidio eucalyptus wind outside the 1860s red-brick sash windows."
+        }
+      },
+      "environmentCurves": {
+        "day": {
+          "ambientGainOffsetDb": -1.0,
+          "fogLowPassHz": 13500,
+          "fogDensityFactor": 0.4,
+          "windGustModulationDepth": 0.14
+        },
+        "night": {
+          "ambientGainOffsetDb": 1.0,
+          "fogLowPassHz": 9000,
+          "fogDensityFactor": 0.8,
+          "windGustModulationDepth": 0.28
+        },
+        "storm_1907": null
+      },
+      "positionalFoghorns": [
+        {
+          "cueId": "foghorn_gg_south_tower",
+          "azimuthDeg": 18,
+          "elevationDeg": 4,
+          "distanceMeters": 1320,
+          "attenuationGainDb": -19.5,
+          "fogLowPassCutoffHz": 680,
+          "echoDelayMs": 3880,
+          "puzzleAcousticRole": "Muffled Golden Gate South Tower boom through Montgomery Barracks brick walls."
+        }
+      ],
+      "adaptiveMusic": {
+        "states": {
+          "exploration": "music_stem_02_presidio_brass_archive",
+          "interrogation": "music_stem_02_presidio_brass_archive",
+          "puzzle_closeup": "music_stem_02_presidio_brass_archive",
+          "stealth_snooping": "music_stem_07_snooping_in_the_dark",
+          "climax": "music_stem_08_citadel_rising_tide"
+        },
+        "barSync": {
+          "quantizeTo": "bar",
+          "entryCrossfadeBars": 2,
+          "stateSwitchCrossfadeBeats": 4,
+          "closeupGainOffsetDb": -1.5,
+          "closeupLowPassHz": 13000
+        }
+      },
+      "reverbTransitions": {
+        "defaultReverbId": "presidio_archive_hall",
+        "wetLevel": 0.1,
+        "dryLevel": 0.96,
+        "portals": [
+          {
+            "targetZoneId": "zone_2b_battery_overlook",
+            "targetReverbId": "coastal_open_air_fog",
+            "crossfadeMs": 900,
+            "doorwayOcclusionLowPassHz": 2600
+          }
+        ]
+      }
+    },
+    {
+      "zoneId": "zone_2b_battery_overlook",
+      "zoneCode": "2B",
+      "landmarkId": "loc_2_presidio",
+      "era": "2026",
+      "isOutdoor": true,
+      "ambientLayers": {
+        "primary": {
+          "cueId": "amb_presidio_eucalyptus_wind_surf",
+          "baseGainDb": -3.0,
+          "lowPassHz": 14500,
+          "highPassHz": 40,
+          "stereoWidth": 0.95
+        },
+        "secondary": {
+          "cueId": "amb_fort_point_bridge_girders_surf",
+          "baseGainDb": -12.5,
+          "lowPassHz": 2200,
+          "highPassHz": 60,
+          "spatialAnchorNote": "Distant Golden Gate suspension span wind-chord north-northeast below the bluff."
+        }
+      },
+      "environmentCurves": {
+        "day": {
+          "ambientGainOffsetDb": -0.5,
+          "fogLowPassHz": 11500,
+          "fogDensityFactor": 0.55,
+          "windGustModulationDepth": 0.35
+        },
+        "night": {
+          "ambientGainOffsetDb": 1.8,
+          "fogLowPassHz": 6400,
+          "fogDensityFactor": 0.94,
+          "windGustModulationDepth": 0.52
+        },
+        "storm_1907": null
+      },
+      "positionalFoghorns": [
+        {
+          "cueId": "foghorn_gg_south_tower",
+          "azimuthDeg": 22,
+          "elevationDeg": 8,
+          "distanceMeters": 920,
+          "attenuationGainDb": -9.5,
+          "fogLowPassCutoffHz": 1550,
+          "echoDelayMs": 2705,
+          "puzzleAcousticRole": "Primary forensic acoustic fingerprint in puzzle_22_deepfake_foghorn_spectrogram (+24 dB voicemail floor boost reveals 58.27 Hz Bb1 + eucalyptus wind notch)."
+        },
+        {
+          "cueId": "foghorn_gg_mid_span",
+          "azimuthDeg": 11,
+          "elevationDeg": 6,
+          "distanceMeters": 1540,
+          "attenuationGainDb": -14.0,
+          "fogLowPassCutoffHz": 1200,
+          "echoDelayMs": 4525,
+          "puzzleAcousticRole": "Secondary twin-blast Eb2 interval confirming Presidio Battery Overlook recording geometry in puzzle_22_deepfake_foghorn_spectrogram."
+        },
+        {
+          "cueId": "foghorn_lime_point",
+          "azimuthDeg": 356,
+          "elevationDeg": 1,
+          "distanceMeters": 2380,
+          "attenuationGainDb": -18.5,
+          "fogLowPassCutoffHz": 920,
+          "echoDelayMs": 6995,
+          "puzzleAcousticRole": "Distant cross-channel Marin anchorage G2 blast across the Golden Gate narrows."
+        }
+      ],
+      "seagulls": {
+        "gainDb": -16,
+        "nightProbability": 0.08
+      },
+      "adaptiveMusic": {
+        "states": {
+          "exploration": "music_stem_02_presidio_brass_archive",
+          "interrogation": "music_stem_02_presidio_brass_archive",
+          "puzzle_closeup": "music_stem_04_fort_point_undertow",
+          "stealth_snooping": "music_stem_07_snooping_in_the_dark",
+          "climax": "music_stem_08_citadel_rising_tide"
+        },
+        "barSync": {
+          "quantizeTo": "bar",
+          "entryCrossfadeBars": 2,
+          "stateSwitchCrossfadeBeats": 4,
+          "closeupGainOffsetDb": -2.5,
+          "closeupLowPassHz": 12500
+        }
+      },
+      "reverbTransitions": {
+        "defaultReverbId": "coastal_open_air_fog",
+        "wetLevel": 0,
+        "dryLevel": 1,
+        "portals": [
+          {
+            "targetZoneId": "zone_2a_military_archive",
+            "targetReverbId": "presidio_archive_hall",
+            "crossfadeMs": 900,
+            "doorwayOcclusionLowPassHz": 2600
+          },
+          {
+            "targetZoneId": "zone_2c_plotting_bunker",
+            "targetReverbId": "concrete_bunker_echo",
+            "crossfadeMs": 600,
+            "doorwayOcclusionLowPassHz": 1650
+          }
+        ]
+      }
+    },
+    {
+      "zoneId": "zone_2c_plotting_bunker",
+      "zoneCode": "2C",
+      "landmarkId": "loc_2_presidio",
+      "era": "2026",
+      "isOutdoor": false,
+      "ambientLayers": {
+        "primary": {
+          "cueId": "amb_presidio_archive_quiet",
+          "baseGainDb": -4.5,
+          "lowPassHz": 7800,
+          "highPassHz": 42,
+          "stereoWidth": 0.58
+        },
+        "secondary": {
+          "cueId": "amb_presidio_eucalyptus_wind_surf",
+          "baseGainDb": -19.0,
+          "lowPassHz": 750,
+          "highPassHz": 55,
+          "spatialAnchorNote": "Sub-bass Pacific surf transmitted through thick reinforced battery concrete."
+        }
+      },
+      "environmentCurves": {
+        "day": {
+          "ambientGainOffsetDb": 0.0,
+          "fogLowPassHz": 7800,
+          "fogDensityFactor": 0.2,
+          "windGustModulationDepth": 0.06
+        },
+        "night": {
+          "ambientGainOffsetDb": 0.5,
+          "fogLowPassHz": 7200,
+          "fogDensityFactor": 0.35,
+          "windGustModulationDepth": 0.12
+        },
+        "storm_1907": null
+      },
+      "positionalFoghorns": [],
+      "adaptiveMusic": {
+        "states": {
+          "exploration": "music_stem_07_snooping_in_the_dark",
+          "interrogation": "music_stem_02_presidio_brass_archive",
+          "puzzle_closeup": "music_stem_07_snooping_in_the_dark",
+          "stealth_snooping": "music_stem_07_snooping_in_the_dark",
+          "climax": "music_stem_08_citadel_rising_tide"
+        },
+        "barSync": {
+          "quantizeTo": "half_bar",
+          "entryCrossfadeBars": 1,
+          "stateSwitchCrossfadeBeats": 2,
+          "closeupGainOffsetDb": -2.0,
+          "closeupLowPassHz": 11000
+        }
+      },
+      "reverbTransitions": {
+        "defaultReverbId": "concrete_bunker_echo",
+        "wetLevel": 0.17,
+        "dryLevel": 0.93,
+        "portals": [
+          {
+            "targetZoneId": "zone_2b_battery_overlook",
+            "targetReverbId": "coastal_open_air_fog",
+            "crossfadeMs": 600,
+            "doorwayOcclusionLowPassHz": 1650
+          }
+        ]
+      }
+    },
+    {
+      "zoneId": "zone_3a_cable_turnaround",
+      "zoneCode": "3A",
+      "landmarkId": "loc_3_wharf",
+      "era": "2026",
+      "isOutdoor": true,
+      "ambientLayers": {
+        "primary": {
+          "cueId": "amb_cable_turnaround_rope_hum",
+          "baseGainDb": -3.5,
+          "lowPassHz": 15000,
+          "highPassHz": 45,
+          "stereoWidth": 0.88
+        },
+        "secondary": {
+          "cueId": "amb_wharf_boardwalk_sealions_chowder",
+          "baseGainDb": -11.5,
+          "lowPassHz": 4800,
+          "highPassHz": 110,
+          "spatialAnchorNote": "Bustling Fisherman's Wharf boardwalk chatter and gulls down Jefferson Street."
+        }
+      },
+      "environmentCurves": {
+        "day": {
+          "ambientGainOffsetDb": 0.5,
+          "fogLowPassHz": 14500,
+          "fogDensityFactor": 0.35,
+          "windGustModulationDepth": 0.2
+        },
+        "night": {
+          "ambientGainOffsetDb": -1.5,
+          "fogLowPassHz": 8800,
+          "fogDensityFactor": 0.82,
+          "windGustModulationDepth": 0.36
+        },
+        "storm_1907": null
+      },
+      "positionalFoghorns": [
+        {
+          "cueId": "foghorn_alcatraz_north",
+          "azimuthDeg": 12,
+          "elevationDeg": 1,
+          "distanceMeters": 2350,
+          "attenuationGainDb": -17.5,
+          "fogLowPassCutoffHz": 880,
+          "echoDelayMs": 6905,
+          "puzzleAcousticRole": "Distant Alcatraz A1 hazard horn rolling across Aquatic Park cove."
+        },
+        {
+          "cueId": "foghorn_pier43_harbor_bell",
+          "azimuthDeg": 58,
+          "elevationDeg": 0,
+          "distanceMeters": 310,
+          "attenuationGainDb": -10.5,
+          "fogLowPassCutoffHz": 3200,
+          "echoDelayMs": 910,
+          "puzzleAcousticRole": "Pier 43 bronze fog bell cadence audible east along the waterfront."
+        }
+      ],
+      "seagulls": {
+        "gainDb": -16,
+        "nightProbability": 0.1
+      },
+      "adaptiveMusic": {
+        "states": {
+          "exploration": "music_stem_03_wharf_tide_and_bells",
+          "interrogation": "music_stem_03_wharf_tide_and_bells",
+          "puzzle_closeup": "music_stem_03_wharf_tide_and_bells",
+          "stealth_snooping": "music_stem_07_snooping_in_the_dark",
+          "climax": "music_stem_08_citadel_rising_tide"
+        },
+        "barSync": {
+          "quantizeTo": "bar",
+          "entryCrossfadeBars": 2,
+          "stateSwitchCrossfadeBeats": 4,
+          "closeupGainOffsetDb": -4.0,
+          "closeupLowPassHz": 12000
+        }
+      },
+      "reverbTransitions": {
+        "defaultReverbId": "wharf_pier_boardwalk",
+        "wetLevel": 0,
+        "dryLevel": 1,
+        "portals": [
+          {
+            "targetZoneId": "zone_3b_pier43_boardwalk",
+            "targetReverbId": "wharf_pier_boardwalk",
+            "crossfadeMs": 700,
+            "doorwayOcclusionLowPassHz": 9000
+          },
+          {
+            "targetZoneId": "zone_3e_cable_sheave_vault",
+            "targetReverbId": "underground_cable_vault",
+            "crossfadeMs": 750,
+            "doorwayOcclusionLowPassHz": 1400
+          }
+        ]
+      }
+    },
+    {
+      "zoneId": "zone_3b_pier43_boardwalk",
+      "zoneCode": "3B",
+      "landmarkId": "loc_3_wharf",
+      "era": "2026",
+      "isOutdoor": true,
+      "ambientLayers": {
+        "primary": {
+          "cueId": "amb_wharf_boardwalk_sealions_chowder",
+          "baseGainDb": -3.0,
+          "lowPassHz": 15500,
+          "highPassHz": 45,
+          "stereoWidth": 0.92
+        },
+        "secondary": {
+          "cueId": "amb_penny_arcade_calliope_murmur",
+          "baseGainDb": -14.0,
+          "lowPassHz": 3600,
+          "highPassHz": 180,
+          "spatialAnchorNote": "Vintage calliope pipes drifting out the open doors of the Wharf Penny Arcade."
+        }
+      },
+      "environmentCurves": {
+        "day": {
+          "ambientGainOffsetDb": 1.0,
+          "fogLowPassHz": 15000,
+          "fogDensityFactor": 0.3,
+          "windGustModulationDepth": 0.18
+        },
+        "night": {
+          "ambientGainOffsetDb": -2.0,
+          "fogLowPassHz": 8200,
+          "fogDensityFactor": 0.88,
+          "windGustModulationDepth": 0.38
+        },
+        "storm_1907": null
+      },
+      "positionalFoghorns": [
+        {
+          "cueId": "foghorn_alcatraz_north",
+          "azimuthDeg": 352,
+          "elevationDeg": 1,
+          "distanceMeters": 2120,
+          "attenuationGainDb": -15.5,
+          "fogLowPassCutoffHz": 960,
+          "echoDelayMs": 6230,
+          "puzzleAcousticRole": "Northward Alcatraz bearing heard from the Pier 43 charter slip prior to Puzzle 24."
+        },
+        {
+          "cueId": "foghorn_pier43_harbor_bell",
+          "azimuthDeg": 45,
+          "elevationDeg": 12,
+          "distanceMeters": 18,
+          "attenuationGainDb": -2.0,
+          "fogLowPassCutoffHz": 6800,
+          "echoDelayMs": 55,
+          "puzzleAcousticRole": "Direct bronze fog-bell post on Pier 43 rung to draw {{suspects.suspect_wharf.firstName}} away from the chandlery office."
+        }
+      ],
+      "seagulls": {
+        "gainDb": -14,
+        "nightProbability": 0.12
+      },
+      "adaptiveMusic": {
+        "states": {
+          "exploration": "music_stem_03_wharf_tide_and_bells",
+          "interrogation": "music_stem_03_wharf_tide_and_bells",
+          "puzzle_closeup": "music_stem_03_wharf_tide_and_bells",
+          "stealth_snooping": "music_stem_07_snooping_in_the_dark",
+          "climax": "music_stem_08_citadel_rising_tide"
+        },
+        "barSync": {
+          "quantizeTo": "bar",
+          "entryCrossfadeBars": 2,
+          "stateSwitchCrossfadeBeats": 4,
+          "closeupGainOffsetDb": -1.0,
+          "closeupLowPassHz": 15000
+        }
+      },
+      "reverbTransitions": {
+        "defaultReverbId": "wharf_pier_boardwalk",
+        "wetLevel": 0,
+        "dryLevel": 1,
+        "portals": [
+          {
+            "targetZoneId": "zone_3a_cable_turnaround",
+            "targetReverbId": "wharf_pier_boardwalk",
+            "crossfadeMs": 700,
+            "doorwayOcclusionLowPassHz": 9000
+          },
+          {
+            "targetZoneId": "zone_3c_penny_arcade",
+            "targetReverbId": "penny_arcade_wooden_hall",
+            "crossfadeMs": 650,
+            "doorwayOcclusionLowPassHz": 3400
+          },
+          {
+            "targetZoneId": "zone_3d_chandlery_office",
+            "targetReverbId": "victorian_wood_parlor",
+            "crossfadeMs": 600,
+            "doorwayOcclusionLowPassHz": 2900
+          }
+        ]
+      }
+    },
+    {
+      "zoneId": "zone_3c_penny_arcade",
+      "zoneCode": "3C",
+      "landmarkId": "loc_3_wharf",
+      "era": "2026",
+      "isOutdoor": false,
+      "ambientLayers": {
+        "primary": {
+          "cueId": "amb_penny_arcade_calliope_murmur",
+          "baseGainDb": -4.0,
+          "lowPassHz": 14000,
+          "highPassHz": 50,
+          "stereoWidth": 0.8
+        },
+        "secondary": {
+          "cueId": "amb_wharf_boardwalk_sealions_chowder",
+          "baseGainDb": -16.0,
+          "lowPassHz": 1900,
+          "highPassHz": 90,
+          "spatialAnchorNote": "Muffled sea lions and harbor pilings beneath the timber arcade floor."
+        }
+      },
+      "environmentCurves": {
+        "day": {
+          "ambientGainOffsetDb": 0.5,
+          "fogLowPassHz": 14000,
+          "fogDensityFactor": 0.25,
+          "windGustModulationDepth": 0.08
+        },
+        "night": {
+          "ambientGainOffsetDb": -1.0,
+          "fogLowPassHz": 11000,
+          "fogDensityFactor": 0.5,
+          "windGustModulationDepth": 0.15
+        },
+        "storm_1907": null
+      },
+      "positionalFoghorns": [
+        {
+          "cueId": "foghorn_pier43_harbor_bell",
+          "azimuthDeg": 210,
+          "elevationDeg": 2,
+          "distanceMeters": 95,
+          "attenuationGainDb": -14.5,
+          "fogLowPassCutoffHz": 1950,
+          "echoDelayMs": 280,
+          "puzzleAcousticRole": "Pier 43 bronze fog bell audible through the arcade's waterfront transom glass."
+        }
+      ],
+      "adaptiveMusic": {
+        "states": {
+          "exploration": "music_stem_06_cerebral_valley_pulse",
+          "interrogation": "music_stem_03_wharf_tide_and_bells",
+          "puzzle_closeup": "music_stem_06_cerebral_valley_pulse",
+          "stealth_snooping": "music_stem_07_snooping_in_the_dark",
+          "climax": "music_stem_08_citadel_rising_tide"
+        },
+        "barSync": {
+          "quantizeTo": "bar",
+          "entryCrossfadeBars": 2,
+          "stateSwitchCrossfadeBeats": 4,
+          "closeupGainOffsetDb": -2.5,
+          "closeupLowPassHz": 12500
+        }
+      },
+      "reverbTransitions": {
+        "defaultReverbId": "penny_arcade_wooden_hall",
+        "wetLevel": 0.12,
+        "dryLevel": 0.95,
+        "portals": [
+          {
+            "targetZoneId": "zone_3b_pier43_boardwalk",
+            "targetReverbId": "wharf_pier_boardwalk",
+            "crossfadeMs": 650,
+            "doorwayOcclusionLowPassHz": 3400
+          }
+        ]
+      }
+    },
+    {
+      "zoneId": "zone_3d_chandlery_office",
+      "zoneCode": "3D",
+      "landmarkId": "loc_3_wharf",
+      "era": "2026",
+      "isOutdoor": false,
+      "ambientLayers": {
+        "primary": {
+          "cueId": "amb_wharf_boardwalk_sealions_chowder",
+          "baseGainDb": -8.5,
+          "lowPassHz": 4600,
+          "highPassHz": 60,
+          "stereoWidth": 0.56
+        },
+        "secondary": {
+          "cueId": "amb_underground_sheave_machinery",
+          "baseGainDb": -17.5,
+          "lowPassHz": 650,
+          "highPassHz": 35,
+          "spatialAnchorNote": "Sub-audible sheave vibration and tidal lapping beneath the coiled-rope trapdoor."
+        }
+      },
+      "environmentCurves": {
+        "day": {
+          "ambientGainOffsetDb": 0.0,
+          "fogLowPassHz": 4600,
+          "fogDensityFactor": 0.3,
+          "windGustModulationDepth": 0.1
+        },
+        "night": {
+          "ambientGainOffsetDb": -1.5,
+          "fogLowPassHz": 3800,
+          "fogDensityFactor": 0.65,
+          "windGustModulationDepth": 0.2
+        },
+        "storm_1907": null
+      },
+      "positionalFoghorns": [
+        {
+          "cueId": "foghorn_pier43_harbor_bell",
+          "azimuthDeg": 315,
+          "elevationDeg": 4,
+          "distanceMeters": 42,
+          "attenuationGainDb": -11.5,
+          "fogLowPassCutoffHz": 1850,
+          "echoDelayMs": 125,
+          "puzzleAcousticRole": "Cross-referenced against Coast Guard bell-buoy wake logs in puzzle_19_ais_transponder_spoof_trace."
+        }
+      ],
+      "adaptiveMusic": {
+        "states": {
+          "exploration": "music_stem_07_snooping_in_the_dark",
+          "interrogation": "music_stem_03_wharf_tide_and_bells",
+          "puzzle_closeup": "music_stem_07_snooping_in_the_dark",
+          "stealth_snooping": "music_stem_07_snooping_in_the_dark",
+          "climax": "music_stem_08_citadel_rising_tide"
+        },
+        "barSync": {
+          "quantizeTo": "half_bar",
+          "entryCrossfadeBars": 1,
+          "stateSwitchCrossfadeBeats": 2,
+          "closeupGainOffsetDb": -2.0,
+          "closeupLowPassHz": 11500
+        }
+      },
+      "reverbTransitions": {
+        "defaultReverbId": "victorian_wood_parlor",
+        "wetLevel": 0.09,
+        "dryLevel": 0.96,
+        "portals": [
+          {
+            "targetZoneId": "zone_3b_pier43_boardwalk",
+            "targetReverbId": "wharf_pier_boardwalk",
+            "crossfadeMs": 600,
+            "doorwayOcclusionLowPassHz": 2900
+          },
+          {
+            "targetZoneId": "zone_3e_cable_sheave_vault",
+            "targetReverbId": "underground_cable_vault",
+            "crossfadeMs": 700,
+            "doorwayOcclusionLowPassHz": 1350
+          }
+        ]
+      }
+    },
+    {
+      "zoneId": "zone_3e_cable_sheave_vault",
+      "zoneCode": "3E",
+      "landmarkId": "loc_3_wharf",
+      "era": "2026",
+      "isOutdoor": false,
+      "ambientLayers": {
+        "primary": {
+          "cueId": "amb_underground_sheave_machinery",
+          "baseGainDb": -3.0,
+          "lowPassHz": 11000,
+          "highPassHz": 32,
+          "stereoWidth": 0.86
+        },
+        "secondary": {
+          "cueId": "amb_cable_turnaround_rope_hum",
+          "baseGainDb": -11.0,
+          "lowPassHz": 2600,
+          "highPassHz": 80,
+          "spatialAnchorNote": "Overhead street-slot haulage cable singing through the iron manhole hatch."
+        }
+      },
+      "environmentCurves": {
+        "day": {
+          "ambientGainOffsetDb": 0.5,
+          "fogLowPassHz": 11000,
+          "fogDensityFactor": 0.4,
+          "windGustModulationDepth": 0.12
+        },
+        "night": {
+          "ambientGainOffsetDb": -0.5,
+          "fogLowPassHz": 8600,
+          "fogDensityFactor": 0.85,
+          "windGustModulationDepth": 0.28
+        },
+        "storm_1907": null
+      },
+      "positionalFoghorns": [
+        {
+          "cueId": "foghorn_alcatraz_north",
+          "azimuthDeg": 355,
+          "elevationDeg": 0,
+          "distanceMeters": 2090,
+          "attenuationGainDb": -16.5,
+          "fogLowPassCutoffHz": 720,
+          "echoDelayMs": 6140,
+          "puzzleAcousticRole": "Primary A1 island bearing guiding the darkened launch departure in puzzle_24_midnight_bay_radar_navigation."
+        },
+        {
+          "cueId": "foghorn_pier43_harbor_bell",
+          "azimuthDeg": 38,
+          "elevationDeg": 15,
+          "distanceMeters": 55,
+          "attenuationGainDb": -13.0,
+          "fogLowPassCutoffHz": 1600,
+          "echoDelayMs": 162,
+          "puzzleAcousticRole": "Harbor departure bell marker above the Gold Rush tidal pilings."
+        }
+      ],
+      "adaptiveMusic": {
+        "states": {
+          "exploration": "music_stem_07_snooping_in_the_dark",
+          "interrogation": "music_stem_03_wharf_tide_and_bells",
+          "puzzle_closeup": "music_stem_07_snooping_in_the_dark",
+          "stealth_snooping": "music_stem_07_snooping_in_the_dark",
+          "climax": "music_stem_08_citadel_rising_tide"
+        },
+        "barSync": {
+          "quantizeTo": "bar",
+          "entryCrossfadeBars": 1,
+          "stateSwitchCrossfadeBeats": 4,
+          "closeupGainOffsetDb": -2.5,
+          "closeupLowPassHz": 11000
+        }
+      },
+      "reverbTransitions": {
+        "defaultReverbId": "underground_cable_vault",
+        "wetLevel": 0.18,
+        "dryLevel": 0.93,
+        "portals": [
+          {
+            "targetZoneId": "zone_3a_cable_turnaround",
+            "targetReverbId": "wharf_pier_boardwalk",
+            "crossfadeMs": 750,
+            "doorwayOcclusionLowPassHz": 1400
+          },
+          {
+            "targetZoneId": "zone_3d_chandlery_office",
+            "targetReverbId": "victorian_wood_parlor",
+            "crossfadeMs": 700,
+            "doorwayOcclusionLowPassHz": 1350
+          }
+        ]
+      }
+    },
+    {
+      "zoneId": "zone_4a_fort_courtyard",
+      "zoneCode": "4A",
+      "landmarkId": "loc_4_fort_point",
+      "era": "2026",
+      "isOutdoor": true,
+      "ambientLayers": {
+        "primary": {
+          "cueId": "amb_fort_point_bridge_girders_surf",
+          "baseGainDb": -3.5,
+          "lowPassHz": 13500,
+          "highPassHz": 36,
+          "stereoWidth": 0.9
+        },
+        "secondary": {
+          "cueId": "amb_presidio_eucalyptus_wind_surf",
+          "baseGainDb": -14.0,
+          "lowPassHz": 2600,
+          "highPassHz": 90,
+          "spatialAnchorNote": "Coastal bluff gusts funneling through the iron-studded oak sally port."
+        }
+      },
+      "environmentCurves": {
+        "day": {
+          "ambientGainOffsetDb": -0.5,
+          "fogLowPassHz": 11000,
+          "fogDensityFactor": 0.58,
+          "windGustModulationDepth": 0.34
+        },
+        "night": {
+          "ambientGainOffsetDb": 1.5,
+          "fogLowPassHz": 6200,
+          "fogDensityFactor": 0.95,
+          "windGustModulationDepth": 0.5
+        },
+        "storm_1907": null
+      },
+      "positionalFoghorns": [
+        {
+          "cueId": "foghorn_gg_south_tower",
+          "azimuthDeg": 142,
+          "elevationDeg": 48,
+          "distanceMeters": 265,
+          "attenuationGainDb": -5.5,
+          "fogLowPassCutoffHz": 1850,
+          "echoDelayMs": 1555,
+          "puzzleAcousticRole": "Overhead South Tower diaphone echoing inside Fort Point's three-tier brick courtyard."
+        },
+        {
+          "cueId": "foghorn_gg_mid_span",
+          "azimuthDeg": 15,
+          "elevationDeg": 16,
+          "distanceMeters": 680,
+          "attenuationGainDb": -10.0,
+          "fogLowPassCutoffHz": 1400,
+          "echoDelayMs": 2000,
+          "puzzleAcousticRole": "Mid-span twin blast diffracting over the north casemate parapet."
+        },
+        {
+          "cueId": "foghorn_lime_point",
+          "azimuthDeg": 349,
+          "elevationDeg": 2,
+          "distanceMeters": 1510,
+          "attenuationGainDb": -16.0,
+          "fogLowPassCutoffHz": 980,
+          "echoDelayMs": 4435,
+          "puzzleAcousticRole": "Distant Marin anchorage horn across the strait."
+        }
+      ],
+      "seagulls": {
+        "gainDb": -15,
+        "nightProbability": 0.1
+      },
+      "adaptiveMusic": {
+        "states": {
+          "exploration": "music_stem_04_fort_point_undertow",
+          "interrogation": "music_stem_02_presidio_brass_archive",
+          "puzzle_closeup": "music_stem_04_fort_point_undertow",
+          "stealth_snooping": "music_stem_07_snooping_in_the_dark",
+          "climax": "music_stem_08_citadel_rising_tide"
+        },
+        "barSync": {
+          "quantizeTo": "bar",
+          "entryCrossfadeBars": 2,
+          "stateSwitchCrossfadeBeats": 5,
+          "closeupGainOffsetDb": -2.0,
+          "closeupLowPassHz": 12000
+        }
+      },
+      "reverbTransitions": {
+        "defaultReverbId": "fort_point_brick_casemate",
+        "wetLevel": 0.1,
+        "dryLevel": 0.96,
+        "portals": [
+          {
+            "targetZoneId": "zone_4b_powder_magazine",
+            "targetReverbId": "fort_point_brick_casemate",
+            "crossfadeMs": 650,
+            "doorwayOcclusionLowPassHz": 2200
+          },
+          {
+            "targetZoneId": "zone_4c_barbette_roof",
+            "targetReverbId": "coastal_open_air_fog",
+            "crossfadeMs": 850,
+            "doorwayOcclusionLowPassHz": 3600
+          },
+          {
+            "targetZoneId": "zone_4d_counterscarp_gallery",
+            "targetReverbId": "fort_point_brick_casemate",
+            "crossfadeMs": 550,
+            "doorwayOcclusionLowPassHz": 1450
+          }
+        ]
+      }
+    },
+    {
+      "zoneId": "zone_4b_powder_magazine",
+      "zoneCode": "4B",
+      "landmarkId": "loc_4_fort_point",
+      "era": "2026",
+      "isOutdoor": false,
+      "ambientLayers": {
+        "primary": {
+          "cueId": "amb_fort_point_bridge_girders_surf",
+          "baseGainDb": -7.5,
+          "lowPassHz": 3400,
+          "highPassHz": 35,
+          "stereoWidth": 0.62
+        },
+        "secondary": {
+          "cueId": "amb_sea_cave_echoing_tide",
+          "baseGainDb": -16.5,
+          "lowPassHz": 950,
+          "highPassHz": 40,
+          "spatialAnchorNote": "Damp saltpetre masonry drips and low seawall surf booming through cannon embrasures."
+        }
+      },
+      "environmentCurves": {
+        "day": {
+          "ambientGainOffsetDb": -0.5,
+          "fogLowPassHz": 3400,
+          "fogDensityFactor": 0.45,
+          "windGustModulationDepth": 0.14
+        },
+        "night": {
+          "ambientGainOffsetDb": 1.0,
+          "fogLowPassHz": 2800,
+          "fogDensityFactor": 0.8,
+          "windGustModulationDepth": 0.26
+        },
+        "storm_1907": null
+      },
+      "positionalFoghorns": [
+        {
+          "cueId": "foghorn_gg_south_tower",
+          "azimuthDeg": 140,
+          "elevationDeg": 35,
+          "distanceMeters": 250,
+          "attenuationGainDb": -12.5,
+          "fogLowPassCutoffHz": 780,
+          "echoDelayMs": 1470,
+          "puzzleAcousticRole": "Low-frequency 58.27 Hz Bb1 resonance vibrating the powder-magazine ventilation embrasure during Puzzle 10."
+        },
+        {
+          "cueId": "foghorn_gg_mid_span",
+          "azimuthDeg": 14,
+          "elevationDeg": 12,
+          "distanceMeters": 660,
+          "attenuationGainDb": -18.0,
+          "fogLowPassCutoffHz": 640,
+          "echoDelayMs": 1940,
+          "puzzleAcousticRole": "Muffled twin-blast timing cue audible during the Act II lock-in escape."
+        }
+      ],
+      "adaptiveMusic": {
+        "states": {
+          "exploration": "music_stem_04_fort_point_undertow",
+          "interrogation": "music_stem_04_fort_point_undertow",
+          "puzzle_closeup": "music_stem_07_snooping_in_the_dark",
+          "stealth_snooping": "music_stem_07_snooping_in_the_dark",
+          "climax": "music_stem_08_citadel_rising_tide"
+        },
+        "barSync": {
+          "quantizeTo": "bar",
+          "entryCrossfadeBars": 1,
+          "stateSwitchCrossfadeBeats": 5,
+          "closeupGainOffsetDb": -1.5,
+          "closeupLowPassHz": 11000
+        }
+      },
+      "reverbTransitions": {
+        "defaultReverbId": "fort_point_brick_casemate",
+        "wetLevel": 0.2,
+        "dryLevel": 0.92,
+        "portals": [
+          {
+            "targetZoneId": "zone_4a_fort_courtyard",
+            "targetReverbId": "fort_point_brick_casemate",
+            "crossfadeMs": 650,
+            "doorwayOcclusionLowPassHz": 2200
+          },
+          {
+            "targetZoneId": "zone_4c_barbette_roof",
+            "targetReverbId": "coastal_open_air_fog",
+            "crossfadeMs": 800,
+            "doorwayOcclusionLowPassHz": 2400
+          }
+        ]
+      }
+    },
+    {
+      "zoneId": "zone_4c_barbette_roof",
+      "zoneCode": "4C",
+      "landmarkId": "loc_4_fort_point",
+      "era": "2026",
+      "isOutdoor": true,
+      "ambientLayers": {
+        "primary": {
+          "cueId": "amb_fort_point_bridge_girders_surf",
+          "baseGainDb": -2.5,
+          "lowPassHz": 15000,
+          "highPassHz": 32,
+          "stereoWidth": 0.98
+        },
+        "secondary": {
+          "cueId": "amb_presidio_eucalyptus_wind_surf",
+          "baseGainDb": -13.0,
+          "lowPassHz": 3200,
+          "highPassHz": 85,
+          "spatialAnchorNote": "Swirling Golden Gate strait wind across the 10-inch Columbiad iron traverse rails."
+        }
+      },
+      "environmentCurves": {
+        "day": {
+          "ambientGainOffsetDb": 0.0,
+          "fogLowPassHz": 11500,
+          "fogDensityFactor": 0.65,
+          "windGustModulationDepth": 0.42
+        },
+        "night": {
+          "ambientGainOffsetDb": 2.0,
+          "fogLowPassHz": 5800,
+          "fogDensityFactor": 0.98,
+          "windGustModulationDepth": 0.58
+        },
+        "storm_1907": null
+      },
+      "positionalFoghorns": [
+        {
+          "cueId": "foghorn_gg_south_tower",
+          "azimuthDeg": 138,
+          "elevationDeg": 58,
+          "distanceMeters": 235,
+          "attenuationGainDb": -1.5,
+          "fogLowPassCutoffHz": 2400,
+          "echoDelayMs": 1380,
+          "puzzleAcousticRole": "Leg 1 Helmholtz resonator station in puzzle_08_foghorn_acoustic_rangefinder (58.27 Hz Bb1 2.0s boom, 1.38s south masonry echo)."
+        },
+        {
+          "cueId": "foghorn_gg_mid_span",
+          "azimuthDeg": 14,
+          "elevationDeg": 19,
+          "distanceMeters": 645,
+          "attenuationGainDb": -6.5,
+          "fogLowPassCutoffHz": 1750,
+          "echoDelayMs": 1895,
+          "puzzleAcousticRole": "Leg 2 Helmholtz resonator station in puzzle_08_foghorn_acoustic_rangefinder (77.78 Hz Eb2 double blast, 1.895s direct delay)."
+        },
+        {
+          "cueId": "foghorn_lime_point",
+          "azimuthDeg": 348,
+          "elevationDeg": 2,
+          "distanceMeters": 1480,
+          "attenuationGainDb": -13.0,
+          "fogLowPassCutoffHz": 1150,
+          "echoDelayMs": 4350,
+          "puzzleAcousticRole": "Leg 3 Helmholtz resonator station in puzzle_08_foghorn_acoustic_rangefinder (98.0 Hz G2 cross-channel blast fixing the 312 deg NW Columbiad azimuth)."
+        }
+      ],
+      "seagulls": {
+        "gainDb": -13,
+        "nightProbability": 0.1
+      },
+      "adaptiveMusic": {
+        "states": {
+          "exploration": "music_stem_04_fort_point_undertow",
+          "interrogation": "music_stem_04_fort_point_undertow",
+          "puzzle_closeup": "music_stem_04_fort_point_undertow",
+          "stealth_snooping": "music_stem_07_snooping_in_the_dark",
+          "climax": "music_stem_08_citadel_rising_tide"
+        },
+        "barSync": {
+          "quantizeTo": "bar",
+          "entryCrossfadeBars": 2,
+          "stateSwitchCrossfadeBeats": 5,
+          "closeupGainOffsetDb": -4.5,
+          "closeupLowPassHz": 10500
+        }
+      },
+      "reverbTransitions": {
+        "defaultReverbId": "coastal_open_air_fog",
+        "wetLevel": 0,
+        "dryLevel": 1,
+        "portals": [
+          {
+            "targetZoneId": "zone_4a_fort_courtyard",
+            "targetReverbId": "fort_point_brick_casemate",
+            "crossfadeMs": 850,
+            "doorwayOcclusionLowPassHz": 3600
+          },
+          {
+            "targetZoneId": "zone_4b_powder_magazine",
+            "targetReverbId": "fort_point_brick_casemate",
+            "crossfadeMs": 800,
+            "doorwayOcclusionLowPassHz": 2400
+          }
+        ]
+      }
+    },
+    {
+      "zoneId": "zone_4d_counterscarp_gallery",
+      "zoneCode": "4D",
+      "landmarkId": "loc_4_fort_point",
+      "era": "2026",
+      "isOutdoor": false,
+      "ambientLayers": {
+        "primary": {
+          "cueId": "amb_fort_point_bridge_girders_surf",
+          "baseGainDb": -8.0,
+          "lowPassHz": 2600,
+          "highPassHz": 35,
+          "stereoWidth": 0.48
+        },
+        "secondary": {
+          "cueId": "amb_sea_cave_echoing_tide",
+          "baseGainDb": -11.5,
+          "lowPassHz": 1650,
+          "highPassHz": 40,
+          "spatialAnchorNote": "Seawall drainage culverts gurgling directly behind the 1858 counterscarp brickwork."
+        }
+      },
+      "environmentCurves": {
+        "day": {
+          "ambientGainOffsetDb": 0.0,
+          "fogLowPassHz": 2600,
+          "fogDensityFactor": 0.5,
+          "windGustModulationDepth": 0.12
+        },
+        "night": {
+          "ambientGainOffsetDb": 1.2,
+          "fogLowPassHz": 2200,
+          "fogDensityFactor": 0.82,
+          "windGustModulationDepth": 0.22
+        },
+        "storm_1907": null
+      },
+      "positionalFoghorns": [
+        {
+          "cueId": "foghorn_gg_south_tower",
+          "azimuthDeg": 136,
+          "elevationDeg": 42,
+          "distanceMeters": 255,
+          "attenuationGainDb": -16.5,
+          "fogLowPassCutoffHz": 520,
+          "echoDelayMs": 1500,
+          "puzzleAcousticRole": "Sub-bass 58.27 Hz masonry hum felt through the granite ashlar counterscarp wall."
+        }
+      ],
+      "adaptiveMusic": {
+        "states": {
+          "exploration": "music_stem_04_fort_point_undertow",
+          "interrogation": "music_stem_04_fort_point_undertow",
+          "puzzle_closeup": "music_stem_07_snooping_in_the_dark",
+          "stealth_snooping": "music_stem_07_snooping_in_the_dark",
+          "climax": "music_stem_08_citadel_rising_tide"
+        },
+        "barSync": {
+          "quantizeTo": "bar",
+          "entryCrossfadeBars": 1,
+          "stateSwitchCrossfadeBeats": 5,
+          "closeupGainOffsetDb": -2.0,
+          "closeupLowPassHz": 10000
+        }
+      },
+      "reverbTransitions": {
+        "defaultReverbId": "fort_point_brick_casemate",
+        "wetLevel": 0.21,
+        "dryLevel": 0.92,
+        "portals": [
+          {
+            "targetZoneId": "zone_4a_fort_courtyard",
+            "targetReverbId": "fort_point_brick_casemate",
+            "crossfadeMs": 550,
+            "doorwayOcclusionLowPassHz": 1450
+          }
+        ]
+      }
+    },
+    {
+      "zoneId": "zone_5a1_lands_end_terrace",
+      "zoneCode": "5A-1",
+      "landmarkId": "loc_5a_cliff_ruins",
+      "era": "2026",
+      "isOutdoor": true,
+      "ambientLayers": {
+        "primary": {
+          "cueId": "amb_sutro_ruins_pacific_swells",
+          "baseGainDb": -3.0,
+          "lowPassHz": 15000,
+          "highPassHz": 38,
+          "stereoWidth": 0.96
+        },
+        "secondary": {
+          "cueId": "amb_presidio_eucalyptus_wind_surf",
+          "baseGainDb": -12.0,
+          "lowPassHz": 3800,
+          "highPassHz": 95,
+          "spatialAnchorNote": "Monterey cypress wind sweeping down the Lands End coastal trail."
+        }
+      },
+      "environmentCurves": {
+        "day": {
+          "ambientGainOffsetDb": 0.0,
+          "fogLowPassHz": 12500,
+          "fogDensityFactor": 0.52,
+          "windGustModulationDepth": 0.36
+        },
+        "night": {
+          "ambientGainOffsetDb": 1.8,
+          "fogLowPassHz": 6800,
+          "fogDensityFactor": 0.92,
+          "windGustModulationDepth": 0.54
+        },
+        "storm_1907": null
+      },
+      "positionalFoghorns": [
+        {
+          "cueId": "foghorn_gg_south_tower",
+          "azimuthDeg": 42,
+          "elevationDeg": 2,
+          "distanceMeters": 4650,
+          "attenuationGainDb": -22.0,
+          "fogLowPassCutoffHz": 540,
+          "echoDelayMs": 13665,
+          "puzzleAcousticRole": "Mournful northeast Golden Gate boom heard across Mile Rock and Lands End."
+        }
+      ],
+      "seagulls": {
+        "gainDb": -14,
+        "nightProbability": 0.12
+      },
+      "adaptiveMusic": {
+        "states": {
+          "exploration": "music_stem_04_fort_point_undertow",
+          "interrogation": "music_stem_04_fort_point_undertow",
+          "puzzle_closeup": "music_stem_04_fort_point_undertow",
+          "stealth_snooping": "music_stem_07_snooping_in_the_dark",
+          "climax": "music_stem_08_citadel_rising_tide"
+        },
+        "barSync": {
+          "quantizeTo": "bar",
+          "entryCrossfadeBars": 2,
+          "stateSwitchCrossfadeBeats": 5,
+          "closeupGainOffsetDb": -2.0,
+          "closeupLowPassHz": 13000
+        }
+      },
+      "reverbTransitions": {
+        "defaultReverbId": "coastal_open_air_fog",
+        "wetLevel": 0,
+        "dryLevel": 1,
+        "portals": [
+          {
+            "targetZoneId": "zone_5a2_sutro_baths_ruins",
+            "targetReverbId": "coastal_open_air_fog",
+            "crossfadeMs": 800,
+            "doorwayOcclusionLowPassHz": 8500
+          }
+        ]
+      }
+    },
+    {
+      "zoneId": "zone_5a2_sutro_baths_ruins",
+      "zoneCode": "5A-2",
+      "landmarkId": "loc_5a_cliff_ruins",
+      "era": "2026",
+      "isOutdoor": true,
+      "ambientLayers": {
+        "primary": {
+          "cueId": "amb_sutro_ruins_pacific_swells",
+          "baseGainDb": -2.5,
+          "lowPassHz": 14500,
+          "highPassHz": 34,
+          "stereoWidth": 0.94
+        },
+        "secondary": {
+          "cueId": "amb_sea_cave_echoing_tide",
+          "baseGainDb": -11.0,
+          "lowPassHz": 1800,
+          "highPassHz": 45,
+          "spatialAnchorNote": "Hollow wave suction booming from the partially submerged Point Lobos sea-cave portal."
+        }
+      },
+      "environmentCurves": {
+        "day": {
+          "ambientGainOffsetDb": 0.0,
+          "fogLowPassHz": 12000,
+          "fogDensityFactor": 0.55,
+          "windGustModulationDepth": 0.38
+        },
+        "night": {
+          "ambientGainOffsetDb": 2.0,
+          "fogLowPassHz": 6500,
+          "fogDensityFactor": 0.94,
+          "windGustModulationDepth": 0.56
+        },
+        "storm_1907": null
+      },
+      "positionalFoghorns": [],
+      "seagulls": {
+        "gainDb": -14,
+        "nightProbability": 0.12
+      },
+      "adaptiveMusic": {
+        "states": {
+          "exploration": "music_stem_04_fort_point_undertow",
+          "interrogation": "music_stem_04_fort_point_undertow",
+          "puzzle_closeup": "music_stem_04_fort_point_undertow",
+          "stealth_snooping": "music_stem_07_snooping_in_the_dark",
+          "climax": "music_stem_08_citadel_rising_tide"
+        },
+        "barSync": {
+          "quantizeTo": "bar",
+          "entryCrossfadeBars": 2,
+          "stateSwitchCrossfadeBeats": 5,
+          "closeupGainOffsetDb": -2.0,
+          "closeupLowPassHz": 12500
+        }
+      },
+      "reverbTransitions": {
+        "defaultReverbId": "coastal_open_air_fog",
+        "wetLevel": 0,
+        "dryLevel": 1,
+        "portals": [
+          {
+            "targetZoneId": "zone_5a1_lands_end_terrace",
+            "targetReverbId": "coastal_open_air_fog",
+            "crossfadeMs": 800,
+            "doorwayOcclusionLowPassHz": 8500
+          },
+          {
+            "targetZoneId": "zone_5a3_basalt_sea_cave",
+            "targetReverbId": "basalt_sea_cave_surf",
+            "crossfadeMs": 950,
+            "doorwayOcclusionLowPassHz": 1900
+          }
+        ]
+      }
+    },
+    {
+      "zoneId": "zone_5a3_basalt_sea_cave",
+      "zoneCode": "5A-3",
+      "landmarkId": "loc_5a_cliff_ruins",
+      "era": "2026",
+      "isOutdoor": false,
+      "ambientLayers": {
+        "primary": {
+          "cueId": "amb_sea_cave_echoing_tide",
+          "baseGainDb": -3.5,
+          "lowPassHz": 7200,
+          "highPassHz": 30,
+          "stereoWidth": 0.78
+        },
+        "secondary": {
+          "cueId": "amb_sutro_ruins_pacific_swells",
+          "baseGainDb": -13.5,
+          "lowPassHz": 1300,
+          "highPassHz": 40,
+          "spatialAnchorNote": "Outer Seal Rocks surf crashing outside the west rock-cut bore mouth."
+        }
+      },
+      "environmentCurves": {
+        "day": {
+          "ambientGainOffsetDb": 0.0,
+          "fogLowPassHz": 7200,
+          "fogDensityFactor": 0.65,
+          "windGustModulationDepth": 0.24
+        },
+        "night": {
+          "ambientGainOffsetDb": 1.5,
+          "fogLowPassHz": 5800,
+          "fogDensityFactor": 0.9,
+          "windGustModulationDepth": 0.36
+        },
+        "storm_1907": null
+      },
+      "positionalFoghorns": [],
+      "adaptiveMusic": {
+        "states": {
+          "exploration": "music_stem_04_fort_point_undertow",
+          "interrogation": "music_stem_04_fort_point_undertow",
+          "puzzle_closeup": "music_stem_05_1907_wax_cylinder_waltz",
+          "stealth_snooping": "music_stem_07_snooping_in_the_dark",
+          "climax": "music_stem_08_citadel_rising_tide"
+        },
+        "barSync": {
+          "quantizeTo": "bar",
+          "entryCrossfadeBars": 2,
+          "stateSwitchCrossfadeBeats": 4,
+          "closeupGainOffsetDb": -1.5,
+          "closeupLowPassHz": 11000
+        }
+      },
+      "reverbTransitions": {
+        "defaultReverbId": "basalt_sea_cave_surf",
+        "wetLevel": 0.22,
+        "dryLevel": 0.91,
+        "portals": [
+          {
+            "targetZoneId": "zone_5a2_sutro_baths_ruins",
+            "targetReverbId": "coastal_open_air_fog",
+            "crossfadeMs": 950,
+            "doorwayOcclusionLowPassHz": 1900
+          }
+        ]
+      }
+    },
+    {
+      "zoneId": "zone_5b1_1907_ocean_parlor",
+      "zoneCode": "5B-1",
+      "landmarkId": "loc_5b_1907_cliff_house",
+      "era": "1907",
+      "isOutdoor": false,
+      "ambientLayers": {
+        "primary": {
+          "cueId": "amb_1907_cliff_house_thunder_gaslight",
+          "baseGainDb": -3.5,
+          "lowPassHz": 13000,
+          "highPassHz": 42,
+          "stereoWidth": 0.85
+        },
+        "secondary": {
+          "cueId": "amb_1907_edison_dynamo_whine",
+          "baseGainDb": -16.0,
+          "lowPassHz": 1500,
+          "highPassHz": 60,
+          "spatialAnchorNote": "Sub-floor Edison DC dynamo vibration rising from the cliffside switchgear room."
+        }
+      },
+      "environmentCurves": {
+        "day": null,
+        "night": null,
+        "storm_1907": {
+          "ambientGainOffsetDb": 1.5,
+          "fogLowPassHz": 8800,
+          "lightningDuckTriggerDb": -3.0,
+          "stormSurgeModulationDepth": 0.48
+        }
+      },
+      "positionalFoghorns": [],
+      "adaptiveMusic": {
+        "states": {
+          "exploration": "music_stem_05_1907_wax_cylinder_waltz",
+          "interrogation": "music_stem_05_1907_wax_cylinder_waltz",
+          "puzzle_closeup": "music_stem_05_1907_wax_cylinder_waltz",
+          "stealth_snooping": "music_stem_05_1907_wax_cylinder_waltz",
+          "climax": "music_stem_05_1907_wax_cylinder_waltz"
+        },
+        "barSync": {
+          "quantizeTo": "bar",
+          "entryCrossfadeBars": 2,
+          "stateSwitchCrossfadeBeats": 3,
+          "closeupGainOffsetDb": -1.5,
+          "closeupLowPassHz": 9500
+        }
+      },
+      "reverbTransitions": {
+        "defaultReverbId": "cliff_house_1907_parlor",
+        "wetLevel": 0.11,
+        "dryLevel": 0.96,
+        "portals": [
+          {
+            "targetZoneId": "zone_5b2_1907_camera_obscura",
+            "targetReverbId": "turret_camera_obscura_1907",
+            "crossfadeMs": 700,
+            "doorwayOcclusionLowPassHz": 3100
+          },
+          {
+            "targetZoneId": "zone_5b3_1907_edison_dynamo",
+            "targetReverbId": "victorian_brick_cellar",
+            "crossfadeMs": 750,
+            "doorwayOcclusionLowPassHz": 2200
+          }
+        ]
+      }
+    },
+    {
+      "zoneId": "zone_5b2_1907_camera_obscura",
+      "zoneCode": "5B-2",
+      "landmarkId": "loc_5b_1907_cliff_house",
+      "era": "1907",
+      "isOutdoor": false,
+      "ambientLayers": {
+        "primary": {
+          "cueId": "amb_1907_cliff_house_thunder_gaslight",
+          "baseGainDb": -3.0,
+          "lowPassHz": 11500,
+          "highPassHz": 45,
+          "stereoWidth": 0.78
+        },
+        "secondary": {
+          "cueId": "amb_1907_edison_dynamo_whine",
+          "baseGainDb": -18.5,
+          "lowPassHz": 1100,
+          "highPassHz": 70,
+          "spatialAnchorNote": "Turret hoist shaft transmitting faint 115V DC motor hum from eight stories below."
+        }
+      },
+      "environmentCurves": {
+        "day": null,
+        "night": null,
+        "storm_1907": {
+          "ambientGainOffsetDb": 2.0,
+          "fogLowPassHz": 7800,
+          "lightningDuckTriggerDb": -3.5,
+          "stormSurgeModulationDepth": 0.56
+        }
+      },
+      "positionalFoghorns": [],
+      "adaptiveMusic": {
+        "states": {
+          "exploration": "music_stem_05_1907_wax_cylinder_waltz",
+          "interrogation": "music_stem_05_1907_wax_cylinder_waltz",
+          "puzzle_closeup": "music_stem_05_1907_wax_cylinder_waltz",
+          "stealth_snooping": "music_stem_05_1907_wax_cylinder_waltz",
+          "climax": "music_stem_05_1907_wax_cylinder_waltz"
+        },
+        "barSync": {
+          "quantizeTo": "bar",
+          "entryCrossfadeBars": 2,
+          "stateSwitchCrossfadeBeats": 3,
+          "closeupGainOffsetDb": -2.5,
+          "closeupLowPassHz": 9000
+        }
+      },
+      "reverbTransitions": {
+        "defaultReverbId": "turret_camera_obscura_1907",
+        "wetLevel": 0.12,
+        "dryLevel": 0.95,
+        "portals": [
+          {
+            "targetZoneId": "zone_5b1_1907_ocean_parlor",
+            "targetReverbId": "cliff_house_1907_parlor",
+            "crossfadeMs": 700,
+            "doorwayOcclusionLowPassHz": 3100
+          }
+        ]
+      }
+    },
+    {
+      "zoneId": "zone_5b3_1907_edison_dynamo",
+      "zoneCode": "5B-3",
+      "landmarkId": "loc_5b_1907_cliff_house",
+      "era": "1907",
+      "isOutdoor": false,
+      "ambientLayers": {
+        "primary": {
+          "cueId": "amb_1907_edison_dynamo_whine",
+          "baseGainDb": -3.0,
+          "lowPassHz": 12000,
+          "highPassHz": 36,
+          "stereoWidth": 0.74
+        },
+        "secondary": {
+          "cueId": "amb_1907_cliff_house_thunder_gaslight",
+          "baseGainDb": -13.0,
+          "lowPassHz": 1600,
+          "highPassHz": 45,
+          "spatialAnchorNote": "Storm waves pounding the cliffside foundation beneath the dynamo stone stairs."
+        }
+      },
+      "environmentCurves": {
+        "day": null,
+        "night": null,
+        "storm_1907": {
+          "ambientGainOffsetDb": 1.5,
+          "fogLowPassHz": 9200,
+          "lightningDuckTriggerDb": -2.5,
+          "stormSurgeModulationDepth": 0.44
+        }
+      },
+      "positionalFoghorns": [],
+      "adaptiveMusic": {
+        "states": {
+          "exploration": "music_stem_05_1907_wax_cylinder_waltz",
+          "interrogation": "music_stem_05_1907_wax_cylinder_waltz",
+          "puzzle_closeup": "music_stem_05_1907_wax_cylinder_waltz",
+          "stealth_snooping": "music_stem_05_1907_wax_cylinder_waltz",
+          "climax": "music_stem_05_1907_wax_cylinder_waltz"
+        },
+        "barSync": {
+          "quantizeTo": "bar",
+          "entryCrossfadeBars": 2,
+          "stateSwitchCrossfadeBeats": 3,
+          "closeupGainOffsetDb": -2.5,
+          "closeupLowPassHz": 9200
+        }
+      },
+      "reverbTransitions": {
+        "defaultReverbId": "victorian_brick_cellar",
+        "wetLevel": 0.14,
+        "dryLevel": 0.94,
+        "portals": [
+          {
+            "targetZoneId": "zone_5b1_1907_ocean_parlor",
+            "targetReverbId": "cliff_house_1907_parlor",
+            "crossfadeMs": 750,
+            "doorwayOcclusionLowPassHz": 2200
+          }
+        ]
+      }
+    },
+    {
+      "zoneId": "zone_6a_lagoon_pavilion",
+      "zoneCode": "6A",
+      "landmarkId": "loc_6_palace_fine_arts",
+      "era": "2026",
+      "isOutdoor": true,
+      "ambientLayers": {
+        "primary": {
+          "cueId": "amb_palace_lagoon_night_breeze",
+          "baseGainDb": -4.0,
+          "lowPassHz": 15000,
+          "highPassHz": 42,
+          "stereoWidth": 0.92
+        },
+        "secondary": {
+          "cueId": "amb_presidio_eucalyptus_wind_surf",
+          "baseGainDb": -15.5,
+          "lowPassHz": 2800,
+          "highPassHz": 90,
+          "spatialAnchorNote": "Marina green breeze rustling across Crissy Field toward the lagoon walkway."
+        }
+      },
+      "environmentCurves": {
+        "day": {
+          "ambientGainOffsetDb": -1.0,
+          "fogLowPassHz": 14500,
+          "fogDensityFactor": 0.3,
+          "windGustModulationDepth": 0.16
+        },
+        "night": {
+          "ambientGainOffsetDb": 1.0,
+          "fogLowPassHz": 8800,
+          "fogDensityFactor": 0.84,
+          "windGustModulationDepth": 0.32
+        },
+        "storm_1907": null
+      },
+      "positionalFoghorns": [
+        {
+          "cueId": "foghorn_gg_south_tower",
+          "azimuthDeg": 292,
+          "elevationDeg": 3,
+          "distanceMeters": 2450,
+          "attenuationGainDb": -17.5,
+          "fogLowPassCutoffHz": 820,
+          "echoDelayMs": 7200,
+          "puzzleAcousticRole": "West-northwest Golden Gate South Tower boom reflecting softly across the Palace lagoon."
+        },
+        {
+          "cueId": "foghorn_gg_mid_span",
+          "azimuthDeg": 304,
+          "elevationDeg": 3,
+          "distanceMeters": 2680,
+          "attenuationGainDb": -19.0,
+          "fogLowPassCutoffHz": 760,
+          "echoDelayMs": 7875,
+          "puzzleAcousticRole": "Distant twin-blast navigation horn behind the illuminated 1915 colonnade."
+        }
+      ],
+      "adaptiveMusic": {
+        "states": {
+          "exploration": "music_stem_06_cerebral_valley_pulse",
+          "interrogation": "music_stem_06_cerebral_valley_pulse",
+          "puzzle_closeup": "music_stem_06_cerebral_valley_pulse",
+          "stealth_snooping": "music_stem_07_snooping_in_the_dark",
+          "climax": "music_stem_08_citadel_rising_tide"
+        },
+        "barSync": {
+          "quantizeTo": "bar",
+          "entryCrossfadeBars": 2,
+          "stateSwitchCrossfadeBeats": 4,
+          "closeupGainOffsetDb": -2.0,
+          "closeupLowPassHz": 13500
+        }
+      },
+      "reverbTransitions": {
+        "defaultReverbId": "coastal_open_air_fog",
+        "wetLevel": 0,
+        "dryLevel": 1,
+        "portals": [
+          {
+            "targetZoneId": "zone_6b_whispering_rotunda",
+            "targetReverbId": "rotunda_whispering_dome",
+            "crossfadeMs": 1100,
+            "doorwayOcclusionLowPassHz": 7200
+          }
+        ]
+      }
+    },
+    {
+      "zoneId": "zone_6b_whispering_rotunda",
+      "zoneCode": "6B",
+      "landmarkId": "loc_6_palace_fine_arts",
+      "era": "2026",
+      "isOutdoor": true,
+      "ambientLayers": {
+        "primary": {
+          "cueId": "amb_palace_lagoon_night_breeze",
+          "baseGainDb": -4.5,
+          "lowPassHz": 15500,
+          "highPassHz": 40,
+          "stereoWidth": 0.98
+        },
+        "secondary": null
+      },
+      "environmentCurves": {
+        "day": {
+          "ambientGainOffsetDb": -1.0,
+          "fogLowPassHz": 15000,
+          "fogDensityFactor": 0.28,
+          "windGustModulationDepth": 0.14
+        },
+        "night": {
+          "ambientGainOffsetDb": 0.8,
+          "fogLowPassHz": 9400,
+          "fogDensityFactor": 0.82,
+          "windGustModulationDepth": 0.28
+        },
+        "storm_1907": null
+      },
+      "positionalFoghorns": [
+        {
+          "cueId": "foghorn_gg_mid_span",
+          "azimuthDeg": 302,
+          "elevationDeg": 4,
+          "distanceMeters": 2640,
+          "attenuationGainDb": -18.5,
+          "fogLowPassCutoffHz": 840,
+          "echoDelayMs": 7760,
+          "puzzleAcousticRole": "Faint Eb2 double blast focused faintly by the octagonal travertine dome arches."
+        }
+      ],
+      "adaptiveMusic": {
+        "states": {
+          "exploration": "music_stem_06_cerebral_valley_pulse",
+          "interrogation": "music_stem_06_cerebral_valley_pulse",
+          "puzzle_closeup": "music_stem_06_cerebral_valley_pulse",
+          "stealth_snooping": "music_stem_07_snooping_in_the_dark",
+          "climax": "music_stem_08_citadel_rising_tide"
+        },
+        "barSync": {
+          "quantizeTo": "bar",
+          "entryCrossfadeBars": 2,
+          "stateSwitchCrossfadeBeats": 4,
+          "closeupGainOffsetDb": -5.0,
+          "closeupLowPassHz": 11500
+        }
+      },
+      "reverbTransitions": {
+        "defaultReverbId": "rotunda_whispering_dome",
+        "wetLevel": 0.23,
+        "dryLevel": 0.91,
+        "portals": [
+          {
+            "targetZoneId": "zone_6a_lagoon_pavilion",
+            "targetReverbId": "coastal_open_air_fog",
+            "crossfadeMs": 1100,
+            "doorwayOcclusionLowPassHz": 7200
+          },
+          {
+            "targetZoneId": "zone_6c_sub_plinth_chamber",
+            "targetReverbId": "concrete_bunker_echo",
+            "crossfadeMs": 650,
+            "doorwayOcclusionLowPassHz": 1550
+          }
+        ]
+      }
+    },
+    {
+      "zoneId": "zone_6c_sub_plinth_chamber",
+      "zoneCode": "6C",
+      "landmarkId": "loc_6_palace_fine_arts",
+      "era": "2026",
+      "isOutdoor": false,
+      "ambientLayers": {
+        "primary": {
+          "cueId": "amb_palace_lagoon_night_breeze",
+          "baseGainDb": -9.5,
+          "lowPassHz": 2400,
+          "highPassHz": 38,
+          "stereoWidth": 0.52
+        },
+        "secondary": {
+          "cueId": "amb_victorian_cellar_hum",
+          "baseGainDb": -10.5,
+          "lowPassHz": 1800,
+          "highPassHz": 40,
+          "spatialAnchorNote": "Dormant 1915 Panama-Pacific illumination transformer core hum beneath the travertine urn plinth."
+        }
+      },
+      "environmentCurves": {
+        "day": {
+          "ambientGainOffsetDb": 0.0,
+          "fogLowPassHz": 2400,
+          "fogDensityFactor": 0.25,
+          "windGustModulationDepth": 0.06
+        },
+        "night": {
+          "ambientGainOffsetDb": 0.5,
+          "fogLowPassHz": 2100,
+          "fogDensityFactor": 0.5,
+          "windGustModulationDepth": 0.1
+        },
+        "storm_1907": null
+      },
+      "positionalFoghorns": [],
+      "adaptiveMusic": {
+        "states": {
+          "exploration": "music_stem_07_snooping_in_the_dark",
+          "interrogation": "music_stem_06_cerebral_valley_pulse",
+          "puzzle_closeup": "music_stem_07_snooping_in_the_dark",
+          "stealth_snooping": "music_stem_07_snooping_in_the_dark",
+          "climax": "music_stem_08_citadel_rising_tide"
+        },
+        "barSync": {
+          "quantizeTo": "half_bar",
+          "entryCrossfadeBars": 1,
+          "stateSwitchCrossfadeBeats": 2,
+          "closeupGainOffsetDb": -2.0,
+          "closeupLowPassHz": 11000
+        }
+      },
+      "reverbTransitions": {
+        "defaultReverbId": "concrete_bunker_echo",
+        "wetLevel": 0.17,
+        "dryLevel": 0.93,
+        "portals": [
+          {
+            "targetZoneId": "zone_6b_whispering_rotunda",
+            "targetReverbId": "rotunda_whispering_dome",
+            "crossfadeMs": 650,
+            "doorwayOcclusionLowPassHz": 1550
+          }
+        ]
+      }
+    },
+    {
+      "zoneId": "zone_7a_alcatraz_powerhouse",
+      "zoneCode": "7A",
+      "landmarkId": "loc_7_alcatraz",
+      "era": "2026",
+      "isOutdoor": false,
+      "ambientLayers": {
+        "primary": {
+          "cueId": "amb_alcatraz_midnight_fog_cistern",
+          "baseGainDb": -3.5,
+          "lowPassHz": 12000,
+          "highPassHz": 35,
+          "stereoWidth": 0.84
+        },
+        "secondary": {
+          "cueId": "amb_underground_sheave_machinery",
+          "baseGainDb": -13.0,
+          "lowPassHz": 1600,
+          "highPassHz": 42,
+          "spatialAnchorNote": "Auxiliary diesel manifold pressure groan and three-phase switchgear hum."
+        }
+      },
+      "environmentCurves": {
+        "day": null,
+        "night": {
+          "ambientGainOffsetDb": 1.5,
+          "fogLowPassHz": 6600,
+          "fogDensityFactor": 0.96,
+          "windGustModulationDepth": 0.46
+        },
+        "storm_1907": null
+      },
+      "positionalFoghorns": [
+        {
+          "cueId": "foghorn_alcatraz_north",
+          "azimuthDeg": 318,
+          "elevationDeg": 6,
+          "distanceMeters": 145,
+          "attenuationGainDb": -3.5,
+          "fogLowPassCutoffHz": 2600,
+          "echoDelayMs": 425,
+          "puzzleAcousticRole": "Close-range Alcatraz northwest A1 horn confirming safe service-dock arrival after Puzzle 24."
+        },
+        {
+          "cueId": "foghorn_gg_mid_span",
+          "azimuthDeg": 262,
+          "elevationDeg": 2,
+          "distanceMeters": 4650,
+          "attenuationGainDb": -21.5,
+          "fogLowPassCutoffHz": 580,
+          "echoDelayMs": 13665,
+          "puzzleAcousticRole": "Distant Golden Gate mid-span double blast westward across midnight bay currents."
+        },
+        {
+          "cueId": "foghorn_lime_point",
+          "azimuthDeg": 274,
+          "elevationDeg": 1,
+          "distanceMeters": 4420,
+          "attenuationGainDb": -22.5,
+          "fogLowPassCutoffHz": 540,
+          "echoDelayMs": 12990,
+          "puzzleAcousticRole": "Faint Marin headland G2 horn across Raccoon Strait."
+        }
+      ],
+      "adaptiveMusic": {
+        "states": {
+          "exploration": "music_stem_08_citadel_rising_tide",
+          "interrogation": "music_stem_08_citadel_rising_tide",
+          "puzzle_closeup": "music_stem_08_citadel_rising_tide",
+          "stealth_snooping": "music_stem_07_snooping_in_the_dark",
+          "climax": "music_stem_08_citadel_rising_tide"
+        },
+        "barSync": {
+          "quantizeTo": "bar",
+          "entryCrossfadeBars": 2,
+          "stateSwitchCrossfadeBeats": 6,
+          "closeupGainOffsetDb": -2.0,
+          "closeupLowPassHz": 12000
+        }
+      },
+      "reverbTransitions": {
+        "defaultReverbId": "underground_cable_vault",
+        "wetLevel": 0.18,
+        "dryLevel": 0.93,
+        "portals": [
+          {
+            "targetZoneId": "zone_7b_cellhouse_broadway",
+            "targetReverbId": "alcatraz_steel_cellhouse",
+            "crossfadeMs": 900,
+            "doorwayOcclusionLowPassHz": 2500
+          }
+        ]
+      }
+    },
+    {
+      "zoneId": "zone_7b_cellhouse_broadway",
+      "zoneCode": "7B",
+      "landmarkId": "loc_7_alcatraz",
+      "era": "2026",
+      "isOutdoor": false,
+      "ambientLayers": {
+        "primary": {
+          "cueId": "amb_alcatraz_midnight_fog_cistern",
+          "baseGainDb": -4.0,
+          "lowPassHz": 11500,
+          "highPassHz": 38,
+          "stereoWidth": 0.9
+        },
+        "secondary": {
+          "cueId": "amb_sea_cave_echoing_tide",
+          "baseGainDb": -15.0,
+          "lowPassHz": 1100,
+          "highPassHz": 35,
+          "spatialAnchorNote": "Creeping tidal cistern resonance rising through the central Broadway iron floor hatch."
+        }
+      },
+      "environmentCurves": {
+        "day": null,
+        "night": {
+          "ambientGainOffsetDb": 1.2,
+          "fogLowPassHz": 7400,
+          "fogDensityFactor": 0.9,
+          "windGustModulationDepth": 0.34
+        },
+        "storm_1907": null
+      },
+      "positionalFoghorns": [
+        {
+          "cueId": "foghorn_alcatraz_north",
+          "azimuthDeg": 325,
+          "elevationDeg": -4,
+          "distanceMeters": 240,
+          "attenuationGainDb": -14.5,
+          "fogLowPassCutoffHz": 680,
+          "echoDelayMs": 705,
+          "puzzleAcousticRole": "Low 55.0 Hz A1 island horn vibrating the cellhouse skylights every 12 seconds."
+        }
+      ],
+      "adaptiveMusic": {
+        "states": {
+          "exploration": "music_stem_08_citadel_rising_tide",
+          "interrogation": "music_stem_08_citadel_rising_tide",
+          "puzzle_closeup": "music_stem_08_citadel_rising_tide",
+          "stealth_snooping": "music_stem_07_snooping_in_the_dark",
+          "climax": "music_stem_08_citadel_rising_tide"
+        },
+        "barSync": {
+          "quantizeTo": "bar",
+          "entryCrossfadeBars": 2,
+          "stateSwitchCrossfadeBeats": 6,
+          "closeupGainOffsetDb": -2.0,
+          "closeupLowPassHz": 12000
+        }
+      },
+      "reverbTransitions": {
+        "defaultReverbId": "alcatraz_steel_cellhouse",
+        "wetLevel": 0.21,
+        "dryLevel": 0.92,
+        "portals": [
+          {
+            "targetZoneId": "zone_7a_alcatraz_powerhouse",
+            "targetReverbId": "underground_cable_vault",
+            "crossfadeMs": 900,
+            "doorwayOcclusionLowPassHz": 2500
+          },
+          {
+            "targetZoneId": "zone_7c_brick_citadel_vault",
+            "targetReverbId": "citadel_flooded_masonry",
+            "crossfadeMs": 850,
+            "doorwayOcclusionLowPassHz": 1600
+          }
+        ]
+      }
+    },
+    {
+      "zoneId": "zone_7c_brick_citadel_vault",
+      "zoneCode": "7C",
+      "landmarkId": "loc_7_alcatraz",
+      "era": "2026",
+      "isOutdoor": false,
+      "ambientLayers": {
+        "primary": {
+          "cueId": "amb_alcatraz_midnight_fog_cistern",
+          "baseGainDb": -3.0,
+          "lowPassHz": 8400,
+          "highPassHz": 30,
+          "stereoWidth": 0.82
+        },
+        "secondary": {
+          "cueId": "amb_sea_cave_echoing_tide",
+          "baseGainDb": -9.5,
+          "lowPassHz": 1750,
+          "highPassHz": 34,
+          "spatialAnchorNote": "Rising San Francisco Bay tidewater creeping into the 1859 brick Citadel dry-moat during Puzzle 13."
+        }
+      },
+      "environmentCurves": {
+        "day": null,
+        "night": {
+          "ambientGainOffsetDb": 2.0,
+          "fogLowPassHz": 5600,
+          "fogDensityFactor": 0.95,
+          "windGustModulationDepth": 0.3
+        },
+        "storm_1907": null
+      },
+      "positionalFoghorns": [
+        {
+          "cueId": "foghorn_alcatraz_north",
+          "azimuthDeg": 325,
+          "elevationDeg": 18,
+          "distanceMeters": 260,
+          "attenuationGainDb": -21.0,
+          "fogLowPassCutoffHz": 390,
+          "echoDelayMs": 765,
+          "puzzleAcousticRole": "Subterranean 55.0 Hz A1 masonry pulse pacing the rising-tide urgency in puzzle_13_assay_balance_triad_vault."
+        }
+      ],
+      "adaptiveMusic": {
+        "states": {
+          "exploration": "music_stem_08_citadel_rising_tide",
+          "interrogation": "music_stem_08_citadel_rising_tide",
+          "puzzle_closeup": "music_stem_08_citadel_rising_tide",
+          "stealth_snooping": "music_stem_07_snooping_in_the_dark",
+          "climax": "music_stem_08_citadel_rising_tide"
+        },
+        "barSync": {
+          "quantizeTo": "bar",
+          "entryCrossfadeBars": 1,
+          "stateSwitchCrossfadeBeats": 6,
+          "closeupGainOffsetDb": -1.5,
+          "closeupLowPassHz": 11500
+        }
+      },
+      "reverbTransitions": {
+        "defaultReverbId": "citadel_flooded_masonry",
+        "wetLevel": 0.23,
+        "dryLevel": 0.91,
+        "portals": [
+          {
+            "targetZoneId": "zone_7b_cellhouse_broadway",
+            "targetReverbId": "alcatraz_steel_cellhouse",
+            "crossfadeMs": 850,
+            "doorwayOcclusionLowPassHz": 1600
+          }
+        ]
+      }
+    }
+  ]
+}

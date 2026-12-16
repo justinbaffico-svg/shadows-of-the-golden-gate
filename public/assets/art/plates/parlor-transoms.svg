@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="496" viewBox="0 0 760 248">
+  <defs>
+    <linearGradient id="glass" x2="0" y2="1">
+      <stop stop-color="#829a9f" stop-opacity=".78"/>
+      <stop offset=".48" stop-color="#c5d4c4" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#e5cfa6" stop-opacity=".72"/>
+    </linearGradient>
+    <pattern id="quarries" x="16" y="4" width="36" height="48" patternUnits="userSpaceOnUse">
+      <path d="M18 0 36 24 18 48 0 24Z" fill="#f0e0b9" fill-opacity=".3"/>
+      <path d="M0 0 36 48M36 0 0 48" fill="none" stroke="#444540" stroke-width="1.8"/>
+    </pattern>
+    <g id="jewel" stroke="#353634" stroke-width="4" stroke-linejoin="round">
+      <path d="M0-75 57 0 0 75-57 0Z" fill="#c7744e"/>
+      <path d="M0-55 41 0 0 55-41 0Z" fill="#eab45e"/>
+      <path d="M0-38Q5-11 30 0 5 11 0 38-5 11-30 0-5-11 0-38Z" fill="#49807b"/>
+      <circle r="11" fill="#f5d582"/>
+    </g>
+    <path id="panes" d="M0 0h512v248H0zM520 0h240v248H520z"/>
+    <g id="border" stroke="#34372e" stroke-width="3">
+      <path d="M0 0h512v17H0zM520 0h240v17H520z" fill="#52766c"/>
+      <path d="M0 17h512v6H0zM520 17h240v6H520z" fill="#d5aa63"/>
+    </g>
+  </defs>
+  <use href="#panes" fill="url(#glass)"/>
+  <use href="#panes" fill="url(#quarries)"/>
+  <use href="#border"/>
+  <use href="#border" transform="translate(0 248) scale(1 -1)"/>
+  <use href="#jewel" transform="translate(256 124)"/>
+  <use href="#jewel" transform="translate(640 124) scale(.58)"/>
+</svg>

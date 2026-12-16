@@ -1,0 +1,113 @@
+{
+  "lineId": "bark_act3_1907_cliff_011",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "bf504b4eb469106f0f1167758c0fae1d8bf127d8c3d5ea7fb93bbc7bc62bbcb2",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "93220d0a527013186c3ad503ae56a21ddf2bfcebb55cf23b4a6355a186772b26",
+    "listCostUsd": 0.0011225,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:05:39.635Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Spinning",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 531,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 841,
+      "word": "flyball",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "governor—every",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "ocean",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "gust",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "boiler",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "stack",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "nudges",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "RPM",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4499,
+      "word": "unless",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4871,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "field",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5367,
+      "word": "rheostat",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5863,
+      "word": "compensates.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6585,
+      "mouthShape": "REST"
+    }
+  ]
+}

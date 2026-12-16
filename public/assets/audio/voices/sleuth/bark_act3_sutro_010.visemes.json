@@ -1,0 +1,123 @@
+{
+  "lineId": "bark_act3_sutro_010",
+  "speakerId": "sleuth",
+  "ttsContentHash": "38a1f62e162263b82e1fef1f44028a813c41db27473ead259a8ac60ab98869c2",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "581c369e76af1deee0be552408e76bc3abc090fa4f1254f8b29d0b9cc8dbd628",
+    "listCostUsd": 0.00159975,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-11-16T07:06:24.515Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hmm...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 225,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 478,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 605,
+      "word": "that.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 858,
+      "word": "Chiseled",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1364,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1870,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2123,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2313,
+      "word": "black",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2629,
+      "word": "basalt:",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3009,
+      "word": "'SUTRO",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3389,
+      "word": "TUNNEL",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3769,
+      "word": "DATUM",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4085,
+      "word": "1896",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4338,
+      "word": "—",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4465,
+      "word": "A.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4592,
+      "word": "Vance,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4908,
+      "word": "ELEC.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5161,
+      "word": "ENG.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5351,
+      "word": "1907.'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5707,
+      "mouthShape": "REST"
+    }
+  ]
+}

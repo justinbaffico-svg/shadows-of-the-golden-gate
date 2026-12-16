@@ -1,0 +1,173 @@
+{
+  "lineId": "act2_vault_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "b4fbb0ae18b603efc8ce899d0a5f887b3cb0d3250852a8aa41109bc47b96fb4e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "fdd56445ff110c37897229ed74b0333de00453f4a64e17046dd731eaf6bdb557",
+    "listCostUsd": 0.002205,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T06:59:31.869Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Wire",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 286,
+      "word": "tags",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 537,
+      "word": "#402-DC",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 850,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1038,
+      "word": "#118-GND...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1414,
+      "word": "If",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1539,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1664,
+      "word": "drop",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1915,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2103,
+      "word": "auxiliary",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2667,
+      "word": "feeder",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3043,
+      "word": "load",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3294,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3419,
+      "word": "zero",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3670,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4046,
+      "word": "opening",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4484,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4672,
+      "word": "main",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4923,
+      "word": "knife",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5236,
+      "word": "disconnect,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5862,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5987,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6175,
+      "word": "re-tension",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6739,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6927,
+      "word": "haulage",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7365,
+      "word": "rope",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7616,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7741,
+      "word": "14,500",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8054,
+      "word": "pounds",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8430,
+      "word": "safely.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8846,
+      "mouthShape": "REST"
+    }
+  ]
+}

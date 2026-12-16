@@ -1,0 +1,298 @@
+{
+  "lineId": "act1_julian_034",
+  "speakerId": "suspect_victorian",
+  "ttsContentHash": "621c0148cec980547e773f30f429be1586f731fb4bc6f6d5c603db42b6dd2299",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ed88f5c81b77398cb965397f6f08737535f82b7a7b45e9849d9ebc650b6ec7fa",
+    "listCostUsd": 0.0048525,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T06:42:16.191Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 163,
+      "word": "swear",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 483,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 611,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 931,
+      "word": "mortise",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1378,
+      "word": "joint",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1698,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1826,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2018,
+      "word": "Francisco,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2593,
+      "word": "Nancy,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2913,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3041,
+      "word": "never",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3361,
+      "word": "cut",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3553,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3873,
+      "word": "midnight",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4384,
+      "word": "fuses",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4704,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4896,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5024,
+      "word": "wouldn't",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5535,
+      "word": "know",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5791,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5919,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6239,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6431,
+      "word": "Wig-Wag",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6815,
+      "word": "sight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7135,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7391,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7519,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7839,
+      "word": "doorknob!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8350,
+      "word": "Whoever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8797,
+      "word": "slipped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9244,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9372,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9500,
+      "word": "midnight",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10011,
+      "word": "got",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10203,
+      "word": "lucky",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10523,
+      "word": "because",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10970,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11098,
+      "word": "left",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11354,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11546,
+      "word": "tradesman's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12249,
+      "word": "latch",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12569,
+      "word": "sensor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12953,
+      "word": "dead—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13400,
+      "word": "I've",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13656,
+      "word": "been",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13912,
+      "word": "sick",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14168,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14296,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14424,
+      "word": "stomach",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14871,
+      "word": "ever",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15127,
+      "word": "since",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15447,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15894,
+      "word": "got",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16086,
+      "word": "hurt.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16382,
+      "mouthShape": "REST"
+    }
+  ]
+}

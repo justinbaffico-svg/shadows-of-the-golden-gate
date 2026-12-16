@@ -1,0 +1,208 @@
+{
+  "lineId": "phone_nate_009",
+  "speakerId": "partner",
+  "ttsContentHash": "b23fdf95cc4c248143811d24ae4835e4fe4b19ae596ce8c1803f622e85e12a42",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "232b694d1b45829b13f17b117719224f45daa468e36f8d2441a15ffe896193fe",
+    "listCostUsd": 0.0019595,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:12:39.543Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Crank",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 342,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 526,
+      "word": "traverse",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1017,
+      "word": "carriage",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1508,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1754,
+      "word": "312",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1938,
+      "word": "degrees",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2368,
+      "word": "Northwest,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2920,
+      "word": "then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3166,
+      "word": "stack",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3473,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3657,
+      "word": "5-degree",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4087,
+      "word": "oak",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4271,
+      "word": "quoin",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4578,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4762,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4946,
+      "word": "2.5-degree",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5437,
+      "word": "oak",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5621,
+      "word": "quoin",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5928,
+      "word": "together",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6419,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6726,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6910,
+      "word": "cannon",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7278,
+      "word": "breech",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7646,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7830,
+      "word": "+7.5",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7953,
+      "word": "degrees—look",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8628,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9058,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9242,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9549,
+      "word": "bore-sight",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10101,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10224,
+      "word": "spot",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10470,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10654,
+      "word": "movable",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11084,
+      "word": "granite",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11514,
+      "word": "keystone!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12045,
+      "mouthShape": "REST"
+    }
+  ]
+}

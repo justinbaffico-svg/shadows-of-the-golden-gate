@@ -1,0 +1,313 @@
+{
+  "lineId": "act2_otis_019",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "a8e202e4954ea8b71a52eab7e074e8782b06333b5b504f58a2602577f4091311",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "3a7036d882748a216145241ef9ddabae0e78fb4d237f11147de554787c86cfc3",
+    "listCostUsd": 0.0056825,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T18:18:57.751Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Oh,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 159,
+      "word": "they",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 407,
+      "word": "see",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 593,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "alright!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "Those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "spinning",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "hockey-puck",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "domes",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "top",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "Autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5243,
+      "word": "roof",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5491,
+      "word": "shoot",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "invisible",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6359,
+      "word": "infrared",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "laser",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7165,
+      "word": "beams",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7475,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7785,
+      "word": "hundred",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8219,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8405,
+      "word": "sixty",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8715,
+      "word": "degrees—even",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9397,
+      "word": "when",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9645,
+      "word": "pea-soup",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10079,
+      "word": "mist",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10327,
+      "word": "blinds",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10699,
+      "word": "regular",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11133,
+      "word": "street",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11505,
+      "word": "cameras.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11939,
+      "word": "Annoying",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12435,
+      "word": "as",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12559,
+      "word": "heck",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12807,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 12931,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13117,
+      "word": "rails,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 13427,
+      "word": "though",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13799,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13923,
+      "word": "reckon",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 14295,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14419,
+      "word": "lawyer",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 14791,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 15039,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15163,
+      "word": "subpoena",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15659,
+      "word": "could",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15969,
+      "word": "pull",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 16217,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16341,
+      "word": "mighty",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 16713,
+      "word": "interesting",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 17395,
+      "word": "3D",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 17519,
+      "word": "replay",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 17891,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 18077,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 18201,
+      "word": "'em.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 18427,
+      "mouthShape": "REST"
+    }
+  ]
+}

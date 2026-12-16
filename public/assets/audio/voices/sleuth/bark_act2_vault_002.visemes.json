@@ -1,0 +1,168 @@
+{
+  "lineId": "bark_act2_vault_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "b1f0d64d39bc8eda9e5450d343430debbcf87ef05685ddf3460dc85256df0e56",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "69ec6be80e2aa92675fbbf88280a8a9e1b03878c37af29acb598e3f4a5da12d6",
+    "listCostUsd": 0.0012785,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:06:19.161Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Danger:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 396,
+      "word": "600",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 577,
+      "word": "Volts",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 878,
+      "word": "DC",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 998,
+      "word": "Traction",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1480,
+      "word": "Bus.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1661,
+      "word": "Pulling",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2082,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2323,
+      "word": "main",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2564,
+      "word": "copper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2925,
+      "word": "knife",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3226,
+      "word": "switch",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3587,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3948,
+      "word": "tripping",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4430,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4611,
+      "word": "auxiliary",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5153,
+      "word": "feeder",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5514,
+      "word": "relays",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5875,
+      "word": "would",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6176,
+      "word": "draw",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6417,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6537,
+      "word": "electric",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7019,
+      "word": "arc",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7200,
+      "word": "bright",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7561,
+      "word": "enough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7922,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8042,
+      "word": "weld",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8283,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8403,
+      "word": "wrench!",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8804,
+      "mouthShape": "REST"
+    }
+  ]
+}

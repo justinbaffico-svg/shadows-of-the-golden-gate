@@ -1,0 +1,68 @@
+{
+  "lineId": "phone_brothers_002",
+  "speakerId": "brother_b",
+  "ttsContentHash": "2e621934dc5009d94b49c8b051b261283ac8a421b22cd605dd8b5be25d57fdca",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5c6bef136e1ab8f13f92964f29f1f92cf282c7b3b4243e8dce8eb957e6221c90",
+    "listCostUsd": 0.00049825,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:06:56.117Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Plus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 271,
+      "word": "everything",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 861,
+      "word": "looks",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1156,
+      "word": "cooler",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1510,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1628,
+      "word": "midnight",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2100,
+      "word": "fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2277,
+      "word": "anyway—just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2867,
+      "word": "saying!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3261,
+      "mouthShape": "REST"
+    }
+  ]
+}

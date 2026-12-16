@@ -1,0 +1,143 @@
+{
+  "lineId": "act2_dante_008",
+  "speakerId": "sleuth",
+  "ttsContentHash": "3ee3407fa84dde3f51a6c46d63369e35df296a809331fd08b6f6b43ec3d4f08d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "3a015b35783808bed2709ad781696e24c350309d69698c9d75af3149079f570e",
+    "listCostUsd": 0.00097925,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T06:58:07.601Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Word",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 281,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 404,
+      "word": "Alamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 711,
+      "word": "Square",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1079,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1202,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1386,
+      "word": "were",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1632,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1755,
+      "word": "Eleanor's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2307,
+      "word": "porch",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2614,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2921,
+      "word": "days",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3167,
+      "word": "ago",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3351,
+      "word": "arguing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3781,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4027,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4150,
+      "word": "old",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4334,
+      "word": "harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4702,
+      "word": "chart.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5009,
+      "word": "What",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5255,
+      "word": "were",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5501,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5685,
+      "word": "looking",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6115,
+      "word": "for?",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6339,
+      "mouthShape": "REST"
+    }
+  ]
+}

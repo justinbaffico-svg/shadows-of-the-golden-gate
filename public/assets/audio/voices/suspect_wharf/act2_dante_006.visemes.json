@@ -1,0 +1,103 @@
+{
+  "lineId": "act2_dante_006",
+  "speakerId": "suspect_wharf",
+  "ttsContentHash": "86af2748d2d4f5d0eb81890b5fb9c52b04b58d325885e1b6e3f120c5fa37acf6",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f268e7f064106e249cdf9f8a58c91d2b0861affa2e8f694cd64689c6ad22f806",
+    "listCostUsd": 0.000771,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T06:58:06.805Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "What",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 286,
+      "word": "else",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 537,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 662,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 787,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1038,
+      "word": "manifest,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1539,
+      "word": "detective?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2103,
+      "word": "Tide's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2479,
+      "word": "turning",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2917,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "these",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3418,
+      "word": "mooring",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3856,
+      "word": "lines",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4169,
+      "word": "don't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4482,
+      "word": "coil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4733,
+      "word": "themselves.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5399,
+      "mouthShape": "REST"
+    }
+  ]
+}

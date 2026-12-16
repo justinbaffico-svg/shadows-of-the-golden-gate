@@ -1,0 +1,123 @@
+{
+  "lineId": "bark_act3_sutro_018",
+  "speakerId": "sleuth",
+  "ttsContentHash": "43ea3606346640ab0d781a8636ebe53fc2a64ed7edc6a62d5a2e20d9108e8fb6",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "926d10fd1796f5d7b0f0509cf6d44a57c706a7dfbb0a2691e84183ec41af5caa",
+    "listCostUsd": 0.00124575,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-11-16T07:06:28.476Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Signed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 403,
+      "word": "SHA-256",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 771,
+      "word": "fleet",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1078,
+      "word": "telemetry",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1630,
+      "word": "doesn't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2060,
+      "word": "lie:",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2244,
+      "word": "planted",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2674,
+      "word": "Castellano",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3288,
+      "word": "cufflink",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3779,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3902,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4086,
+      "word": "curb,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4332,
+      "word": "federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4762,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5253,
+      "word": "roof",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5499,
+      "word": "rack",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5745,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5868,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6052,
+      "word": "getaway",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6482,
+      "word": "SUV.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6706,
+      "mouthShape": "REST"
+    }
+  ]
+}

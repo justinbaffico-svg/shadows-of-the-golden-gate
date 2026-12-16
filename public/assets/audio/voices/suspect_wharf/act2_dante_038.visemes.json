@@ -1,0 +1,223 @@
+{
+  "lineId": "act2_dante_038",
+  "speakerId": "suspect_wharf",
+  "ttsContentHash": "d7978d038485c70821258aa01a69db9aa30d7dcfb5aef6c66b6cf054e976941b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "167e70814e89e54f023844913971d50e9e25eb0639f32074214225626c8501db",
+    "listCostUsd": 0.001556,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T06:58:28.703Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 225,
+      "word": "if",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 352,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 668,
+      "word": "coordinates",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1364,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1744,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1934,
+      "word": "ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2187,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2377,
+      "word": "sending",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2820,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3010,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3200,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3327,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3643,
+      "word": "Lobos",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3959,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4149,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4339,
+      "word": "Sutro",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4655,
+      "word": "Baths",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4971,
+      "word": "ruins,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5287,
+      "word": "watch",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5603,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5793,
+      "word": "Pacific",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6236,
+      "word": "surge.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6552,
+      "word": "Once",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6805,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6995,
+      "word": "ebb",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7185,
+      "word": "tide",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7438,
+      "word": "turns",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7754,
+      "word": "past",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8007,
+      "word": "Seal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8260,
+      "word": "Rocks,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8576,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8829,
+      "word": "headland",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9335,
+      "word": "sea-cave",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9778,
+      "word": "fills",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10094,
+      "word": "faster",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10474,
+      "word": "than",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10727,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10854,
+      "word": "leaky",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11170,
+      "word": "bilge.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11526,
+      "mouthShape": "REST"
+    }
+  ]
+}

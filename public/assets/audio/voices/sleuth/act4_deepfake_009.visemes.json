@@ -1,0 +1,128 @@
+{
+  "lineId": "act4_deepfake_009",
+  "speakerId": "sleuth",
+  "ttsContentHash": "f86ed9c113977f0db6e4ad192c268dc842d6977cc33cc5fb207ddafd93d10516",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "50cda007e59e9ce43a096754e5882c1d6776daa3bdc4c236c8ae5ad980041ed9",
+    "listCostUsd": 0.00122725,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:02:50.493Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 223,
+      "word": "suspects,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 724,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 912,
+      "word": "pipeline:",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1413,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1914,
+      "word": "access",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2290,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2478,
+      "word": "Marina",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2854,
+      "word": "AI.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2979,
+      "word": "Next",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3230,
+      "word": "stop—Mira",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3731,
+      "word": "Bellamy's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4295,
+      "word": "night",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4608,
+      "word": "keynote",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5046,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5359,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5547,
+      "word": "Palace",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5923,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6048,
+      "word": "Fine",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6299,
+      "word": "Arts",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6550,
+      "word": "dome.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6841,
+      "mouthShape": "REST"
+    }
+  ]
+}

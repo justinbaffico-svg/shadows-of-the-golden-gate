@@ -1,0 +1,183 @@
+{
+  "lineId": "phone_cousins_late_106",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "b1010c6e7c3e37b708b9729e320ce96bba7f6e5e6d87df4a958acad364792b8f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c13ade64adccfd2978b4830a7434b3528f32e177311b0ad38955cddc253832b9",
+    "listCostUsd": 0.0030095,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T17:56:55.824Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Nancy,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 336,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 577,
+      "word": "dad's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 878,
+      "word": "subpoena",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1360,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1541,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2023,
+      "word": "Autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2625,
+      "word": "came",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2866,
+      "word": "through!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3287,
+      "word": "Remember",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3769,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4010,
+      "word": "white",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4311,
+      "word": "driverless",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4913,
+      "word": "EV",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5033,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5274,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5455,
+      "word": "spinning",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5937,
+      "word": "roof",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6178,
+      "word": "dome",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6419,
+      "word": "doing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6720,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6840,
+      "word": "three-point",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7442,
+      "word": "turn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7683,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7803,
+      "word": "Steiner",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8224,
+      "word": "Street",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8585,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8766,
+      "word": "night",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9067,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9609,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9910,
+      "word": "lost",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10151,
+      "word": "power?",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10492,
+      "mouthShape": "REST"
+    }
+  ]
+}

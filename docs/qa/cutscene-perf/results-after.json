@@ -1,0 +1,1001 @@
+{
+  "label": "after",
+  "preset": "laptop",
+  "walk": false,
+  "date": "2026-11-17T22:18:22.930Z",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36",
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+  "segments": {
+    "shot:house-gate": {
+      "seconds": 2.42,
+      "frames": 146,
+      "fps": 60.4,
+      "frameMs": {
+        "mean": 16.67,
+        "p95": 16.7,
+        "max": 16.8,
+        "over25": 0
+      },
+      "camera": "static",
+      "reactCommitsPerSec": 21.9,
+      "commitsByRenderer": {
+        "1": 21.1,
+        "2": 0.8
+      },
+      "longTasks": {
+        "count": 0,
+        "totalMs": 0,
+        "max": 0
+      },
+      "longAnimationFrames": {
+        "count": 0,
+        "totalBlockingMs": 0,
+        "topScripts": []
+      },
+      "drawCalls": {
+        "median": 1,
+        "max": 1
+      },
+      "triangles": 1,
+      "programs": {
+        "first": 32,
+        "last": 32
+      },
+      "geometries": {
+        "first": 81,
+        "last": 82
+      },
+      "textures": {
+        "first": 97,
+        "last": 97
+      },
+      "tierChanges": [],
+      "heapGrowthMBPerSec": 3.83
+    },
+    "shot:parlor-threshold": {
+      "seconds": 7.05,
+      "frames": 424,
+      "fps": 60.1,
+      "frameMs": {
+        "mean": 16.67,
+        "p95": 16.7,
+        "max": 16.8,
+        "over25": 0
+      },
+      "camera": {
+        "medianSpeed": 0.0237,
+        "stallFrames": 42,
+        "jumpFrames": 0,
+        "speedCv": 0.427,
+        "movingFrames": 421
+      },
+      "reactCommitsPerSec": 0.7,
+      "commitsByRenderer": {
+        "1": 0.4,
+        "2": 0.3
+      },
+      "longTasks": {
+        "count": 0,
+        "totalMs": 0,
+        "max": 0
+      },
+      "longAnimationFrames": {
+        "count": 0,
+        "totalBlockingMs": 0,
+        "topScripts": []
+      },
+      "drawCalls": {
+        "median": 125,
+        "max": 126
+      },
+      "triangles": 183784,
+      "programs": {
+        "first": 32,
+        "last": 32
+      },
+      "geometries": {
+        "first": 82,
+        "last": 82
+      },
+      "textures": {
+        "first": 97,
+        "last": 97
+      },
+      "tierChanges": [],
+      "heapGrowthMBPerSec": 6.56
+    },
+    "shot:smashed-case": {
+      "seconds": 7.18,
+      "frames": 432,
+      "fps": 60.1,
+      "frameMs": {
+        "mean": 16.67,
+        "p95": 16.8,
+        "max": 16.8,
+        "over25": 0
+      },
+      "camera": {
+        "medianSpeed": 0.0629,
+        "stallFrames": 49,
+        "jumpFrames": 0,
+        "speedCv": 0.425,
+        "movingFrames": 420
+      },
+      "reactCommitsPerSec": 0.7,
+      "commitsByRenderer": {
+        "1": 0.4,
+        "2": 0.3
+      },
+      "longTasks": {
+        "count": 0,
+        "totalMs": 0,
+        "max": 0
+      },
+      "longAnimationFrames": {
+        "count": 0,
+        "totalBlockingMs": 0,
+        "topScripts": []
+      },
+      "drawCalls": {
+        "median": 110,
+        "max": 110
+      },
+      "triangles": 181680,
+      "programs": {
+        "first": 32,
+        "last": 32
+      },
+      "geometries": {
+        "first": 82,
+        "last": 82
+      },
+      "textures": {
+        "first": 97,
+        "last": 97
+      },
+      "tierChanges": [],
+      "heapGrowthMBPerSec": 5.74
+    },
+    "shot:opened-chimney-and-contractor": {
+      "seconds": 1.47,
+      "frames": 89,
+      "fps": 60.7,
+      "frameMs": {
+        "mean": 16.67,
+        "p95": 16.7,
+        "max": 16.8,
+        "over25": 0
+      },
+      "camera": "static",
+      "reactCommitsPerSec": 3.4,
+      "commitsByRenderer": {
+        "1": 2,
+        "2": 1.4
+      },
+      "longTasks": {
+        "count": 0,
+        "totalMs": 0,
+        "max": 0
+      },
+      "longAnimationFrames": {
+        "count": 0,
+        "totalBlockingMs": 0,
+        "topScripts": []
+      },
+      "drawCalls": {
+        "median": 98,
+        "max": 98
+      },
+      "triangles": 180247,
+      "programs": {
+        "first": 32,
+        "last": 32
+      },
+      "geometries": {
+        "first": 82,
+        "last": 82
+      },
+      "textures": {
+        "first": 97,
+        "last": 97
+      },
+      "tierChanges": [],
+      "heapGrowthMBPerSec": 4.88
+    },
+    "shot:contractor-at-dialogue-anchor": {
+      "seconds": 3.63,
+      "frames": 216,
+      "fps": 59.5,
+      "frameMs": {
+        "mean": 16.9,
+        "p95": 16.8,
+        "max": 49.9,
+        "over25": 2
+      },
+      "camera": {
+        "medianSpeed": 0.5611,
+        "stallFrames": 212,
+        "jumpFrames": 1,
+        "speedCv": 284.256,
+        "movingFrames": 2
+      },
+      "reactCommitsPerSec": 1.9,
+      "commitsByRenderer": {
+        "1": 1.4,
+        "2": 0.6
+      },
+      "longTasks": {
+        "count": 1,
+        "totalMs": 65,
+        "max": 65
+      },
+      "longAnimationFrames": {
+        "count": 2,
+        "totalBlockingMs": 17,
+        "topScripts": [
+          [
+            "TimerHandler:setTimeout src/ui/CinematicDirector.tsx",
+            65.5
+          ]
+        ]
+      },
+      "drawCalls": {
+        "median": 100,
+        "max": 106
+      },
+      "triangles": 178871,
+      "programs": {
+        "first": 32,
+        "last": 32
+      },
+      "geometries": {
+        "first": 82,
+        "last": 82
+      },
+      "textures": {
+        "first": 97,
+        "last": 97
+      },
+      "tierChanges": [],
+      "heapGrowthMBPerSec": 8.49
+    },
+    "freeroam": {
+      "seconds": 15.03,
+      "frames": 903,
+      "fps": 60.1,
+      "frameMs": {
+        "mean": 16.67,
+        "p95": 16.7,
+        "max": 16.8,
+        "over25": 0
+      },
+      "camera": {
+        "medianSpeed": 2.2557,
+        "stallFrames": 815,
+        "jumpFrames": 8,
+        "speedCv": 0.74,
+        "movingFrames": 145
+      },
+      "reactCommitsPerSec": 1.5,
+      "commitsByRenderer": {
+        "1": 0.7,
+        "2": 0.7
+      },
+      "longTasks": {
+        "count": 0,
+        "totalMs": 0,
+        "max": 0
+      },
+      "longAnimationFrames": {
+        "count": 0,
+        "totalBlockingMs": 0,
+        "topScripts": []
+      },
+      "drawCalls": {
+        "median": 106,
+        "max": 116
+      },
+      "triangles": 181266,
+      "programs": {
+        "first": 32,
+        "last": 32
+      },
+      "geometries": {
+        "first": 82,
+        "last": 82
+      },
+      "textures": {
+        "first": 97,
+        "last": 97
+      },
+      "tierChanges": [],
+      "heapGrowthMBPerSec": 11.81
+    }
+  },
+  "cpu": {
+    "shot:house-gate": {
+      "seconds": 2.26,
+      "msPerSecond": {
+        "program": 13.4,
+        "app": 7.6,
+        "other": 14.3,
+        "react/deps": 4.7,
+        "idle": 953,
+        "three": 7.1
+      },
+      "topSelf": [
+        [
+          "(program) :0",
+          13.41
+        ],
+        [
+          "exports.jsxDEV node_modules/.vite/deps/react_jsx-dev-runtime.js:192",
+          5.55
+        ],
+        [
+          "getBoundingClientRect :0",
+          3.28
+        ],
+        [
+          "traverse node_modules/.vite/deps/three.module-DbBUfe6C.js:10009",
+          1.73
+        ],
+        [
+          "(anon) src/engine/runtime/GameViewport.tsx:187",
+          1.03
+        ],
+        [
+          "(anon) :0",
+          0.69
+        ],
+        [
+          "ReactElement node_modules/.vite/deps/react_jsx-dev-runtime.js:105",
+          0.68
+        ],
+        [
+          "validateFeetAt src/engine/collision/world.ts:434",
+          0.58
+        ],
+        [
+          "evaluate :364",
+          0.58
+        ],
+        [
+          "levelHotspot src/engine/runtime/EngineRuntime.ts:250",
+          0.58
+        ],
+        [
+          "computeLevelVisibility src/levels/chunks.ts:154",
+          0.46
+        ],
+        [
+          "(anon) :1",
+          0.46
+        ],
+        [
+          "frame src/engine/runtime/EngineRuntime.ts:338",
+          0.46
+        ],
+        [
+          "validateProperty$1 node_modules/.vite/deps/react-dom_client.js:1703",
+          0.44
+        ],
+        [
+          "publishVisibility src/levels/runtime/level-driver.ts:321",
+          0.34
+        ],
+        [
+          "requestAnimationFrame :0",
+          0.34
+        ],
+        [
+          "projectObject node_modules/.vite/deps/three.module-DbBUfe6C.js:52739",
+          0.34
+        ],
+        [
+          "(anon) node_modules/.vite/deps/react-dom_client.js:9758",
+          0.33
+        ],
+        [
+          "updateProperties node_modules/.vite/deps/react-dom_client.js:10448",
+          0.33
+        ],
+        [
+          "run :0",
+          0.33
+        ],
+        [
+          "validateProperty node_modules/.vite/deps/react-dom_client.js:1727",
+          0.33
+        ],
+        [
+          "clamp node_modules/.vite/deps/three.module-DbBUfe6C.js:2188",
+          0.23
+        ],
+        [
+          "multiplyMatrices node_modules/.vite/deps/three.module-DbBUfe6C.js:8273",
+          0.23
+        ],
+        [
+          "updateWorldMatrix node_modules/.vite/deps/three.module-DbBUfe6C.js:10091",
+          0.23
+        ],
+        [
+          "clampNodePan src/engine/camera/orientation.ts:68",
+          0.23
+        ]
+      ]
+    },
+    "shot:parlor-threshold": {
+      "seconds": 7.05,
+      "msPerSecond": {
+        "idle": 919.5,
+        "other": 12.9,
+        "react/deps": 0.2,
+        "three": 43.8,
+        "program": 12.7,
+        "app": 9.7,
+        "gc": 1.3
+      },
+      "topSelf": [
+        [
+          "(program) :0",
+          12.72
+        ],
+        [
+          "WebGLRenderer.renderBufferDirect node_modules/.vite/deps/three.module-DbBUfe6C.js:52444",
+          3.99
+        ],
+        [
+          "setValue node_modules/.vite/deps/three.module-DbBUfe6C.js:46039",
+          2.57
+        ],
+        [
+          "setProgram node_modules/.vite/deps/three.module-DbBUfe6C.js:52999",
+          1.99
+        ],
+        [
+          "upload node_modules/.vite/deps/three.module-DbBUfe6C.js:46096",
+          1.89
+        ],
+        [
+          "setValueV3f node_modules/.vite/deps/three.module-DbBUfe6C.js:45608",
+          1.78
+        ],
+        [
+          "bindVertexArray :0",
+          1.69
+        ],
+        [
+          "projectObject node_modules/.vite/deps/three.module-DbBUfe6C.js:52739",
+          1.45
+        ],
+        [
+          "arraysEqual node_modules/.vite/deps/three.module-DbBUfe6C.js:45571",
+          1.41
+        ],
+        [
+          "(garbage collector) :0",
+          1.27
+        ],
+        [
+          "traverse node_modules/.vite/deps/three.module-DbBUfe6C.js:10009",
+          1.25
+        ],
+        [
+          "getProgram node_modules/.vite/deps/three.module-DbBUfe6C.js:52892",
+          1.23
+        ],
+        [
+          "getParameters node_modules/.vite/deps/three.module-DbBUfe6C.js:46740",
+          1.2
+        ],
+        [
+          "exports.jsxDEV node_modules/.vite/deps/react_jsx-dev-runtime.js:192",
+          1.2
+        ],
+        [
+          "getProgramCacheKey node_modules/.vite/deps/three.module-DbBUfe6C.js:46968",
+          0.95
+        ],
+        [
+          "(anon) :0",
+          0.92
+        ],
+        [
+          "sort node_modules/.vite/deps/three.module-DbBUfe6C.js:47247",
+          0.87
+        ],
+        [
+          "refreshMaterialUniforms node_modules/.vite/deps/three.module-DbBUfe6C.js:50690",
+          0.87
+        ],
+        [
+          "flatten node_modules/.vite/deps/three.module-DbBUfe6C.js:45553",
+          0.72
+        ],
+        [
+          "drawElements :0",
+          0.71
+        ],
+        [
+          "copyArray node_modules/.vite/deps/three.module-DbBUfe6C.js:45576",
+          0.69
+        ],
+        [
+          "updateMatrixWorld node_modules/.vite/deps/three.module-DbBUfe6C.js:10069",
+          0.69
+        ],
+        [
+          "update node_modules/.vite/deps/three.module-DbBUfe6C.js:45252",
+          0.65
+        ],
+        [
+          "multiplyMatrices node_modules/.vite/deps/three.module-DbBUfe6C.js:8273",
+          0.65
+        ],
+        [
+          "querySelector :0",
+          0.62
+        ]
+      ]
+    },
+    "shot:smashed-case": {
+      "seconds": 7.18,
+      "msPerSecond": {
+        "three": 41.6,
+        "app": 8.7,
+        "idle": 926,
+        "other": 11.7,
+        "program": 11.7,
+        "react/deps": 0.1,
+        "gc": 0.2
+      },
+      "topSelf": [
+        [
+          "(program) :0",
+          11.67
+        ],
+        [
+          "WebGLRenderer.renderBufferDirect node_modules/.vite/deps/three.module-DbBUfe6C.js:52444",
+          4.06
+        ],
+        [
+          "setValue node_modules/.vite/deps/three.module-DbBUfe6C.js:46039",
+          2.93
+        ],
+        [
+          "setValueV3f node_modules/.vite/deps/three.module-DbBUfe6C.js:45608",
+          2.31
+        ],
+        [
+          "projectObject node_modules/.vite/deps/three.module-DbBUfe6C.js:52739",
+          2.08
+        ],
+        [
+          "setProgram node_modules/.vite/deps/three.module-DbBUfe6C.js:52999",
+          2.03
+        ],
+        [
+          "arraysEqual node_modules/.vite/deps/three.module-DbBUfe6C.js:45571",
+          1.74
+        ],
+        [
+          "bindVertexArray :0",
+          1.7
+        ],
+        [
+          "getParameters node_modules/.vite/deps/three.module-DbBUfe6C.js:46740",
+          1.48
+        ],
+        [
+          "upload node_modules/.vite/deps/three.module-DbBUfe6C.js:46096",
+          1.46
+        ],
+        [
+          "refreshMaterialUniforms node_modules/.vite/deps/three.module-DbBUfe6C.js:50690",
+          1.07
+        ],
+        [
+          "exports.jsxDEV node_modules/.vite/deps/react_jsx-dev-runtime.js:192",
+          1.02
+        ],
+        [
+          "getProgram node_modules/.vite/deps/three.module-DbBUfe6C.js:52892",
+          1.01
+        ],
+        [
+          "(anon) :0",
+          1
+        ],
+        [
+          "updateMatrixWorld node_modules/.vite/deps/three.module-DbBUfe6C.js:10069",
+          0.86
+        ],
+        [
+          "getObjectByProperty node_modules/.vite/deps/three.module-DbBUfe6C.js:9916",
+          0.75
+        ],
+        [
+          "multiplyMatrices node_modules/.vite/deps/three.module-DbBUfe6C.js:8273",
+          0.75
+        ],
+        [
+          "traverse node_modules/.vite/deps/three.module-DbBUfe6C.js:10009",
+          0.72
+        ],
+        [
+          "drawElements :0",
+          0.63
+        ],
+        [
+          "renderObject node_modules/.vite/deps/three.module-DbBUfe6C.js:48039",
+          0.63
+        ],
+        [
+          "evaluate :364",
+          0.61
+        ],
+        [
+          "bindFramebuffer :0",
+          0.57
+        ],
+        [
+          "copyArray node_modules/.vite/deps/three.module-DbBUfe6C.js:45576",
+          0.56
+        ],
+        [
+          "flatten node_modules/.vite/deps/three.module-DbBUfe6C.js:45553",
+          0.56
+        ],
+        [
+          "getGamepads :0",
+          0.54
+        ]
+      ]
+    },
+    "shot:opened-chimney-and-contractor": {
+      "seconds": 1.47,
+      "msPerSecond": {
+        "other": 14.3,
+        "three": 39.8,
+        "idle": 925.5,
+        "app": 7.1,
+        "react/deps": 1,
+        "program": 12.1,
+        "gc": 0.2
+      },
+      "topSelf": [
+        [
+          "(program) :0",
+          12.05
+        ],
+        [
+          "WebGLRenderer.renderBufferDirect node_modules/.vite/deps/three.module-DbBUfe6C.js:52444",
+          3.64
+        ],
+        [
+          "exports.jsxDEV node_modules/.vite/deps/react_jsx-dev-runtime.js:192",
+          3.12
+        ],
+        [
+          "projectObject node_modules/.vite/deps/three.module-DbBUfe6C.js:52739",
+          2.95
+        ],
+        [
+          "upload node_modules/.vite/deps/three.module-DbBUfe6C.js:46096",
+          2.6
+        ],
+        [
+          "getParameters node_modules/.vite/deps/three.module-DbBUfe6C.js:46740",
+          1.94
+        ],
+        [
+          "setValue node_modules/.vite/deps/three.module-DbBUfe6C.js:46039",
+          1.71
+        ],
+        [
+          "multiplyMatrices node_modules/.vite/deps/three.module-DbBUfe6C.js:8273",
+          1.55
+        ],
+        [
+          "setValueV3f node_modules/.vite/deps/three.module-DbBUfe6C.js:45608",
+          1.39
+        ],
+        [
+          "setProgram node_modules/.vite/deps/three.module-DbBUfe6C.js:52999",
+          1.37
+        ],
+        [
+          "getProgramCacheKey node_modules/.vite/deps/three.module-DbBUfe6C.js:46968",
+          1.23
+        ],
+        [
+          "traverse node_modules/.vite/deps/three.module-DbBUfe6C.js:10009",
+          1.23
+        ],
+        [
+          "getProgram node_modules/.vite/deps/three.module-DbBUfe6C.js:52892",
+          1.08
+        ],
+        [
+          "validateFeetAt src/engine/collision/world.ts:434",
+          1.05
+        ],
+        [
+          "(anon) :0",
+          0.89
+        ],
+        [
+          "arraysEqual node_modules/.vite/deps/three.module-DbBUfe6C.js:45571",
+          0.88
+        ],
+        [
+          "updateMatrixWorld node_modules/.vite/deps/three.module-DbBUfe6C.js:10069",
+          0.87
+        ],
+        [
+          "renderObjects node_modules/.vite/deps/three.module-DbBUfe6C.js:52860",
+          0.85
+        ],
+        [
+          "evaluate :364",
+          0.71
+        ],
+        [
+          "bindTexture :0",
+          0.7
+        ],
+        [
+          "compose node_modules/.vite/deps/three.module-DbBUfe6C.js:8583",
+          0.69
+        ],
+        [
+          "markUniformsLightsNeedsUpdate node_modules/.vite/deps/three.module-DbBUfe6C.js:53165",
+          0.69
+        ],
+        [
+          "renderObject node_modules/.vite/deps/three.module-DbBUfe6C.js:48039",
+          0.69
+        ],
+        [
+          "flatten node_modules/.vite/deps/three.module-DbBUfe6C.js:45553",
+          0.69
+        ],
+        [
+          "getBoundingClientRect :0",
+          0.6
+        ]
+      ]
+    },
+    "shot:contractor-at-dialogue-anchor": {
+      "seconds": 2.23,
+      "msPerSecond": {
+        "idle": 898.8,
+        "three": 38.5,
+        "app": 26.5,
+        "program": 13.7,
+        "other": 20.7,
+        "react/deps": 1.2,
+        "gc": 0.7
+      },
+      "topSelf": [
+        [
+          "(program) :0",
+          13.68
+        ],
+        [
+          "validateFeetAt src/engine/collision/world.ts:434",
+          8
+        ],
+        [
+          "focus :0",
+          7.24
+        ],
+        [
+          "WebGLRenderer.renderBufferDirect node_modules/.vite/deps/three.module-DbBUfe6C.js:52444",
+          4.59
+        ],
+        [
+          "exports.jsxDEV node_modules/.vite/deps/react_jsx-dev-runtime.js:192",
+          3.31
+        ],
+        [
+          "buildLattice src/engine/collision/placement.ts:201",
+          3.27
+        ],
+        [
+          "setValue node_modules/.vite/deps/three.module-DbBUfe6C.js:46039",
+          2.73
+        ],
+        [
+          "findSupportAmong src/engine/collision/world.ts:400",
+          2.3
+        ],
+        [
+          "traverse node_modules/.vite/deps/three.module-DbBUfe6C.js:10009",
+          1.73
+        ],
+        [
+          "projectObject node_modules/.vite/deps/three.module-DbBUfe6C.js:52739",
+          1.72
+        ],
+        [
+          "setProgram node_modules/.vite/deps/three.module-DbBUfe6C.js:52999",
+          1.49
+        ],
+        [
+          "upload node_modules/.vite/deps/three.module-DbBUfe6C.js:46096",
+          1.37
+        ],
+        [
+          "arraysEqual node_modules/.vite/deps/three.module-DbBUfe6C.js:45571",
+          1.36
+        ],
+        [
+          "getProgram node_modules/.vite/deps/three.module-DbBUfe6C.js:52892",
+          1.28
+        ],
+        [
+          "updateMatrixWorld node_modules/.vite/deps/three.module-DbBUfe6C.js:10069",
+          1.27
+        ],
+        [
+          "setValueV3f node_modules/.vite/deps/three.module-DbBUfe6C.js:45608",
+          1.25
+        ],
+        [
+          "(anon) :0",
+          1.06
+        ],
+        [
+          "getParameters node_modules/.vite/deps/three.module-DbBUfe6C.js:46740",
+          1.06
+        ],
+        [
+          "bindVertexArray :0",
+          1.03
+        ],
+        [
+          "renderObject node_modules/.vite/deps/three.module-DbBUfe6C.js:48039",
+          1.01
+        ],
+        [
+          "(anon) src/engine/collision/world.ts:70",
+          0.92
+        ],
+        [
+          "multiplyMatrices node_modules/.vite/deps/three.module-DbBUfe6C.js:8273",
+          0.8
+        ],
+        [
+          "sort node_modules/.vite/deps/three.module-DbBUfe6C.js:47247",
+          0.77
+        ],
+        [
+          "setup node_modules/.vite/deps/three.module-DbBUfe6C.js:47443",
+          0.69
+        ],
+        [
+          "getGamepads :0",
+          0.69
+        ]
+      ]
+    },
+    "freeroam": {
+      "seconds": 15.03,
+      "msPerSecond": {
+        "idle": 926.5,
+        "app": 13.1,
+        "other": 10.2,
+        "three": 39.9,
+        "gc": 0.7,
+        "program": 9.3,
+        "react/deps": 0.3
+      },
+      "topSelf": [
+        [
+          "(program) :0",
+          9.3
+        ],
+        [
+          "WebGLRenderer.renderBufferDirect node_modules/.vite/deps/three.module-DbBUfe6C.js:52444",
+          5.07
+        ],
+        [
+          "setValue node_modules/.vite/deps/three.module-DbBUfe6C.js:46039",
+          2.79
+        ],
+        [
+          "projectObject node_modules/.vite/deps/three.module-DbBUfe6C.js:52739",
+          2.17
+        ],
+        [
+          "exports.jsxDEV node_modules/.vite/deps/react_jsx-dev-runtime.js:192",
+          1.98
+        ],
+        [
+          "setProgram node_modules/.vite/deps/three.module-DbBUfe6C.js:52999",
+          1.91
+        ],
+        [
+          "upload node_modules/.vite/deps/three.module-DbBUfe6C.js:46096",
+          1.79
+        ],
+        [
+          "setValueV3f node_modules/.vite/deps/three.module-DbBUfe6C.js:45608",
+          1.19
+        ],
+        [
+          "bindVertexArray :0",
+          1.11
+        ],
+        [
+          "arraysEqual node_modules/.vite/deps/three.module-DbBUfe6C.js:45571",
+          1.11
+        ],
+        [
+          "traverse node_modules/.vite/deps/three.module-DbBUfe6C.js:10009",
+          1.11
+        ],
+        [
+          "updateMatrixWorld node_modules/.vite/deps/three.module-DbBUfe6C.js:10069",
+          1.04
+        ],
+        [
+          "getProgram node_modules/.vite/deps/three.module-DbBUfe6C.js:52892",
+          0.99
+        ],
+        [
+          "getParameters node_modules/.vite/deps/three.module-DbBUfe6C.js:46740",
+          0.97
+        ],
+        [
+          "multiplyMatrices node_modules/.vite/deps/three.module-DbBUfe6C.js:8273",
+          0.93
+        ],
+        [
+          "markUniformsLightsNeedsUpdate node_modules/.vite/deps/three.module-DbBUfe6C.js:53165",
+          0.91
+        ],
+        [
+          "(garbage collector) :0",
+          0.74
+        ],
+        [
+          "refreshMaterialUniforms node_modules/.vite/deps/three.module-DbBUfe6C.js:50690",
+          0.72
+        ],
+        [
+          "(anon) src/engine/runtime/GameViewport.tsx:187",
+          0.7
+        ],
+        [
+          "flatten node_modules/.vite/deps/three.module-DbBUfe6C.js:45553",
+          0.68
+        ],
+        [
+          "solidDistance src/engine/collision/world.ts:325",
+          0.67
+        ],
+        [
+          "getBoundingClientRect :0",
+          0.66
+        ],
+        [
+          "sort node_modules/.vite/deps/three.module-DbBUfe6C.js:47247",
+          0.62
+        ],
+        [
+          "renderObject node_modules/.vite/deps/three.module-DbBUfe6C.js:48039",
+          0.61
+        ],
+        [
+          "needsUpdate node_modules/.vite/deps/three.module-DbBUfe6C.js:43785",
+          0.58
+        ]
+      ]
+    }
+  },
+  "errors": []
+}

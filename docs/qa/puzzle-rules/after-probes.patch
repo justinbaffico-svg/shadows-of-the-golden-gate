@@ -1,0 +1,39 @@
+--- a/scripts/qa-anticheese-mechanisms.mjs
++++ b/scripts/qa-anticheese-mechanisms.mjs
+@@ -34,6 +34,8 @@
+      await open(2,mode);
+      await p.locator('[data-ctl="relay:main"]').click();
+-     await p.locator('.tk-root[data-status=failed]').waitFor();
+-     if(action==="stepBack")await p.getByRole("button",{name:/Step back/}).click();
++     if(action==="stepBack"){
++       // Send the exit key immediately after the trip, including when the host has already unmounted.
++       await p.keyboard.press("Escape");
++     }
+      await p.waitForTimeout(2200);
+      evidence.hazards.push({mode,action,outcome:(await outcome.innerText()).split(" ").slice(0,2).join(" ").replaceAll("\u2014","").trim()});
+--- a/scripts/qa-anticheese-world.mjs
++++ b/scripts/qa-anticheese-world.mjs
+@@ -61,6 +61,8 @@
+     await stage.waitFor();
+     if(view==="world")await page.waitForFunction(async()=>(await import("/src/puzzles/world/store.ts")).worldStageStore.getState().status==="ready");
++    if(n===21 && view==="world") await stage.getByRole("button",{name:"Watch log",exact:true}).click();
+     row.watchLog=await stage.getByText("1851 watch log",{exact:true}).count()>0;
+     row.conversionTable=await stage.getByRole("columnheader",{name:/Bells.*dial/}).count()>0;
++    if(n===21 && view==="world") await stage.getByRole("button",{name:"Watch log",exact:true}).click();
+     if(handoff){
+       await stage.getByRole("button",{name:/Step back/}).click();
+@@ -81,6 +83,5 @@
+       if(n===2){
+         await stage.locator('[data-ctl="relay:main"]').click();
+-        await stage.locator('.tk-root[data-status=failed]').waitFor();
+-        if(mode==="amateur")await stage.getByRole("button",{name:/Step back/}).click();
++        if(mode==="amateur")await page.keyboard.press("Escape");
+         await page.waitForTimeout(2300);
+         row.hazard=await page.evaluate(()=>{const s=window.__sotgg.gameStore.getState();return {failure:!!s.secondChanceFailure,cinematic:s.cinematic?.definition.id??null,solved:s.progress.solvedPuzzleIds.includes("puzzle_02_substation_sheave_tensioner")};});
+@@ -153,5 +154,5 @@
+       for(const [load,riser] of [["sconces","a"],["chandelier","a"],["motor","b"],["brake","b"],["hall","b"]]){
+         const blade=stage.locator('[data-ctl="'+(world?"blade_":"switch:")+load+'"]');
+-        await blade.press((riser==="a")===world ? "[" : "]");
++        await blade.press(riser==="a" ? "[" : "]");
+       }
+     }else{

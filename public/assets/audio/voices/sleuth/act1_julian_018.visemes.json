@@ -1,0 +1,118 @@
+{
+  "lineId": "act1_julian_018",
+  "speakerId": "sleuth",
+  "ttsContentHash": "fbdf6a4527838be2c47ce7352456d9e9d9e81e94921fe48ed9816b8b49452b7e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "fc1f0d816aeacd744b3924cc07a7c4a80198a74bc2ab087ada547d0babcf7818",
+    "listCostUsd": 0.002046,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T06:41:07.048Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 348,
+      "word": "circuit",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 786,
+      "word": "blinked",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1224,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1412,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1725,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2101,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2289,
+      "word": "perimeter",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2853,
+      "word": "alarm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3166,
+      "word": "could",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3479,
+      "word": "trip?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3730,
+      "word": "That's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4106,
+      "word": "awfully",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4544,
+      "word": "polite",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4920,
+      "word": "timing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5296,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5484,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5609,
+      "word": "random",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5985,
+      "word": "blackout.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6526,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "lineId": "act5_alliance_009",
+  "speakerId": "sleuth",
+  "ttsContentHash": "e1b864dda8a251fff016468c9dc0a1fd1cfab94329903da20bbd3b73ea4b1da9",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "cdf991c6b215990fbe2bb384552ad1d11cbbebc121a25b2e1e1d9786ae4d6a64",
+    "listCostUsd": 0.000971,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T06:44:43.157Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Running",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 448,
+      "word": "lights",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 802,
+      "word": "off,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 979,
+      "word": "CRT",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1156,
+      "word": "radar",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1451,
+      "word": "live.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1687,
+      "word": "Let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1982,
+      "word": "thread",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2336,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2513,
+      "word": "Rock!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2789,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "lineId": "bark_act2_fort_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "1fb2b96b74c62835e0d51b27c2392a6b39f607a65582473c2cc92109e248f7f5",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "3578d2dc6014f92de217572bbf9db30131e91d4342866ee988d5250ac3293d9d",
+    "listCostUsd": 0.0011595,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:06:14.053Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "White",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 355,
+      "word": "saltpetre",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 930,
+      "word": "crystals",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1441,
+      "word": "weeping",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1888,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2080,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2208,
+      "word": "seven-foot-thick",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3103,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3423,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3615,
+      "word": "brick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3935,
+      "word": "arches—chilly",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4702,
+      "word": "enough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5086,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5214,
+      "word": "see",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5406,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5534,
+      "word": "breath",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5918,
+      "word": "even",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6174,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6302,
+      "word": "noon.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6598,
+      "mouthShape": "REST"
+    }
+  ]
+}

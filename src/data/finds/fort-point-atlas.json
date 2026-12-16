@@ -1,0 +1,128 @@
+{
+  "atlasWidth": 2048,
+  "atlasHeight": 1704,
+  "gutter": 8,
+  "tiles": [
+    {
+      "index": 0,
+      "id": "keeper_plaque",
+      "rect": [
+        959,
+        524,
+        588,
+        400
+      ],
+      "aspectRatio": 1.47
+    },
+    {
+      "index": 1,
+      "id": "sally_port_tablet",
+      "rect": [
+        8,
+        1456,
+        960,
+        240
+      ],
+      "aspectRatio": 4.0
+    },
+    {
+      "index": 2,
+      "id": "trail_sign",
+      "rect": [
+        8,
+        1040,
+        856,
+        400
+      ],
+      "aspectRatio": 2.14
+    },
+    {
+      "index": 3,
+      "id": "lectern_fort_history",
+      "rect": [
+        8,
+        8,
+        825,
+        500
+      ],
+      "aspectRatio": 1.65
+    },
+    {
+      "index": 4,
+      "id": "lectern_bridge_arch",
+      "rect": [
+        849,
+        8,
+        825,
+        500
+      ],
+      "aspectRatio": 1.65
+    },
+    {
+      "index": 5,
+      "id": "foundry_stamp",
+      "rect": [
+        1563,
+        524,
+        400,
+        400
+      ],
+      "aspectRatio": 1.0
+    },
+    {
+      "index": 6,
+      "id": "traverse_numerals",
+      "rect": [
+        984,
+        1456,
+        1024,
+        128
+      ],
+      "aspectRatio": 8.0
+    },
+    {
+      "index": 7,
+      "id": "war_dept_plate",
+      "rect": [
+        880,
+        1040,
+        732,
+        400
+      ],
+      "aspectRatio": 1.83
+    },
+    {
+      "index": 8,
+      "id": "wax_seal",
+      "rect": [
+        1628,
+        1040,
+        400,
+        400
+      ],
+      "aspectRatio": 1.0
+    },
+    {
+      "index": 9,
+      "id": "tide_chart",
+      "rect": [
+        8,
+        524,
+        935,
+        500
+      ],
+      "aspectRatio": 1.87
+    },
+    {
+      "index": 10,
+      "id": "magazine_ledger",
+      "rect": [
+        1690,
+        8,
+        345,
+        500
+      ],
+      "aspectRatio": 0.69
+    }
+  ]
+}

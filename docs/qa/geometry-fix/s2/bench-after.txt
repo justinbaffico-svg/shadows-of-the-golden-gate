@@ -1,0 +1,18 @@
+
+mobile: 256 px, 2 maps, 0.67 MB per kind
+  concrete       12.4 ms
+  paintedTimber  10.4 ms
+  siding         4.6 ms
+  redBrick       8.2 ms
+  rustedSteel    12.1 ms
+  S2 kinds (5): 48 ms, 3.33 MB
+  all 35 kinds: 345 ms, 23.33 MB
+
+laptop: 512 px, 3 maps, 4.00 MB per kind
+  concrete       44.4 ms
+  paintedTimber  39.8 ms
+  siding         18.0 ms
+  redBrick       33.1 ms
+  rustedSteel    45.8 ms
+  S2 kinds (5): 181 ms, 20.00 MB
+  all 35 kinds: 1370 ms, 140.00 MB

@@ -1,0 +1,143 @@
+{
+  "lineId": "bark_act1_archive_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "447a9b21ad085c33625812ef27ee846b5983db3e67de792d68ca4069172c0b2e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b4ffcaea3eb00ac14acaaebb01fe19b044cfcded4caf2d465cad7867e00465a3",
+    "listCostUsd": 0.001464,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:04:01.264Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Original",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 531,
+      "word": "1862",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 779,
+      "word": "Albert",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1151,
+      "word": "J.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "Myer",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1523,
+      "word": "Signal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "Corps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "Wig-Wag",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "flags—crimson-and-white",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "canvas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "squares",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "big",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4809,
+      "word": "enough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "spot",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5553,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5987,
+      "word": "binoculars",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6607,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7165,
+      "word": "miles",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7475,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7599,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7971,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8219,
+      "word": "surf.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8507,
+      "mouthShape": "REST"
+    }
+  ]
+}

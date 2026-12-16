@@ -1,0 +1,178 @@
+{
+  "lineId": "act3_1907_bridge_001",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "f221068c7b54e897f0a3afb7e1ab0a0cdf72d015e729bd6c7fd3e8e2a98a265c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "835215c5ff4b6d7e1172a21820e70e26a8249d140326cf16396f308570a56fa9",
+    "listCostUsd": 0.00132,
+    "truePeakDbtp": -3,
+    "synthesizedAtIso": "2026-11-16T06:59:38.795Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 221,
+      "word": "not",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 407,
+      "word": "five",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 655,
+      "word": "minutes",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "spare",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1523,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "Barbary",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "Ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "prowlers",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "force",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "west",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "veranda",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4561,
+      "word": "latch!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4871,
+      "word": "Steady",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5243,
+      "word": "hands,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5553,
+      "word": "Ada—if",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5863,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6049,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6359,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6669,
+      "word": "burns",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "morning,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7537,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7723,
+      "word": "circuits",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8219,
+      "word": "must",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8467,
+      "word": "outlive",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8901,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9087,
+      "word": "ash.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9313,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "lineId": "phone_client_002",
+  "speakerId": "client",
+  "ttsContentHash": "fb84a90810fd23f1f035afc8194f87a4665e53b134b79acd80332c6b8f5bbe28",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5906121bef636ae0277cb656f9f407818b606136e9f287486a716089a0856308",
+    "listCostUsd": 0.001932,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T07:07:59.905Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "First",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 361,
+      "word": "convince",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 883,
+      "word": "Julian",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1406,
+      "word": "let",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1602,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1798,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2059,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2255,
+      "word": "cellar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2647,
+      "word": "fuse",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2908,
+      "word": "room",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3169,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3300,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3496,
+      "word": "dumbwaiter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4149,
+      "word": "motor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4475,
+      "word": "has",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4671,
+      "word": "power",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4997,
+      "word": "again—then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5584,
+      "word": "study",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5910,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6106,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6432,
+      "word": "1886",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6693,
+      "word": "family",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7085,
+      "word": "portraits",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7672,
+      "word": "upstairs",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8194,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8325,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8521,
+      "word": "Turret",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8913,
+      "word": "Library",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9370,
+      "word": "very",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9631,
+      "word": "closely.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10128,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "lineId": "bark_act2_fort_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "d7c841ee03410a60d5aa68f3ef2132ef120da56150cb26f7579821769ca3fb99",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "1548c393195cb48269e9980ffab533c2aa91320278a867aea6d7bb66674ebce3",
+    "listCostUsd": 0.0012325,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:06:14.338Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Chief",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 351,
+      "word": "Engineer",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 857,
+      "word": "Joseph",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1237,
+      "word": "Strauss",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1680,
+      "word": "redesigned",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2313,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2503,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2883,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3136,
+      "word": "Bridge",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3516,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3643,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3833,
+      "word": "1930s",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4149,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4402,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4655,
+      "word": "giant",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4971,
+      "word": "steel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5287,
+      "word": "arch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5540,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5793,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5920,
+      "word": "save",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6426,
+      "word": "Point's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6869,
+      "word": "brick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7185,
+      "word": "masonry",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7628,
+      "word": "underneath.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8301,
+      "mouthShape": "REST"
+    }
+  ]
+}

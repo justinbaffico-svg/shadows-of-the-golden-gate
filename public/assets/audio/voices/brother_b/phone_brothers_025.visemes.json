@@ -1,0 +1,298 @@
+{
+  "lineId": "phone_brothers_025",
+  "speakerId": "brother_b",
+  "ttsContentHash": "e5a291a7b5beeffdf2d607402b51790afbdc60eb7b179391d962a2a5b63e0d32",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c038232fcad0969be5806f7269a0920e03fe2c8990ccceb9ae1adb27347cc518",
+    "listCostUsd": 0.00221525,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:07:01.995Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Yeah,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 276,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 457,
+      "word": "ever",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 698,
+      "word": "since",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 999,
+      "word": "Dante",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1300,
+      "word": "Castellano",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1902,
+      "word": "took",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2384,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2625,
+      "word": "43,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2745,
+      "word": "he's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2986,
+      "word": "been",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3227,
+      "word": "audited",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3648,
+      "word": "sideways",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4130,
+      "word": "trying",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4491,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4611,
+      "word": "go",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4731,
+      "word": "100%",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4912,
+      "word": "legit!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5213,
+      "word": "Plus,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5454,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5635,
+      "word": "North",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5936,
+      "word": "Beach",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "pawn",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6478,
+      "word": "index",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6779,
+      "word": "shows",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7080,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7200,
+      "word": "least",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7501,
+      "word": "nine",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7742,
+      "word": "pairs",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8043,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8163,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8464,
+      "word": "1998",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8705,
+      "word": "jubilee",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9126,
+      "word": "cufflinks",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9668,
+      "word": "sold",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9909,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10150,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10331,
+      "word": "counter",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10752,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10872,
+      "word": "Columbus",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11354,
+      "word": "Avenue—anybody",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12137,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12378,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12679,
+      "word": "hundred",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13100,
+      "word": "bucks",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13401,
+      "word": "could",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13702,
+      "word": "buy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13883,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 14064,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14184,
+      "word": "plant",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14485,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14605,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14725,
+      "word": "crime",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15026,
+      "word": "scene!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15367,
+      "mouthShape": "REST"
+    }
+  ]
+}

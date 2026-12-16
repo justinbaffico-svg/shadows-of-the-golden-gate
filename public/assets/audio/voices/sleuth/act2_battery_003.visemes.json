@@ -1,0 +1,88 @@
+{
+  "lineId": "act2_battery_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "f71ffc60c8182cc1afd7f2ed858b03f741b2ee432c49ad3c5ffef94fd384e329",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "1869879597fca0271246ebc0182e8219bbd01161cbe9cd38d87fe431aa753955",
+    "listCostUsd": 0.000765,
+    "truePeakDbtp": -2.6,
+    "synthesizedAtIso": "2026-11-16T06:58:02.230Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Listen",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 419,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 547,
+      "word": "that—two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 994,
+      "word": "completely",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1633,
+      "word": "different",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2208,
+      "word": "foghorn",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2655,
+      "word": "voices",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3039,
+      "word": "answering",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3614,
+      "word": "each",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3870,
+      "word": "other",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4190,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4574,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4766,
+      "word": "strait.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5190,
+      "mouthShape": "REST"
+    }
+  ]
+}

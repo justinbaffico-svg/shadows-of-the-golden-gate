@@ -1,0 +1,273 @@
+{
+  "lineId": "phone_dad_025",
+  "speakerId": "dad",
+  "ttsContentHash": "f3a66570e7911d7e2952db52b15ed444a9f46e45325f61d8b9ffb2fd8be51e7a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "92fa80334a63de6c251ef9a159d78c1fb516f7d058b799d0f4b8d68883995337",
+    "listCostUsd": 0.0025375,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:12:33.355Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 293,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 422,
+      "word": "1854,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 680,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 874,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1455,
+      "word": "didn't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1843,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2101,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2230,
+      "word": "full",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2488,
+      "word": "federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2940,
+      "word": "branch",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3328,
+      "word": "mint",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3586,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3715,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3844,
+      "word": "capacity",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4361,
+      "word": "yet,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4555,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4684,
+      "word": "merchants",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5265,
+      "word": "traded",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5653,
+      "word": "heavy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5976,
+      "word": "octagonal",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6557,
+      "word": "fifty-dollar",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7267,
+      "word": "gold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7525,
+      "word": "ingots",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7913,
+      "word": "stamped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8365,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8494,
+      "word": "Commercial",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9140,
+      "word": "Street—locals",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9915,
+      "word": "called",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10303,
+      "word": "them",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10561,
+      "word": "'slugs.'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11013,
+      "word": "Drop",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11271,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11465,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11594,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11723,
+      "word": "oak",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11917,
+      "word": "counter",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12369,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12563,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12757,
+      "word": "knew",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13015,
+      "word": "instantly",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13596,
+      "word": "why",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 13790,
+      "word": "pioneers",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14307,
+      "word": "sewed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14630,
+      "word": "double",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15018,
+      "word": "canvas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15406,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15664,
+      "word": "their",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15987,
+      "word": "coat",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 16245,
+      "word": "pockets!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 16737,
+      "mouthShape": "REST"
+    }
+  ]
+}

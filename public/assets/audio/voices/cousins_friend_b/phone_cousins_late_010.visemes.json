@@ -1,0 +1,163 @@
+{
+  "lineId": "phone_cousins_late_010",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "f955e12a405cfeb875b75a1216e8865226739d7e6cdd3c627c8005b10d5bc4af",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "030df647cbefeec63edcb9896f6fea909e0debb6ceabb9b2b354b90fc6d13808",
+    "listCostUsd": 0.0033845,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-12-14T17:05:37.565Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Install",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 473,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 661,
+      "word": "carbon",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1037,
+      "word": "brushes",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1475,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1600,
+      "word": "Dynamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1976,
+      "word": "B,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2101,
+      "word": "rock",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2352,
+      "word": "Dynamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2728,
+      "word": "A's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2916,
+      "word": "brush",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3229,
+      "word": "yoke",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3480,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3605,
+      "word": "+1",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3730,
+      "word": "degree",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4106,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4294,
+      "word": "Dynamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4670,
+      "word": "B's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4858,
+      "word": "brush",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5171,
+      "word": "yoke",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5422,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5547,
+      "word": "-2",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5672,
+      "word": "degrees",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6110,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "commutator",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6861,
+      "word": "sparking",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7362,
+      "word": "stops",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7675,
+      "word": "completely.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8341,
+      "mouthShape": "REST"
+    }
+  ]
+}

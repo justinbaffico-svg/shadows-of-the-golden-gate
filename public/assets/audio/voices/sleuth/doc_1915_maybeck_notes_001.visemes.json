@@ -1,0 +1,228 @@
+{
+  "lineId": "doc_1915_maybeck_notes_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "cd8ac5308ed8f411de727bafc16ed432beb45f8e70b4a26bb8c73f59e8de75e4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f8ac8c7eaf1bbae00c54de568d224c1a493fafaeeba1983fe683101bdfd6fe3c",
+    "listCostUsd": 0.0022235,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:06:51.424Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "An",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 159,
+      "word": "older",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 469,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 655,
+      "word": "Vance",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 965,
+      "word": "wired",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "1915",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1709,
+      "word": "World's",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "Fair",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "lighting",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "here",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "Palace",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "Fine",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4499,
+      "word": "Arts!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "Red",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4933,
+      "word": "plus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "Amber",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5491,
+      "word": "makes",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "Terra",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "Cotta",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "Dawn,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6669,
+      "word": "Red",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "plus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "Cobalt",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7475,
+      "word": "makes",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7785,
+      "word": "Lagoon",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8157,
+      "word": "Violet,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8529,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8715,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8901,
+      "word": "inward-facing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9645,
+      "word": "weeping",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10079,
+      "word": "maidens",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10513,
+      "word": "mark",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10761,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10947,
+      "word": "diagonal",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11443,
+      "word": "acoustic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11939,
+      "word": "mirrors.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12413,
+      "mouthShape": "REST"
+    }
+  ]
+}

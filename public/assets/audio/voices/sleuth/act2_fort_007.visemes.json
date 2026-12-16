@@ -1,0 +1,203 @@
+{
+  "lineId": "act2_fort_007",
+  "speakerId": "sleuth",
+  "ttsContentHash": "f7429146a2ff7f415de68bd3d9ccf01ba56e30ed012101b3939949d5069eb66b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0817ed18898789391f45ffe963bc8367f396c5aac9931a1c8e3d4b8a9e9714a3",
+    "listCostUsd": 0.001532,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T06:58:35.217Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 342,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 649,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 833,
+      "word": "steel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1140,
+      "word": "belly",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1447,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1570,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1754,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2122,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2368,
+      "word": "Bridge!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2736,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2920,
+      "word": "fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3104,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3227,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3350,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3596,
+      "word": "barbette",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4087,
+      "word": "roof",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4333,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4456,
+      "word": "thick",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4763,
+      "word": "enough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5131,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5254,
+      "word": "slice,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5561,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5745,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5991,
+      "word": "ten-inch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6728,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6912,
+      "word": "Columbiad",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7464,
+      "word": "still",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7771,
+      "word": "sits",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8017,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8140,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8324,
+      "word": "curved",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8692,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8938,
+      "word": "traverse",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9429,
+      "word": "rails.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9776,
+      "mouthShape": "REST"
+    }
+  ]
+}

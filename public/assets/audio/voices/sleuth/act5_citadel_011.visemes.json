@@ -1,0 +1,188 @@
+{
+  "lineId": "act5_citadel_011",
+  "speakerId": "sleuth",
+  "ttsContentHash": "2580b7b8ff306d14702bca1a087f3bcde0fa5e427f61bf553b4b60d88995fce4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "013b4839272d42aee4e1fc8b4b421401d79efa91666ad6a40e98adec50f75888",
+    "listCostUsd": 0.00232075,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:03:43.925Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 288,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 668,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 858,
+      "word": "masonry",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1301,
+      "word": "magazine:",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1807,
+      "word": "stacks",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2187,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2314,
+      "word": "unminted",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2820,
+      "word": "1854",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3263,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3832,
+      "word": "Assay",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4148,
+      "word": "plates",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4528,
+      "word": "gleaming",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5034,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5287,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5477,
+      "word": "day",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5667,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5857,
+      "word": "Union",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "sealed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6553,
+      "word": "them,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6806,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7249,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7565,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8261,
+      "word": "electromagnetic",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9210,
+      "word": "harbor-mine",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9843,
+      "word": "blueprints,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10476,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10666,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10856,
+      "word": "original",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11362,
+      "word": "Triad",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11678,
+      "word": "Treasury",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12184,
+      "word": "Manifest!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12730,
+      "mouthShape": "REST"
+    }
+  ]
+}

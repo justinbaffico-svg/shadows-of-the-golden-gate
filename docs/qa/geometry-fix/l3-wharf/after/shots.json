@@ -1,0 +1,849 @@
+{
+  "tier": "laptop",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "shots": [
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3a_cable_turnaround",
+      "shot": "01-wide",
+      "time": "day",
+      "eye": [
+        -0.2,
+        1.62,
+        5.62
+      ],
+      "look": [
+        -1.44,
+        1.3,
+        2.82
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3a_cable_turnaround-01-wide-day.jpg",
+      "triangles": 198041,
+      "drawCalls": 137,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3a_cable_turnaround",
+      "shot": "02-sight-a",
+      "time": "day",
+      "eye": [
+        -34.71,
+        1.77,
+        -9.2
+      ],
+      "look": [
+        25.24,
+        1.45,
+        3.96
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3a_cable_turnaround-02-sight-a-day.jpg",
+      "triangles": 181867,
+      "drawCalls": 139,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3a_cable_turnaround",
+      "shot": "03-sight-b",
+      "time": "day",
+      "eye": [
+        25.24,
+        1.77,
+        3.96
+      ],
+      "look": [
+        -34.71,
+        1.45,
+        -9.2
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3a_cable_turnaround-03-sight-b-day.jpg",
+      "triangles": 199389,
+      "drawCalls": 146,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3a_cable_turnaround",
+      "shot": "04-cross",
+      "time": "day",
+      "eye": [
+        -5.2,
+        1.77,
+        13.3
+      ],
+      "look": [
+        -1.44,
+        1.3,
+        2.82
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3a_cable_turnaround-04-cross-day.jpg",
+      "triangles": 181259,
+      "drawCalls": 139,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3a_cable_turnaround",
+      "shot": "05-junction",
+      "time": "day",
+      "eye": [
+        -4.2,
+        1.77,
+        7.3
+      ],
+      "look": [
+        -6,
+        0.3,
+        7.3
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3a_cable_turnaround-05-junction-day.jpg",
+      "triangles": 172199,
+      "drawCalls": 107,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3a_cable_turnaround",
+      "shot": "06-door",
+      "time": "day",
+      "eye": [
+        1.72,
+        1.62,
+        -6.55
+      ],
+      "look": [
+        0,
+        1.1,
+        -9.2
+      ],
+      "subject": "pier_gate_3a_3b",
+      "file": "level_3_wharf/3a_cable_turnaround-06-door-day.jpg",
+      "triangles": 193425,
+      "drawCalls": 131,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3a_cable_turnaround",
+      "shot": "07-wide",
+      "time": "night",
+      "eye": [
+        -0.2,
+        1.62,
+        5.62
+      ],
+      "look": [
+        -1.44,
+        1.3,
+        2.82
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3a_cable_turnaround-07-wide-night.jpg",
+      "triangles": 198557,
+      "drawCalls": 138,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3a_cable_turnaround",
+      "shot": "08-sight-a",
+      "time": "night",
+      "eye": [
+        -34.71,
+        1.77,
+        -9.2
+      ],
+      "look": [
+        25.24,
+        1.45,
+        3.96
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3a_cable_turnaround-08-sight-a-night.jpg",
+      "triangles": 182383,
+      "drawCalls": 140,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3b_pier43_boardwalk",
+      "shot": "01-wide",
+      "time": "day",
+      "eye": [
+        0.5,
+        1.62,
+        -12.3
+      ],
+      "look": [
+        -1.2,
+        1.3,
+        -33.7
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3b_pier43_boardwalk-01-wide-day.jpg",
+      "triangles": 174015,
+      "drawCalls": 110,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3b_pier43_boardwalk",
+      "shot": "02-sight-a",
+      "time": "day",
+      "eye": [
+        -4.2,
+        1.62,
+        -62.2
+      ],
+      "look": [
+        11,
+        1.3,
+        -10.8
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3b_pier43_boardwalk-02-sight-a-day.jpg",
+      "triangles": 199193,
+      "drawCalls": 155,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3b_pier43_boardwalk",
+      "shot": "03-sight-b",
+      "time": "day",
+      "eye": [
+        11,
+        1.62,
+        -10.8
+      ],
+      "look": [
+        -4.2,
+        1.3,
+        -62.2
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3b_pier43_boardwalk-03-sight-b-day.jpg",
+      "triangles": 177851,
+      "drawCalls": 114,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3b_pier43_boardwalk",
+      "shot": "04-cross",
+      "time": "day",
+      "eye": [
+        -10,
+        1.62,
+        -10.8
+      ],
+      "look": [
+        -1.2,
+        1.3,
+        -33.7
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3b_pier43_boardwalk-04-cross-day.jpg",
+      "triangles": 179137,
+      "drawCalls": 114,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3b_pier43_boardwalk",
+      "shot": "05-junction",
+      "time": "day",
+      "eye": [
+        -10,
+        1.62,
+        -25.8
+      ],
+      "look": [
+        -11.8,
+        0.15,
+        -25.8
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3b_pier43_boardwalk-05-junction-day.jpg",
+      "triangles": 174355,
+      "drawCalls": 108,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3b_pier43_boardwalk",
+      "shot": "06-door",
+      "time": "day",
+      "eye": [
+        -10,
+        1.62,
+        -21.3
+      ],
+      "look": [
+        -11.9,
+        1.25,
+        -18.7
+      ],
+      "subject": "arcade_door_3c",
+      "file": "level_3_wharf/3b_pier43_boardwalk-06-door-day.jpg",
+      "triangles": 193023,
+      "drawCalls": 127,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3b_pier43_boardwalk",
+      "shot": "07-wide",
+      "time": "night",
+      "eye": [
+        0.5,
+        1.62,
+        -12.3
+      ],
+      "look": [
+        -1.2,
+        1.3,
+        -33.7
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3b_pier43_boardwalk-07-wide-night.jpg",
+      "triangles": 174531,
+      "drawCalls": 111,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3b_pier43_boardwalk",
+      "shot": "08-sight-a",
+      "time": "night",
+      "eye": [
+        -4.2,
+        1.62,
+        -62.2
+      ],
+      "look": [
+        11,
+        1.3,
+        -10.8
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3b_pier43_boardwalk-08-sight-a-night.jpg",
+      "triangles": 199877,
+      "drawCalls": 157,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3c_penny_arcade",
+      "shot": "01-wide",
+      "time": "day",
+      "eye": [
+        -14.7,
+        1.77,
+        -18.1
+      ],
+      "look": [
+        -25.2,
+        1.45,
+        -18.1
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3c_penny_arcade-01-wide-day.jpg",
+      "triangles": 135813,
+      "drawCalls": 98,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3c_penny_arcade",
+      "shot": "02-sight-a",
+      "time": "day",
+      "eye": [
+        -34.2,
+        1.77,
+        -25.6
+      ],
+      "look": [
+        -13.2,
+        1.45,
+        -10.6
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3c_penny_arcade-02-sight-a-day.jpg",
+      "triangles": 144705,
+      "drawCalls": 130,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3c_penny_arcade",
+      "shot": "03-sight-b",
+      "time": "day",
+      "eye": [
+        -13.2,
+        1.77,
+        -10.6
+      ],
+      "look": [
+        -34.2,
+        1.45,
+        -25.6
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3c_penny_arcade-03-sight-b-day.jpg",
+      "triangles": 135813,
+      "drawCalls": 98,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3c_penny_arcade",
+      "shot": "04-cross",
+      "time": "day",
+      "eye": [
+        -14.7,
+        1.77,
+        -25.6
+      ],
+      "look": [
+        -25.2,
+        1.45,
+        -18.1
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3c_penny_arcade-04-cross-day.jpg",
+      "triangles": 134289,
+      "drawCalls": 97,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3c_penny_arcade",
+      "shot": "05-junction",
+      "time": "day",
+      "eye": [
+        -25.2,
+        1.77,
+        -25.6
+      ],
+      "look": [
+        -25.2,
+        0.3,
+        -27.4
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3c_penny_arcade-05-junction-day.jpg",
+      "triangles": 115419,
+      "drawCalls": 79,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3c_penny_arcade",
+      "shot": "06-door",
+      "time": "day",
+      "eye": [
+        -14.7,
+        1.77,
+        -19.6
+      ],
+      "look": [
+        -11.9,
+        1.25,
+        -18.7
+      ],
+      "subject": "arcade_door_3c",
+      "file": "level_3_wharf/3c_penny_arcade-06-door-day.jpg",
+      "triangles": 127285,
+      "drawCalls": 112,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3c_penny_arcade",
+      "shot": "07-wide",
+      "time": "night",
+      "eye": [
+        -14.7,
+        1.77,
+        -18.1
+      ],
+      "look": [
+        -25.2,
+        1.45,
+        -18.1
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3c_penny_arcade-07-wide-night.jpg",
+      "triangles": 136289,
+      "drawCalls": 99,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3c_penny_arcade",
+      "shot": "08-sight-a",
+      "time": "night",
+      "eye": [
+        -34.2,
+        1.77,
+        -25.6
+      ],
+      "look": [
+        -13.2,
+        1.45,
+        -10.6
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3c_penny_arcade-08-sight-a-night.jpg",
+      "triangles": 145349,
+      "drawCalls": 132,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3d_chandlery_office",
+      "shot": "01-wide",
+      "time": "day",
+      "eye": [
+        13.27,
+        2.12,
+        -16.93
+      ],
+      "look": [
+        19.1,
+        1.8,
+        -14.99
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3d_chandlery_office-01-wide-day.jpg",
+      "triangles": 133869,
+      "drawCalls": 96,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3d_chandlery_office",
+      "shot": "02-sight-a",
+      "time": "day",
+      "eye": [
+        24.3,
+        2.12,
+        -10.6
+      ],
+      "look": [
+        15.21,
+        1.8,
+        -23.73
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3d_chandlery_office-02-sight-a-day.jpg",
+      "triangles": 149497,
+      "drawCalls": 113,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3d_chandlery_office",
+      "shot": "03-sight-b",
+      "time": "day",
+      "eye": [
+        15.21,
+        2.12,
+        -23.73
+      ],
+      "look": [
+        24.3,
+        1.8,
+        -10.6
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3d_chandlery_office-03-sight-b-day.jpg",
+      "triangles": 134021,
+      "drawCalls": 98,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3d_chandlery_office",
+      "shot": "04-cross",
+      "time": "day",
+      "eye": [
+        12.8,
+        2.12,
+        -10.6
+      ],
+      "look": [
+        19.1,
+        1.8,
+        -14.99
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3d_chandlery_office-04-cross-day.jpg",
+      "triangles": 134009,
+      "drawCalls": 97,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3d_chandlery_office",
+      "shot": "05-junction",
+      "time": "day",
+      "eye": [
+        13.8,
+        2.12,
+        -12.82
+      ],
+      "look": [
+        12,
+        0.65,
+        -12.82
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3d_chandlery_office-05-junction-day.jpg",
+      "triangles": 144609,
+      "drawCalls": 93,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3d_chandlery_office",
+      "shot": "06-door",
+      "time": "day",
+      "eye": [
+        13.27,
+        2.12,
+        -16.93
+      ],
+      "look": [
+        11.9,
+        1.6,
+        -19.6
+      ],
+      "subject": "chandlery_door_3d",
+      "file": "level_3_wharf/3d_chandlery_office-06-door-day.jpg",
+      "triangles": 141841,
+      "drawCalls": 91,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3d_chandlery_office",
+      "shot": "07-wide",
+      "time": "night",
+      "eye": [
+        13.27,
+        2.12,
+        -16.93
+      ],
+      "look": [
+        19.1,
+        1.8,
+        -14.99
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3d_chandlery_office-07-wide-night.jpg",
+      "triangles": 134345,
+      "drawCalls": 97,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3d_chandlery_office",
+      "shot": "08-sight-a",
+      "time": "night",
+      "eye": [
+        24.3,
+        2.12,
+        -10.6
+      ],
+      "look": [
+        15.21,
+        1.8,
+        -23.73
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3d_chandlery_office-08-sight-a-night.jpg",
+      "triangles": 149973,
+      "drawCalls": 114,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3e_cable_sheave_vault",
+      "shot": "01-wide",
+      "time": "day",
+      "eye": [
+        6.71,
+        -1.38,
+        -3.99
+      ],
+      "look": [
+        11.27,
+        -1.7,
+        -9.68
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3e_cable_sheave_vault-01-wide-day.jpg",
+      "triangles": 100225,
+      "drawCalls": 97,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3e_cable_sheave_vault",
+      "shot": "02-sight-a",
+      "time": "day",
+      "eye": [
+        14.49,
+        -1.38,
+        -13.94
+      ],
+      "look": [
+        5.58,
+        -1.7,
+        1.7
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3e_cable_sheave_vault-02-sight-a-day.jpg",
+      "triangles": 101283,
+      "drawCalls": 87,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3e_cable_sheave_vault",
+      "shot": "03-sight-b",
+      "time": "day",
+      "eye": [
+        5.58,
+        -1.38,
+        1.7
+      ],
+      "look": [
+        14.49,
+        -1.7,
+        -13.94
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3e_cable_sheave_vault-03-sight-b-day.jpg",
+      "triangles": 100441,
+      "drawCalls": 101,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3e_cable_sheave_vault",
+      "shot": "04-cross",
+      "time": "day",
+      "eye": [
+        3.86,
+        -1.38,
+        -13.94
+      ],
+      "look": [
+        11.27,
+        -1.7,
+        -9.68
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3e_cable_sheave_vault-04-cross-day.jpg",
+      "triangles": 99651,
+      "drawCalls": 94,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3e_cable_sheave_vault",
+      "shot": "05-junction",
+      "time": "day",
+      "eye": [
+        11.13,
+        -1.38,
+        -12.82
+      ],
+      "look": [
+        11.13,
+        -2.85,
+        -14.8
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3e_cable_sheave_vault-05-junction-day.jpg",
+      "triangles": 96653,
+      "drawCalls": 70,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3e_cable_sheave_vault",
+      "shot": "06-door",
+      "time": "day",
+      "eye": [
+        12.81,
+        -1.38,
+        -13.38
+      ],
+      "look": [
+        15.8,
+        1.25,
+        -13.26
+      ],
+      "subject": "shanghai_trapdoor_3e",
+      "file": "level_3_wharf/3e_cable_sheave_vault-06-door-day.jpg",
+      "triangles": 96789,
+      "drawCalls": 79,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3e_cable_sheave_vault",
+      "shot": "07-wide",
+      "time": "night",
+      "eye": [
+        6.71,
+        -1.38,
+        -3.99
+      ],
+      "look": [
+        11.27,
+        -1.7,
+        -9.68
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3e_cable_sheave_vault-07-wide-night.jpg",
+      "triangles": 100699,
+      "drawCalls": 97,
+      "errors": []
+    },
+    {
+      "levelId": "level_3_wharf",
+      "zoneId": "zone_3e_cable_sheave_vault",
+      "shot": "08-sight-a",
+      "time": "night",
+      "eye": [
+        14.49,
+        -1.38,
+        -13.94
+      ],
+      "look": [
+        5.58,
+        -1.7,
+        1.7
+      ],
+      "subject": null,
+      "file": "level_3_wharf/3e_cable_sheave_vault-08-sight-a-night.jpg",
+      "triangles": 101757,
+      "drawCalls": 87,
+      "errors": []
+    }
+  ]
+}

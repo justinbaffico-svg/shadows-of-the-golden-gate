@@ -1,0 +1,98 @@
+{
+  "lineId": "phone_dad_031",
+  "speakerId": "dad",
+  "ttsContentHash": "86988dd757883cb543faac256e80422f82185a79a8513514850144a91ef2273a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0f8c7e0580b5a3450296ada16e36ff33afdf888ac6520205416ae5091305a3a6",
+    "listCostUsd": 0.000604,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:12:34.343Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Nancy,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 345,
+      "word": "I'm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 531,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 841,
+      "word": "here",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "line",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "static—tell",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "what",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "need!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3919,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "lineId": "act2_dante_024",
+  "speakerId": "sleuth",
+  "ttsContentHash": "a3a1ea9a88e81b83b4166fc1ec34c8ac7dd7bedbbc339cdfa0205beaa7eb2215",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e00fe170be0b03c518cbd28468ed56badd677d2e43a1af4c6e4d732201cfe2e2",
+    "listCostUsd": 0.0007395,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T06:58:18.967Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 221,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 407,
+      "word": "Castellano",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "Maritime",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1523,
+      "word": "Chandlery",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "office",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "end",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "pier?",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4003,
+      "word": "latch",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "deadbolted.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5097,
+      "mouthShape": "REST"
+    }
+  ]
+}

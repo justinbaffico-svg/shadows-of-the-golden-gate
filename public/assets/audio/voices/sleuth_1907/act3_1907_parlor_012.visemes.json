@@ -1,0 +1,203 @@
+{
+  "lineId": "act3_1907_parlor_012",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "4d800a7d06ef5241c81c6a63976911b24b2d74867ad67f7f546f1d29712d29e6",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "360b1b87051ffabf2f051b11b4dfbcb5ec1b942b0a3c8024c5d98135b4a95d34",
+    "listCostUsd": 0.00161025,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T06:59:52.225Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 339,
+      "word": "lanterns",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 825,
+      "word": "moving",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1190,
+      "word": "along",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1494,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1676,
+      "word": "north",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1980,
+      "word": "porte-cochere—and",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2892,
+      "word": "they",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "smell",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3439,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3561,
+      "word": "coal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3804,
+      "word": "oil",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3986,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4168,
+      "word": "turpentine!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4776,
+      "word": "Since",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5080,
+      "word": "last",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5323,
+      "word": "year's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5688,
+      "word": "earthquake",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6296,
+      "word": "fire,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6539,
+      "word": "half",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6782,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6964,
+      "word": "waterfront",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7572,
+      "word": "syndicates",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8180,
+      "word": "settle",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8545,
+      "word": "old",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8727,
+      "word": "scores",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9092,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9335,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9457,
+      "word": "struck",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9822,
+      "word": "match",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10126,
+      "word": "when",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10369,
+      "word": "they",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10612,
+      "word": "can't",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10916,
+      "word": "crack",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11220,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11342,
+      "word": "safe.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11625,
+      "mouthShape": "REST"
+    }
+  ]
+}

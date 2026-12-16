@@ -1,0 +1,138 @@
+{
+  "lineId": "phone_client_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "5d4104b2794c4bc253fdc86435989f018059d21a771616fea52fceea3490a13b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "037fbbfae72488afd547b9e4175f19929ffb143f660a7692a6a35fd3b45e6b30",
+    "listCostUsd": 0.0009205,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:07:59.948Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Eleanor,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 465,
+      "word": "once",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 711,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 834,
+      "word": "get",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1018,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1202,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1570,
+      "word": "lights",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1938,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2184,
+      "word": "up,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2307,
+      "word": "where",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2614,
+      "word": "should",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2982,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3351,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3535,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3719,
+      "word": "hidden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4087,
+      "word": "study",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4394,
+      "word": "niche",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4701,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4885,
+      "word": "mentioned",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5437,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5560,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5806,
+      "word": "letter?",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6214,
+      "mouthShape": "REST"
+    }
+  ]
+}

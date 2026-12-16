@@ -1,0 +1,113 @@
+{
+  "lineId": "act2_dante_009",
+  "speakerId": "sleuth",
+  "ttsContentHash": "9741600b93a88ddd788e40785e4cb041c52bedc22ef889087cedc510b686dea7",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b1c8502c86b7a0fbc6a96989da93726d56a36c14e897fe130cc0935e7398ec60",
+    "listCostUsd": 0.0008695,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T06:58:07.980Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 283,
+      "word": "family",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 655,
+      "word": "name",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 903,
+      "word": "comes",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "fast",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "whenever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "missing",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "maritime",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "antiquities",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "mentioned.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "Where",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "were",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4995,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5243,
+      "word": "boats",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5553,
+      "word": "around",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "midnight?",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6461,
+      "mouthShape": "REST"
+    }
+  ]
+}

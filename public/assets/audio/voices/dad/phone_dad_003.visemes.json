@@ -1,0 +1,288 @@
+{
+  "lineId": "phone_dad_003",
+  "speakerId": "dad",
+  "ttsContentHash": "37627a11cdecc6795c63f532eb69ab0cdf57f52a4052d24b1d16dde7d2b7b03a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0a13626b60b6ab53044c734bd0d2e51819ae6efdf02aeb90ae6c110e39a57035",
+    "listCostUsd": 0.006907,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-12-14T17:11:02.028Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Set",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 225,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 415,
+      "word": "intensity",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 984,
+      "word": "threshold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1553,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1933,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2123,
+      "word": "clear",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2439,
+      "word": "50%",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2566,
+      "word": "band,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2819,
+      "word": "then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3072,
+      "word": "scrub",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3388,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3768,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3958,
+      "word": "six-second",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4527,
+      "word": "capture",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4970,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5097,
+      "word": "tag",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5287,
+      "word": "each",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5540,
+      "word": "exhibit",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5983,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6110,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6300,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6616,
+      "word": "moment:",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6996,
+      "word": "00:04:19.0",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7439,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7629,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7819,
+      "word": "octagonal",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8388,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8704,
+      "word": "case",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8957,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9084,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9274,
+      "word": "alley,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9590,
+      "word": "00:04:21.0",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10033,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10223,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10413,
+      "word": "gloved",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10793,
+      "word": "hand",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11046,
+      "word": "dropping",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11552,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11742,
+      "word": "cufflink,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12248,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12438,
+      "word": "00:04:23.0",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12881,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 13071,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13261,
+      "word": "federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 13704,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14210,
+      "word": "rooftop",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 14653,
+      "word": "scanner",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15096,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15286,
+      "word": "permit",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 15666,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 15793,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15983,
+      "word": "SUV.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 16213,
+      "mouthShape": "REST"
+    }
+  ]
+}

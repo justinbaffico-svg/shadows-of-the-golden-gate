@@ -1,0 +1,78 @@
+{
+  "lineId": "act1_tessa_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "5d0aebce120064fca0bfea3ea21ec0a96803f6340740009526e30a5855f49609",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "1f1dde781c7b9fd7ee70cbc6d84d1eb8d341c7c0f33aa0fae4a46f6803fe5b32",
+    "listCostUsd": 0.00064275,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T06:57:25.930Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 159,
+      "word": "Sterling,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 655,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 779,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "another",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "question",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "about",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "defense",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "records.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3795,
+      "mouthShape": "REST"
+    }
+  ]
+}

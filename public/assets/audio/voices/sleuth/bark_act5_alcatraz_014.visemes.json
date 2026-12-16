@@ -1,0 +1,118 @@
+{
+  "lineId": "bark_act5_alcatraz_014",
+  "speakerId": "sleuth",
+  "ttsContentHash": "a027ddf9bb4847843b7a765e9a1fa9e820d308a97a4dedeba705fd8aa68a079a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "4d7e9443625bd250b719cbf6eee32befe1d1a51fffc1b2b49c93353957636adb",
+    "listCostUsd": 0.00174225,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:06:38.622Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 478,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1174,
+      "word": "monumental",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1807,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2060,
+      "word": "Brass-and-Iron",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2819,
+      "word": "Columbiad",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3388,
+      "word": "Treasury",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3894,
+      "word": "Door—three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4463,
+      "word": "concentric",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5096,
+      "word": "azimuth",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5539,
+      "word": "recesses",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6045,
+      "word": "waiting",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6488,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6678,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6868,
+      "word": "Bastion,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7311,
+      "word": "Sea-Cliff,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7817,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8007,
+      "word": "Sentinel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8513,
+      "word": "Rings.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8869,
+      "mouthShape": "REST"
+    }
+  ]
+}

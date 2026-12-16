@@ -1,0 +1,158 @@
+{
+  "lineId": "bark_act4_palace_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "150bc1d975088c809aa13842dc1dc200b9217e2af63cf4db8590c1e13f9c8209",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "372bbcf175c935736dcfee901bf3b166462c042fb414e58a06113f603d5658a1",
+    "listCostUsd": 0.00177575,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:06:29.542Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hmm...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 223,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 474,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 599,
+      "word": "that.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 850,
+      "word": "Bernard",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1288,
+      "word": "Maybeck's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1852,
+      "word": "1915",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2103,
+      "word": "Scintillator",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2855,
+      "word": "palette—he",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3419,
+      "word": "wanted",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3795,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3983,
+      "word": "colonnade",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4547,
+      "word": "bathed",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4923,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5048,
+      "word": "Terra",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5361,
+      "word": "Cotta",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5674,
+      "word": "Dawn,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "Lagoon",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6301,
+      "word": "Violet,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6677,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6865,
+      "word": "Gilded",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7241,
+      "word": "Ivory",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7554,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7679,
+      "word": "visitors",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8180,
+      "word": "felt",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8431,
+      "word": "peaceful",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8932,
+      "word": "melancholy.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9598,
+      "mouthShape": "REST"
+    }
+  ]
+}

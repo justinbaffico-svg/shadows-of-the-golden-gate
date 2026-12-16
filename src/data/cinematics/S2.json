@@ -1,0 +1,32 @@
+{
+  "id": "S2",
+  "treeId": "tree_act5_fail_powder_magazine_clatter",
+  "startNodeId": "fail_magazine_drop",
+  "nodeIds": [
+    "fail_magazine_drop"
+  ],
+  "shots": [
+    {
+      "id": "hazard",
+      "kind": "ENGINE",
+      "syncLineIds": [
+        "act5_fail_magazine_001",
+        "act5_fail_magazine_002"
+      ],
+      "durationMs": "line",
+      "zoneId": "zone_4b_powder_magazine",
+      "cameraNode": "node_4b_magazine_iron_grate",
+      "move": "hold",
+      "letterbox": false,
+      "audioCue": "sfx_munition_grate_slam",
+      "effects": [
+        "shakeSmall"
+      ],
+      "nodeId": "fail_magazine_drop"
+    }
+  ],
+  "handoff": {
+    "mode": "secondChance"
+  },
+  "maxDurationMs": 6000
+}

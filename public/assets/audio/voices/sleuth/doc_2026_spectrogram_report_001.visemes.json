@@ -1,0 +1,183 @@
+{
+  "lineId": "doc_2026_spectrogram_report_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "331098d64ccc8673a2c049247932a5813462ee8a9555c964b0d6522cc2bef8f8",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "4fafddfbc58414b9e7f504140069c02f848420423067b008d69c12db8243aae9",
+    "listCostUsd": 0.00208225,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:06:52.268Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 339,
+      "word": "8.4-kilohertz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1008,
+      "word": "vocoder",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1433,
+      "word": "seams",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1737,
+      "word": "prove",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2041,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2223,
+      "word": "1:30",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2405,
+      "word": "AM",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2527,
+      "word": "voicemail",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3074,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3256,
+      "word": "synthesized",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3925,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4168,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4533,
+      "word": "AI's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4776,
+      "word": "voice",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5080,
+      "word": "model—and",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5566,
+      "word": "boosting",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6052,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6234,
+      "word": "background",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6842,
+      "word": "floor",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7146,
+      "word": "24",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7268,
+      "word": "decibels",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7754,
+      "word": "catches",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8179,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8361,
+      "word": "58.27-hertz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8908,
+      "word": "B-flat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9212,
+      "word": "foghorn",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9637,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9880,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10062,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10548,
+      "word": "Battery",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10973,
+      "word": "Overlook!",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11499,
+      "mouthShape": "REST"
+    }
+  ]
+}

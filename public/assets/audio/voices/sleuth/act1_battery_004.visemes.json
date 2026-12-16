@@ -1,0 +1,128 @@
+{
+  "lineId": "act1_battery_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "1884b0f1e1015b5b2429a53e664fd1859acd20bfd517b34206bdddc9f7fd29f0",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "010e5f0ab6af041c14c939be5ac11a75e8b5fd1dd50d90dd0bfcde49b5e2a603",
+    "listCostUsd": 0.0025525,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T06:38:38.908Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Wait—this",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 526,
+      "word": "rusted",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 894,
+      "word": "battery",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1324,
+      "word": "map",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1508,
+      "word": "rack",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1754,
+      "word": "sits",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2000,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2123,
+      "word": "greased",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2553,
+      "word": "rollers...",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2983,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3167,
+      "word": "there's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3597,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3720,
+      "word": "steel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4027,
+      "word": "Signal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4395,
+      "word": "Corps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4702,
+      "word": "blast",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5009,
+      "word": "door",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5255,
+      "word": "hidden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5623,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5930,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6298,
+      "word": "it!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6461,
+      "mouthShape": "REST"
+    }
+  ]
+}

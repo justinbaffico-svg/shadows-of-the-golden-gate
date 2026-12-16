@@ -1,0 +1,208 @@
+{
+  "lineId": "phone_client_023",
+  "speakerId": "client",
+  "ttsContentHash": "79d4213f8f7c4bb2f50b5d73b771480116b2063535077558547788019a900c65",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0fd258a295e48fad45b968eb2bd340d3393cbaf3769a0d327dc7b8a317f84993",
+    "listCostUsd": 0.002457,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:09:01.064Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Wait—1915!",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 541,
+      "word": "Before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 921,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1111,
+      "word": "Vance",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1427,
+      "word": "retired,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1870,
+      "word": "Bernard",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2313,
+      "word": "Maybeck",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2756,
+      "word": "hired",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3072,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3262,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3389,
+      "word": "wire",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3642,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3832,
+      "word": "night-illumination",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4908,
+      "word": "transformers",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5667,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5857,
+      "word": "acoustic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6363,
+      "word": "gallery",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6806,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6933,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7123,
+      "word": "Palace",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7503,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7630,
+      "word": "Fine",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7883,
+      "word": "Arts",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8136,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8326,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8516,
+      "word": "Panama-Pacific",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9338,
+      "word": "Exposition!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9971,
+      "word": "Whatever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10477,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10667,
+      "word": "touched",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11110,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11237,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11490,
+      "word": "city,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11743,
+      "word": "she",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11933,
+      "word": "signed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12313,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12440,
+      "word": "brass.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12796,
+      "mouthShape": "REST"
+    }
+  ]
+}

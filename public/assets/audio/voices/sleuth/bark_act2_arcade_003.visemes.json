@@ -1,0 +1,208 @@
+{
+  "lineId": "bark_act2_arcade_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "b4daf8a14591b4bae1fac2fee33b0a2f4fd21d4276ce1f3a02277fbf580ded5b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "3dc8d363ba161bbcd79f530ce973ed29b9b4b79dcb61bf5dd14eb92aa4cbd2ef",
+    "listCostUsd": 0.00200775,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:06:13.619Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 348,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 724,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 912,
+      "word": "painted",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1350,
+      "word": "left",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1601,
+      "word": "iris",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1852,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1977,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2102,
+      "word": "tiny",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2353,
+      "word": "850-nanometer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "infrared",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3606,
+      "word": "camera",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3982,
+      "word": "lens.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4233,
+      "word": "Until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4546,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4671,
+      "word": "bounce",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5047,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5298,
+      "word": "beam",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5549,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5800,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6051,
+      "word": "itself",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6427,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6678,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6803,
+      "word": "optical",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7241,
+      "word": "prism",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7554,
+      "word": "AND",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7742,
+      "word": "learn",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8055,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8243,
+      "word": "Vance's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8681,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8932,
+      "word": "five-cam",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9370,
+      "word": "code,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9621,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9809,
+      "word": "inner",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10122,
+      "word": "vault",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10435,
+      "word": "stays",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10748,
+      "word": "deadbolted.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11414,
+      "mouthShape": "REST"
+    }
+  ]
+}

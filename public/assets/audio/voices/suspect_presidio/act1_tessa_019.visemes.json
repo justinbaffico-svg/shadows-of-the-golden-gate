@@ -1,0 +1,203 @@
+{
+  "lineId": "act1_tessa_019",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "7cf7d15ecfbfa8fb8c017951db4b1f60454360c69d19f8aba7601677eb291a84",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "7f87d3959c0ce5030b34d4960c201c28d8b01130eb2fcd9aaae5d5b98624ff79",
+    "listCostUsd": 0.00187075,
+    "truePeakDbtp": -3.7,
+    "synthesizedAtIso": "2026-11-16T06:57:40.273Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 276,
+      "word": "Point's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 697,
+      "word": "Casemate",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1179,
+      "word": "Tier",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1420,
+      "word": "II",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1540,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1721,
+      "word": "upper",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2022,
+      "word": "barbette",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2504,
+      "word": "roof",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2745,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2926,
+      "word": "restricted",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3528,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3709,
+      "word": "structural",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4311,
+      "word": "saltpetre",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4853,
+      "word": "stabilization—and",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5816,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6057,
+      "word": "federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6478,
+      "word": "auditors",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6960,
+      "word": "combing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7381,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7682,
+      "word": "line",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7923,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8043,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8224,
+      "word": "endowment",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8766,
+      "word": "ledger",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9127,
+      "word": "next",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9368,
+      "word": "week,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9609,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9729,
+      "word": "cannot",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10090,
+      "word": "hand",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10331,
+      "word": "ordnance",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10813,
+      "word": "lanyards",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11295,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11415,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11716,
+      "word": "curious",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12137,
+      "word": "visitor.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 12598,
+      "mouthShape": "REST"
+    }
+  ]
+}

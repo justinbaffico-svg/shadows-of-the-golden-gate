@@ -1,0 +1,168 @@
+{
+  "lineId": "bark_act2_fort_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "e61aca8119613d1f2cddc4a376f39cefea32d5bf5d0ac330c069caefd30bab45",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "6720abb9f2ce9b88647d34c19e47a5d46e2e0e5713bd78cbaa4a718ee7d064e6",
+    "listCostUsd": 0.00146775,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:06:14.421Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 345,
+      "word": "hinge,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 655,
+      "word": "hoop,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 903,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "fuze",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "wire",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "powder",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "magazine",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "forged",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "non-sparking",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4561,
+      "word": "copper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4933,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "bronze",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5491,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "stray",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6049,
+      "word": "boot",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "nail",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6545,
+      "word": "wouldn't",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7041,
+      "word": "ignite",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7413,
+      "word": "forty",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7723,
+      "word": "tons",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7971,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8095,
+      "word": "black",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8405,
+      "word": "powder.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8817,
+      "mouthShape": "REST"
+    }
+  ]
+}

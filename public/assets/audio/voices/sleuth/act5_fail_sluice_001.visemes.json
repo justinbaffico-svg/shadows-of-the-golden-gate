@@ -1,0 +1,153 @@
+{
+  "lineId": "act5_fail_sluice_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "2deda050c1c4a906183ce02b453597568009a6173c6ade4a737f9802f6ebfcdf",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9e6ccbc746f448f54c1542591f080ceff1659a816d343033ad82db134dcdfd9d",
+    "listCostUsd": 0.00147775,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:03:56.202Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Uh-oh—opening",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 666,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 838,
+      "word": "upper",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1125,
+      "word": "basin",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1412,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1756,
+      "word": "draining",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2215,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2387,
+      "word": "West",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2617,
+      "word": "Pool",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2847,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3077,
+      "word": "sent",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3307,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3422,
+      "word": "six-foot",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3824,
+      "word": "Pacific",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4226,
+      "word": "swell",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4513,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4972,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5202,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5374,
+      "word": "crumbling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5891,
+      "word": "seawall!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6293,
+      "word": "Brrr—fifty-two-degree",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7326,
+      "word": "ocean",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7613,
+      "word": "water",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7900,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8015,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8130,
+      "word": "boots!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8457,
+      "mouthShape": "REST"
+    }
+  ]
+}

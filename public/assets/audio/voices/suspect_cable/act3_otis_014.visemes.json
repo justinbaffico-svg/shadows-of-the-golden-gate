@@ -1,0 +1,183 @@
+{
+  "lineId": "act3_otis_014",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "7d487e2116e1ab6c1fd5fd5e925a93d5dca1f3191f8af4203f9868fa6648acdc",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "be97423468fda9c7fe8e39b59f439f31bfe27a5ce0b3174f3645470cb1424d56",
+    "listCostUsd": 0.00174775,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:02:08.791Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Music",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 355,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 483,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 611,
+      "word": "ears,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 867,
+      "word": "kid.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1059,
+      "word": "That",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1315,
+      "word": "sneaky",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1699,
+      "word": "neural",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2083,
+      "word": "board",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2403,
+      "word": "taps",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2659,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2915,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3107,
+      "word": "cabinet's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3682,
+      "word": "solenoid",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4193,
+      "word": "latch—if",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4640,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4768,
+      "word": "sees",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5024,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5152,
+      "word": "stranger's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5791,
+      "word": "face",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6047,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6175,
+      "word": "hears",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6495,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6687,
+      "word": "wrong",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7007,
+      "word": "passphrase,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7646,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7774,
+      "word": "jams",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8030,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8222,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8542,
+      "word": "apron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8862,
+      "word": "bolt",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9118,
+      "word": "solid.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9478,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "lineId": "act2_oracle_016",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "61e1358384e96ebad7c0b214a771b23cf5f9c1c2869b7d0f7f1ed41ac3f572be",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ae9a6ec8d4208cb7b130275bd3c4f36074cb4744f8dde9a0bb2a2a8e9502dd98",
+    "listCostUsd": 0.00115775,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:58:57.315Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Take",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 283,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 407,
+      "word": "hex",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 593,
+      "word": "key—just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "don't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "strip",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1833,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "worm-gears!",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2825,
+      "word": "if",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "find",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "microchip",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4065,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "there,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4499,
+      "word": "toss",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4871,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4995,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "crab",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5429,
+      "word": "boiler",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5987,
+      "word": "me.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6151,
+      "mouthShape": "REST"
+    }
+  ]
+}

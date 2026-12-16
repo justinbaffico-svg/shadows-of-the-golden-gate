@@ -1,0 +1,298 @@
+{
+  "lineId": "phone_nate_070",
+  "speakerId": "partner",
+  "ttsContentHash": "135461890114ace781a0f752b8ed4bbcecd763cbc8a31cc0828383a395b975b7",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "fd4883f1e141ef35fdcf8aac7b8c90572b28de077b0a50f5173e5ac23c363cf7",
+    "listCostUsd": 0.002633,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:12:58.644Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 541,
+      "word": "had",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 731,
+      "word": "zero",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 984,
+      "word": "mainland",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1490,
+      "word": "power",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1806,
+      "word": "cables—everything",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2818,
+      "word": "ran",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3008,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3198,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3388,
+      "word": "brick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3704,
+      "word": "Coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4147,
+      "word": "Powerhouse",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4780,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4907,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5097,
+      "word": "north",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5413,
+      "word": "shore!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5729,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5919,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "underneath",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6868,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7058,
+      "word": "central",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7501,
+      "word": "penitentiary",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8260,
+      "word": "aisle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8576,
+      "word": "they",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8829,
+      "word": "nicknamed",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9398,
+      "word": "'Broadway'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10031,
+      "word": "sits",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10284,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10411,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10664,
+      "word": "floor",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10980,
+      "word": "hatch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11296,
+      "word": "dropping",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11802,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12308,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12561,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12751,
+      "word": "intact",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13131,
+      "word": "1859",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13384,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13700,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 13890,
+      "word": "brick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14206,
+      "word": "Citadel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14649,
+      "word": "moat.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14902,
+      "word": "Watch",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 15218,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15471,
+      "word": "step",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15724,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15977,
+      "word": "there—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16483,
+      "word": "come",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 16736,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 16989,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 17116,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 17243,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 17370,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 17560,
+      "word": "piece,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 17876,
+      "word": "okay?",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 18169,
+      "mouthShape": "REST"
+    }
+  ]
+}

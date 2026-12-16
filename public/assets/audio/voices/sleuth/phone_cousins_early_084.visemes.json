@@ -1,0 +1,153 @@
+{
+  "lineId": "phone_cousins_early_084",
+  "speakerId": "sleuth",
+  "ttsContentHash": "a235acfb982b4985dbe3d2f6bc65f60fba29362c1ef0068e916ec54b04d6f0e6",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c25864e82ec4dec8ac0b38f4c8fb77d09f77e5f0227a0aa109c454521e40e4ef",
+    "listCostUsd": 0.00149025,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:09:25.035Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 158,
+      "word": "found",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 465,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 588,
+      "word": "parasitic",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1140,
+      "word": "915",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1324,
+      "word": "MHz",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1508,
+      "word": "LoRa",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1754,
+      "word": "mesh",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2000,
+      "word": "node",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2246,
+      "word": "spliced",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2676,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2922,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3106,
+      "word": "600V",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3352,
+      "word": "cable-car",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3843,
+      "word": "conduit",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4273,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4580,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4764,
+      "word": "turnaround,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5378,
+      "word": "feeding",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5808,
+      "word": "encrypted",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6360,
+      "word": "prompts",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6790,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7281,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7527,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7711,
+      "word": "Penny",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8018,
+      "word": "Arcade.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8426,
+      "mouthShape": "REST"
+    }
+  ]
+}

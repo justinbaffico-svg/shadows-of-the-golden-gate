@@ -1,0 +1,123 @@
+{
+  "lineId": "act4_bunker_011",
+  "speakerId": "sleuth",
+  "ttsContentHash": "a5f2f81f5ecded155fdff982556bbfc80652d2d7dea8baa33e40d413d2dfb104",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "42362e8b114085d59183907fb0053b5d3595edfbda403716e91690817f82339a",
+    "listCostUsd": 0.0011055,
+    "truePeakDbtp": -3.1,
+    "synthesizedAtIso": "2026-11-16T07:02:38.782Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Bea",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 214,
+      "word": "deserves",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 691,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 810,
+      "word": "Academy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1227,
+      "word": "Award",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1525,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1704,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1942,
+      "word": "panicked",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2419,
+      "word": "dog-walker",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2956,
+      "word": "voice.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3254,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3552,
+      "word": "left",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3790,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3969,
+      "word": "center",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4327,
+      "word": "desk",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4565,
+      "word": "latch",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4863,
+      "word": "half-turned—time",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5698,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5817,
+      "word": "snoop",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6115,
+      "word": "fast!",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6393,
+      "mouthShape": "REST"
+    }
+  ]
+}

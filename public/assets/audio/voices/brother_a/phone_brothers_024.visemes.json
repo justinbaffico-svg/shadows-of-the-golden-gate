@@ -1,0 +1,168 @@
+{
+  "lineId": "phone_brothers_024",
+  "speakerId": "brother_a",
+  "ttsContentHash": "1e7af8e9ff76fa7e31efea27171fe3f5b8dbbd6cbae2a04cf474a0ef9a4f5552",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f5d1d2848d82e0a91fc8740f988e37a6c00bb91c93d8e3ea4349b3adc047c8f0",
+    "listCostUsd": 0.001388,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:07:01.413Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 283,
+      "word": "on—that",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 655,
+      "word": "smells",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "way",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "too",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "neat.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "Old-timers",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "Castellano",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "clan",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "ran",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "Prohibition",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "launches",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4871,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "1930s,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5367,
+      "word": "sure,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "uncle",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "caught",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6607,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6731,
+      "word": "Coast",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7041,
+      "word": "Guard",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7351,
+      "word": "fine",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7599,
+      "word": "five",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7847,
+      "word": "years",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8157,
+      "word": "back.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8445,
+      "mouthShape": "REST"
+    }
+  ]
+}

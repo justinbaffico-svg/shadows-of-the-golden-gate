@@ -1,0 +1,148 @@
+{
+  "lineId": "bark_act4_palace_006",
+  "speakerId": "sleuth",
+  "ttsContentHash": "14f5ae4bfd2f7b0f7faa078a62e1fdf558d02e19796e10debd96d12a490e61f1",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "322991bf6a48a92be3e67dea9d4d70c429f5986c7b373163bc534d56cc9517f4",
+    "listCostUsd": 0.0012375,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:06:29.379Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Tucked",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 400,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 704,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1069,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1251,
+      "word": "catering",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1737,
+      "word": "tent:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1980,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2102,
+      "word": "directional",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2771,
+      "word": "VHF",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2953,
+      "word": "marine",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3318,
+      "word": "antenna",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3743,
+      "word": "aimed",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4047,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4533,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4898,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5080,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5445,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5688,
+      "word": "shipping",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6174,
+      "word": "lane.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6417,
+      "word": "Here's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6782,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6964,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7207,
+      "word": "43",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7329,
+      "word": "boat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7572,
+      "word": "spoofer!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8037,
+      "mouthShape": "REST"
+    }
+  ]
+}

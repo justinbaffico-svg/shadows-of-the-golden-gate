@@ -1,0 +1,143 @@
+{
+  "lineId": "phone_dad_010",
+  "speakerId": "sleuth",
+  "ttsContentHash": "612f066e0a5d9c73acc1df66001696879f65c3eb4dec267521f375151673eaa5",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "64f1f8b81f58ade693c00df99dce86de6081485d6fbd972d379cbeb435ba244d",
+    "listCostUsd": 0.00131975,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:12:28.844Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Dad,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 219,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 403,
+      "word": "tidewater's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1078,
+      "word": "creeping",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1569,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1815,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1999,
+      "word": "Citadel!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2429,
+      "word": "All",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2613,
+      "word": "eight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2920,
+      "word": "1854",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3166,
+      "word": "gold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3412,
+      "word": "slugs",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3719,
+      "word": "weigh",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4026,
+      "word": "83.5",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4210,
+      "word": "grams",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4517,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4640,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4824,
+      "word": "dry",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5008,
+      "word": "scale—how",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5499,
+      "word": "do",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5622,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5745,
+      "word": "catch",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6052,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6236,
+      "word": "forgery?",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6706,
+      "mouthShape": "REST"
+    }
+  ]
+}

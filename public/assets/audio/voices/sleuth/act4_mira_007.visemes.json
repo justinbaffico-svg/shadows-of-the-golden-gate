@@ -1,0 +1,168 @@
+{
+  "lineId": "act4_mira_007",
+  "speakerId": "sleuth",
+  "ttsContentHash": "891b9ac8e2cc8d4b3c3d4e09a10d2a1b893236f9a2852c7a889f296913e3dd28",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f761955d50839add7a6d409846c698ec4f17ec4fc28cca8dfd36d7afd358156e",
+    "listCostUsd": 0.00137375,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-11-16T07:03:22.744Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 278,
+      "word": "crew",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 521,
+      "word": "looks",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 825,
+      "word": "swamped,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1250,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1432,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1736,
+      "word": "six",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1918,
+      "word": "Corinthian",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2526,
+      "word": "columns",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2951,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3133,
+      "word": "still",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3437,
+      "word": "throwing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3923,
+      "word": "raw",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4105,
+      "word": "white",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4409,
+      "word": "glare.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4713,
+      "word": "Want",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4956,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5078,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5200,
+      "word": "align",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5504,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5686,
+      "word": "1915",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5929,
+      "word": "Scintillator",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6658,
+      "word": "color",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6962,
+      "word": "filters",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7387,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7509,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7691,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7873,
+      "word": "run",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8055,
+      "word": "rehearsal?",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8642,
+      "mouthShape": "REST"
+    }
+  ]
+}

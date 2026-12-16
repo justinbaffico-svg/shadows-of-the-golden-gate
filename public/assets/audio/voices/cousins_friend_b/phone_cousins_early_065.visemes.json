@@ -1,0 +1,233 @@
+{
+  "lineId": "phone_cousins_early_065",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "28db1a1b9fa5ed111da67337dfaea9d4f713df6e32015b5067bc80a2b12869d8",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9729789b1a03002f9f89e08a616e0c96dc563eedf2d1adb00ead0547bcc4937c",
+    "listCostUsd": 0.0041435,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-12-14T17:05:02.703Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Engage",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 407,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 593,
+      "word": "escape",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 965,
+      "word": "rig",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1151,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "order:",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "(1)",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "bind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "copper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2825,
+      "word": "cap",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "wire",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "ramrod,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "(2)",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "seat",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4685,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4871,
+      "word": "ramrod",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5243,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5677,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5863,
+      "word": "upper",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "brick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "embrasure,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7041,
+      "word": "(3)",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7165,
+      "word": "hook",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7413,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7599,
+      "word": "exterior",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8095,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8343,
+      "word": "ringbolt",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8839,
+      "word": "above",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9149,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9335,
+      "word": "grate,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9645,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9831,
+      "word": "(4)",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9955,
+      "word": "suspend",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10389,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10575,
+      "word": "heavy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10885,
+      "word": "shot",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11133,
+      "word": "canister.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11669,
+      "mouthShape": "REST"
+    }
+  ]
+}

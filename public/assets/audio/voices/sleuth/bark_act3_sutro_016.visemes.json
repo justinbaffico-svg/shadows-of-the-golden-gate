@@ -1,0 +1,108 @@
+{
+  "lineId": "bark_act3_sutro_016",
+  "speakerId": "sleuth",
+  "ttsContentHash": "a3991f35e18c3a9d3b32d8ec852afef3ebbd00d7dd01b2a749c1adb93d62896b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "47cd01ad93624b5b6269d006c89dce35fdf8fa68bed2d844e0e2dfe250fbb54c",
+    "listCostUsd": 0.00100225,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:06:28.671Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "With",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 283,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 655,
+      "word": "AI's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 903,
+      "word": "spy",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "board",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "unplugged,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "she's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "dealing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "honest",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "paper",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "fortunes",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "pure",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4871,
+      "word": "clockwork.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5469,
+      "mouthShape": "REST"
+    }
+  ]
+}

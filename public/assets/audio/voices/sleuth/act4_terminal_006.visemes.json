@@ -1,0 +1,123 @@
+{
+  "lineId": "act4_terminal_006",
+  "speakerId": "sleuth",
+  "ttsContentHash": "3c397a756050567138c038c2d2f4c2dafd32dfe463df36feef07b8de26932407",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f68d5dc684b115f1175d61ddaeaaeb352a21fe2f3fdeef4c46f5320cd71d6ede",
+    "listCostUsd": 0.00124225,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:03:35.065Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "We're",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 339,
+      "word": "in!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 461,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 704,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 826,
+      "word": "these",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1130,
+      "word": "directory",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1677,
+      "word": "folders:",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2102,
+      "word": "'Series",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2527,
+      "word": "B",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2649,
+      "word": "Benchmark",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3196,
+      "word": "Spoof',",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3561,
+      "word": "'Penny",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3926,
+      "word": "Arcade",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4291,
+      "word": "LoRa",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4534,
+      "word": "Nodes',",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4899,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5081,
+      "word": "'Docent",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5506,
+      "word": "Voice",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5810,
+      "word": "Clone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6114,
+      "word": "48K'...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6397,
+      "mouthShape": "REST"
+    }
+  ]
+}

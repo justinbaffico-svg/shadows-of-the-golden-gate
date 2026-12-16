@@ -1,0 +1,183 @@
+{
+  "lineId": "doc_2026_lidar_subpoena_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "68b52b6ce9f4653fcde88665398ec7b9c6f2bbcca57bfeb238f5ad4821acf5e8",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "077230b7b050def7cf23526c4c4bfe29a2d9ba5061a8a9ec8f77659b358db301",
+    "listCostUsd": 0.0017,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:06:51.265Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 214,
+      "word": "905-nanometer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 929,
+      "word": "LiDAR",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1227,
+      "word": "cuts",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1465,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1942,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2359,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2538,
+      "word": "Alamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2836,
+      "word": "Square",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3194,
+      "word": "fog!",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3373,
+      "word": "At",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3492,
+      "word": "12:04",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3730,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3909,
+      "word": "eighteen",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4386,
+      "word": "seconds,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4803,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4982,
+      "word": "thief",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5280,
+      "word": "deliberately",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5995,
+      "word": "drops",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6293,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6472,
+      "word": "Castellano",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7068,
+      "word": "cufflink",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7545,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7664,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7843,
+      "word": "curb",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8081,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8260,
+      "word": "climbs",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8618,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8856,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8975,
+      "word": "federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9392,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9869,
+      "word": "SUV!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10088,
+      "mouthShape": "REST"
+    }
+  ]
+}

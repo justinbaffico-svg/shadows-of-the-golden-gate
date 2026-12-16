@@ -1,0 +1,133 @@
+{
+  "lineId": "phone_cousins_early_060",
+  "speakerId": "sleuth",
+  "ttsContentHash": "6fd07a7ae925d827cbbae49d63924d073ecbb0785e2e405ab1d05aacfc9f9fd9",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "4695e7b64c9ea65d7ee83b772f6cf89bb4d11ae11671c23e331bcd1af355d67a",
+    "listCostUsd": 0.00120125,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:09:19.080Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 219,
+      "word": "acoustic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 710,
+      "word": "rangefinder",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1385,
+      "word": "confirmed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1937,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2121,
+      "word": "seawall",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2551,
+      "word": "bearing,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2981,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3165,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3595,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3902,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4577,
+      "word": "notes",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4884,
+      "word": "point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5191,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5314,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5560,
+      "word": "10-inch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5928,
+      "word": "Columbiad",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6480,
+      "word": "mount",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6787,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6910,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7094,
+      "word": "barbette",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7585,
+      "word": "roof.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7871,
+      "mouthShape": "REST"
+    }
+  ]
+}

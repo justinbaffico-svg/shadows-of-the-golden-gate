@@ -1,0 +1,163 @@
+{
+  "lineId": "act1_turret_006",
+  "speakerId": "sleuth",
+  "ttsContentHash": "01da7d8c8b17f849354e8aa91a06a48356eea250d02df53a6cbbe62af3b768f6",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "4d0bfffd29e514ec0db240aed116cc2ccb9c167223f795d0a16df46347461923",
+    "listCostUsd": 0.001923,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:57:54.602Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Portrait",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 531,
+      "word": "One:",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 717,
+      "word": "forty-five",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "degrees.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1709,
+      "word": "Portrait",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "Two:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "hundred",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "thirty-five",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "degrees.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4065,
+      "word": "Portrait",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4561,
+      "word": "Three:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4871,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "hundred",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5491,
+      "word": "seventy",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "degrees.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6359,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6793,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7661,
+      "word": "wired",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7971,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8095,
+      "word": "mechanical",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8715,
+      "word": "combination",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9397,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9893,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10141,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10327,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10699,
+      "word": "gasoliers!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11297,
+      "mouthShape": "REST"
+    }
+  ]
+}

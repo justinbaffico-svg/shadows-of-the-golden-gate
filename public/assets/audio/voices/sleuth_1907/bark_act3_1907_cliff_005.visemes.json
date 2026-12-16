@@ -1,0 +1,153 @@
+{
+  "lineId": "bark_act3_1907_cliff_005",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "257f435bd3f305443c8de39ca15349d11c784416f05180a2d633d6aef2d9965d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "58f7da3f2d1dc8fe1b9c7f68c9121944de0a693952d8e15d90a632af17054219",
+    "listCostUsd": 0.001256,
+    "truePeakDbtp": -3.3,
+    "synthesizedAtIso": "2026-11-16T07:05:38.902Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Shipping",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 531,
+      "word": "tag",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 717,
+      "word": "signed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "six",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "o'clock",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "tomorrow",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "morning:",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2825,
+      "word": "'Lot",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "4",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "—",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "Sutro",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "Mechanical",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "Arcade",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "Automatons",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5243,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5367,
+      "word": "Market",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "Street",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "Storage.'",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6607,
+      "word": "Right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6917,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7351,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7661,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7847,
+      "word": "syndicate's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8529,
+      "word": "noses.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8879,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "lineId": "bark_act4_palace_022",
+  "speakerId": "sleuth",
+  "ttsContentHash": "300ac3ef758449f724975d8c60ce8964a4d705bf87d27c1c2e3dcc16fd9066e8",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "6229582e69711673dda9d7b07cbfdf61735108c28d4572dd08f1d69be33c85d5",
+    "listCostUsd": 0.00119825,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:06:33.832Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Human",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 342,
+      "word": "vocal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 649,
+      "word": "cords",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 956,
+      "word": "don't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "stitch",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1631,
+      "word": "phonemes",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2122,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2368,
+      "word": "ruler-straight",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3166,
+      "word": "eight-kilohertz",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4025,
+      "word": "phase",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4332,
+      "word": "cuts.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4578,
+      "word": "Let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4885,
+      "word": "put",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5069,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5315,
+      "word": "1:30",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5499,
+      "word": "AM",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5622,
+      "word": "voicemail",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6174,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6481,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6665,
+      "word": "Mel-spectrogram.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7564,
+      "mouthShape": "REST"
+    }
+  ]
+}

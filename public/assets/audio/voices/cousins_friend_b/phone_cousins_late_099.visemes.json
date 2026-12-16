@@ -1,0 +1,203 @@
+{
+  "lineId": "phone_cousins_late_099",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "9758e66e9a10d894d9614cd40c2c9764f62bba6487aacd1e871aa4e451ed82ff",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "1d0ccc2dd0a24275b96d26364f06d36343f71e5f5f3f17acd118c29bdd225938",
+    "listCostUsd": 0.004188,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-12-14T17:10:51.958Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 283,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 469,
+      "word": "outer",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 779,
+      "word": "bezel,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "weigh",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "immerse",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "eight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "slugs",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2825,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "H:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "leave",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4003,
+      "word": "Slug",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "F—the",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4499,
+      "word": "gilded",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4871,
+      "word": "lead-antimony",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "decoy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "displacing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6545,
+      "word": "7.5",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6669,
+      "word": "milliliters—and",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7537,
+      "word": "seat",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7785,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7971,
+      "word": "seven",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8281,
+      "word": "genuine",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8715,
+      "word": "4.8-milliliter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9459,
+      "word": "1854",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9707,
+      "word": "Assay",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10017,
+      "word": "Office",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10389,
+      "word": "slugs",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10699,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10947,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11133,
+      "word": "vault",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 11443,
+      "word": "cradle.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11855,
+      "mouthShape": "REST"
+    }
+  ]
+}

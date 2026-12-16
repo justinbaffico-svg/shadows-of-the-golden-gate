@@ -1,0 +1,681 @@
+{
+  "tier": "laptop",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "shots": [
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4a_fort_courtyard",
+      "shot": "01-wide",
+      "time": "day",
+      "eye": [
+        0.3,
+        1.62,
+        10.1
+      ],
+      "look": [
+        -4.2,
+        1.3,
+        5.6
+      ],
+      "subject": null,
+      "file": "level_4_fort_point/4a_fort_courtyard-01-wide-day.jpg",
+      "triangles": 156574,
+      "drawCalls": 106,
+      "errors": []
+    },
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4a_fort_courtyard",
+      "shot": "02-sight-a",
+      "time": "day",
+      "eye": [
+        -24.7,
+        1.62,
+        -33.7
+      ],
+      "look": [
+        23.3,
+        1.3,
+        28.8
+      ],
+      "subject": null,
+      "file": "level_4_fort_point/4a_fort_courtyard-02-sight-a-day.jpg",
+      "triangles": 157534,
+      "drawCalls": 117,
+      "errors": []
+    },
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4a_fort_courtyard",
+      "shot": "03-sight-b",
+      "time": "day",
+      "eye": [
+        23.3,
+        1.62,
+        28.8
+      ],
+      "look": [
+        -24.7,
+        1.3,
+        -33.7
+      ],
+      "subject": null,
+      "file": "level_4_fort_point/4a_fort_courtyard-03-sight-b-day.jpg",
+      "triangles": 157618,
+      "drawCalls": 118,
+      "errors": []
+    },
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4a_fort_courtyard",
+      "shot": "04-cross",
+      "time": "day",
+      "eye": [
+        -24.7,
+        1.62,
+        28.8
+      ],
+      "look": [
+        -4.2,
+        1.3,
+        5.6
+      ],
+      "subject": null,
+      "file": "level_4_fort_point/4a_fort_courtyard-04-cross-day.jpg",
+      "triangles": 157534,
+      "drawCalls": 117,
+      "errors": []
+    },
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4a_fort_courtyard",
+      "shot": "05-junction",
+      "time": "day",
+      "eye": [
+        -10.2,
+        1.62,
+        5.6
+      ],
+      "look": [
+        -12,
+        0.15,
+        5.6
+      ],
+      "subject": null,
+      "file": "level_4_fort_point/4a_fort_courtyard-05-junction-day.jpg",
+      "triangles": 144204,
+      "drawCalls": 78,
+      "errors": []
+    },
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4a_fort_courtyard",
+      "shot": "06-door",
+      "time": "day",
+      "eye": [
+        -2.6,
+        1.62,
+        -11.7
+      ],
+      "look": [
+        -5.6,
+        1.1,
+        -11.6
+      ],
+      "subject": "counterscarp_ashlar_4d",
+      "file": "level_4_fort_point/4a_fort_courtyard-06-door-day.jpg",
+      "triangles": 148202,
+      "drawCalls": 91,
+      "errors": []
+    },
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4a_fort_courtyard",
+      "shot": "07-wide",
+      "time": "night",
+      "eye": [
+        0.3,
+        1.62,
+        10.1
+      ],
+      "look": [
+        -4.2,
+        1.3,
+        5.6
+      ],
+      "subject": null,
+      "file": "level_4_fort_point/4a_fort_courtyard-07-wide-night.jpg",
+      "triangles": 156870,
+      "drawCalls": 107,
+      "errors": []
+    },
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4a_fort_courtyard",
+      "shot": "08-sight-a",
+      "time": "night",
+      "eye": [
+        -24.7,
+        1.62,
+        -33.7
+      ],
+      "look": [
+        23.3,
+        1.3,
+        28.8
+      ],
+      "subject": null,
+      "file": "level_4_fort_point/4a_fort_courtyard-08-sight-a-night.jpg",
+      "triangles": 157830,
+      "drawCalls": 118,
+      "errors": []
+    },
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4b_powder_magazine",
+      "shot": "01-wide",
+      "time": "day",
+      "eye": [
+        0.27,
+        5.22,
+        -13.29
+      ],
+      "look": [
+        0.27,
+        4.9,
+        -19.55
+      ],
+      "subject": null,
+      "file": "level_4_fort_point/4b_powder_magazine-01-wide-day.jpg",
+      "triangles": 91968,
+      "drawCalls": 79,
+      "errors": []
+    },
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4b_powder_magazine",
+      "shot": "02-sight-a",
+      "time": "day",
+      "eye": [
+        -5.34,
+        5.22,
+        -25.04
+      ],
+      "look": [
+        5.64,
+        4.9,
+        -13.29
+      ],
+      "subject": null,
+      "file": "level_4_fort_point/4b_powder_magazine-02-sight-a-day.jpg",
+      "triangles": 93192,
+      "drawCalls": 89,
+      "errors": []
+    },
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4b_powder_magazine",
+      "shot": "03-sight-b",
+      "time": "day",
+      "eye": [
+        5.64,
+        5.22,
+        -13.29
+      ],
+      "look": [
+        -5.34,
+        4.9,
+        -25.04
+      ],
+      "subject": null,
+      "file": "level_4_fort_point/4b_powder_magazine-03-sight-b-day.jpg",
+      "triangles": 91968,
+      "drawCalls": 79,
+      "errors": []
+    },
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4b_powder_magazine",
+      "shot": "04-cross",
+      "time": "day",
+      "eye": [
+        5.88,
+        5.22,
+        -25.04
+      ],
+      "look": [
+        0.27,
+        4.9,
+        -19.55
+      ],
+      "subject": null,
+      "file": "level_4_fort_point/4b_powder_magazine-04-cross-day.jpg",
+      "triangles": 93448,
+      "drawCalls": 91,
+      "errors": []
+    },
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4b_powder_magazine",
+      "shot": "05-junction",
+      "time": "day",
+      "eye": [
+        -1.38,
+        5.22,
+        -23.06
+      ],
+      "look": [
+        -1.5,
+        3.75,
+        -21.25
+      ],
+      "subject": null,
+      "file": "level_4_fort_point/4b_powder_magazine-05-junction-day.jpg",
+      "triangles": 92444,
+      "drawCalls": 84,
+      "errors": []
+    },
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4b_powder_magazine",
+      "shot": "06-door",
+      "time": "day",
+      "eye": [
+        4.75,
+        5.22,
+        -13.29
+      ],
+      "look": [
+        7.65,
+        11.9,
+        -12.6
+      ],
+      "subject": "etower_roof_4c",
+      "file": "level_4_fort_point/4b_powder_magazine-06-door-day.jpg",
+      "triangles": 84216,
+      "drawCalls": 69,
+      "errors": []
+    },
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4b_powder_magazine",
+      "shot": "07-wide",
+      "time": "night",
+      "eye": [
+        0.27,
+        5.22,
+        -13.29
+      ],
+      "look": [
+        0.27,
+        4.9,
+        -19.55
+      ],
+      "subject": null,
+      "file": "level_4_fort_point/4b_powder_magazine-07-wide-night.jpg",
+      "triangles": 92226,
+      "drawCalls": 79,
+      "errors": []
+    },
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4b_powder_magazine",
+      "shot": "08-sight-a",
+      "time": "night",
+      "eye": [
+        -5.34,
+        5.22,
+        -25.04
+      ],
+      "look": [
+        5.64,
+        4.9,
+        -13.29
+      ],
+      "subject": null,
+      "file": "level_4_fort_point/4b_powder_magazine-08-sight-a-night.jpg",
+      "triangles": 93450,
+      "drawCalls": 89,
+      "errors": []
+    },
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4c_barbette_roof",
+      "shot": "01-wide",
+      "time": "day",
+      "eye": [
+        1.07,
+        12.42,
+        -13.06
+      ],
+      "look": [
+        -16.06,
+        12.1,
+        15.62
+      ],
+      "subject": null,
+      "file": "level_4_fort_point/4c_barbette_roof-01-wide-day.jpg",
+      "triangles": 142578,
+      "drawCalls": 80,
+      "errors": []
+    },
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4c_barbette_roof",
+      "shot": "02-sight-a",
+      "time": "day",
+      "eye": [
+        -16.06,
+        12.42,
+        15.62
+      ],
+      "look": [
+        15.7,
+        12.1,
+        -24.21
+      ],
+      "subject": null,
+      "file": "level_4_fort_point/4c_barbette_roof-02-sight-a-day.jpg",
+      "triangles": 145014,
+      "drawCalls": 96,
+      "errors": []
+    },
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4c_barbette_roof",
+      "shot": "03-sight-b",
+      "time": "day",
+      "eye": [
+        15.7,
+        12.42,
+        -24.21
+      ],
+      "look": [
+        -16.06,
+        12.1,
+        15.62
+      ],
+      "subject": null,
+      "file": "level_4_fort_point/4c_barbette_roof-03-sight-b-day.jpg",
+      "triangles": 144910,
+      "drawCalls": 95,
+      "errors": []
+    },
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4c_barbette_roof",
+      "shot": "04-cross",
+      "time": "day",
+      "eye": [
+        16.21,
+        12.42,
+        15.62
+      ],
+      "look": [
+        0.38,
+        12.1,
+        -13.06
+      ],
+      "subject": null,
+      "file": "level_4_fort_point/4c_barbette_roof-04-cross-day.jpg",
+      "triangles": 145098,
+      "drawCalls": 97,
+      "errors": []
+    },
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4c_barbette_roof",
+      "shot": "05-junction",
+      "time": "day",
+      "eye": [
+        5.88,
+        12.42,
+        -13.06
+      ],
+      "look": [
+        7.4,
+        10.95,
+        -12
+      ],
+      "subject": null,
+      "file": "level_4_fort_point/4c_barbette_roof-05-junction-day.jpg",
+      "triangles": 142790,
+      "drawCalls": 82,
+      "errors": []
+    },
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4c_barbette_roof",
+      "shot": "06-door",
+      "time": "day",
+      "eye": [
+        5.2,
+        12.42,
+        -14.44
+      ],
+      "look": [
+        7.65,
+        11.9,
+        -12.6
+      ],
+      "subject": "etower_roof_4c",
+      "file": "level_4_fort_point/4c_barbette_roof-06-door-day.jpg",
+      "triangles": 142746,
+      "drawCalls": 81,
+      "errors": []
+    },
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4c_barbette_roof",
+      "shot": "07-wide",
+      "time": "night",
+      "eye": [
+        1.07,
+        12.42,
+        -13.06
+      ],
+      "look": [
+        -16.06,
+        12.1,
+        15.62
+      ],
+      "subject": null,
+      "file": "level_4_fort_point/4c_barbette_roof-07-wide-night.jpg",
+      "triangles": 142846,
+      "drawCalls": 81,
+      "errors": []
+    },
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4c_barbette_roof",
+      "shot": "08-sight-a",
+      "time": "night",
+      "eye": [
+        -16.06,
+        12.42,
+        15.62
+      ],
+      "look": [
+        15.7,
+        12.1,
+        -24.21
+      ],
+      "subject": null,
+      "file": "level_4_fort_point/4c_barbette_roof-08-sight-a-night.jpg",
+      "triangles": 145282,
+      "drawCalls": 97,
+      "errors": []
+    },
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4d_counterscarp_gallery",
+      "shot": "01-wide",
+      "time": "day",
+      "eye": [
+        1.87,
+        -0.78,
+        -24.54
+      ],
+      "look": [
+        5.91,
+        -1.1,
+        -23.97
+      ],
+      "subject": null,
+      "file": "level_4_fort_point/4d_counterscarp_gallery-01-wide-day.jpg",
+      "triangles": 64920,
+      "drawCalls": 68,
+      "errors": []
+    },
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4d_counterscarp_gallery",
+      "shot": "02-sight-a",
+      "time": "day",
+      "eye": [
+        16.16,
+        -0.78,
+        -21.66
+      ],
+      "look": [
+        -6,
+        1.3,
+        -12.5
+      ],
+      "subject": null,
+      "file": "level_4_fort_point/4d_counterscarp_gallery-02-sight-a-day.jpg",
+      "triangles": 67322,
+      "drawCalls": 78,
+      "errors": []
+    },
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4d_counterscarp_gallery",
+      "shot": "03-sight-b",
+      "time": "day",
+      "eye": [
+        -6,
+        1.62,
+        -12.5
+      ],
+      "look": [
+        16.16,
+        -1.1,
+        -21.66
+      ],
+      "subject": null,
+      "file": "level_4_fort_point/4d_counterscarp_gallery-03-sight-b-day.jpg",
+      "triangles": 67056,
+      "drawCalls": 75,
+      "errors": []
+    },
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4d_counterscarp_gallery",
+      "shot": "04-cross",
+      "time": "day",
+      "eye": [
+        -7.39,
+        -0.78,
+        -25.12
+      ],
+      "look": [
+        5.91,
+        -1.1,
+        -23.97
+      ],
+      "subject": null,
+      "file": "level_4_fort_point/4d_counterscarp_gallery-04-cross-day.jpg",
+      "triangles": 65860,
+      "drawCalls": 71,
+      "errors": []
+    },
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4d_counterscarp_gallery",
+      "shot": "05-junction",
+      "time": "day",
+      "eye": [
+        8.08,
+        -0.78,
+        -22.81
+      ],
+      "look": [
+        8.08,
+        -2.25,
+        -21
+      ],
+      "subject": null,
+      "file": "level_4_fort_point/4d_counterscarp_gallery-05-junction-day.jpg",
+      "triangles": 63678,
+      "drawCalls": 58,
+      "errors": []
+    },
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4d_counterscarp_gallery",
+      "shot": "06-door",
+      "time": "day",
+      "eye": [
+        -6,
+        1.62,
+        -13.5
+      ],
+      "look": [
+        -5.6,
+        1.1,
+        -11.6
+      ],
+      "subject": "counterscarp_ashlar_4d",
+      "file": "level_4_fort_point/4d_counterscarp_gallery-06-door-day.jpg",
+      "triangles": 63006,
+      "drawCalls": 59,
+      "errors": []
+    },
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4d_counterscarp_gallery",
+      "shot": "07-wide",
+      "time": "night",
+      "eye": [
+        1.87,
+        -0.78,
+        -24.54
+      ],
+      "look": [
+        5.91,
+        -1.1,
+        -23.97
+      ],
+      "subject": null,
+      "file": "level_4_fort_point/4d_counterscarp_gallery-07-wide-night.jpg",
+      "triangles": 65178,
+      "drawCalls": 68,
+      "errors": []
+    },
+    {
+      "levelId": "level_4_fort_point",
+      "zoneId": "zone_4d_counterscarp_gallery",
+      "shot": "08-sight-a",
+      "time": "night",
+      "eye": [
+        16.16,
+        -0.78,
+        -21.66
+      ],
+      "look": [
+        -6,
+        1.3,
+        -12.5
+      ],
+      "subject": null,
+      "file": "level_4_fort_point/4d_counterscarp_gallery-08-sight-a-night.jpg",
+      "triangles": 67580,
+      "drawCalls": 78,
+      "errors": []
+    }
+  ]
+}

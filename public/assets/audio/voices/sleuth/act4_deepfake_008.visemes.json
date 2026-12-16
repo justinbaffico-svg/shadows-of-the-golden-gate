@@ -1,0 +1,183 @@
+{
+  "lineId": "act4_deepfake_008",
+  "speakerId": "sleuth",
+  "ttsContentHash": "019e848e6d1116efd3e0ce2f3d9e00241c60cfdb7a30d0fc6d00551648ce74d9",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "4eb8e11f7e474ee05cfa464ccf5232ca7b04692628293001aee1aac3fe66f8fc",
+    "listCostUsd": 0.00192025,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:02:49.967Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 216,
+      "word": "when",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 457,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 577,
+      "word": "boost",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 878,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1119,
+      "word": "breath",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1480,
+      "word": "gap",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1661,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1781,
+      "word": "plus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2022,
+      "word": "twenty-four",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2624,
+      "word": "decibels...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3106,
+      "word": "listen!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3467,
+      "word": "That's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3828,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4009,
+      "word": "low",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4190,
+      "word": "B-flat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4491,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4852,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5093,
+      "word": "South",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5394,
+      "word": "Tower",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5695,
+      "word": "diaphone",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6177,
+      "word": "mixed",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6478,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6719,
+      "word": "rustling",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7201,
+      "word": "eucalyptus",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7803,
+      "word": "wind—recorded",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8525,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9007,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9188,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9369,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9851,
+      "word": "Battery",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10272,
+      "word": "Overlook!",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10794,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "lineId": "phone_cousins_early_038",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "0cbd506dd67a0f6528c800635fe18a551cbff1d675779ccca2cf89da47ff0f01",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "09447d0bcf9e3e4d6404fd02fd6e4dd754e40bae761284ae590a898e3e0e67ce",
+    "listCostUsd": 0.0036655,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-12-14T17:04:05.671Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Here's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 415,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 605,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 921,
+      "word": "four-round",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1490,
+      "word": "gripman",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1933,
+      "word": "sheet:",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2249,
+      "word": "Round",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2565,
+      "word": "1",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2692,
+      "word": "(Two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2882,
+      "word": "Bells)",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3198,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3325,
+      "word": "Tap,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3515,
+      "word": "Tap;",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3705,
+      "word": "Round",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4021,
+      "word": "2",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4148,
+      "word": "(Car",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4338,
+      "word": "Passing)",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4781,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4908,
+      "word": "Hold-release,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5604,
+      "word": "Tap,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5794,
+      "word": "Tap;",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5984,
+      "word": "Round",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6300,
+      "word": "3",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6427,
+      "word": "(Crossing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6933,
+      "word": "Ahead)",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7249,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7376,
+      "word": "Tap,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7566,
+      "word": "Tap,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7756,
+      "word": "Hold-release,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8452,
+      "word": "Tap.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8682,
+      "mouthShape": "REST"
+    }
+  ]
+}

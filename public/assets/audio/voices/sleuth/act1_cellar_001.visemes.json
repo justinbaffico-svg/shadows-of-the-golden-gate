@@ -1,0 +1,163 @@
+{
+  "lineId": "act1_cellar_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "6e0162cf93bc275f6155a259c2c5b0d8096360dcd69deac95db6e9c0dc8701be",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "239d0c085d019dc568737b6fdc28c4ea855d91c1168bb2d122f8afc7fd00125d",
+    "listCostUsd": 0.003507,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T06:38:45.373Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Red-brick",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 536,
+      "word": "1886",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 787,
+      "word": "foundation",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1413,
+      "word": "bolted",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1789,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2040,
+      "word": "modern",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2416,
+      "word": "steel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2729,
+      "word": "seismic",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3167,
+      "word": "plates—and",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3731,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4044,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4420,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4671,
+      "word": "Julian's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5172,
+      "word": "illuminated",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5861,
+      "word": "stained-glass",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6613,
+      "word": "bench",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6926,
+      "word": "sits",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7177,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7365,
+      "word": "original",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7866,
+      "word": "porcelain",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8430,
+      "word": "knob-and-tube",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9119,
+      "word": "fuse",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9370,
+      "word": "box",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9558,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9746,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9934,
+      "word": "servant",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10372,
+      "word": "dumbwaiter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10998,
+      "word": "pulley.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11414,
+      "mouthShape": "REST"
+    }
+  ]
+}

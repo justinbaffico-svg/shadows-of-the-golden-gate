@@ -1,0 +1,173 @@
+{
+  "lineId": "act3_lidar_scrub_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "48ce96dd0d18699cd0d8e381238f30e073088d477af3f2f6941411b6cd1a4245",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d4135fcb4023e5dddfb66ed8e3418c37283dc3b4d1450652a8fb1ec32bba0cce",
+    "listCostUsd": 0.0022545,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:00:02.618Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 219,
+      "word": "subpoenaed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 833,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1324,
+      "word": "Autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1938,
+      "word": "capture",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2368,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2491,
+      "word": "loaded",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2859,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2982,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3166,
+      "word": "workbench:",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3718,
+      "word": "Steiner",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4148,
+      "word": "&",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4271,
+      "word": "Hayes,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4578,
+      "word": "timestamp",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5130,
+      "word": "00:04:00",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5498,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5621,
+      "word": "00:04:30.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5989,
+      "word": "On",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6112,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6296,
+      "word": "RGB",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6480,
+      "word": "dashcam",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6910,
+      "word": "it's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7156,
+      "word": "pure",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7402,
+      "word": "pea-soup",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7832,
+      "word": "whiteout—let's",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8630,
+      "word": "switch",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8998,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9121,
+      "word": "905-nanometer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9858,
+      "word": "3D",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9981,
+      "word": "LiDAR.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10328,
+      "mouthShape": "REST"
+    }
+  ]
+}

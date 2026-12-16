@@ -1,0 +1,183 @@
+{
+  "lineId": "phone_nate_050",
+  "speakerId": "partner",
+  "ttsContentHash": "8674d6db594ab572e8f58ef34be67b00a88adaf6e27367bbb9f980ac60e0f158",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c0361cd54989fb3e61beb1502b6bee7d3797e15ac78cc35a5b423972b2ba2fd4",
+    "listCostUsd": 0.001445,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:12:53.773Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Next,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 281,
+      "word": "equalize",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 772,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 956,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "manifold",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1754,
+      "word": "valves",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2122,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2490,
+      "word": "Lines",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2797,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2920,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3104,
+      "word": "B",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3227,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3411,
+      "word": "route",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3718,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3902,
+      "word": "corroded",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4393,
+      "word": "knife",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4700,
+      "word": "switches",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5191,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5314,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5498,
+      "word": "circular",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5989,
+      "word": "Synchroscope",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6726,
+      "word": "needle",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7094,
+      "word": "slows",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7401,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7647,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7770,
+      "word": "wild",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8016,
+      "word": "spin",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8262,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8385,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8508,
+      "word": "smooth",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8876,
+      "word": "clockwise",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9428,
+      "word": "sweep.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9775,
+      "mouthShape": "REST"
+    }
+  ]
+}

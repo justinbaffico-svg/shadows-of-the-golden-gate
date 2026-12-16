@@ -1,0 +1,118 @@
+{
+  "lineId": "phone_nate_052",
+  "speakerId": "sleuth",
+  "ttsContentHash": "a7dd8606382e1d58847bdc974f8021ec32ab38ee94ec2bf6d08a14e985597d7f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "95ea2c5f208993012441f741ba619a31db8e7b2ef35289fa2f8ab9d1e1e00f4a",
+    "listCostUsd": 0.001061,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:12:53.889Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Nate,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 281,
+      "word": "I'm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 465,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 833,
+      "word": "Alcatraz's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1447,
+      "word": "brick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1754,
+      "word": "powerhouse—the",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2552,
+      "word": "Broadway",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3043,
+      "word": "hatch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3350,
+      "word": "lift",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3596,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3719,
+      "word": "dead",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3965,
+      "word": "cold.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4211,
+      "word": "Where",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4518,
+      "word": "do",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4641,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4764,
+      "word": "start",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5071,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5194,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5440,
+      "word": "switchgear?",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6094,
+      "mouthShape": "REST"
+    }
+  ]
+}

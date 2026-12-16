@@ -1,0 +1,258 @@
+{
+  "lineId": "act1_tessa_021",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "5dd841b0e7a2b6cffe4a989af07368fbfa1197ef40bd52bac6afc1e7218c9928",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "65a567cc7530a4e9dd8676cdb84b41caf33bffd2bb2b71d9bbec39a4f5039163",
+    "listCostUsd": 0.00230225,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T06:57:41.607Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 154,
+      "word": "course",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 512,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 631,
+      "word": "signed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 989,
+      "word": "it!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1108,
+      "word": "When",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1346,
+      "word": "Congress",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1823,
+      "word": "freezes",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2240,
+      "word": "museum",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2598,
+      "word": "conservation",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3313,
+      "word": "grants,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3671,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3790,
+      "word": "curator",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4207,
+      "word": "gets",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4445,
+      "word": "resourceful.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5101,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5339,
+      "word": "Bellamy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5756,
+      "word": "offered",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6531,
+      "word": "AI's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6769,
+      "word": "multi-spectral",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7544,
+      "word": "handwriting",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8200,
+      "word": "model",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8498,
+      "word": "pro",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8677,
+      "word": "bono",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8915,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9034,
+      "word": "she",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9213,
+      "word": "could",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9511,
+      "word": "showcase",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9988,
+      "word": "reconstructed",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10763,
+      "word": "1906",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11001,
+      "word": "Earthquake",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11597,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11776,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12014,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12312,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12610,
+      "word": "Fire",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 12848,
+      "word": "manuscripts",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13504,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13623,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13802,
+      "word": "Palace",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14160,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 14279,
+      "word": "Fine",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 14517,
+      "word": "Arts",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14755,
+      "word": "keynote",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15172,
+      "word": "tomorrow",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15649,
+      "word": "night.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 15987,
+      "mouthShape": "REST"
+    }
+  ]
+}

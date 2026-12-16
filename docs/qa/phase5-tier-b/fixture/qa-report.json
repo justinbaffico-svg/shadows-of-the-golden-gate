@@ -1,0 +1,113 @@
+{
+  "url": "http://localhost:5281/?worldFixture=puzzle_01_victorian_fuse_box",
+  "runs": [
+    {
+      "name": "laptop-auto",
+      "placed": true,
+      "open": {
+        "phase": "open",
+        "held": true,
+        "worldStatus": "ready",
+        "controls": {
+          "blade": "Off",
+          "wheel": "0 psi"
+        },
+        "strip": true,
+        "panel": false,
+        "blur": null,
+        "worldStageAttr": "live",
+        "framesOver30": 570
+      },
+      "afterWheel": {
+        "phase": "open",
+        "held": true,
+        "worldStatus": "ready",
+        "controls": {
+          "blade": "Off",
+          "wheel": "40 psi"
+        },
+        "strip": true,
+        "panel": false,
+        "blur": null,
+        "worldStageAttr": "live",
+        "framesOver30": 570
+      },
+      "solvedFrame": {
+        "phase": "open",
+        "held": true,
+        "worldStatus": "ready",
+        "controls": {
+          "blade": "Line B",
+          "wheel": "40 psi"
+        },
+        "strip": true,
+        "panel": false,
+        "blur": null,
+        "worldStageAttr": "live",
+        "framesOver30": 570
+      },
+      "idleAfterMs": 1426,
+      "activePuzzleAfter": null,
+      "after": {
+        "phase": "idle",
+        "held": false,
+        "worldStatus": "idle",
+        "controls": {},
+        "strip": false,
+        "panel": false,
+        "blur": null,
+        "worldStageAttr": null,
+        "framesOver30": 570
+      },
+      "errors": []
+    },
+    {
+      "name": "laptop-panel",
+      "placed": true,
+      "open": {
+        "phase": "open",
+        "held": true,
+        "worldStatus": "idle",
+        "controls": {},
+        "strip": false,
+        "panel": true,
+        "blur": "on",
+        "worldStageAttr": null,
+        "framesOver30": 0
+      }
+    },
+    {
+      "name": "mobile-auto",
+      "placed": true,
+      "open": {
+        "phase": "open",
+        "held": true,
+        "worldStatus": "idle",
+        "controls": {},
+        "strip": false,
+        "panel": true,
+        "blur": "on",
+        "worldStageAttr": null,
+        "framesOver30": 0
+      }
+    },
+    {
+      "name": "mobile-world",
+      "placed": true,
+      "open": {
+        "phase": "open",
+        "held": true,
+        "worldStatus": "ready",
+        "controls": {
+          "blade": "Off",
+          "wheel": "0 psi"
+        },
+        "strip": true,
+        "panel": false,
+        "blur": null,
+        "worldStageAttr": "live",
+        "framesOver30": 30
+      }
+    }
+  ]
+}

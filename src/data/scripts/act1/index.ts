@@ -1,0 +1,59 @@
+import type { DialogueTree } from "../../../contracts/index.js";
+import type { InspectionBark } from "./types.js";
+import {
+  ACT1_OPENING_ARRIVAL_TREE,
+  ACT1_PARLOR_DISPLAY_CASE_TREE,
+} from "./opening_cinematic.js";
+import {
+  ACT1_CELLAR_WORKSHOP_TREE,
+  ACT1_GUEST_BEDROOM_TREE,
+  ACT1_HIDDEN_STAIRCASE_SNOOP_TREE,
+  ACT1_JULIAN_PARLOR_TREE,
+  ACT1_PARLOR_WAINSCOT_PASSAGE_TREE,
+  ACT1_TURRET_LIBRARY_TREE,
+} from "./julian_victorian_dialogues.js";
+import {
+  ACT1_PRESIDIO_BATTERY_MAP_RACK_TREE,
+  ACT1_PRESIDIO_BATTERY_OVERLOOK_TREE,
+  ACT1_PRESIDIO_TESSA_TREE,
+} from "./presidio_tessa_dialogues.js";
+import { ACT1_INSPECTION_BARKS } from "./inspection_barks.js";
+
+export type { InspectionBark } from "./types.js";
+export {
+  ACT1_OPENING_ARRIVAL_TREE,
+  ACT1_PARLOR_DISPLAY_CASE_TREE,
+  ACT1_JULIAN_PARLOR_TREE,
+  ACT1_PARLOR_WAINSCOT_PASSAGE_TREE,
+  ACT1_TURRET_LIBRARY_TREE,
+  ACT1_GUEST_BEDROOM_TREE,
+  ACT1_CELLAR_WORKSHOP_TREE,
+  ACT1_HIDDEN_STAIRCASE_SNOOP_TREE,
+  ACT1_PRESIDIO_TESSA_TREE,
+  ACT1_PRESIDIO_BATTERY_OVERLOOK_TREE,
+  ACT1_PRESIDIO_BATTERY_MAP_RACK_TREE,
+  ACT1_INSPECTION_BARKS,
+};
+
+/**
+ * Complete ordered registry of Act I voice-ready interactive `DialogueTree`s
+ * spanning Alamo Square (#714 `{{hostClient.lastName}}` House, Zones 1A–1E) and
+ * The Presidio Coastal Defense Archive & Battery Overlook (Zones 2A–2C).
+ */
+export const ACT1_DIALOGUE_TREES: readonly DialogueTree[] = [
+  ACT1_OPENING_ARRIVAL_TREE,
+  ACT1_PARLOR_DISPLAY_CASE_TREE,
+  ACT1_JULIAN_PARLOR_TREE,
+  ACT1_PARLOR_WAINSCOT_PASSAGE_TREE,
+  ACT1_TURRET_LIBRARY_TREE,
+  ACT1_GUEST_BEDROOM_TREE,
+  ACT1_CELLAR_WORKSHOP_TREE,
+  ACT1_HIDDEN_STAIRCASE_SNOOP_TREE,
+  ACT1_PRESIDIO_TESSA_TREE,
+  ACT1_PRESIDIO_BATTERY_OVERLOOK_TREE,
+  ACT1_PRESIDIO_BATTERY_MAP_RACK_TREE,
+];
+
+export const DIALOGUE_TREES: readonly DialogueTree[] = ACT1_DIALOGUE_TREES;
+
+export const INSPECTION_BARKS: readonly InspectionBark[] = ACT1_INSPECTION_BARKS;

@@ -1,0 +1,143 @@
+{
+  "lineId": "act4_mira_014",
+  "speakerId": "suspect_palace",
+  "ttsContentHash": "6c8b6ff5fad19820bc704c2e555821634054e16f683fdde7b15c527c6690b638",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d3c1e1bd3548b23e49d78ac3172d1877d9ed8c84e1d9216751d1230b201adcac",
+    "listCostUsd": 0.00138675,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T07:03:24.057Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Wait—you",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 448,
+      "word": "actually",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 920,
+      "word": "read",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1156,
+      "word": "Bernard",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1569,
+      "word": "Maybeck's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2100,
+      "word": "1915",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2336,
+      "word": "Panama-Pacific",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3104,
+      "word": "lighting",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3576,
+      "word": "specs?",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3871,
+      "word": "My",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3989,
+      "word": "stage",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4284,
+      "word": "tech",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4520,
+      "word": "quit",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4756,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4874,
+      "word": "six",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5051,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5169,
+      "word": "join",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5405,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5523,
+      "word": "autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6113,
+      "word": "drone",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6408,
+      "word": "seed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6644,
+      "word": "round",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6939,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7057,
+      "word": "SOMA.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7333,
+      "mouthShape": "REST"
+    }
+  ]
+}

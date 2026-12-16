@@ -1,0 +1,73 @@
+{
+  "lineId": "act3_1907_parlor_006",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "a439f4554b6edb16d3cd8753d843799ae2dbfde407df9b4d7f1edf6125e878fa",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9c3d88614727c5e9e43d44a149188087f0cb8002a72110e96164a7ca28dc7260",
+    "listCostUsd": 0.00052575,
+    "truePeakDbtp": -4.1,
+    "synthesizedAtIso": "2026-11-16T06:59:48.766Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Quiet—someone",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 810,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1068,
+      "word": "whistled",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1843,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2037,
+      "word": "carriage",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2554,
+      "word": "sweep",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2877,
+      "word": "above",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3200,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3394,
+      "word": "terrace.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3886,
+      "mouthShape": "REST"
+    }
+  ]
+}

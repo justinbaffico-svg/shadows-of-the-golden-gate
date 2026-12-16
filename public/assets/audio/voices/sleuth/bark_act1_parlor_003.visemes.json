@@ -1,0 +1,118 @@
+{
+  "lineId": "bark_act1_parlor_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "c89d5471972ed40981a1a2ed73ba134f1de110bdf82b99f98fd6466994763560",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "66376e6bd9486547f5db5bd64d0d8eb264ee786af08f749be92d832f60ba55c4",
+    "listCostUsd": 0.0014435,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T07:06:08.067Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 345,
+      "word": "converted",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 903,
+      "word": "1886",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1151,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "gasolier",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "sconces—dead",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "cold",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "now,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "though",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "each",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4003,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "stopcock",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4809,
+      "word": "turns",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "smoothly",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6049,
+      "word": "notched",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "degree",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "markings.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7391,
+      "mouthShape": "REST"
+    }
+  ]
+}

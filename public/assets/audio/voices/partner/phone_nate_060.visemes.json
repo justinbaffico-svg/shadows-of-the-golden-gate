@@ -1,0 +1,228 @@
+{
+  "lineId": "phone_nate_060",
+  "speakerId": "partner",
+  "ttsContentHash": "0a89d219b728d2db81b27d5a376e648fb64425c3d99bea9298241b848102fb58",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "7c8794aa54c4192b0d48f4f0ce371c5aa11a7917b61a0b96f019cacebd757bdb",
+    "listCostUsd": 0.002036,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:12:54.722Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 345,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 531,
+      "word": "called",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 903,
+      "word": "'combination",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "electroliers'!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "In",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "1890s",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "nobody",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "trusted",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "early",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "110-volt",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "city",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4871,
+      "word": "dynamos",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "not",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5491,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "blink",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "twice",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6545,
+      "word": "week,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6793,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6917,
+      "word": "wealthy",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7351,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7537,
+      "word": "Franciscans",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8219,
+      "word": "kept",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8467,
+      "word": "working",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8901,
+      "word": "coal-gas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9335,
+      "word": "valves",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9707,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9831,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10017,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10327,
+      "word": "same",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10575,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10885,
+      "word": "wall",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11133,
+      "word": "sconces",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11567,
+      "word": "as",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11691,
+      "word": "their",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12001,
+      "word": "new",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12187,
+      "word": "Edison",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12559,
+      "word": "bulbs.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12909,
+      "mouthShape": "REST"
+    }
+  ]
+}

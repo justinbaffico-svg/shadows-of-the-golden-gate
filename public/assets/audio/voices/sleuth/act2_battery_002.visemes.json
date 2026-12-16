@@ -1,0 +1,108 @@
+{
+  "lineId": "act2_battery_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "4191f3056b2349c486732731594a25af03d34b5109e4b29d947448c50505672c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "98704f8b73d985b6a4d4f98c1d16af0d13ab18904471e86cf03ed0338a286afa",
+    "listCostUsd": 0.00077525,
+    "truePeakDbtp": -4.6,
+    "synthesizedAtIso": "2026-11-16T06:58:02.051Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 345,
+      "word": "copy",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 593,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 903,
+      "word": "figure",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1709,
+      "word": "verdigris",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "Signal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "Corps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "ordnance",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "plaque",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "mist",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "rolls",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4933,
+      "word": "any",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "thicker.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5593,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "lineId": "act1_julian_030",
+  "speakerId": "suspect_victorian",
+  "ttsContentHash": "8038f4eee879a4d9125e22b7eb73f34708a2be501ab8497331463dd1101dde4a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "7cfaa34cc789d987a360ad1d9f31753f71c098999dd11f8148328b759b1b8aeb",
+    "listCostUsd": 0.0046085,
+    "truePeakDbtp": -2.9,
+    "synthesizedAtIso": "2026-11-16T06:43:06.436Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Artistic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 499,
+      "word": "license!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 905,
+      "word": "Victorian",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1426,
+      "word": "portrait",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1890,
+      "word": "painters",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2354,
+      "word": "posed",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2644,
+      "word": "sitters",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3050,
+      "word": "beside",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3398,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3688,
+      "word": "gasoliers",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4209,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4383,
+      "word": "dramatic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4847,
+      "word": "chiaroscuro—not",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5658,
+      "word": "secret",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6006,
+      "word": "codebooks.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6527,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6701,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6933,
+      "word": "draft",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7223,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7571,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7745,
+      "word": "wainscoting",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8382,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8498,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8730,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8846,
+      "word": "old",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9020,
+      "word": "1886",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9252,
+      "word": "servant",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9658,
+      "word": "dumbwaiter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10237,
+      "word": "flue",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10469,
+      "word": "next",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10701,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10817,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10933,
+      "word": "locked",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11281,
+      "word": "blueprint",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11802,
+      "word": "closet.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12150,
+      "word": "Leave",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12440,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12614,
+      "word": "gas",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12788,
+      "word": "valves",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 13136,
+      "word": "alone",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13426,
+      "word": "unless",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 13774,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13948,
+      "word": "want",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 14180,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14354,
+      "word": "pocket",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14702,
+      "word": "door",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14934,
+      "word": "jamming",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15340,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 15514,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15688,
+      "word": "rollers!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 16134,
+      "mouthShape": "REST"
+    }
+  ]
+}

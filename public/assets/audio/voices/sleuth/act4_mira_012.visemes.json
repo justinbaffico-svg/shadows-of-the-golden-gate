@@ -1,0 +1,188 @@
+{
+  "lineId": "act4_mira_012",
+  "speakerId": "sleuth",
+  "ttsContentHash": "28c649cdfd3ee21f4011b1f38c04d2cbeade342323b534b0e0d33a600406d587",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "995c65b78aaf633951469d11330eb4a628b1de36b4f15b6838335261e33b70ef",
+    "listCostUsd": 0.001564,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:03:22.823Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Drop",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 276,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 457,
+      "word": "keynote",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 878,
+      "word": "spin,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1119,
+      "word": "Mira.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1360,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1480,
+      "word": "read",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1721,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1902,
+      "word": "encrypted",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2444,
+      "word": "thread",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2805,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2925,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3166,
+      "word": "terminal—the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3828,
+      "word": "faked",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4129,
+      "word": "Series",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4490,
+      "word": "B",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4610,
+      "word": "benchmarks,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5212,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5393,
+      "word": "offshore",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5875,
+      "word": "gold-slug",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6357,
+      "word": "buyers,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6718,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6899,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7140,
+      "word": "midnight",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7622,
+      "word": "rendezvous",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8224,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8465,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8585,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8886,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9368,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9488,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9669,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10151,
+      "word": "Citadel.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10612,
+      "mouthShape": "REST"
+    }
+  ]
+}

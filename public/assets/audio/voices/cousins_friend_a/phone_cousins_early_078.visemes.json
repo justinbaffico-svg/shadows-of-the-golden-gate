@@ -1,0 +1,198 @@
+{
+  "lineId": "phone_cousins_early_078",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "4db80057e9e2355afc6159f6d4c1a71d05e6890e976dad3a222622abfa0ac4e2",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "50a5012e5afffca8727eec2d4caf8ca00fb6a51d0e735210d10f9804171d4dbc",
+    "listCostUsd": 0.001546,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:09:25.040Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Ooh,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 216,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 397,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 638,
+      "word": "dad",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 819,
+      "word": "knows",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1120,
+      "word": "half",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1361,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1542,
+      "word": "maritime",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2024,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "transit",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2626,
+      "word": "compliance",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3228,
+      "word": "counsel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3649,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3769,
+      "word": "California!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4371,
+      "word": "Once",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4612,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4793,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5034,
+      "word": "solid",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5335,
+      "word": "proof",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5636,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5817,
+      "word": "break-in",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6238,
+      "word": "ties",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6479,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6599,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6719,
+      "word": "wider",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7020,
+      "word": "conspiracy,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7622,
+      "word": "get",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7803,
+      "word": "Carson",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8164,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8284,
+      "word": "subpoena",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8766,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9007,
+      "word": "robotaxi's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9609,
+      "word": "midnight",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10091,
+      "word": "telemetry",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10633,
+      "word": "packet!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11034,
+      "mouthShape": "REST"
+    }
+  ]
+}

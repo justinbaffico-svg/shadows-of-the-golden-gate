@@ -1,0 +1,113 @@
+{
+  "lineId": "act4_mira_013",
+  "speakerId": "sleuth",
+  "ttsContentHash": "6e8790f3e91fdf24a8f6fa814f4f1a28f45fe7bca5e93717d7df3b6c3e054247",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "8eab8a65c65be77c3c709869bdf06db9ddb2b86d8352ab9abe48de049c101f69",
+    "listCostUsd": 0.0008125,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:03:22.560Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I'll",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 283,
+      "word": "let",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 469,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 655,
+      "word": "prep",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 903,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "board,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "Mira.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "Those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "weeping-maiden",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "acoustics",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4065,
+      "word": "rotunda",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4499,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4685,
+      "word": "calling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5243,
+      "word": "name.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5531,
+      "mouthShape": "REST"
+    }
+  ]
+}

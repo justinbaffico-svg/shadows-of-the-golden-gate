@@ -1,0 +1,123 @@
+{
+  "lineId": "act2_fort_020",
+  "speakerId": "sleuth",
+  "ttsContentHash": "f811a1c3250e27982a42d75da795a04a4a0849a57975641c1d7d6215823705ca",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "218ee47617d812177b6c845ed1e39b632c9a78f018193381c6d1638d98c11453",
+    "listCostUsd": 0.00101875,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:58:41.304Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Made",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 283,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 407,
+      "word": "out—and",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 779,
+      "word": "whoever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "wedged",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1833,
+      "word": "bar",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "vanished",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "spiral",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "stair",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4065,
+      "word": "fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "lifted",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "latch.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5655,
+      "mouthShape": "REST"
+    }
+  ]
+}

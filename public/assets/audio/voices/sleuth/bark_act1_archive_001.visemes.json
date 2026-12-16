@@ -1,0 +1,178 @@
+{
+  "lineId": "bark_act1_archive_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "2d1768654a43bd6e0844886162d1fa60d0ef233adb28a8fd3d9c4e15ce521378",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "097c59240e21c01f175154bb90ef23af1060b73d3389d677834990880fb9f5d0",
+    "listCostUsd": 0.00161825,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T07:04:00.965Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 160,
+      "word": "cast-bronze",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 786,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1037,
+      "word": "scale",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1350,
+      "word": "relief",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1726,
+      "word": "model",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2039,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2164,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2352,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2728,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2979,
+      "word": "narrows:",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3417,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3668,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3981,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4106,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4294,
+      "word": "south",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4607,
+      "word": "bluff,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4920,
+      "word": "Lime",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5171,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5484,
+      "word": "opposite,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5985,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6424,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6925,
+      "word": "sitting",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7363,
+      "word": "dead-center",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7989,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8240,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8365,
+      "word": "lock",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8616,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8741,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8866,
+      "word": "keyhole.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9344,
+      "mouthShape": "REST"
+    }
+  ]
+}

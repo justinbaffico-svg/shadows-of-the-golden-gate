@@ -1,0 +1,97 @@
+{
+  "id": "C10",
+  "treeId": "tree_act5_citadel_vault_showdown",
+  "startNodeId": "treasury_opened_and_culprits_arrested",
+  "nodeIds": [
+    "treasury_opened_and_culprits_arrested"
+  ],
+  "shots": [
+    {
+      "id": "treasury-bolts",
+      "kind": "ENGINE",
+      "syncLineIds": [
+        "act5_citadel_010"
+      ],
+      "durationMs": "line",
+      "zoneId": "zone_7c_brick_citadel_vault",
+      "cameraNode": "node_7c_columbiad_triad_door",
+      "move": "hold",
+      "propCues": [
+        {
+          "prop": "prop-triad_vault_bolts",
+          "action": "bolts_retract"
+        },
+        {
+          "prop": "prop-cistern_water",
+          "action": "drain"
+        }
+      ],
+      "nodeId": "treasury_opened_and_culprits_arrested"
+    },
+    {
+      "id": "gold-sanctum",
+      "kind": "ENGINE",
+      "syncLineIds": [
+        "act5_citadel_011"
+      ],
+      "durationMs": "line",
+      "zoneId": "zone_7c_brick_citadel_vault",
+      "cameraNode": "node_7c_treasury_sanctum_alcove",
+      "move": "glide",
+      "nodeId": "treasury_opened_and_culprits_arrested"
+    },
+    {
+      "id": "ranger-rescue",
+      "kind": "ENGINE",
+      "syncLineIds": [
+        "act5_citadel_012"
+      ],
+      "durationMs": "line",
+      "zoneId": "zone_7c_brick_citadel_vault",
+      "cameraNode": "node_7c_dry_moat_bridge",
+      "yawDeg": 180,
+      "move": "cut",
+      "standees": [
+        {
+          "characterId": "suspect_wharf",
+          "pose": "dante_soaked_grin",
+          "at": "node_7c_ladder_landing"
+        }
+      ],
+      "nodeId": "treasury_opened_and_culprits_arrested"
+    },
+    {
+      "id": "vault-farewell",
+      "kind": "ENGINE",
+      "syncLineIds": [
+        "act5_citadel_013"
+      ],
+      "durationMs": "line",
+      "zoneId": "zone_7c_brick_citadel_vault",
+      "cameraNode": "node_7c_treasury_sanctum_alcove",
+      "move": "pull",
+      "meters": 1,
+      "fadeOut": {
+        "color": "white",
+        "ms": 600
+      },
+      "nodeId": "treasury_opened_and_culprits_arrested"
+    },
+    {
+      "id": "next-morning",
+      "kind": "CARD",
+      "syncLineIds": [],
+      "durationMs": 2500,
+      "text": "The Next Morning \u2014 Alamo Square",
+      "style": "chapter",
+      "audioCue": "music_stem_01_fog_over_alamo"
+    }
+  ],
+  "handoff": {
+    "mode": "dialogue",
+    "zoneId": "zone_1a_parlor",
+    "cameraNode": "parlor_center_rug",
+    "treeId": "tree_act5_sunny_alamo_epilogue",
+    "nodeId": "epilogue_sunlit_parlor_reunion"
+  }
+}

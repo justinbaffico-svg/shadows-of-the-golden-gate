@@ -1,0 +1,138 @@
+{
+  "lineId": "act5_epilogue_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "61ab74579256535a1c11767d99f30f3e9994318191ca0e542933064f483d0078",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "2294bbf9d83c56163176db38c419af88025031019c6e5ef12dce37073c40aa6a",
+    "listCostUsd": 0.00120175,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:03:48.926Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Any",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 221,
+      "word": "word",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 469,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 717,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 903,
+      "word": "U.S.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "Attorney's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "office",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "Bellamy—and",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "where",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "1854",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4871,
+      "word": "Gold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "Rush",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5367,
+      "word": "reserve",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "will",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6049,
+      "word": "be",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "displayed?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6771,
+      "mouthShape": "REST"
+    }
+  ]
+}

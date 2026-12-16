@@ -1,0 +1,198 @@
+{
+  "lineId": "phone_cousins_late_085",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "54a5d2790a109c499e333857c44c0b5a13f87dfe823c2a97e8c0a9797e94560a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e6581cba6533217d1720faa0a6ac37779beef55c87ea9938c47328c6f468d2ea",
+    "listCostUsd": 0.003239,
+    "truePeakDbtp": -3.6,
+    "synthesizedAtIso": "2026-12-14T17:09:32.551Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Run",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 221,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 345,
+      "word": "full",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 593,
+      "word": "Throttle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "4",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "crab",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "Port",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "-10",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "degrees",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "west",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2701,
+      "word": "(two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "five-degree",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "clicks",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4003,
+      "word": "port)",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "cancel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4933,
+      "word": "eastward",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5429,
+      "word": "tidal",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "drift,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6049,
+      "word": "threading",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6607,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7227,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7413,
+      "word": "center",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7785,
+      "word": "channel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8219,
+      "word": "past",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8467,
+      "word": "Bell",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8715,
+      "word": "Buoys",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9025,
+      "word": "B1,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9149,
+      "word": "B2,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9273,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9459,
+      "word": "B3.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9623,
+      "mouthShape": "REST"
+    }
+  ]
+}

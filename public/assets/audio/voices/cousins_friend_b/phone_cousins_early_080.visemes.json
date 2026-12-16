@@ -1,0 +1,193 @@
+{
+  "lineId": "phone_cousins_early_080",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "911c4bf6ad003cc3fae450997802498d9652aeff32cb666aa2dfaa69a3ad870d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c02f957d4251c1c0bfa296a2b88ca5c29ed3c3b00dc5c11d7966613a823dbafd",
+    "listCostUsd": 0.00199725,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:09:25.178Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 221,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 407,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 531,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 717,
+      "word": "Presidio,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "red-brick",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "Montgomery",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "Street",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "barracks",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "sit",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "above",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4995,
+      "word": "narrows",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5429,
+      "word": "where",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "Union",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6049,
+      "word": "Army",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "signalmen",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "flashed",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7289,
+      "word": "kerosene",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7785,
+      "word": "wig-wag",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8157,
+      "word": "torches",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8591,
+      "word": "between",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9025,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9335,
+      "word": "Lobos,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9645,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9893,
+      "word": "Point,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10203,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10389,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10885,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11009,
+      "word": "1864.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11297,
+      "mouthShape": "REST"
+    }
+  ]
+}

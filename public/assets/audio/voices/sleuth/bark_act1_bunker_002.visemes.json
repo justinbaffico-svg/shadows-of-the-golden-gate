@@ -1,0 +1,128 @@
+{
+  "lineId": "bark_act1_bunker_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "f02e6455d16814188060a25cc7e3674eb04f0badc45b046a199f4c2afdea7eb9",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "225ab5edcda4c73da8e79cdaa43776583b9d7a5de746c0c91be6f37a22bfdba6",
+    "listCostUsd": 0.001231,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T07:04:06.615Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 159,
+      "word": "preserved",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 717,
+      "word": "Signal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "Corps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "range-plotting",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "board—except",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "someone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "cleared",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "center",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "table",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "stage",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "modern",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5429,
+      "word": "pelican",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5863,
+      "word": "cases",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6359,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6607,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6917,
+      "word": "gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7165,
+      "word": "logs.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7453,
+      "mouthShape": "REST"
+    }
+  ]
+}

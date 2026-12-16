@@ -1,0 +1,133 @@
+{
+  "lineId": "phone_cousins_late_053",
+  "speakerId": "sleuth",
+  "ttsContentHash": "ddf6b2c64eaaf5d7a59c5a166151815aff8330fcba7460c63101d30824b8b37c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b96b1a38ec9b90b96cb2311169687219bc50ee5aefcf9160c8707d5f13084db4",
+    "listCostUsd": 0.0012505,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:09:49.346Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 403,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 526,
+      "word": "oil",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 710,
+      "word": "painting",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1201,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1324,
+      "word": "Dante's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1754,
+      "word": "chandlery",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2306,
+      "word": "office,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2674,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2797,
+      "word": "found",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3104,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3227,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3534,
+      "word": "wall",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3780,
+      "word": "safe",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4026,
+      "word": "paired",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4394,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4640,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4763,
+      "word": "1851",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5009,
+      "word": "Flying",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5377,
+      "word": "Cloud",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5684,
+      "word": "watch-bell",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6236,
+      "word": "log.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6460,
+      "mouthShape": "REST"
+    }
+  ]
+}

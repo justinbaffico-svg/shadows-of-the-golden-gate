@@ -1,0 +1,208 @@
+{
+  "lineId": "act3_1907_parlor_002",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "1d36a1722467e0f7f34bc5575a8ee5afcffc64d61aa537b5c4aa93a54c6dd34b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f50220d151fddf9be3648298e299b92c0b69b6cebb5cca97a967be69f11a6909",
+    "listCostUsd": 0.0017295,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T06:59:47.956Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 403,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 526,
+      "word": "slip",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 772,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 956,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1386,
+      "word": "Mr.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1509,
+      "word": "Sutro's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1939,
+      "word": "sea-cave",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2369,
+      "word": "tunnel,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2737,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2860,
+      "word": "must",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3106,
+      "word": "read",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3352,
+      "word": "Captain",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3782,
+      "word": "Forsyth's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4334,
+      "word": "cutter",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4702,
+      "word": "signal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5070,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5500,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5684,
+      "word": "Eighth-Story",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6359,
+      "word": "Camera",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6727,
+      "word": "Obscura—and",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7341,
+      "word": "seal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7587,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8017,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8324,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8999,
+      "word": "Sea-Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9490,
+      "word": "Ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9736,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10104,
+      "word": "'The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10350,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10718,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10964,
+      "word": "Oracle'",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11394,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11762,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11946,
+      "word": "dawn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12192,
+      "word": "wagons",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12560,
+      "word": "roll!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12846,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "lineId": "bark_act4_palace_014",
+  "speakerId": "sleuth",
+  "ttsContentHash": "85daa3522d12b41789a9785fe76920e6ac49b4030420fcc0f2327ef7b7faad86",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "3e2470b3a15a00b29781b76d47c466ad9ef391b19e16b10b77d6d99fa911e0c6",
+    "listCostUsd": 0.0017195,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:06:33.549Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "An",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 160,
+      "word": "original",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 661,
+      "word": "1915",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 912,
+      "word": "General",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1350,
+      "word": "Electric",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1851,
+      "word": "illumination",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2603,
+      "word": "step-down",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3104,
+      "word": "transformer!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3793,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3981,
+      "word": "Vance",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4294,
+      "word": "signed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4670,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4858,
+      "word": "copper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5234,
+      "word": "inspection",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5860,
+      "word": "plate",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6298,
+      "word": "neat",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6549,
+      "word": "drafter's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7113,
+      "word": "script",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7489,
+      "word": "eight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7802,
+      "word": "years",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8115,
+      "word": "after",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8428,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8616,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8929,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9242,
+      "word": "fire.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9533,
+      "mouthShape": "REST"
+    }
+  ]
+}

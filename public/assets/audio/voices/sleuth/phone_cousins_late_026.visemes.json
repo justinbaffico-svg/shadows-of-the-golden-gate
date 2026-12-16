@@ -1,0 +1,173 @@
+{
+  "lineId": "phone_cousins_late_026",
+  "speakerId": "sleuth",
+  "ttsContentHash": "e6f777a2ad0212a6024744ef03a17df36255de3fbc9a42b5c70ba2053a4865d4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c4de1fccaa0e2c9031da5ebca2406e8ed629ebd99e8c2e8caeca22ff432243ba",
+    "listCostUsd": 0.0013285,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:09:36.570Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 158,
+      "word": "know",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 404,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 588,
+      "word": "Vance",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 895,
+      "word": "hid",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1079,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "Sea-Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1754,
+      "word": "Ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2000,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2368,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2552,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2920,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3166,
+      "word": "Oracle",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3534,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3657,
+      "word": "1907,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3903,
+      "word": "but",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4087,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4271,
+      "word": "retrofitted",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4946,
+      "word": "AI",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5069,
+      "word": "camera",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5437,
+      "word": "slams",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5744,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5867,
+      "word": "magnetic",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6358,
+      "word": "shutter",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6788,
+      "word": "whenever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7279,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7402,
+      "word": "reach",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7709,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8016,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8200,
+      "word": "cabinet!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8670,
+      "mouthShape": "REST"
+    }
+  ]
+}

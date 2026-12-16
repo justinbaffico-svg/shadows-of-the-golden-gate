@@ -1,0 +1,263 @@
+{
+  "lineId": "act5_alliance_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "82508b97bd6104f22ab4e7acb02a95fc6b0aa0d0a0caf839889624ac20205086",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "73dd508f9633e8f08f8e48ad98b1d100c9afbf66f05cd7d7d01b611b89ccd224",
+    "listCostUsd": 0.0046135,
+    "truePeakDbtp": -2.6,
+    "synthesizedAtIso": "2026-11-16T06:44:44.418Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Dante,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 322,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 437,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 667,
+      "word": "everything:",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1241,
+      "word": "905-nanometer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1930,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2389,
+      "word": "Autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2963,
+      "word": "LiDAR",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3250,
+      "word": "proving",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3652,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3882,
+      "word": "uncle's",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4284,
+      "word": "cufflink",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4743,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4915,
+      "word": "planted",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5317,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5547,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5662,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6121,
+      "word": "SUV,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6293,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6408,
+      "word": "Mel-spectrogram",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7212,
+      "word": "proving",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7614,
+      "word": "'Eleanor's'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8245,
+      "word": "1:30",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8417,
+      "word": "AM",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8532,
+      "word": "call",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8762,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8877,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9107,
+      "word": "sister",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9451,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9623,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9738,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10082,
+      "word": "AI",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10197,
+      "word": "deepfake,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10656,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10828,
+      "word": "emails",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11172,
+      "word": "showing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11574,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11689,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11976,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12435,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12607,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12837,
+      "word": "Bellamy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13239,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13411,
+      "word": "heading",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13813,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13928,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14387,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 14674,
+      "word": "now!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 14886,
+      "mouthShape": "REST"
+    }
+  ]
+}

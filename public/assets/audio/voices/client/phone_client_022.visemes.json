@@ -1,0 +1,198 @@
+{
+  "lineId": "phone_client_022",
+  "speakerId": "client",
+  "ttsContentHash": "f2bffbb952d292b6712f94ad0fe27d965b36c53ed67dc7a7f25921195bbe66d3",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5782f357dd1f97783ff91229140909f07d8512c74268ff6607881b67e627a866",
+    "listCostUsd": 0.00178875,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:09:00.867Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Oh,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 170,
+      "word": "brilliant,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 777,
+      "word": "fearless",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1316,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1518,
+      "word": "Vance...",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1855,
+      "word": "My",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1990,
+      "word": "grandmother",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2731,
+      "word": "used",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3001,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3136,
+      "word": "tell",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3406,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3541,
+      "word": "how",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3743,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3945,
+      "word": "walked",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4349,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4551,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4686,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5023,
+      "word": "Lobos",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5360,
+      "word": "soaked",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5764,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5899,
+      "word": "sea",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6101,
+      "word": "spray",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6438,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6708,
+      "word": "soot",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6978,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7113,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7315,
+      "word": "cuffs",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7652,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7854,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7989,
+      "word": "secret",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8393,
+      "word": "smile",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8730,
+      "word": "she",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8932,
+      "word": "kept",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9202,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9539,
+      "word": "1915.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9849,
+      "mouthShape": "REST"
+    }
+  ]
+}

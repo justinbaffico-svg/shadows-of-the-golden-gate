@@ -1,0 +1,228 @@
+{
+  "lineId": "act5_epilogue_003",
+  "speakerId": "client",
+  "ttsContentHash": "58e12d286093e2fbf64cb527026e8c4e786dacc8a5f1ac016f92534c0de9056f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "87b725dd72df96891bdb145095daa97536b148603f75db31b13dad76bbda8166",
+    "listCostUsd": 0.002564,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:03:49.393Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Mending",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 487,
+      "word": "twice",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 810,
+      "word": "as",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 939,
+      "word": "fast",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1197,
+      "word": "now",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1391,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1649,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1778,
+      "word": "great-grandfather",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2811,
+      "word": "Silas's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3263,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3521,
+      "word": "Columbiad",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4102,
+      "word": "Sight—and",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4619,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4813,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5136,
+      "word": "rings",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5459,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5588,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5782,
+      "word": "Triad",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6105,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6234,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6428,
+      "word": "Gate—are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6880,
+      "word": "resting",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7332,
+      "word": "safely",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7720,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8108,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8237,
+      "word": "eyes!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8495,
+      "word": "Seeing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8883,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9077,
+      "word": "Vance's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9529,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9787,
+      "word": "diary",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10110,
+      "word": "beside",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10498,
+      "word": "Silas's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10950,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11467,
+      "word": "Citadel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11919,
+      "word": "manifest",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12436,
+      "word": "brought",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12888,
+      "word": "tears",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13211,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13340,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13469,
+      "word": "eyes.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13767,
+      "mouthShape": "REST"
+    }
+  ]
+}

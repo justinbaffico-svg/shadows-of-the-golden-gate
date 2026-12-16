@@ -1,0 +1,173 @@
+{
+  "lineId": "phone_cousins_early_077",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "552d2e6626326406e0df59ec65537e0d32b7aa0432401df871089172025fe7b4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f8f77465b62a5360b90f0e7f34be6aa32d3fece639d8cb106e532238f0acc29b",
+    "listCostUsd": 0.00197075,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:09:25.182Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 276,
+      "word": "everything—Wayfarer",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1359,
+      "word": "Autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1961,
+      "word": "cars",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2202,
+      "word": "don't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2503,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2744,
+      "word": "run",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2925,
+      "word": "optical",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3346,
+      "word": "dashcams!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3828,
+      "word": "That",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4069,
+      "word": "spinning",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4551,
+      "word": "crown",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4852,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4972,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5153,
+      "word": "roof",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5394,
+      "word": "fires",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5695,
+      "word": "905-nanometer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6417,
+      "word": "near-infrared",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7139,
+      "word": "LiDAR",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7440,
+      "word": "pulses",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7801,
+      "word": "360",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7982,
+      "word": "degrees",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8403,
+      "word": "around",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8764,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8945,
+      "word": "street,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9306,
+      "word": "slicing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9727,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10209,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10630,
+      "word": "coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11051,
+      "word": "fog!",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 11272,
+      "mouthShape": "REST"
+    }
+  ]
+}

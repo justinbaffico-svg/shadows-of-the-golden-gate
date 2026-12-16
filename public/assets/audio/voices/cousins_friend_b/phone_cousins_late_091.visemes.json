@@ -1,0 +1,238 @@
+{
+  "lineId": "phone_cousins_late_091",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "eb455246765fb43139e884cc63c4486f975aee436e233e2715c8f0f0f24f3922",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "7225f989322b65b1f4ef7596578da1304eae27c6929586e5bf581a890ebd1672",
+    "listCostUsd": 0.003844,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-12-14T17:10:15.664Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Balance",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 465,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 649,
+      "word": "Line",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 895,
+      "word": "A,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1018,
+      "word": "Crossover,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1570,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1754,
+      "word": "Line",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2000,
+      "word": "B",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2123,
+      "word": "valves",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2491,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2614,
+      "word": "both",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2860,
+      "word": "gauges",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3228,
+      "word": "match",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3535,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3903,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4087,
+      "word": "safe",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4333,
+      "word": "working",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4763,
+      "word": "band,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5009,
+      "word": "isolate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5439,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5623,
+      "word": "corroded",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6114,
+      "word": "Laundry",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6544,
+      "word": "feeder,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6912,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7096,
+      "word": "pull",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7342,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7526,
+      "word": "seized",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7894,
+      "word": "auxiliary,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8446,
+      "word": "exciter,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8876,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9060,
+      "word": "Citadel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9490,
+      "word": "switches",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9981,
+      "word": "twice",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10288,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10411,
+      "word": "free",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10657,
+      "word": "their",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10964,
+      "word": "blades",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11332,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11700,
+      "word": "timing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12068,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12252,
+      "word": "top",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12436,
+      "word": "zero-phase",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12988,
+      "word": "mark!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13274,
+      "mouthShape": "REST"
+    }
+  ]
+}

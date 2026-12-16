@@ -1,0 +1,88 @@
+{
+  "lineId": "act2_dante_028",
+  "speakerId": "sleuth",
+  "ttsContentHash": "77b08ba41abb1ecc578bb2ab35cb54e132feac40bc4f5cb64a6316213ed28f04",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f5f82120978472f0cd55d6b12184dc398fad13ac7b05198ea58a4d561fdb0925",
+    "listCostUsd": 0.00053575,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:58:23.863Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 330,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 448,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 566,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 743,
+      "word": "sourdough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1274,
+      "word": "toaster",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1687,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1864,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2041,
+      "word": "matcha",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2395,
+      "word": "whisk—let's",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2985,
+      "word": "clear",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3280,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3575,
+      "word": "tickets.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4028,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "lineId": "act4_mira_008",
+  "speakerId": "sleuth",
+  "ttsContentHash": "03a86fe7ff3f1d4eb185fd0bdc6879e50d558137fecbd069f05ca9a33f404d6c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e6a0a5b51ba8745349a53272f87a5fa522ec017b492001ba685bfe7249574be2",
+    "listCostUsd": 0.001563,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:03:23.445Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 283,
+      "word": "model",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 593,
+      "word": "reconstructed",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "burned",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1771,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "pages",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4065,
+      "word": "hours",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "robbed—right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "as",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6607,
+      "word": "tech",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "blogs",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7165,
+      "word": "say",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7351,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7723,
+      "word": "AI's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7971,
+      "word": "Series",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8343,
+      "word": "B",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8467,
+      "word": "audit",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8777,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8901,
+      "word": "imploding.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9499,
+      "mouthShape": "REST"
+    }
+  ]
+}

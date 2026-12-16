@@ -1,0 +1,118 @@
+{
+  "lineId": "phone_nate_056",
+  "speakerId": "sleuth",
+  "ttsContentHash": "02682d14f347cc16acddf52293d36460d0007c70c24f8049b887c785f8acb378",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "fd8d852a62431d0a3aec6dd1d9b956a1be0d3305c0fa2b0698b3f8ec1865c6ac",
+    "listCostUsd": 0.00113475,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T07:12:54.388Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Knee-deep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 526,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 649,
+      "word": "1894",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 895,
+      "word": "knob-and-tube",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1570,
+      "word": "wiring",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1938,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2122,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2429,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2613,
+      "word": "Signal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2981,
+      "word": "Corps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3288,
+      "word": "ciphers",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3718,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3841,
+      "word": "far,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4025,
+      "word": "Nate—which",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4577,
+      "word": "means",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4884,
+      "word": "you're",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5252,
+      "word": "officially",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5866,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5989,
+      "word": "heaven.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6397,
+      "mouthShape": "REST"
+    }
+  ]
+}

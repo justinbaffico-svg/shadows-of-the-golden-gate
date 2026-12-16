@@ -1,0 +1,218 @@
+{
+  "lineId": "phone_cousins_late_017",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "0dc5011698b88d6cec452627066db5c6e47d2b419e21ea6a235ad1d25767f415",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "1b623510da3b3a4cd8c1f1566d5ad47bd834a6794ee3a60d974e5247f2ac8ffc",
+    "listCostUsd": 0.0046655,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-12-14T17:05:53.533Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Rotate",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 411,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 599,
+      "word": "roof",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 850,
+      "word": "mirror",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1226,
+      "word": "wheel",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1539,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1664,
+      "word": "258",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1852,
+      "word": "degrees",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2290,
+      "word": "WSW,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2478,
+      "word": "set",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2666,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2854,
+      "word": "Upper",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3167,
+      "word": "Meniscus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3668,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3793,
+      "word": "+380",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3981,
+      "word": "mm,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4106,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4294,
+      "word": "set",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4482,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4670,
+      "word": "Lower",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4983,
+      "word": "Meniscus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5484,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5609,
+      "word": "-190",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5797,
+      "word": "mm,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5922,
+      "word": "then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "press",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6486,
+      "word": "Open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6737,
+      "word": "Cutter",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7113,
+      "word": "Shutter",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7551,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7676,
+      "word": "Captain",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8114,
+      "word": "Forsyth's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8678,
+      "word": "lantern",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9116,
+      "word": "flashes",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9554,
+      "word": "lock",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9805,
+      "word": "razor-sharp",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10431,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10682,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10870,
+      "word": "grid.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11161,
+      "mouthShape": "REST"
+    }
+  ]
+}

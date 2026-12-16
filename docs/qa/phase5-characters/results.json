@@ -1,0 +1,369 @@
+{
+  "before": {
+    "day-parlor": {
+      "title": "Day zone: parlor, Julian kneeling at the pocket door",
+      "tier": "laptop",
+      "info": {
+        "loaded": true,
+        "figure": {
+          "x0": 521.3044133815016,
+          "x1": 758.6955866184985,
+          "y0": 263.1600608324271,
+          "y1": 546.0899893369278
+        },
+        "ring": {
+          "x0": -160.400108274806,
+          "x1": 1440.4001082748061,
+          "y0": -391.2812008858778,
+          "y1": 635.9915057480407
+        },
+        "keyDir2D": null,
+        "breathing": null,
+        "camera": [
+          0.5,
+          1.622,
+          0.9
+        ],
+        "zone": "zone_1a_parlor"
+      },
+      "metrics": {
+        "figurePixels": 30009,
+        "ringPixels": 785351,
+        "figureLuma": 0.2651620074761849,
+        "ringLuma": 0.325115917609843,
+        "lumaRatio": 0.8155922030074022,
+        "rim": {
+          "edgePixels": 896,
+          "interiorPixels": 25863,
+          "edgeLuma": 0.42248540791316463,
+          "interiorLuma": 0.2623087373968214,
+          "ratio": 1.6106417655239118,
+          "lightDir": [
+            0,
+            1
+          ]
+        },
+        "breathing": null
+      },
+      "errors": [],
+      "checks": {
+        "C5": true,
+        "C6rim": true,
+        "C6breathing": null
+      }
+    },
+    "night-palace": {
+      "title": "Night outdoor zone: Palace lagoon pavilion, the founder at the keynote podium",
+      "tier": "laptop",
+      "info": {
+        "loaded": true,
+        "figure": {
+          "x0": 505.19518427467244,
+          "x1": 774.8048157253276,
+          "y0": 47.10965890836696,
+          "y1": 437.3805697517998
+        },
+        "ring": {
+          "x0": -60.656387101932694,
+          "x1": 1340.6563871019328,
+          "y0": -544.152715660154,
+          "y1": 532.9734472787978
+        },
+        "keyDir2D": null,
+        "breathing": null,
+        "camera": [
+          0.5,
+          1.622,
+          -1.5
+        ],
+        "zone": "zone_6a_lagoon_pavilion"
+      },
+      "metrics": {
+        "figurePixels": 32069,
+        "ringPixels": 651451,
+        "figureLuma": 0.3312878381480186,
+        "ringLuma": 0.24678533887437307,
+        "lumaRatio": 1.3424129636674318,
+        "rim": {
+          "edgePixels": 1091,
+          "interiorPixels": 27517,
+          "edgeLuma": 0.31628512355996485,
+          "interiorLuma": 0.33795841726361775,
+          "ratio": 0.9358699396241192,
+          "lightDir": [
+            0,
+            1
+          ]
+        },
+        "breathing": null
+      },
+      "errors": [],
+      "checks": {
+        "C5": false,
+        "C6rim": false,
+        "C6breathing": null
+      }
+    },
+    "enclosed-cellar": {
+      "title": "Enclosed zone: Hawthorne cellar workshop, Julian at the dumbwaiter",
+      "tier": "laptop",
+      "info": {
+        "loaded": true,
+        "figure": {
+          "x0": 502.76984642264205,
+          "x1": 777.2301535773585,
+          "y0": 219.11398551607027,
+          "y1": 597.1125940543013
+        },
+        "ring": {
+          "x0": -52.055372616635225,
+          "x1": 1332.0553726166368,
+          "y0": -331.57680953511834,
+          "y1": 687.4863940337375
+        },
+        "keyDir2D": null,
+        "breathing": null,
+        "camera": [
+          -4.3,
+          -1.0780000000000003,
+          -1.6
+        ],
+        "zone": "zone_1d_cellar_workshop"
+      },
+      "metrics": {
+        "figurePixels": 24533,
+        "ringPixels": 857387,
+        "figureLuma": 0.2335377355670697,
+        "ringLuma": 0.22116338783938366,
+        "lumaRatio": 1.055951158320439,
+        "rim": {
+          "edgePixels": 776,
+          "interiorPixels": 19656,
+          "edgeLuma": 0.26167222761269493,
+          "interiorLuma": 0.24044179068209823,
+          "ratio": 1.0882976161106148,
+          "lightDir": [
+            0,
+            1
+          ]
+        },
+        "breathing": null
+      },
+      "errors": [],
+      "checks": {
+        "C5": true,
+        "C6rim": false,
+        "C6breathing": null
+      }
+    }
+  },
+  "after": {
+    "day-parlor": {
+      "title": "Day zone: parlor, Julian kneeling at the pocket door",
+      "tier": "laptop",
+      "info": {
+        "loaded": true,
+        "figure": {
+          "x0": 521.3044133815016,
+          "x1": 758.6955866184985,
+          "y0": 263.1600608324271,
+          "y1": 546.0899893369278
+        },
+        "ring": {
+          "x0": -160.400108274806,
+          "x1": 1440.4001082748061,
+          "y0": -391.2812008858778,
+          "y1": 635.9915057480407
+        },
+        "keyDir2D": [
+          0.5408894213080473,
+          0.8410937129220772
+        ],
+        "breathing": {
+          "amount": 1,
+          "phase": 5.767905423041269,
+          "time": 6.4454000000059555,
+          "period": 4.2
+        },
+        "camera": [
+          0.5,
+          1.622,
+          0.9
+        ],
+        "zone": "zone_1a_parlor"
+      },
+      "metrics": {
+        "figurePixels": 29986,
+        "ringPixels": 785374,
+        "figureLuma": 0.2411073553540704,
+        "ringLuma": 0.32511063339202867,
+        "lumaRatio": 0.7416163317652411,
+        "rim": {
+          "edgePixels": 1296,
+          "interiorPixels": 25640,
+          "edgeLuma": 0.4440817943597185,
+          "interiorLuma": 0.23314701982197042,
+          "ratio": 1.9047285901351712,
+          "lightDir": [
+            0.5408894213080473,
+            0.8410937129220772
+          ]
+        },
+        "breathing": {
+          "chest": {
+            "meanAbsLevels": 32.22191572089122,
+            "pixels": 12688
+          },
+          "feet": {
+            "meanAbsLevels": 0,
+            "pixels": 5475
+          }
+        }
+      },
+      "errors": [],
+      "checks": {
+        "C5": false,
+        "C6rim": true,
+        "C6breathing": true
+      }
+    },
+    "night-palace": {
+      "title": "Night outdoor zone: Palace lagoon pavilion, the founder at the keynote podium",
+      "tier": "laptop",
+      "info": {
+        "loaded": true,
+        "figure": {
+          "x0": 505.19518427467244,
+          "x1": 774.8048157253276,
+          "y0": 47.10965890836696,
+          "y1": 437.3805697517998
+        },
+        "ring": {
+          "x0": -60.656387101932694,
+          "x1": 1340.6563871019328,
+          "y0": -544.152715660154,
+          "y1": 532.9734472787978
+        },
+        "keyDir2D": [
+          0,
+          1
+        ],
+        "breathing": {
+          "amount": 1,
+          "phase": 0.6364027116988313,
+          "time": 7.348599999994041,
+          "period": 4.2
+        },
+        "camera": [
+          0.5,
+          1.622,
+          -1.5
+        ],
+        "zone": "zone_6a_lagoon_pavilion"
+      },
+      "metrics": {
+        "figurePixels": 32938,
+        "ringPixels": 650582,
+        "figureLuma": 0.24902258010593514,
+        "ringLuma": 0.24683740674511376,
+        "lumaRatio": 1.0088526831878355,
+        "rim": {
+          "edgePixels": 1103,
+          "interiorPixels": 28338,
+          "edgeLuma": 0.3012099763568166,
+          "interiorLuma": 0.24867529638716607,
+          "ratio": 1.2112581375508187,
+          "lightDir": [
+            0,
+            1
+          ]
+        },
+        "breathing": {
+          "chest": {
+            "meanAbsLevels": 21.225181869053888,
+            "pixels": 17870
+          },
+          "feet": {
+            "meanAbsLevels": 0.006679894179894172,
+            "pixels": 5040
+          }
+        }
+      },
+      "errors": [],
+      "checks": {
+        "C5": true,
+        "C6rim": true,
+        "C6breathing": true
+      }
+    },
+    "enclosed-cellar": {
+      "title": "Enclosed zone: Hawthorne cellar workshop, Julian at the dumbwaiter",
+      "tier": "laptop",
+      "info": {
+        "loaded": true,
+        "figure": {
+          "x0": 502.76984642264205,
+          "x1": 777.2301535773585,
+          "y0": 219.11398551607027,
+          "y1": 597.1125940543013
+        },
+        "ring": {
+          "x0": -52.055372616635225,
+          "x1": 1332.0553726166368,
+          "y0": -331.57680953511834,
+          "y1": 687.4863940337375
+        },
+        "keyDir2D": [
+          -0.9394288812877195,
+          0.3427438941870503
+        ],
+        "breathing": {
+          "amount": 1,
+          "phase": 5.767905423041269,
+          "time": 7.5061999999880635,
+          "period": 4.2
+        },
+        "camera": [
+          -4.3,
+          -1.0780000000000003,
+          -1.6
+        ],
+        "zone": "zone_1d_cellar_workshop"
+      },
+      "metrics": {
+        "figurePixels": 23073,
+        "ringPixels": 858847,
+        "figureLuma": 0.16538888180139788,
+        "ringLuma": 0.22089707868854913,
+        "lumaRatio": 0.7487146628796559,
+        "rim": {
+          "edgePixels": 2240,
+          "interiorPixels": 15971,
+          "edgeLuma": 0.25850977065826314,
+          "interiorLuma": 0.16893099748194412,
+          "ratio": 1.5302684203110413,
+          "lightDir": [
+            -0.9394288812877195,
+            0.3427438941870503
+          ]
+        },
+        "breathing": {
+          "chest": {
+            "meanAbsLevels": 21.986144661946412,
+            "pixels": 12005
+          },
+          "feet": {
+            "meanAbsLevels": 0,
+            "pixels": 3282
+          }
+        }
+      },
+      "errors": [],
+      "checks": {
+        "C5": false,
+        "C6rim": true,
+        "C6breathing": true
+      }
+    }
+  }
+}

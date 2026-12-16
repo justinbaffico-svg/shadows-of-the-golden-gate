@@ -1,0 +1,118 @@
+{
+  "lineId": "act3_1907_parlor_007",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "4ac067fedd506a86f3ba03d5f372158b9810cc298f5a87d49b6257823cbfdc6f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "6e5010350c4d768e068fd469bcac4c05ca54887c1adc3c51bea1ea1ed9d2eaa6",
+    "listCostUsd": 0.00088575,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T06:59:49.176Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 281,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 404,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 588,
+      "word": "cliffside",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1140,
+      "word": "Edison",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1508,
+      "word": "gallery",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1938,
+      "word": "first—without",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2675,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2798,
+      "word": "balanced",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3289,
+      "word": "115-volt",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3719,
+      "word": "bus,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3903,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4087,
+      "word": "turret",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4455,
+      "word": "lens",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4701,
+      "word": "hoist",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5008,
+      "word": "won't",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5315,
+      "word": "budge",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5622,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5745,
+      "word": "inch.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6031,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "lineId": "act2_vault_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "575f813c91ab870b92d0b17f5592f6fc53731c734da521c04be82dadd7990151",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b495ebf43576e56a519b56fa524e0ce2f9e258254282b191b0fa8213e7003a91",
+    "listCostUsd": 0.0016385,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T06:59:33.201Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 159,
+      "word": "matte-black",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 779,
+      "word": "915-megahertz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1523,
+      "word": "LoRa",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1771,
+      "word": "transceiver",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "siphoning",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "traction",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "power",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "network",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4561,
+      "word": "Penny",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4871,
+      "word": "Arcade",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5243,
+      "word": "cabinets—and",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "directional",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6793,
+      "word": "antenna",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7227,
+      "word": "points",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7599,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8095,
+      "word": "west",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8343,
+      "word": "toward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8715,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8901,
+      "word": "Marina.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9313,
+      "mouthShape": "REST"
+    }
+  ]
+}

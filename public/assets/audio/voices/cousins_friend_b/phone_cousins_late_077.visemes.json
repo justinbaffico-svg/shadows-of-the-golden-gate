@@ -1,0 +1,208 @@
+{
+  "lineId": "phone_cousins_late_077",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "8a78e7d6b25651150838d48e3c92bf6934ff7348cfcd7db05d48ff0abbac5198",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "cdc8331b4998867460ef225bbb9eee01a751593ec1a6431ce59628d3216cff2a",
+    "listCostUsd": 0.003847,
+    "truePeakDbtp": -3.3,
+    "synthesizedAtIso": "2026-12-14T17:09:18.428Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "An",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 159,
+      "word": "octagonal",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 717,
+      "word": "whispering",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "dome",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "bounces",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "sound",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2701,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "inward-facing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "cardinal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "pairs!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "Mount",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4933,
+      "word": "four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "chimes",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5553,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "lowest",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "fundamental",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "pitch",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7165,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7289,
+      "word": "highest",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7723,
+      "word": "harmonic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8219,
+      "word": "clockwise",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8777,
+      "word": "starting",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9273,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9397,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9583,
+      "word": "North",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9893,
+      "word": "dedication",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10513,
+      "word": "stone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10823,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10947,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11133,
+      "word": "strike",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11505,
+      "word": "cascades",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12001,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12249,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12435,
+      "word": "center",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12807,
+      "word": "latch.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 13157,
+      "mouthShape": "REST"
+    }
+  ]
+}

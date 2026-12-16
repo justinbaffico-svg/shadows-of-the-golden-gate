@@ -1,0 +1,343 @@
+{
+  "lineId": "act2_dante_022",
+  "speakerId": "suspect_wharf",
+  "ttsContentHash": "02b5026cbd25a74a79a4cff6861d7f2435183bd779b6fac055838bd431ca9b6a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "2d8aaab403f64b50b96f80edb03b0a23f5b089d307e1f1dc9319d8f6a118ac4b",
+    "listCostUsd": 0.003073,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:58:18.211Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Software-defined",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 974,
+      "word": "radio.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1287,
+      "word": "Standard",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1788,
+      "word": "marine",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2164,
+      "word": "AIS",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2352,
+      "word": "doesn't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2790,
+      "word": "encrypt",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3228,
+      "word": "position",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3729,
+      "word": "packets—any",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4355,
+      "word": "tech",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4606,
+      "word": "kid",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4794,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5045,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5170,
+      "word": "directional",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5859,
+      "word": "antenna",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6422,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6610,
+      "word": "Marina",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6986,
+      "word": "shoreline",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7550,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7738,
+      "word": "paint",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8051,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8176,
+      "word": "ghost",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8489,
+      "word": "tugboat",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8927,
+      "word": "doing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9240,
+      "word": "forty",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9553,
+      "word": "knots",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9866,
+      "word": "past",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10117,
+      "word": "Alcatraz.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10618,
+      "word": "Dock",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10869,
+      "word": "rumor",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11182,
+      "word": "calls",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11495,
+      "word": "whoever's",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12059,
+      "word": "running",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12497,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12685,
+      "word": "rig",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12873,
+      "word": "'The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13124,
+      "word": "Ferryman.'",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 13688,
+      "word": "If",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13813,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14001,
+      "word": "Coast",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14314,
+      "word": "Guard",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14627,
+      "word": "pulls",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14940,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 15128,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 15379,
+      "word": "43",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15504,
+      "word": "charter",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15942,
+      "word": "bond",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 16193,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 16444,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16757,
+      "word": "fake",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 17008,
+      "word": "pings,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 17321,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 17446,
+      "word": "kid",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 17634,
+      "word": "sister",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 18010,
+      "word": "Rosa's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 18386,
+      "word": "UCSF",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 18637,
+      "word": "medical",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 19075,
+      "word": "tuition",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 19513,
+      "word": "goes",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 19764,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 20077,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 20328,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 20516,
+      "word": "dock.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 20807,
+      "mouthShape": "REST"
+    }
+  ]
+}

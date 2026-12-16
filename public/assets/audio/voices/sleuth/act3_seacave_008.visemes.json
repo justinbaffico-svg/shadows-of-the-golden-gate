@@ -1,0 +1,213 @@
+{
+  "lineId": "act3_seacave_008",
+  "speakerId": "sleuth",
+  "ttsContentHash": "2f52f69bf6dfe0e34a339b99fdf9d8d48d258224c85b693c53feeb99de226de5",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d0ead76f700c8bdc86fbb3b55bbb7b9db476a2f4eeaac0216b0df1ae93bf06d2",
+    "listCostUsd": 0.00199925,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-11-16T07:02:16.157Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Wait—there's",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 704,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 826,
+      "word": "penciled",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1312,
+      "word": "note",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1555,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1920,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2102,
+      "word": "cover",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2406,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2528,
+      "word": "modern",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2893,
+      "word": "block",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "handwriting:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3866,
+      "word": "'Kept",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4170,
+      "word": "dry",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4352,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4534,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4656,
+      "word": "reach",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4960,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5082,
+      "word": "Marina",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5447,
+      "word": "tech",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5690,
+      "word": "vultures.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6176,
+      "word": "—",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6298,
+      "word": "Otis.'",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6602,
+      "word": "Otis",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6845,
+      "word": "'Grip'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7210,
+      "word": "Kowalski",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7696,
+      "word": "hid",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7878,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8121,
+      "word": "chest",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8425,
+      "word": "here!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8668,
+      "word": "First,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8972,
+      "word": "let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9276,
+      "word": "see",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9458,
+      "word": "what",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9701,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9883,
+      "word": "saw",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10065,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10490,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10733,
+      "word": "stereoscope.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11442,
+      "mouthShape": "REST"
+    }
+  ]
+}

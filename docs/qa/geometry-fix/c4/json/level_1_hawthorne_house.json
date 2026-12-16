@@ -1,0 +1,335 @@
+{
+ "levelId": "level_1_hawthorne_house",
+ "counts": {
+  "d2-support": 15,
+  "d2-pane": 12,
+  "d4-enclosure": 1,
+  "d5-uv-scale": 10,
+  "d7-open-floor": 1,
+  "d12-lamp-parity": 7
+ },
+ "warnings": [
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_laptop_pbr_paintedTimber_a6967a",
+   "message": "bar 5.0 m long at (-5.50, 0.56, 15.50) has a 1.8 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_laptop_pbr_paintedTimber_a6967a",
+   "message": "bar 5.0 m long at (-5.50, 0.56, 14.90) has a 1.8 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_mobile_pbr_paintedTimber_7f8f84",
+   "message": "floating island at (-2.15, -1.49, 32.00), 7.30 x 6.92 x 0.05 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_mobile_pbr_paintedTimber_a6967a",
+   "message": "floating island at (-10.15, -1.49, -35.25), 6.50 x 8.68 x 0.05 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_mobile_pbr_paintedTimber_a6967a",
+   "message": "bar 2.1 m long at (-5.54, -1.46, 15.16) has a 2.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_mobile_pbr_paintedTimber_a6967a",
+   "message": "bar 2.1 m long at (-0.54, -1.46, 15.16) has a 2.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 2.8 m long at (-12.48, -0.22, -25.84) has a 2.8 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 2.8 m long at (-9.53, -0.22, -25.84) has a 2.8 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 2.8 m long at (0.92, -0.22, -25.84) has a 2.8 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 2.8 m long at (3.87, -0.22, -25.84) has a 2.8 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 2.8 m long at (12.58, -0.22, -25.84) has a 2.8 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1a_parlor",
+   "object": "STATIC_street_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 2.8 m long at (9.48, -0.04, -6.12) has a 2.8 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1a_parlor",
+   "object": "STATIC_street_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 2.8 m long at (11.44, -0.04, -6.12) has a 2.8 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1a_parlor",
+   "object": "STATIC_street_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 2.8 m long at (-13.38, -0.04, -6.12) has a 2.8 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1a_parlor",
+   "object": "STATIC_street_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 2.8 m long at (-11.42, -0.04, -6.12) has a 2.8 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-pane",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_mobile_window_room_ffd9a0",
+   "message": "pane at (11.36, 1.48, -26.43) tilts 24.1 deg off the wall (limit 3.0)"
+  },
+  {
+   "check": "d2-pane",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_mobile_window_room_ffd9a0",
+   "message": "pane at (11.36, 4.79, -26.43) tilts 24.1 deg off the wall (limit 3.0)"
+  },
+  {
+   "check": "d2-pane",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1a_parlor",
+   "object": "STATIC_street_mobile_window_room_ffd9a0",
+   "message": "pane at (13.94, 1.77, -4.63) tilts 25.3 deg off the wall (limit 3.0)"
+  },
+  {
+   "check": "d2-pane",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1a_parlor",
+   "object": "STATIC_street_mobile_window_room_ffd9a0",
+   "message": "pane at (13.94, 5.08, -4.63) tilts 25.3 deg off the wall (limit 3.0)"
+  },
+  {
+   "check": "d2-pane",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1a_parlor",
+   "object": "STATIC_street_mobile_window_room_ffd9a0",
+   "message": "pane at (14.38, 1.77, -4.69) stands 0.07 m proud of the wall (limit 0.05)"
+  },
+  {
+   "check": "d2-pane",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1a_parlor",
+   "object": "STATIC_street_mobile_window_room_ffd9a0",
+   "message": "pane at (14.38, 5.08, -4.69) stands 0.07 m proud of the wall (limit 0.05)"
+  },
+  {
+   "check": "d2-pane",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1a_parlor",
+   "object": "STATIC_street_mobile_window_room_ffd9a0",
+   "message": "pane at (14.82, 1.77, -4.63) tilts 25.3 deg off the wall (limit 3.0)"
+  },
+  {
+   "check": "d2-pane",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1a_parlor",
+   "object": "STATIC_street_mobile_window_room_ffd9a0",
+   "message": "pane at (14.82, 5.08, -4.63) tilts 25.3 deg off the wall (limit 3.0)"
+  },
+  {
+   "check": "d2-pane",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1a_parlor",
+   "object": "STATIC_street_mobile_window_room_ffd9a0",
+   "message": "pane at (-16.62, 1.83, -4.63) tilts 25.3 deg off the wall (limit 3.0)"
+  },
+  {
+   "check": "d2-pane",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1a_parlor",
+   "object": "STATIC_street_mobile_window_room_ffd9a0",
+   "message": "pane at (-16.62, 5.37, -4.63) tilts 25.3 deg off the wall (limit 3.0)"
+  },
+  {
+   "check": "d2-pane",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1a_parlor",
+   "object": "STATIC_street_mobile_window_room_ffd9a0",
+   "message": "pane at (-15.74, 1.83, -4.63) tilts 25.3 deg off the wall (limit 3.0)"
+  },
+  {
+   "check": "d2-pane",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1a_parlor",
+   "object": "STATIC_street_mobile_window_room_ffd9a0",
+   "message": "pane at (-15.74, 5.37, -4.63) tilts 25.3 deg off the wall (limit 3.0)"
+  },
+  {
+   "check": "d4-enclosure",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1d_cellar_workshop",
+   "object": "zone_1d_cellar_workshop",
+   "message": "0 of 3000 rays leave the level (sky leak), 485 hit a back face"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_bedroom_laptop_pbr_paintedTimber_e8dcc4",
+   "message": "8% of 1 m2 of pbr:paintedTimber:e8dcc4 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_house_laptop_pbr_paintedTimber_e8dcc4",
+   "message": "27% of 8 m2 of pbr:paintedTimber:e8dcc4 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_house_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "23% of 97 m2 of pbr:paintedTimber:e8dcc4 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_library_laptop_pbr_paintedTimber_e8dcc4",
+   "message": "57% of 2 m2 of pbr:paintedTimber:e8dcc4 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_library_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "44% of 45 m2 of pbr:paintedTimber:e8dcc4 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_laptop_pbr_concrete_5c5a57",
+   "message": "46% of 19 m2 of pbr:concrete:5c5a57 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_laptop_pbr_paintedTimber_e8dcc4",
+   "message": "9% of 107 m2 of pbr:paintedTimber:e8dcc4 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_mobile_pbr_concrete_5c5a57",
+   "message": "48% of 3497 m2 of pbr:concrete:5c5a57 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "5% of 657 m2 of pbr:paintedTimber:e8dcc4 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_1_hawthorne_house",
+   "zone": "-",
+   "object": "STATIC_street_ultra_pbr_paintedTimber_6e5a78",
+   "message": "10% of 4 m2 of pbr:paintedTimber:6e5a78 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d7-open-floor",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1a_parlor",
+   "object": "zone_1a_parlor",
+   "message": "open floor circle of radius 5.7 m at (6.1, -15.1) (limit 3.0 m)"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1c_guest_bedroom",
+   "object": "bedroom_bed_sconces",
+   "message": "light at (2.10, 5.86, 4.54) has no lamp or emissive mesh within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1d_cellar_workshop",
+   "object": "cellar_corridor",
+   "message": "light at (-6.67, -0.60, 5.60) has no lamp or emissive mesh within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1a_parlor",
+   "object": "dining_sconces",
+   "message": "light at (-4.35, 1.95, 7.60) has no lamp or emissive mesh within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1a_parlor",
+   "object": "dining_sideboard",
+   "message": "light at (-3.20, 2.20, 5.24) has no lamp or emissive mesh within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1b_turret_library",
+   "object": "library_sconces",
+   "message": "light at (-3.70, 5.91, -0.30) has no lamp or emissive mesh within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1a_parlor",
+   "object": "parlor_sconce_s",
+   "message": "light at (0.00, 1.95, 4.20) has no lamp or emissive mesh within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_1_hawthorne_house",
+   "zone": "zone_1a_parlor",
+   "object": "stairwell_mid",
+   "message": "light at (7.50, 5.56, 1.50) has no lamp or emissive mesh within 0.5 m"
+  }
+ ]
+}

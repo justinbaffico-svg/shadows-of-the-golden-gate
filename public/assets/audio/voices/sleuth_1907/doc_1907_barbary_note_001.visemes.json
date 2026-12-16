@@ -1,0 +1,193 @@
+{
+  "lineId": "doc_1907_barbary_note_001",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "e61424fc92aa301d876ae75e954e59dce1ba72ca18e9dc8f409848ed147d9777",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d46781aa32d7728ae028d7f8a3f099660edd8a989693576776abb94e8db7b8d3",
+    "listCostUsd": 0.0015095,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:06:45.144Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "They",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 288,
+      "word": "clipped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 731,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 921,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1237,
+      "word": "Lobos",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1553,
+      "word": "telephone",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2122,
+      "word": "wire",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2375,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2565,
+      "word": "bought",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2945,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3325,
+      "word": "watchman...",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3831,
+      "word": "Well,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4084,
+      "word": "gentlemen,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4653,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4780,
+      "word": "wired",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5096,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5412,
+      "word": "circuit",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5855,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5982,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6551,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6867,
+      "word": "myself,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7247,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7437,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7627,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7817,
+      "word": "not",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8007,
+      "word": "laying",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8387,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8514,
+      "word": "finger",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8894,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9021,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9211,
+      "word": "Sea-Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9717,
+      "word": "Ring.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10010,
+      "mouthShape": "REST"
+    }
+  ]
+}

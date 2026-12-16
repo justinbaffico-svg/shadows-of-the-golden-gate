@@ -1,0 +1,173 @@
+{
+  "lineId": "act1_tessa_014",
+  "speakerId": "sleuth",
+  "ttsContentHash": "18390886fdf2ce61dfd24e293b4bdf31284266f8429832bb21e7687fdf410d8a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "07835ff681fec983bcd072ff32753ba3b19ea41d160aa9ac6a84e1a8556ba6c3",
+    "listCostUsd": 0.001925,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T06:57:37.335Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 281,
+      "word": "torn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 527,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 834,
+      "word": "Lobos",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1141,
+      "word": "telegraph",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1693,
+      "word": "tape",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1939,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2062,
+      "word": "reassembled",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2737,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2921,
+      "word": "decoded",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3351,
+      "word": "via",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3535,
+      "word": "Index",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3842,
+      "word": "Key",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4026,
+      "word": "'G':",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4210,
+      "word": "'BASTION-SOUTH-TIER.'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5315,
+      "word": "That",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5561,
+      "word": "points",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5929,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6420,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6543,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6789,
+      "word": "Point's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7219,
+      "word": "upper",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7526,
+      "word": "Columbiad",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8078,
+      "word": "mount—and",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8569,
+      "word": "earns",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8876,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8999,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9245,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9552,
+      "word": "clearance",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10104,
+      "word": "pass.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10390,
+      "mouthShape": "REST"
+    }
+  ]
+}

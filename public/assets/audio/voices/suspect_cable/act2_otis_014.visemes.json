@@ -1,0 +1,238 @@
+{
+  "lineId": "act2_otis_014",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "84b922e6f61e1703a7b5d53c5965906811c300263867b0135ef89ce092d61101",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9ec0914fbbd2d9cb47040e4fa654a79223991a6af58ba82bd343bdb46ad6a2f2",
+    "listCostUsd": 0.00249025,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T06:59:13.862Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Eyes",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 276,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 396,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 577,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 878,
+      "word": "pendulum,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1360,
+      "word": "ears",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1601,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1721,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1902,
+      "word": "cadence!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2323,
+      "word": "Nail",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2564,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2745,
+      "word": "four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2986,
+      "word": "passing",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3407,
+      "word": "signals,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3828,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4009,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4129,
+      "word": "insulated",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4671,
+      "word": "substation",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5273,
+      "word": "wrench—plus",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5875,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5995,
+      "word": "champion's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6597,
+      "word": "Brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6898,
+      "word": "Cable",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7199,
+      "word": "Car",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7380,
+      "word": "Bell",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7621,
+      "word": "Charm—are",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8103,
+      "word": "yours.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8404,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8585,
+      "word": "remember",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9067,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9308,
+      "word": "below:",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9609,
+      "word": "isolate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10030,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10211,
+      "word": "feeder",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10572,
+      "word": "relays",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10933,
+      "word": "BEFORE",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11294,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11475,
+      "word": "pull",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11716,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11897,
+      "word": "main",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12138,
+      "word": "600-volt",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12559,
+      "word": "knife",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12860,
+      "word": "switch!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13261,
+      "mouthShape": "REST"
+    }
+  ]
+}

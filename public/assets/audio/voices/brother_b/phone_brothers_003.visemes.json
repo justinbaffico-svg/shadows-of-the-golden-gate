@@ -1,0 +1,173 @@
+{
+  "lineId": "phone_brothers_003",
+  "speakerId": "brother_b",
+  "ttsContentHash": "a2be88d892b3813f4e4f7dcd4f48e33c1c3a0ef4f7d8b248f887c8004ae5dddc",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "2caab51591506bbbef020e4f7dd93a1c2757cd534cfbcf6abe782aaa9704fbd5",
+    "listCostUsd": 0.001415,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T07:06:56.397Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Remember",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 517,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 758,
+      "word": "leather-wrapped",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1601,
+      "word": "bronze",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1962,
+      "word": "fog-bell",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2383,
+      "word": "striker",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2804,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2985,
+      "word": "spotted",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3406,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3647,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3767,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3948,
+      "word": "underground",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4610,
+      "word": "rowboat",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5031,
+      "word": "slip",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5272,
+      "word": "beneath",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5693,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5874,
+      "word": "cable",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6175,
+      "word": "sheaves?",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6596,
+      "word": "Harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6957,
+      "word": "crews",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7258,
+      "word": "use",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7439,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7680,
+      "word": "43's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7921,
+      "word": "bronze",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8282,
+      "word": "bell",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8523,
+      "word": "post",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8764,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8884,
+      "word": "signal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9245,
+      "word": "late-night",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9787,
+      "word": "deliveries!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10429,
+      "mouthShape": "REST"
+    }
+  ]
+}

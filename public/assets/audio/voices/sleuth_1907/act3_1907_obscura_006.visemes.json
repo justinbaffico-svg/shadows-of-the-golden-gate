@@ -1,0 +1,123 @@
+{
+  "lineId": "act3_1907_obscura_006",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "25976fd255cb36005e8d819712a2d021887d6794baab1540fecff5026d297fa3",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "2e56aef1c07c14899808b5f53b39f3ce3e96b1cb635c2fcaf4a998f5a47bb052",
+    "listCostUsd": 0.0014165,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T06:59:43.211Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 227,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 483,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 675,
+      "word": "concealed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1250,
+      "word": "azimuth",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1697,
+      "word": "collar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "beneath",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2528,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2720,
+      "word": "periscope",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3295,
+      "word": "column—the",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3870,
+      "word": "Sea-Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4381,
+      "word": "Ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4637,
+      "word": "itself,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5021,
+      "word": "heavy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5341,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5597,
+      "word": "California",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6236,
+      "word": "gold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6492,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6684,
+      "word": "ordnance",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7195,
+      "word": "brass!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7555,
+      "mouthShape": "REST"
+    }
+  ]
+}

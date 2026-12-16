@@ -1,0 +1,68 @@
+{
+  "lineId": "phone_client_009",
+  "speakerId": "client",
+  "ttsContentHash": "592cab903a7813be3edc2d3ba8f2a4228cefb378996eb580a90b7a489a64159e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0c49f0c027ca183afb46f5d95a5b3a3216cdc178bc9fe8d73f0714fc28aba2e4",
+    "listCostUsd": 0.00056625,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:08:00.884Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Ask",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 231,
+      "word": "away",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 492,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 884,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1080,
+      "word": "orthopedist",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1798,
+      "word": "confiscates",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2516,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2647,
+      "word": "telephone,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3234,
+      "word": "Nancy.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3600,
+      "mouthShape": "REST"
+    }
+  ]
+}

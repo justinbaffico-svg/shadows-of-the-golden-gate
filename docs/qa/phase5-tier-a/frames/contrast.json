@@ -1,0 +1,488 @@
+[
+  {
+    "era": "2026",
+    "frame": "plain",
+    "label": "header title",
+    "ink": "rgb(245,235,215)",
+    "plateLo": "rgb(38,22,17)",
+    "plateHi": "rgb(56,33,25)",
+    "worst": "12.68"
+  },
+  {
+    "era": "2026",
+    "frame": "plain",
+    "label": "header summary",
+    "ink": "rgb(158,143,122)",
+    "plateLo": "rgb(38,22,17)",
+    "plateHi": "rgb(56,33,25)",
+    "worst": "4.76"
+  },
+  {
+    "era": "2026",
+    "frame": "plain",
+    "label": "footer text",
+    "ink": "rgb(245,235,215)",
+    "plateLo": "rgb(38,22,17)",
+    "plateHi": "rgb(56,33,25)",
+    "worst": "12.68"
+  },
+  {
+    "era": "2026",
+    "frame": "brass_panel",
+    "label": "header title",
+    "ink": "rgb(26,15,6)",
+    "plateLo": "rgb(169,133,54)",
+    "plateHi": "rgb(220,187,108)",
+    "worst": "5.47"
+  },
+  {
+    "era": "2026",
+    "frame": "brass_panel",
+    "label": "header summary",
+    "ink": "rgb(30,18,8)",
+    "plateLo": "rgb(169,133,54)",
+    "plateHi": "rgb(220,187,108)",
+    "worst": "5.32"
+  },
+  {
+    "era": "2026",
+    "frame": "brass_panel",
+    "label": "footer text",
+    "ink": "rgb(241,226,184)",
+    "plateLo": "rgb(23,17,10)",
+    "plateHi": "rgb(44,34,23)",
+    "worst": "12.10"
+  },
+  {
+    "era": "2026",
+    "frame": "marble_switchboard",
+    "label": "header title",
+    "ink": "rgb(19,28,23)",
+    "plateLo": "rgb(179,185,174)",
+    "plateHi": "rgb(213,216,207)",
+    "worst": "8.68"
+  },
+  {
+    "era": "2026",
+    "frame": "marble_switchboard",
+    "label": "header summary",
+    "ink": "rgb(28,40,34)",
+    "plateLo": "rgb(179,185,174)",
+    "plateHi": "rgb(213,216,207)",
+    "worst": "7.61"
+  },
+  {
+    "era": "2026",
+    "frame": "marble_switchboard",
+    "label": "footer text",
+    "ink": "rgb(233,236,228)",
+    "plateLo": "rgb(31,37,35)",
+    "plateHi": "rgb(50,58,55)",
+    "worst": "9.79"
+  },
+  {
+    "era": "2026",
+    "frame": "iron_plate",
+    "label": "header title",
+    "ink": "rgb(238,231,212)",
+    "plateLo": "rgb(42,45,48)",
+    "plateHi": "rgb(65,69,72)",
+    "worst": "7.84"
+  },
+  {
+    "era": "2026",
+    "frame": "iron_plate",
+    "label": "header summary",
+    "ink": "rgb(214,207,188)",
+    "plateLo": "rgb(42,45,48)",
+    "plateHi": "rgb(65,69,72)",
+    "worst": "6.23"
+  },
+  {
+    "era": "2026",
+    "frame": "iron_plate",
+    "label": "footer text",
+    "ink": "rgb(238,231,212)",
+    "plateLo": "rgb(27,29,31)",
+    "plateHi": "rgb(44,47,49)",
+    "worst": "10.92"
+  },
+  {
+    "era": "2026",
+    "frame": "paper_table",
+    "label": "header title",
+    "ink": "rgb(39,27,15)",
+    "plateLo": "rgb(224,209,171)",
+    "plateHi": "rgb(241,231,203)",
+    "worst": "11.10"
+  },
+  {
+    "era": "2026",
+    "frame": "paper_table",
+    "label": "header summary",
+    "ink": "rgb(51,36,15)",
+    "plateLo": "rgb(224,209,171)",
+    "plateHi": "rgb(241,231,203)",
+    "worst": "9.91"
+  },
+  {
+    "era": "2026",
+    "frame": "paper_table",
+    "label": "footer text",
+    "ink": "rgb(39,27,15)",
+    "plateLo": "rgb(207,189,146)",
+    "plateHi": "rgb(220,204,163)",
+    "worst": "9.08"
+  },
+  {
+    "era": "2026",
+    "frame": "crt_glass",
+    "label": "header title",
+    "ink": "rgb(180,245,204)",
+    "plateLo": "rgb(7,16,13)",
+    "plateHi": "rgb(15,31,25)",
+    "worst": "13.71"
+  },
+  {
+    "era": "2026",
+    "frame": "crt_glass",
+    "label": "header summary",
+    "ink": "rgb(143,220,174)",
+    "plateLo": "rgb(7,16,13)",
+    "plateHi": "rgb(15,31,25)",
+    "worst": "10.58"
+  },
+  {
+    "era": "2026",
+    "frame": "crt_glass",
+    "label": "footer text",
+    "ink": "rgb(211,220,218)",
+    "plateLo": "rgb(20,24,26)",
+    "plateHi": "rgb(32,38,42)",
+    "worst": "10.95"
+  },
+  {
+    "era": "1907",
+    "frame": "plain",
+    "label": "header title",
+    "ink": "rgb(245,235,215)",
+    "plateLo": "rgb(38,22,17)",
+    "plateHi": "rgb(56,33,25)",
+    "worst": "12.68"
+  },
+  {
+    "era": "1907",
+    "frame": "plain",
+    "label": "header summary",
+    "ink": "rgb(158,143,122)",
+    "plateLo": "rgb(38,22,17)",
+    "plateHi": "rgb(56,33,25)",
+    "worst": "4.76"
+  },
+  {
+    "era": "1907",
+    "frame": "plain",
+    "label": "footer text",
+    "ink": "rgb(245,235,215)",
+    "plateLo": "rgb(38,22,17)",
+    "plateHi": "rgb(56,33,25)",
+    "worst": "12.68"
+  },
+  {
+    "era": "1907",
+    "frame": "brass_panel",
+    "label": "header title",
+    "ink": "rgb(26,15,6)",
+    "plateLo": "rgb(169,133,54)",
+    "plateHi": "rgb(220,187,108)",
+    "worst": "5.47"
+  },
+  {
+    "era": "1907",
+    "frame": "brass_panel",
+    "label": "header summary",
+    "ink": "rgb(30,18,8)",
+    "plateLo": "rgb(169,133,54)",
+    "plateHi": "rgb(220,187,108)",
+    "worst": "5.32"
+  },
+  {
+    "era": "1907",
+    "frame": "brass_panel",
+    "label": "footer text",
+    "ink": "rgb(241,226,184)",
+    "plateLo": "rgb(23,17,10)",
+    "plateHi": "rgb(44,34,23)",
+    "worst": "12.10"
+  },
+  {
+    "era": "1907",
+    "frame": "marble_switchboard",
+    "label": "header title",
+    "ink": "rgb(19,28,23)",
+    "plateLo": "rgb(179,185,174)",
+    "plateHi": "rgb(213,216,207)",
+    "worst": "8.68"
+  },
+  {
+    "era": "1907",
+    "frame": "marble_switchboard",
+    "label": "header summary",
+    "ink": "rgb(28,40,34)",
+    "plateLo": "rgb(179,185,174)",
+    "plateHi": "rgb(213,216,207)",
+    "worst": "7.61"
+  },
+  {
+    "era": "1907",
+    "frame": "marble_switchboard",
+    "label": "footer text",
+    "ink": "rgb(233,236,228)",
+    "plateLo": "rgb(31,37,35)",
+    "plateHi": "rgb(50,58,55)",
+    "worst": "9.79"
+  },
+  {
+    "era": "1907",
+    "frame": "iron_plate",
+    "label": "header title",
+    "ink": "rgb(238,231,212)",
+    "plateLo": "rgb(42,45,48)",
+    "plateHi": "rgb(65,69,72)",
+    "worst": "7.84"
+  },
+  {
+    "era": "1907",
+    "frame": "iron_plate",
+    "label": "header summary",
+    "ink": "rgb(214,207,188)",
+    "plateLo": "rgb(42,45,48)",
+    "plateHi": "rgb(65,69,72)",
+    "worst": "6.23"
+  },
+  {
+    "era": "1907",
+    "frame": "iron_plate",
+    "label": "footer text",
+    "ink": "rgb(238,231,212)",
+    "plateLo": "rgb(27,29,31)",
+    "plateHi": "rgb(44,47,49)",
+    "worst": "10.92"
+  },
+  {
+    "era": "1907",
+    "frame": "paper_table",
+    "label": "header title",
+    "ink": "rgb(39,27,15)",
+    "plateLo": "rgb(224,209,171)",
+    "plateHi": "rgb(241,231,203)",
+    "worst": "11.10"
+  },
+  {
+    "era": "1907",
+    "frame": "paper_table",
+    "label": "header summary",
+    "ink": "rgb(51,36,15)",
+    "plateLo": "rgb(224,209,171)",
+    "plateHi": "rgb(241,231,203)",
+    "worst": "9.91"
+  },
+  {
+    "era": "1907",
+    "frame": "paper_table",
+    "label": "footer text",
+    "ink": "rgb(39,27,15)",
+    "plateLo": "rgb(207,189,146)",
+    "plateHi": "rgb(220,204,163)",
+    "worst": "9.08"
+  },
+  {
+    "era": "1907",
+    "frame": "crt_glass",
+    "label": "header title",
+    "ink": "rgb(180,245,204)",
+    "plateLo": "rgb(7,16,13)",
+    "plateHi": "rgb(15,31,25)",
+    "worst": "13.71"
+  },
+  {
+    "era": "1907",
+    "frame": "crt_glass",
+    "label": "header summary",
+    "ink": "rgb(143,220,174)",
+    "plateLo": "rgb(7,16,13)",
+    "plateHi": "rgb(15,31,25)",
+    "worst": "10.58"
+  },
+  {
+    "era": "1907",
+    "frame": "crt_glass",
+    "label": "footer text",
+    "ink": "rgb(211,220,218)",
+    "plateLo": "rgb(20,24,26)",
+    "plateHi": "rgb(32,38,42)",
+    "worst": "10.95"
+  },
+  {
+    "era": "lidar_forensics",
+    "frame": "plain",
+    "label": "header title",
+    "ink": "rgb(245,235,215)",
+    "plateLo": "rgb(38,22,17)",
+    "plateHi": "rgb(56,33,25)",
+    "worst": "12.68"
+  },
+  {
+    "era": "lidar_forensics",
+    "frame": "plain",
+    "label": "header summary",
+    "ink": "rgb(158,143,122)",
+    "plateLo": "rgb(38,22,17)",
+    "plateHi": "rgb(56,33,25)",
+    "worst": "4.76"
+  },
+  {
+    "era": "lidar_forensics",
+    "frame": "plain",
+    "label": "footer text",
+    "ink": "rgb(245,235,215)",
+    "plateLo": "rgb(38,22,17)",
+    "plateHi": "rgb(56,33,25)",
+    "worst": "12.68"
+  },
+  {
+    "era": "lidar_forensics",
+    "frame": "brass_panel",
+    "label": "header title",
+    "ink": "rgb(26,15,6)",
+    "plateLo": "rgb(169,133,54)",
+    "plateHi": "rgb(220,187,108)",
+    "worst": "5.47"
+  },
+  {
+    "era": "lidar_forensics",
+    "frame": "brass_panel",
+    "label": "header summary",
+    "ink": "rgb(30,18,8)",
+    "plateLo": "rgb(169,133,54)",
+    "plateHi": "rgb(220,187,108)",
+    "worst": "5.32"
+  },
+  {
+    "era": "lidar_forensics",
+    "frame": "brass_panel",
+    "label": "footer text",
+    "ink": "rgb(241,226,184)",
+    "plateLo": "rgb(23,17,10)",
+    "plateHi": "rgb(44,34,23)",
+    "worst": "12.10"
+  },
+  {
+    "era": "lidar_forensics",
+    "frame": "marble_switchboard",
+    "label": "header title",
+    "ink": "rgb(19,28,23)",
+    "plateLo": "rgb(179,185,174)",
+    "plateHi": "rgb(213,216,207)",
+    "worst": "8.68"
+  },
+  {
+    "era": "lidar_forensics",
+    "frame": "marble_switchboard",
+    "label": "header summary",
+    "ink": "rgb(28,40,34)",
+    "plateLo": "rgb(179,185,174)",
+    "plateHi": "rgb(213,216,207)",
+    "worst": "7.61"
+  },
+  {
+    "era": "lidar_forensics",
+    "frame": "marble_switchboard",
+    "label": "footer text",
+    "ink": "rgb(233,236,228)",
+    "plateLo": "rgb(31,37,35)",
+    "plateHi": "rgb(50,58,55)",
+    "worst": "9.79"
+  },
+  {
+    "era": "lidar_forensics",
+    "frame": "iron_plate",
+    "label": "header title",
+    "ink": "rgb(238,231,212)",
+    "plateLo": "rgb(42,45,48)",
+    "plateHi": "rgb(65,69,72)",
+    "worst": "7.84"
+  },
+  {
+    "era": "lidar_forensics",
+    "frame": "iron_plate",
+    "label": "header summary",
+    "ink": "rgb(214,207,188)",
+    "plateLo": "rgb(42,45,48)",
+    "plateHi": "rgb(65,69,72)",
+    "worst": "6.23"
+  },
+  {
+    "era": "lidar_forensics",
+    "frame": "iron_plate",
+    "label": "footer text",
+    "ink": "rgb(238,231,212)",
+    "plateLo": "rgb(27,29,31)",
+    "plateHi": "rgb(44,47,49)",
+    "worst": "10.92"
+  },
+  {
+    "era": "lidar_forensics",
+    "frame": "paper_table",
+    "label": "header title",
+    "ink": "rgb(39,27,15)",
+    "plateLo": "rgb(224,209,171)",
+    "plateHi": "rgb(241,231,203)",
+    "worst": "11.10"
+  },
+  {
+    "era": "lidar_forensics",
+    "frame": "paper_table",
+    "label": "header summary",
+    "ink": "rgb(51,36,15)",
+    "plateLo": "rgb(224,209,171)",
+    "plateHi": "rgb(241,231,203)",
+    "worst": "9.91"
+  },
+  {
+    "era": "lidar_forensics",
+    "frame": "paper_table",
+    "label": "footer text",
+    "ink": "rgb(39,27,15)",
+    "plateLo": "rgb(207,189,146)",
+    "plateHi": "rgb(220,204,163)",
+    "worst": "9.08"
+  },
+  {
+    "era": "lidar_forensics",
+    "frame": "crt_glass",
+    "label": "header title",
+    "ink": "rgb(180,245,204)",
+    "plateLo": "rgb(7,16,13)",
+    "plateHi": "rgb(15,31,25)",
+    "worst": "13.71"
+  },
+  {
+    "era": "lidar_forensics",
+    "frame": "crt_glass",
+    "label": "header summary",
+    "ink": "rgb(143,220,174)",
+    "plateLo": "rgb(7,16,13)",
+    "plateHi": "rgb(15,31,25)",
+    "worst": "10.58"
+  },
+  {
+    "era": "lidar_forensics",
+    "frame": "crt_glass",
+    "label": "footer text",
+    "ink": "rgb(211,220,218)",
+    "plateLo": "rgb(20,24,26)",
+    "plateHi": "rgb(32,38,42)",
+    "worst": "10.95"
+  }
+]

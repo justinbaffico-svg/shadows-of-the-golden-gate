@@ -1,0 +1,103 @@
+{
+  "lineId": "act4_mira_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "eff4f2f02f833352fb391f3bfe42d6e1f57de71158aa226bae4732463edf0fdc",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "1d5857f5a348c5d459e440b818c51df97583593ba0cdd62544656dce75fdd569",
+    "listCostUsd": 0.001146,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:02:52.275Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Quite",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 345,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 469,
+      "word": "stage",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 779,
+      "word": "rig—pairing",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "Bernard",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1833,
+      "word": "Maybeck's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "1915",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "Greco-Roman",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "colonnade",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4065,
+      "word": "cyan",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "LiDAR",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "projectors",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5243,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "lagoon.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6213,
+      "mouthShape": "REST"
+    }
+  ]
+}

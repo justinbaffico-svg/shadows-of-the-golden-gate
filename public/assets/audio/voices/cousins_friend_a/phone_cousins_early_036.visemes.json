@@ -1,0 +1,193 @@
+{
+  "lineId": "phone_cousins_early_036",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "3d91481b016fcd636764bb6c7123aa11ef96b40b5ba6f54ae80693d7ba489ac5",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ff90d8516618c0c3af968604746e78e060c132e8286dddc6cad1289831f6df0e",
+    "listCostUsd": 0.00301,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-12-14T17:03:20.718Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "It's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 278,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 460,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 582,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 764,
+      "word": "wrist,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1068,
+      "word": "Nancy!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1372,
+      "word": "Notice",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1737,
+      "word": "there",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2041,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2223,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2405,
+      "word": "distinct",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2891,
+      "word": "bell",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3134,
+      "word": "strikes",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3559,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3681,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3924,
+      "word": "cotton",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4289,
+      "word": "cord:",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4532,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4654,
+      "word": "quick",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4958,
+      "word": "tap",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5140,
+      "word": "gives",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5444,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5566,
+      "word": "bright",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5931,
+      "word": "single",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6296,
+      "word": "ding,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6539,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6843,
+      "word": "holding",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7268,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7450,
+      "word": "releasing",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7997,
+      "word": "snaps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8301,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8483,
+      "word": "heavy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8787,
+      "word": "double",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9152,
+      "word": "clang-clang.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9800,
+      "mouthShape": "REST"
+    }
+  ]
+}

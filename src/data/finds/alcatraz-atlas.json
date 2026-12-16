@@ -1,0 +1,139 @@
+{
+  "atlas": "/assets/art/clues/alcatraz-decals.webp",
+  "atlasWidth": 1024,
+  "atlasHeight": 2048,
+  "origin": "top-left",
+  "gutter": 8,
+  "tiles": {
+    "conduit_plaque": {
+      "tileId": "T0",
+      "rect": [
+        474,
+        1080,
+        500,
+        340
+      ],
+      "aspectRatio": 1.4705882352941178
+    },
+    "aux_diesel_strip": {
+      "tileId": "T1",
+      "rect": [
+        8,
+        1788,
+        800,
+        70
+      ],
+      "aspectRatio": 11.428571428571429
+    },
+    "rib_number": {
+      "tileId": "T2",
+      "rect": [
+        474,
+        1436,
+        400,
+        140
+      ],
+      "aspectRatio": 2.857142857142857
+    },
+    "cell_14d_plate": {
+      "tileId": "T3",
+      "rect": [
+        624,
+        910,
+        315,
+        140
+      ],
+      "aspectRatio": 2.25
+    },
+    "times_square_sign": {
+      "tileId": "T4",
+      "rect": [
+        8,
+        1592,
+        1008,
+        180
+      ],
+      "aspectRatio": 5.6
+    },
+    "assay_plate": {
+      "tileId": "T5",
+      "rect": [
+        8,
+        8,
+        1000,
+        640
+      ],
+      "aspectRatio": 1.5625
+    },
+    "treasury_ledger": {
+      "tileId": "T6",
+      "rect": [
+        8,
+        664,
+        600,
+        400
+      ],
+      "aspectRatio": 1.5
+    },
+    "folio_v_blueprint": {
+      "tileId": "T7",
+      "rect": [
+        624,
+        664,
+        391,
+        230
+      ],
+      "aspectRatio": 1.7
+    },
+    "chest_i": {
+      "tileId": "T8a",
+      "rect": [
+        8,
+        1874,
+        240,
+        160
+      ],
+      "aspectRatio": 1.5
+    },
+    "chest_ii": {
+      "tileId": "T8b",
+      "rect": [
+        264,
+        1874,
+        240,
+        160
+      ],
+      "aspectRatio": 1.5
+    },
+    "chest_iii": {
+      "tileId": "T8c",
+      "rect": [
+        520,
+        1874,
+        240,
+        160
+      ],
+      "aspectRatio": 1.5
+    },
+    "chest_iv": {
+      "tileId": "T8d",
+      "rect": [
+        776,
+        1874,
+        240,
+        160
+      ],
+      "aspectRatio": 1.5
+    },
+    "door_relief_annulus": {
+      "tileId": "T9",
+      "rect": [
+        8,
+        1080,
+        450,
+        450
+      ],
+      "aspectRatio": 1.0
+    }
+  }
+}

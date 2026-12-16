@@ -1,0 +1,193 @@
+{
+  "lineId": "phone_nate_020",
+  "speakerId": "partner",
+  "ttsContentHash": "a58ebef35545619f037c35eef96fe39c543cd55970d3adb5cc109e8e8b6ef80d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "4d9cee36bb9e07ec82fe70025718d6f379dfe16379bbb9cc0ddf71f9b655acfe",
+    "listCostUsd": 0.0014205,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:12:43.516Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 283,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 407,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 593,
+      "word": "West",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 841,
+      "word": "Seawall",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "Pool's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "six-foot",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "cap:",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "if",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2825,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "upper",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "middle",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "gates",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "first,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "West",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4871,
+      "word": "Pool",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "overflows",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5677,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6607,
+      "word": "cofferdam!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7165,
+      "word": "Always",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7537,
+      "word": "create",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7909,
+      "word": "empty",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8219,
+      "word": "capacity",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8715,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8839,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9025,
+      "word": "seaward",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9459,
+      "word": "end",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9645,
+      "word": "first.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9995,
+      "mouthShape": "REST"
+    }
+  ]
+}

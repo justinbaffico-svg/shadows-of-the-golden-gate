@@ -1,0 +1,123 @@
+{
+  "lineId": "phone_cousins_late_067",
+  "speakerId": "sleuth",
+  "ttsContentHash": "260c4cfabc853590ff18c3d740d34fedb4c01c46cb5cd0b5b7dacfb78400a7d3",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5c44348b6c6494439dd7f9557e2d267d80bdaa97379c5af4d0d2c6d51ee8d1bb",
+    "listCostUsd": 0.0013715,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:09:54.168Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 281,
+      "word": "Bellamy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 711,
+      "word": "wants",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1018,
+      "word": "Bernard",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1448,
+      "word": "Maybeck's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2000,
+      "word": "1915",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2246,
+      "word": "Panama-Pacific",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3044,
+      "word": "color",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3351,
+      "word": "palette",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3781,
+      "word": "projected",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4333,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4701,
+      "word": "six",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4885,
+      "word": "Corinthian",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5499,
+      "word": "columns",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5929,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "she",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6481,
+      "word": "leaves",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6849,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7033,
+      "word": "backstage",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7585,
+      "word": "pavilion.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8116,
+      "mouthShape": "REST"
+    }
+  ]
+}

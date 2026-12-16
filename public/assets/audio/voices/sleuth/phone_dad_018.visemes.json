@@ -1,0 +1,143 @@
+{
+  "lineId": "phone_dad_018",
+  "speakerId": "sleuth",
+  "ttsContentHash": "48cfa635a19b33f6172aadbf381ce63e257481cb8e91811ddf6c1de01fa6b1f4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "15131fa233a3b8e967813346d44103eeb11ab20507a49417d6be1d18aad53e0a",
+    "listCostUsd": 0.00128175,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:12:33.177Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 158,
+      "word": "found",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 465,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 588,
+      "word": "contract",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1079,
+      "word": "between",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1509,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1632,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1939,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2430,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2614,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2982,
+      "word": "AI",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3351,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3474,
+      "word": "sneaky",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3842,
+      "word": "Clause",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4210,
+      "word": "4B",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4333,
+      "word": "recording",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4885,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5192,
+      "word": "hours",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5499,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5622,
+      "word": "Prof.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5868,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6298,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6973,
+      "word": "voice.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7320,
+      "mouthShape": "REST"
+    }
+  ]
+}

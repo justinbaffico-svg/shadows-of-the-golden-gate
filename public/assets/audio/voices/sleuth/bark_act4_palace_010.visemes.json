@@ -1,0 +1,163 @@
+{
+  "lineId": "bark_act4_palace_010",
+  "speakerId": "sleuth",
+  "ttsContentHash": "17d2082ef9cfb6ace3e2a0fbaaaec443bcf100b9911df729b2bdcced4538714e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d1ff140deb4e7dc863f2c4271658b76d62438c5ace92a8e4c71645a52d018600",
+    "listCostUsd": 0.00141,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:06:33.443Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Ulric",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 351,
+      "word": "Ellerhusen's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1110,
+      "word": "famous",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1490,
+      "word": "'weeping",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1996,
+      "word": "maidens'",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2502,
+      "word": "leaning",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2945,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3198,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3388,
+      "word": "giant",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3704,
+      "word": "colonnade",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4273,
+      "word": "planters...",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4779,
+      "word": "Notice",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5159,
+      "word": "how",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5349,
+      "word": "half",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5602,
+      "word": "face",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5855,
+      "word": "inward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6362,
+      "word": "guard",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6678,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6868,
+      "word": "art,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7058,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7374,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7564,
+      "word": "rest",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7817,
+      "word": "gaze",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8070,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8260,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8513,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8703,
+      "word": "fog.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8933,
+      "mouthShape": "REST"
+    }
+  ]
+}

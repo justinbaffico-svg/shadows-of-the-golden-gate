@@ -1,0 +1,128 @@
+{
+  "lineId": "act5_fail_drone_002",
+  "speakerId": "suspect_palace",
+  "ttsContentHash": "0744fec5e17850f91df37fcb68d73dc3fe2001733e96b640195e7a1ef6f8d874",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f4081ce89788907c3e69e89ef727feeecd551195df10da248c866aec02eddb79",
+    "listCostUsd": 0.00120875,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:03:55.299Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Security,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 507,
+      "word": "escort",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 861,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1038,
+      "word": "analog",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1392,
+      "word": "guest",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1687,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1923,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2041,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2218,
+      "word": "Marina",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2572,
+      "word": "curb!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2808,
+      "word": "Honestly,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3280,
+      "word": "Nancy—poking",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3930,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4166,
+      "word": "proprietary",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4816,
+      "word": "Series",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5170,
+      "word": "B",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5288,
+      "word": "weights",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5701,
+      "word": "without",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6114,
+      "word": "signing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6527,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6645,
+      "word": "NDA?",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6862,
+      "mouthShape": "REST"
+    }
+  ]
+}

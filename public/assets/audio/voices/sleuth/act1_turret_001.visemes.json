@@ -1,0 +1,163 @@
+{
+  "lineId": "act1_turret_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "1ef3354498bff9748747561a315266d973637720b5be28327b2014ccc89b4c05",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f089c2371df6b5cb4b21fa798a3ca1886d515502ce7f377c1812d8874d4f5ad0",
+    "listCostUsd": 0.00150375,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T06:57:52.439Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Eleanor's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 604,
+      "word": "octagonal",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1173,
+      "word": "Turret",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1553,
+      "word": "Library.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1996,
+      "word": "Even",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2249,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2502,
+      "word": "'Karl",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2818,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3008,
+      "word": "Fog'",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3261,
+      "word": "pressed",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3704,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4020,
+      "word": "against",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4463,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4653,
+      "word": "curved",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5033,
+      "word": "bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5223,
+      "word": "glass,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5539,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5729,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5919,
+      "word": "almost",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6299,
+      "word": "make",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6552,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6742,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6932,
+      "word": "red",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7122,
+      "word": "towers",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7502,
+      "word": "toward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7882,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8072,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8452,
+      "word": "Gate.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8745,
+      "mouthShape": "REST"
+    }
+  ]
+}

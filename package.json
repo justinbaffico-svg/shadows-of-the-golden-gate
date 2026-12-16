@@ -1,0 +1,62 @@
+{
+  "name": "shadows-of-the-golden-gate",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Shadows of the Golden Gate — A San Francisco Mystery Adventure (Dual-Navigation 3D & Point-and-Click)",
+  "type": "module",
+  "engines": {
+    "node": "^22.12.0 || ^24.0.0 || >=26.0.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "generate:schemas": "tsx scripts/generate-json-schemas.ts",
+    "verify:contracts": "tsx scripts/verify-contracts.ts",
+    "verify:story": "tsx scripts/verify-story-graph.ts",
+    "verify:story-graph": "tsx scripts/verify-story-graph.ts",
+    "voices:dry-run": "tsx scripts/generate-voices.ts --dry-run --check",
+    "test": "vitest run",
+    "verify:cinematics": "tsx scripts/verify-cinematics.ts",
+    "verify:levels": "tsx scripts/verify-levels.ts",
+    "verify:puzzle-models": "tsx scripts/verify-puzzle-models.ts",
+    "docs:walkthrough": "tsx scripts/build-walkthrough.ts",
+    "checkpoints:build": "tsx scripts/build-checkpoints.ts",
+    "checkpoints:install": "tsx scripts/install-checkpoints.ts",
+    "verify": "npm run typecheck && npm run verify:cinematics && npm run verify:contracts && npm run verify:story && npm run verify:levels && npm run verify:puzzle-models && npm test",
+    "dev": "vite",
+    "dev:puzzles": "vite --host 127.0.0.1 --port 5177 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview",
+    "verify:gpu": "tsx scripts/verify-gpu-budgets.ts",
+    "export:props-reserve": "tsx scripts/export-zone-props-reserve.ts",
+    "dist:desktop": "npm run build && electron-builder --mac --win --publish never",
+    "dist:mac": "npm run build && electron-builder --mac --publish never",
+    "dist:win": "npm run build && electron-builder --win --publish never",
+    "desktop": "npm run build && electron ."
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "postprocessing": "^6.39.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0",
+    "zod": "^4.6.7",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "electron": "45.5.0",
+    "electron-builder": "26.18.0",
+    "meshoptimizer": "1.1.1",
+    "playwright": "^1.65.1",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.0",
+    "vite": "^8.3.8",
+    "vitest": "^5.1.0"
+  },
+  "main": "desktop/main.cjs"
+}

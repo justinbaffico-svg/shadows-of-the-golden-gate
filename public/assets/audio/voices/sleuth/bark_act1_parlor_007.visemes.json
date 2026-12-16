@@ -1,0 +1,163 @@
+{
+  "lineId": "bark_act1_parlor_007",
+  "speakerId": "sleuth",
+  "ttsContentHash": "5ca823a7dbb40785d625b395f081e6d846162b1a467eba95f60d132d71d0eb17",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c1e586f2d03009cd610228f78d1bf0d528bb0638e7c8daa191f8a138d74ee421",
+    "listCostUsd": 0.00145875,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:06:08.076Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Thick",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 351,
+      "word": "Alamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 667,
+      "word": "Square",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1047,
+      "word": "fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1237,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1427,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1554,
+      "word": "Steiner",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1997,
+      "word": "Street—and",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2566,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2693,
+      "word": "silent",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3579,
+      "word": "Autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4212,
+      "word": "EV",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4339,
+      "word": "gliding",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4782,
+      "word": "past",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5035,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5225,
+      "word": "curb.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5478,
+      "word": "Once",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5731,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5858,
+      "word": "find",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "Eleanor's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6680,
+      "word": "transit",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7123,
+      "word": "pass,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7376,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7566,
+      "word": "whole",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7882,
+      "word": "city",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8135,
+      "word": "opens",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8451,
+      "word": "up.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8618,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "lineId": "act3_lidar_call_001",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "b891e0cb8a11a4ae2040cf8c8bc5d2417b6632b125271d0de681ceab2191ff7d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "62edf38d868acb6516407eab6348af6df576909673fdcbfa616f1887a6da1167",
+    "listCostUsd": 0.0018715,
+    "truePeakDbtp": -3.2,
+    "synthesizedAtIso": "2026-11-16T17:56:46.690Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Nancy,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 325,
+      "word": "pick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 557,
+      "word": "up!",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 673,
+      "word": "Your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 905,
+      "word": "dad's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1195,
+      "word": "emergency",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1716,
+      "word": "preservation",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2411,
+      "word": "subpoena",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2875,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3049,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3513,
+      "word": "Autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4092,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4324,
+      "word": "came",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4556,
+      "word": "through—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5135,
+      "word": "I've",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5367,
+      "word": "got",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5541,
+      "word": "Carson",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5889,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6063,
+      "word": "Bea",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "bridged",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6643,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6875,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7049,
+      "word": "line!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7321,
+      "mouthShape": "REST"
+    }
+  ]
+}

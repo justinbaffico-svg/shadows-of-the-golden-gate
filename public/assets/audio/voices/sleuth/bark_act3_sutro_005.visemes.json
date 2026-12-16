@@ -1,0 +1,153 @@
+{
+  "lineId": "bark_act3_sutro_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "20200a801dfb9975e1712619d35c0564ff75c59f5b8a44ba619c9352f7600e2f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d3a7b219a0e19e5c1f2d796728136aa385009e0b71a2d42752c86db6247dc231",
+    "listCostUsd": 0.00128375,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:06:24.745Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 158,
+      "word": "need",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 404,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 588,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 895,
+      "word": "key—or",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1202,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1325,
+      "word": "very",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1571,
+      "word": "clever",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1939,
+      "word": "mechanism—to",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2614,
+      "word": "open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2860,
+      "word": "this.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3106,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3352,
+      "word": "Four's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3720,
+      "word": "square",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4088,
+      "word": "valve",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4395,
+      "word": "stem",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4641,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4764,
+      "word": "stripped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5255,
+      "word": "bare—I",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5562,
+      "word": "can't",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5869,
+      "word": "turn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6115,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6361,
+      "word": "rusted",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6729,
+      "word": "worm-screw",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7281,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7404,
+      "word": "hand.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7690,
+      "mouthShape": "REST"
+    }
+  ]
+}

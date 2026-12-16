@@ -1,0 +1,183 @@
+{
+  "lineId": "act3_terrace_011",
+  "speakerId": "sleuth",
+  "ttsContentHash": "e13efa27003332c89f81b08cf707333abefb60be230b43989532c9a010203403",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "2e47249269cb3d98a45d2cc054d6eb195151d374a357de5dc25f96c2609ac8b1",
+    "listCostUsd": 0.0015815,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:02:34.244Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Green",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 345,
+      "word": "surge",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 655,
+      "word": "water",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 965,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "still",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "sloshing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "feet",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2701,
+      "word": "tunnel",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "arch,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "Four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4003,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4561,
+      "word": "seawall",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4995,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "missing",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5553,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "cast-iron",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "handwheel.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6793,
+      "word": "Somebody",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7289,
+      "word": "didn't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7661,
+      "word": "want",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7909,
+      "word": "casual",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8281,
+      "word": "hikers",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8653,
+      "word": "draining",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9149,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9397,
+      "word": "threshold.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9995,
+      "mouthShape": "REST"
+    }
+  ]
+}

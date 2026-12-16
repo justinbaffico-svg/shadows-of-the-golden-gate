@@ -1,0 +1,203 @@
+{
+  "lineId": "act2_dante_037",
+  "speakerId": "suspect_wharf",
+  "ttsContentHash": "a0fa9c9bd2a231d33d3db844b05fb07b13752f450a8158137c48b45dcd6a7f58",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e2177604e0a1229c653ef47e6cdbb4ab5373067c5d6ec343f28d64deecc97a24",
+    "listCostUsd": 0.00172175,
+    "truePeakDbtp": -3.7,
+    "synthesizedAtIso": "2026-11-16T06:58:28.116Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Someone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 460,
+      "word": "barred",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 825,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1007,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1372,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1615,
+      "word": "Point's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2040,
+      "word": "powder",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2405,
+      "word": "magazine?",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2891,
+      "word": "Listen",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3256,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3378,
+      "word": "me—no",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3621,
+      "word": "Wharf",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3925,
+      "word": "skipper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4350,
+      "word": "wanders",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4775,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5018,
+      "word": "Casemate",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5504,
+      "word": "Tier",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5747,
+      "word": "II",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5869,
+      "word": "without",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6294,
+      "word": "rangers",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6719,
+      "word": "swarming",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7205,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7387,
+      "word": "courtyard.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7934,
+      "word": "Whoever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8359,
+      "word": "trailed",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8784,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8966,
+      "word": "had",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9148,
+      "word": "federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9573,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10059,
+      "word": "keys",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10302,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10424,
+      "word": "knew",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10667,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10910,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11214,
+      "word": "clearance",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11761,
+      "word": "window.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12166,
+      "mouthShape": "REST"
+    }
+  ]
+}

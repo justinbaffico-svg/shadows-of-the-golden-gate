@@ -1,0 +1,163 @@
+{
+  "lineId": "act5_epilogue_020",
+  "speakerId": "sleuth",
+  "ttsContentHash": "e0a6acad2c03bb4bd14c1c4afb8e73105b80e5a1a8f58031f7e4d94b51009f10",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "41c522230312f1dbac05bbcc940287372b5339b9022197a30850779bd53ba8f5",
+    "listCostUsd": 0.00180175,
+    "truePeakDbtp": -2.8,
+    "synthesizedAtIso": "2026-11-16T07:03:55.494Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 229,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 810,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 939,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1068,
+      "word": "city",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1326,
+      "word": "built",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1649,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1778,
+      "word": "layers—1854",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2424,
+      "word": "Gold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2682,
+      "word": "Rush",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2940,
+      "word": "brick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3263,
+      "word": "beneath",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3715,
+      "word": "concrete",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4232,
+      "word": "cellblocks,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4878,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5136,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5459,
+      "word": "clockwork",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6040,
+      "word": "ticking",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6492,
+      "word": "underneath",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7138,
+      "word": "Silicon",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7590,
+      "word": "Valley",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7978,
+      "word": "code,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8236,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8430,
+      "word": "fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8624,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8882,
+      "word": "remembers",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9463,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9786,
+      "word": "secret.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10214,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "C8",
+  "treeId": "tree_act4_vip_pavilion_terminal_snoop",
+  "startNodeId": "deepfake_pipeline_and_pact_reveal",
+  "nodeIds": [
+    "deepfake_pipeline_and_pact_reveal"
+  ],
+  "shots": [
+    {
+      "id": "vip-terminal",
+      "kind": "ENGINE",
+      "syncLineIds": [
+        "act4_terminal_006"
+      ],
+      "durationMs": "line",
+      "zoneId": "zone_6a_lagoon_pavilion",
+      "cameraNode": "node_6a_vip_backstage_rack",
+      "move": "push",
+      "meters": 0.3,
+      "standees": [
+        {
+          "characterId": "suspect_palace",
+          "pose": "mira_podium_spotlit",
+          "at": "node_6a_keynote_podium_bridge"
+        }
+      ],
+      "nodeId": "deepfake_pipeline_and_pact_reveal"
+    },
+    {
+      "id": "synthetic-test",
+      "kind": "CARD",
+      "syncLineIds": [
+        "act4_terminal_007"
+      ],
+      "durationMs": "line",
+      "text": "SYNTHETIC RENDER TEST 04",
+      "style": "location",
+      "decoration": "glitch",
+      "audioCue": "music_stem_06_cerebral_valley_pulse",
+      "nodeId": "deepfake_pipeline_and_pact_reveal"
+    },
+    {
+      "id": "pact-emails",
+      "kind": "INSERT",
+      "syncLineIds": [
+        "act4_terminal_008",
+        "act4_terminal_009"
+      ],
+      "durationMs": "line",
+      "docId": "doc_2026_pythia_series_b_panic_and_tessa_emails",
+      "nodeId": "deepfake_pipeline_and_pact_reveal"
+    },
+    {
+      "id": "rotunda-dome",
+      "kind": "ENGINE",
+      "syncLineIds": [
+        "act4_terminal_010"
+      ],
+      "durationMs": "line",
+      "zoneId": "zone_6a_lagoon_pavilion",
+      "cameraNode": "node_6a_rotunda_colonnade_arch",
+      "move": "glide",
+      "nodeId": "deepfake_pipeline_and_pact_reveal"
+    }
+  ],
+  "handoff": {
+    "mode": "gameplay",
+    "zoneId": "zone_6a_lagoon_pavilion",
+    "cameraNode": "node_6a_rotunda_colonnade_arch"
+  }
+}

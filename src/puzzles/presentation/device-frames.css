@@ -1,0 +1,468 @@
+/*
+ * Tier A puzzle presentation (docs/12 section 2): the held, blurred room behind the panel,
+ * the three panel presets, and the device frame skins keyed by [data-device-frame].
+ * Slice A1 shipped the structure and the "plain" skin; slice A3 styles brass_panel,
+ * marble_switchboard, iron_plate, paper_table and crt_glass.
+ */
+
+/* ---------- Held canvas: blur and dim per tier (docs/12 section 2.7) ---------- */
+
+.nd-viewport canvas {
+  /* Ramp off as the panel closes. */
+  transition: filter 180ms ease-out;
+}
+
+.nd-viewport canvas:focus {
+  outline: none;
+}
+
+.nd-viewport[data-presentation-blur="on"] canvas {
+  transition: filter 240ms ease-out;
+}
+
+.nd-viewport[data-presentation-blur="on"][data-closeup-blur="mobile"] canvas {
+  filter: blur(4px) brightness(0.62) saturate(0.85);
+}
+
+.nd-viewport[data-presentation-blur="on"][data-closeup-blur="laptop"] canvas {
+  filter: blur(8px) brightness(0.62) saturate(0.85);
+}
+
+.nd-viewport[data-presentation-blur="on"][data-closeup-blur="ultra"] canvas {
+  filter: blur(10px) brightness(0.6) saturate(0.85);
+}
+
+/* Reduce motion: the camera cuts; the view cross-fades in over 150 ms. */
+.nd-viewport[data-presentation-cut] canvas {
+  animation: nd-presentation-cut 150ms ease-out;
+}
+
+@keyframes nd-presentation-cut {
+  from {
+    opacity: 0.25;
+  }
+}
+
+/* ---------- Scrim behind a presented puzzle ---------- */
+
+/* Lightened so the blurred room stays readable around the frame (docs/12 section 2.7). */
+.nd-scrim[data-presentation] {
+  background: radial-gradient(ellipse at center, rgba(4, 7, 10, 0.25), rgba(4, 7, 10, 0.6));
+  animation: nd-scrim-in 240ms ease-out backwards;
+  transition: opacity 180ms ease-in;
+}
+
+/* The panel's own entrance is driven by PuzzleHost (scale in from the device). */
+.nd-scrim[data-presentation] > * {
+  animation: none;
+}
+
+.nd-scrim[data-presentation="closing"] {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* ---------- Panel presets (docs/12 section 2.3) ---------- */
+
+/*
+ * "wide" keeps its 72rem cap and 48rem height. On a 1280 screen it now stops 15rem short of the
+ * scrim, so about 130 px of blurred room shows on each side instead of 64. The floor is 60rem:
+ * measured on all 24 puzzles at 1280x720, nothing gains a scrollbar from 63rem up
+ * (docs/qa/phase5-tier-a/frames/width-probe.json). Height cannot give: eleven puzzles need 681
+ * of the 696 px, so the vertical margin stays at the scrim padding.
+ */
+.nd-puzzle[data-panel="wide"] {
+  width: min(100%, clamp(60rem, 100% - 15rem, 72rem));
+  height: min(100%, 48rem);
+}
+
+.nd-puzzle[data-panel="square"] {
+  width: min(52rem, 100%);
+  height: min(100%, 48rem);
+}
+
+.nd-puzzle[data-panel="tall"] {
+  width: min(40rem, 100%);
+  height: min(100%, 48rem);
+}
+
+.nd-puzzle[data-presentation-phase] {
+  will-change: transform, opacity;
+}
+
+/* ---------- Device frame skins ---------- */
+
+/*
+ * How a skin is built. Every skin leaves layout alone: the border stays 2px, the header and
+ * footer keep their paddings, and the stage is not touched, so no skin can add a scrollbar
+ * that "plain" lacks. Paint goes on four things only:
+ *   - the panel (background, outer shadow, corner radius),
+ *   - ::before, side rails drawn over the stage's empty 14px padding,
+ *   - ::after, four corner fasteners on that ring (both ignore the pointer),
+ *   - the header (title plate) and the footer (tool tray).
+ * Header and footer text colours are set here, never inherited from the era theme, so contrast
+ * does not move with the era. Each skin publishes its plate colours as --df-head-lo/hi and
+ * --df-foot-lo/hi so capture.mjs can measure the pairs.
+ */
+
+/* "plain": chores with no single device. Today's HUD frame, unchanged. */
+.nd-puzzle[data-device-frame="plain"] {
+  /* Inherits .nd-hud-frame and .nd-panel from src/ui/hud.css. */
+  border-radius: inherit;
+}
+
+.nd-puzzle[data-device-frame]:not([data-device-frame="plain"]) {
+  --df-rail: 6px;
+  --df-screw: 10px;
+  border-radius: var(--df-radius, 6px);
+  border: 2px solid var(--df-edge);
+  background: var(--df-body);
+  box-shadow:
+    0 22px 56px rgba(0, 0, 0, 0.55),
+    0 4px 12px rgba(0, 0, 0, 0.4),
+    var(--df-outer-bevel, 0 0 transparent);
+  overflow: hidden;
+}
+
+/* The side rails, drawn over the stage's own empty padding. */
+.nd-puzzle[data-device-frame]:not([data-device-frame="plain"])::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 3;
+  /* Left and right rails only, so the rivet rows and plates at the top and bottom stay visible. */
+  box-shadow:
+    inset 0 0 0 1px var(--df-rail-hi),
+    inset var(--df-rail) 0 0 0 var(--df-rail-color),
+    inset calc(-1 * var(--df-rail)) 0 0 0 var(--df-rail-color),
+    inset calc(var(--df-rail) + 1px) 0 0 0 var(--df-rail-groove),
+    inset calc(-1 * var(--df-rail) - 1px) 0 0 0 var(--df-rail-groove);
+}
+
+/* Four corner fasteners: a domed head and a slot. */
+.nd-puzzle[data-device-frame]:not([data-device-frame="plain"])::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 4;
+  background-repeat: no-repeat;
+  background-size: var(--df-screw) var(--df-screw);
+  background-position:
+    3px 3px,
+    3px 3px,
+    calc(100% - 3px) 3px,
+    calc(100% - 3px) 3px,
+    3px calc(100% - 3px),
+    3px calc(100% - 3px),
+    calc(100% - 3px) calc(100% - 3px),
+    calc(100% - 3px) calc(100% - 3px);
+  background-image:
+    linear-gradient(40deg, transparent 43%, var(--df-screw-slot) 44% 56%, transparent 57%),
+    radial-gradient(circle at 36% 30%, var(--df-screw-hi), var(--df-screw-mid) 52%, var(--df-screw-lo) 100%),
+    linear-gradient(-30deg, transparent 43%, var(--df-screw-slot) 44% 56%, transparent 57%),
+    radial-gradient(circle at 36% 30%, var(--df-screw-hi), var(--df-screw-mid) 52%, var(--df-screw-lo) 100%),
+    linear-gradient(70deg, transparent 43%, var(--df-screw-slot) 44% 56%, transparent 57%),
+    radial-gradient(circle at 36% 30%, var(--df-screw-hi), var(--df-screw-mid) 52%, var(--df-screw-lo) 100%),
+    linear-gradient(10deg, transparent 43%, var(--df-screw-slot) 44% 56%, transparent 57%),
+    radial-gradient(circle at 36% 30%, var(--df-screw-hi), var(--df-screw-mid) 52%, var(--df-screw-lo) 100%);
+}
+
+.nd-puzzle[data-device-frame]:not([data-device-frame="plain"]) > .nd-panel__header {
+  color: var(--df-head-ink);
+  background: var(--df-head-bg);
+}
+
+.nd-puzzle[data-device-frame]:not([data-device-frame="plain"]) > .nd-panel__header .nd-panel__title {
+  color: var(--df-head-ink);
+  text-shadow: var(--df-head-ink-shadow, none);
+}
+
+.nd-puzzle[data-device-frame]:not([data-device-frame="plain"]) > .nd-panel__header .nd-muted {
+  color: var(--df-head-muted);
+}
+
+.nd-puzzle[data-device-frame]:not([data-device-frame="plain"]) > .nd-puzzle__footer {
+  color: var(--df-foot-ink);
+  background: var(--df-foot-bg);
+}
+
+.nd-puzzle[data-device-frame]:not([data-device-frame="plain"]) > .nd-puzzle__footer .nd-muted {
+  color: var(--df-foot-muted);
+}
+
+/* brass_panel: fuse box, sheave tensioner, bell, sconces, safe, cam gears.
+   A lacquered brass plate over a dark oiled tray. */
+.nd-puzzle[data-device-frame="brass_panel"] {
+  --df-edge: #3a2a0e;
+  --df-body: #a58233;
+  --df-rail-hi: rgba(255, 240, 192, 0.55);
+  --df-rail-color: #a58233;
+  --df-rail-groove: rgba(32, 20, 5, 0.85);
+  --df-outer-bevel: inset 0 1px 0 rgba(255, 236, 170, 0.5);
+  --df-screw-hi: #f1dc9c;
+  --df-screw-mid: #b78f3d;
+  --df-screw-lo: #5e4515;
+  --df-screw-slot: rgba(34, 20, 4, 0.8);
+  --df-head-lo: #a98536;
+  --df-head-hi: #dcbb6c;
+  --df-head-ink: #1a0f06;
+  --df-head-muted: #1e1208;
+  --df-head-ink-shadow: 0 1px 0 rgba(255, 240, 196, 0.5);
+  --df-head-bg:
+    linear-gradient(180deg, transparent calc(100% - 2px), rgba(36, 22, 5, 0.65) calc(100% - 2px) calc(100% - 1px), rgba(255, 236, 170, 0.45) calc(100% - 1px)),
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.07) 0 1px, rgba(0, 0, 0, 0.04) 1px 3px),
+    linear-gradient(180deg, var(--df-head-hi) 0%, #c9a350 46%, var(--df-head-lo) 100%);
+  --df-foot-lo: #17110a;
+  --df-foot-hi: #2c2217;
+  --df-foot-ink: #f1e2b8;
+  --df-foot-muted: #dcc98f;
+  --df-foot-bg:
+    linear-gradient(180deg, rgba(220, 187, 108, 0.9) 0 1px, rgba(0, 0, 0, 0.5) 1px 2px, transparent 2px),
+    linear-gradient(180deg, var(--df-foot-hi), var(--df-foot-lo));
+}
+
+/* marble_switchboard: dynamo balancer, powerhouse manifold.
+   A grey-green marble slab with bronze trim over a slate tray. */
+.nd-puzzle[data-device-frame="marble_switchboard"] {
+  --df-edge: #2b312d;
+  --df-body: #8e978f;
+  --df-rail-hi: rgba(236, 240, 232, 0.5);
+  --df-rail-color: #959e96;
+  --df-rail-groove: #7a5a2a;
+  --df-outer-bevel: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  --df-screw-hi: #e0b779;
+  --df-screw-mid: #94672f;
+  --df-screw-lo: #4a3112;
+  --df-screw-slot: rgba(24, 14, 4, 0.8);
+  --df-head-lo: #b3b9ae;
+  --df-head-hi: #d5d8cf;
+  --df-head-ink: #131c17;
+  --df-head-muted: #1c2822;
+  --df-head-ink-shadow: 0 1px 0 rgba(255, 255, 255, 0.45);
+  --df-head-bg:
+    linear-gradient(180deg, transparent calc(100% - 2px), #7a5a2a calc(100% - 2px) calc(100% - 1px), rgba(255, 255, 255, 0.4) calc(100% - 1px)),
+    linear-gradient(108deg, transparent 30%, rgba(60, 72, 66, 0.2) 30.4%, transparent 31.4%),
+    linear-gradient(74deg, transparent 58%, rgba(60, 72, 66, 0.16) 58.3%, transparent 59.6%),
+    linear-gradient(121deg, transparent 77%, rgba(60, 72, 66, 0.14) 77.3%, transparent 78.2%),
+    linear-gradient(180deg, var(--df-head-hi), var(--df-head-lo));
+  --df-foot-lo: #1f2523;
+  --df-foot-hi: #323a37;
+  --df-foot-ink: #e9ece4;
+  --df-foot-muted: #cbd0c6;
+  --df-foot-bg:
+    linear-gradient(180deg, #7a5a2a 0 1px, rgba(0, 0, 0, 0.5) 1px 2px, transparent 2px),
+    linear-gradient(180deg, var(--df-foot-hi), var(--df-foot-lo));
+}
+
+/* iron_plate: cannon, powder magazine, sluice wheel.
+   Cast iron with a row of rivets on each plate. */
+.nd-puzzle[data-device-frame="iron_plate"] {
+  --df-radius: 3px;
+  --df-edge: #111214;
+  --df-body: #3b3e41;
+  --df-rail-hi: rgba(180, 186, 190, 0.45);
+  --df-rail-color: #5a5f63;
+  --df-rail-groove: rgba(6, 7, 8, 0.9);
+  --df-outer-bevel: inset 0 1px 0 rgba(180, 186, 190, 0.28);
+  --df-screw-hi: #9a9fa3;
+  --df-screw-mid: #55595c;
+  --df-screw-lo: #1f2123;
+  --df-screw-slot: rgba(0, 0, 0, 0.7);
+  --df-rivet: radial-gradient(circle at 38% 32%, #a1a6a9 0 18%, #5b5f62 48%, #26282a 72%, transparent 76%);
+  --df-head-lo: #2a2d30;
+  --df-head-hi: #414548;
+  --df-head-ink: #eee7d4;
+  --df-head-muted: #d6cfbc;
+  --df-head-ink-shadow: 0 -1px 0 rgba(0, 0, 0, 0.7);
+  --df-head-bg:
+    linear-gradient(180deg, transparent calc(100% - 2px), rgba(0, 0, 0, 0.7) calc(100% - 2px) calc(100% - 1px), rgba(170, 176, 180, 0.3) calc(100% - 1px)),
+    var(--df-rivet) 22px 3px / 22px 6px repeat-x,
+    linear-gradient(180deg, var(--df-head-hi), var(--df-head-lo));
+  --df-foot-lo: #1b1d1f;
+  --df-foot-hi: #2c2f31;
+  --df-foot-ink: #eee7d4;
+  --df-foot-muted: #d6cfbc;
+  --df-foot-bg:
+    linear-gradient(180deg, rgba(170, 176, 180, 0.3) 0 1px, rgba(0, 0, 0, 0.6) 1px 2px, transparent 2px),
+    var(--df-rivet) 22px calc(100% - 3px) / 22px 6px repeat-x,
+    linear-gradient(180deg, var(--df-foot-hi), var(--df-foot-lo));
+}
+
+/* paper_table: wig-wag cipher, camera obscura, assay balance, bay chart.
+   A drafting sheet on a walnut table edge, with a ruled ledger strip below. */
+.nd-puzzle[data-device-frame="paper_table"] {
+  --df-edge: #20150c;
+  --df-body: #5b3e27;
+  --df-rail-hi: rgba(214, 170, 120, 0.45);
+  --df-rail-color: #6a4a30;
+  --df-rail-groove: rgba(24, 14, 6, 0.85);
+  --df-outer-bevel: inset 0 1px 0 rgba(214, 170, 120, 0.3);
+  --df-screw-hi: #e6c384;
+  --df-screw-mid: #a57a33;
+  --df-screw-lo: #5a3d14;
+  --df-screw-slot: transparent;
+  --df-head-lo: #e0d1ab;
+  --df-head-hi: #f1e7cb;
+  --df-head-ink: #271b0f;
+  --df-head-muted: #33240f;
+  --df-head-bg:
+    linear-gradient(180deg, transparent calc(100% - 4px), #7a5a35 calc(100% - 4px) calc(100% - 3px), transparent calc(100% - 3px) calc(100% - 2px), #7a5a35 calc(100% - 2px) 100%),
+    radial-gradient(ellipse at 20% 0%, rgba(255, 255, 255, 0.35), transparent 60%),
+    linear-gradient(180deg, var(--df-head-hi), var(--df-head-lo));
+  --df-foot-lo: #cfbd92;
+  --df-foot-hi: #dccca3;
+  --df-foot-ink: #271b0f;
+  --df-foot-muted: #33240f;
+  --df-foot-bg:
+    linear-gradient(180deg, #7a5a35 0 1px, transparent 1px 3px, #7a5a35 3px 4px, transparent 4px),
+    repeating-linear-gradient(180deg, transparent 0 15px, rgba(90, 60, 30, 0.14) 15px 16px),
+    linear-gradient(180deg, var(--df-foot-hi), var(--df-foot-lo));
+}
+
+/* crt_glass: radar, spectrogram, LiDAR, tensor firewall.
+   A dark moulded bezel; the plates are phosphor-green on glass with faint scanlines. */
+.nd-puzzle[data-device-frame="crt_glass"] {
+  --df-radius: 14px;
+  --df-edge: #0b0d0e;
+  --df-body: #23282b;
+  --df-rail-hi: rgba(170, 186, 190, 0.4);
+  --df-rail-color: #3a4246;
+  --df-rail-groove: rgba(2, 4, 5, 0.9);
+  --df-outer-bevel: inset 0 1px 0 rgba(170, 186, 190, 0.22);
+  --df-screw-hi: #7c878c;
+  --df-screw-mid: #3a4246;
+  --df-screw-lo: #15191b;
+  --df-screw-slot: rgba(0, 0, 0, 0.75);
+  --df-scan: repeating-linear-gradient(180deg, transparent 0 2px, rgba(0, 0, 0, 0.24) 2px 3px);
+  --df-head-lo: #07100d;
+  --df-head-hi: #0f1f19;
+  --df-head-ink: #b4f5cc;
+  --df-head-muted: #8fdcae;
+  --df-head-ink-shadow: 0 0 7px rgba(110, 255, 170, 0.35);
+  --df-head-bg:
+    linear-gradient(180deg, transparent calc(100% - 1px), rgba(120, 230, 170, 0.35) calc(100% - 1px)),
+    var(--df-scan),
+    linear-gradient(112deg, rgba(255, 255, 255, 0.05) 0 24%, transparent 24%),
+    linear-gradient(180deg, var(--df-head-hi), var(--df-head-lo));
+  --df-foot-lo: #14181a;
+  --df-foot-hi: #20262a;
+  --df-foot-ink: #d3dcda;
+  --df-foot-muted: #b3c0bd;
+  --df-foot-bg:
+    linear-gradient(180deg, rgba(170, 186, 190, 0.25) 0 1px, rgba(0, 0, 0, 0.6) 1px 2px, transparent 2px),
+    linear-gradient(180deg, var(--df-foot-hi), var(--df-foot-lo));
+}
+
+/* ---------- Maker plate (presentation-data plateText) ---------- */
+
+/*
+ * A small engraved plate between the title and Step back. The slot has a zero flex basis and
+ * only grows into space the title and the button leave over, so the title never wraps for it
+ * and the header (and therefore the stage) keeps its size. The slot is a size container: when
+ * the leftover is too narrow for a readable plate, the plate stands down. One line, never
+ * taller than the title block; long text ellipsizes. Absent plateText renders nothing.
+ */
+.nd-puzzle__plate-slot {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  justify-content: flex-end;
+  container-type: inline-size;
+}
+
+@container (max-width: 8rem) {
+  .nd-puzzle__plate {
+    display: none;
+  }
+}
+
+[data-ui-narrow="true"] .nd-puzzle[data-device-frame] {
+  --df-rail: 4px;
+  --df-screw: 8px;
+}
+
+[data-ui-narrow="true"] .nd-puzzle__plate {
+  display: none;
+}
+
+.nd-puzzle__plate {
+  min-width: 0;
+  max-width: 100%;
+  margin: 0;
+  padding: 2px 9px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: 0.68rem;
+  line-height: 1.3;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-variant-numeric: oldstyle-nums;
+  color: var(--df-plate-ink, var(--hud-text-muted, currentColor));
+  background: var(--df-plate-bg, rgba(0, 0, 0, 0.12));
+  border: 1px solid var(--df-plate-edge, rgba(255, 255, 255, 0.14));
+  border-radius: 2px;
+  box-shadow: var(--df-plate-shadow, none);
+  opacity: 0.9;
+  pointer-events: none;
+  user-select: none;
+}
+
+.nd-puzzle[data-device-frame="brass_panel"] {
+  --df-plate-ink: #2a1a08;
+  --df-plate-bg: linear-gradient(180deg, #e2c77f, #b48d3e);
+  --df-plate-edge: rgba(58, 42, 14, 0.7);
+  --df-plate-shadow: inset 0 1px 0 rgba(255, 244, 205, 0.6), 0 1px 0 rgba(36, 22, 5, 0.35);
+}
+
+.nd-puzzle[data-device-frame="marble_switchboard"] {
+  --df-plate-ink: #f3e3c0;
+  --df-plate-bg: linear-gradient(180deg, #8f6a33, #6a4b20);
+  --df-plate-edge: rgba(40, 26, 8, 0.7);
+  --df-plate-shadow: inset 0 1px 0 rgba(240, 205, 140, 0.45);
+}
+
+.nd-puzzle[data-device-frame="iron_plate"] {
+  --df-plate-ink: #d9d2bf;
+  --df-plate-bg: linear-gradient(180deg, #34373a, #232527);
+  --df-plate-edge: rgba(0, 0, 0, 0.75);
+  --df-plate-shadow: inset 0 1px 0 rgba(170, 176, 180, 0.25), inset 0 -1px 0 rgba(0, 0, 0, 0.5);
+}
+
+.nd-puzzle[data-device-frame="paper_table"] {
+  --df-plate-ink: #3a2812;
+  --df-plate-bg: transparent;
+  --df-plate-edge: rgba(122, 90, 53, 0.65);
+}
+
+.nd-puzzle[data-device-frame="crt_glass"] {
+  --df-plate-ink: #8fdcae;
+  --df-plate-bg: rgba(0, 0, 0, 0.35);
+  --df-plate-edge: rgba(120, 230, 170, 0.3);
+  --df-plate-shadow: 0 0 6px rgba(110, 255, 170, 0.12);
+}
+
+/* Small screens: thinner rails and smaller fasteners; the plates keep their layout. */
+@media (max-width: 640px) {
+  .nd-puzzle[data-device-frame] {
+    --df-rail: 4px;
+    --df-screw: 8px;
+  }
+
+  /* No room beside the title on a phone; the plate is decoration, so it stands down. */
+  .nd-puzzle__plate {
+    display: none;
+  }
+}
+
+[data-ui-narrow="true"] .nd-puzzle[data-device-frame] {
+  --df-rail: 4px;
+  --df-screw: 8px;
+}
+
+[data-ui-narrow="true"] .nd-puzzle__plate {
+  display: none;
+}

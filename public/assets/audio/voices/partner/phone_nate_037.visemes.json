@@ -1,0 +1,193 @@
+{
+  "lineId": "phone_nate_037",
+  "speakerId": "partner",
+  "ttsContentHash": "9e29b55991e7c44985cbbc8b77c3da12f111b32d47840cfdc31d1f334d9a64cb",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d544259e918b12a6d7574a8736590d9b3b582b351d92847ca5b4964f69318839",
+    "listCostUsd": 0.00157025,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:12:48.617Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Remember",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 526,
+      "word": "stage",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 833,
+      "word": "searchlights",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1570,
+      "word": "use",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1754,
+      "word": "ADDITIVE",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2245,
+      "word": "light",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2552,
+      "word": "mixing,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2920,
+      "word": "not",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3104,
+      "word": "paint",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3411,
+      "word": "pigments!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3902,
+      "word": "Check",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4209,
+      "word": "Bernard",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4639,
+      "word": "Maybeck's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5191,
+      "word": "1915",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5437,
+      "word": "Scintillator",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6174,
+      "word": "notes",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6481,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6604,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6788,
+      "word": "lagoon",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7156,
+      "word": "console",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7586,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7709,
+      "word": "see",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7893,
+      "word": "which",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8200,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8384,
+      "word": "columns",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8814,
+      "word": "need",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9060,
+      "word": "Terra",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9367,
+      "word": "Cotta",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9674,
+      "word": "Dawn,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9920,
+      "word": "Lagoon",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10288,
+      "word": "Violet,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10656,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10840,
+      "word": "Gilded",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11208,
+      "word": "Ivory.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11555,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "lineId": "bark_act4_palace_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "c90cdd01ea4326c7782a62a1aa82ddfd1846373a11ef50f535ef96d498598e11",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ef4525f7e0b68a7a02262ed730a8cc50052647149746a3c238b3b89cf5279cdb",
+    "listCostUsd": 0.00131275,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:06:29.101Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Bamboo",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 403,
+      "word": "matcha",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 771,
+      "word": "whisks,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1139,
+      "word": "single-origin",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1876,
+      "word": "oat",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2060,
+      "word": "milk,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2306,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2490,
+      "word": "pitch",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2797,
+      "word": "decks",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3104,
+      "word": "stamped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3534,
+      "word": "'CONFIDENTIAL—SERIES",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4700,
+      "word": "B",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4823,
+      "word": "BRIDGE.'",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5253,
+      "word": "Definitely",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5867,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5990,
+      "word": "Cerebral",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6481,
+      "word": "Valley",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6849,
+      "word": "crowd.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7196,
+      "mouthShape": "REST"
+    }
+  ]
+}

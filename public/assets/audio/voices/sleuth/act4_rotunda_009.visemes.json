@@ -1,0 +1,228 @@
+{
+  "lineId": "act4_rotunda_009",
+  "speakerId": "sleuth",
+  "ttsContentHash": "08930b52eb9c779b074e9c11aaf179c33f0cd5b2b5aaa8c9877e1fb12e216118",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "750e0e83b1cb577bd8dcde91660ebbd21c02b0e872954d798f0bde2babcf461d",
+    "listCostUsd": 0.00183225,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:03:30.657Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 204,
+      "word": "twin-outboard",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 880,
+      "word": "wakes",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1162,
+      "word": "tearing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1557,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1726,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1839,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2008,
+      "word": "Marina",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2346,
+      "word": "yacht",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2628,
+      "word": "harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2966,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3417,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3642,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3811,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4262,
+      "word": "fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4431,
+      "word": "bank—and",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4826,
+      "word": "Mira's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5164,
+      "word": "stage",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5446,
+      "word": "podium",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5784,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5897,
+      "word": "empty!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6179,
+      "word": "Only",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6404,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6573,
+      "word": "captain",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6968,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7081,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7250,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7757,
+      "word": "knows",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8039,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8321,
+      "word": "midnight",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8772,
+      "word": "shoals",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9110,
+      "word": "well",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9335,
+      "word": "enough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9673,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9786,
+      "word": "catch",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10068,
+      "word": "them:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10293,
+      "word": "Dante",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10575,
+      "word": "Castellano",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11139,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11252,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11477,
+      "word": "43!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11630,
+      "mouthShape": "REST"
+    }
+  ]
+}

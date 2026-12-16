@@ -1,0 +1,228 @@
+{
+  "lineId": "act5_broadway_012",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "c6af0f959eafcee3cef2ccdaaba212d55b5daeff546a65ac9ea9afebd7f620aa",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ca40d1c1434ca4fa78171a8093d87dd9aa7befca2f5e87f94a2f64fc1a18b1b4",
+    "listCostUsd": 0.001524,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:03:36.860Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Who",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 204,
+      "word": "said",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 429,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 542,
+      "word": "needed",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 880,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1049,
+      "word": "outer",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1331,
+      "word": "rings",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1613,
+      "word": "when",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1838,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1951,
+      "word": "hydraulic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2458,
+      "word": "spreader",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2909,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3078,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3191,
+      "word": "counterweight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3924,
+      "word": "slug",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4149,
+      "word": "will",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4374,
+      "word": "trip",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4599,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4768,
+      "word": "inner",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5050,
+      "word": "bolt?!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5275,
+      "word": "Stay",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5500,
+      "word": "back—once",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5951,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6064,
+      "word": "drop",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6289,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6458,
+      "word": "Citadel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6853,
+      "word": "moat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7078,
+      "word": "gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7303,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7528,
+      "word": "below,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7810,
+      "word": "nobody",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8148,
+      "word": "reaches",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8543,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8768,
+      "word": "vault",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9050,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9332,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9445,
+      "word": "buyer",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9727,
+      "word": "clears",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10065,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10234,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10572,
+      "word": "Gate!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10837,
+      "mouthShape": "REST"
+    }
+  ]
+}

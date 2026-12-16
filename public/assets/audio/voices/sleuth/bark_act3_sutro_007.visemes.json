@@ -1,0 +1,123 @@
+{
+  "lineId": "bark_act3_sutro_007",
+  "speakerId": "sleuth",
+  "ttsContentHash": "56d9e4fa274402e4911a106d41c7a99823e5e5f4fa389139d3d216c6294dc403",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "57928c67d2e2ab233f7a6ab36a15a2f0404ed22f2e1c8fc07527ba09c2d5d27b",
+    "listCostUsd": 0.0010835,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:06:24.436Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Carved",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 407,
+      "word": "Roman",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 717,
+      "word": "numerals",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1523,
+      "word": "1896",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1771,
+      "word": "masonry—mark",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "'I'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2639,
+      "word": "sits",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "below",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "grate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4499,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4809,
+      "word": "Lobos",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "intake",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5491,
+      "word": "tunnel.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5903,
+      "mouthShape": "REST"
+    }
+  ]
+}

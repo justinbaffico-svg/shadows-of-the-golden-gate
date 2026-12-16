@@ -1,0 +1,163 @@
+{
+  "lineId": "act3_otis_001",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "249649a3147d16fb5260c4b9ba580b3d0b192cd1e7cf70f3e0d7fc7532788062",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "81f7a2fa2a035ccda091724f2086cec6c4163772ef3068bc7b54af977b2ed3dc",
+    "listCostUsd": 0.00136475,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:00:14.331Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 293,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 551,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 745,
+      "word": "fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 939,
+      "word": "belt,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1197,
+      "word": "kid?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1391,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1649,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1778,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2036,
+      "word": "boots—salt",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2617,
+      "word": "crust",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2940,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3198,
+      "word": "Lands",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3521,
+      "word": "End",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3715,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3909,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4167,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4361,
+      "word": "laces.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4684,
+      "word": "Don't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5007,
+      "word": "track",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5330,
+      "word": "wet",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5524,
+      "word": "sand",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5782,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6040,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6169,
+      "word": "1912",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6427,
+      "word": "baseball",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6944,
+      "word": "pitch",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7267,
+      "word": "machine!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7759,
+      "mouthShape": "REST"
+    }
+  ]
+}

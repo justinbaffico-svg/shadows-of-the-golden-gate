@@ -1,0 +1,163 @@
+{
+  "lineId": "act1_tessa_009",
+  "speakerId": "sleuth",
+  "ttsContentHash": "e5f718191eb72732197ed87a7cc656d7744c66361806d352f9ea120aa08ddee7",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "1da5c3d6369a4e91d3a23d3ea9b141f44a1aa16ed77bef1803b3f32f66a98f9d",
+    "listCostUsd": 0.001316,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:57:29.356Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "You're",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 403,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 587,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 833,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1140,
+      "word": "liaison,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1570,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1693,
+      "word": "Sterling.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2184,
+      "word": "What",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2430,
+      "word": "would",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2737,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2860,
+      "word": "take",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3106,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3229,
+      "word": "get",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3413,
+      "word": "curatorial",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4027,
+      "word": "clearance",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4579,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4825,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5071,
+      "word": "Point's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5501,
+      "word": "upper",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5808,
+      "word": "barbette",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6299,
+      "word": "tier",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6545,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6729,
+      "word": "inspect",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7159,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7405,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7651,
+      "word": "Signal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8019,
+      "word": "Corps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8326,
+      "word": "dispatches?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8980,
+      "mouthShape": "REST"
+    }
+  ]
+}

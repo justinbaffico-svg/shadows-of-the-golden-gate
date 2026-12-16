@@ -1,0 +1,193 @@
+{
+  "lineId": "phone_cousins_early_083",
+  "speakerId": "sleuth",
+  "ttsContentHash": "ad42dd1c0e9bd6ffe013d7980f0e2f2fa80aff94f73733e84b7056e8a008ccd8",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "24256ecab5863245add04e898afd4e27575b89e4e0160cfacddbc6c8ccf9661f",
+    "listCostUsd": 0.00161325,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:09:25.062Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 400,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 582,
+      "word": "Wharf",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 886,
+      "word": "Penny",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1190,
+      "word": "Arcade,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1555,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1677,
+      "word": "antique",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2102,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2345,
+      "word": "booth",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2649,
+      "word": "called",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3014,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3196,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3561,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3804,
+      "word": "Oracle",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4169,
+      "word": "locked",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4534,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4777,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4899,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5142,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5264,
+      "word": "pinhole",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5689,
+      "word": "camera",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6054,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6236,
+      "word": "warned",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6601,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6723,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6905,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7027,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7149,
+      "word": "synthetic",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7696,
+      "word": "clone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8000,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8122,
+      "word": "Prof.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8365,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8790,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9459,
+      "word": "voice!",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9803,
+      "mouthShape": "REST"
+    }
+  ]
+}

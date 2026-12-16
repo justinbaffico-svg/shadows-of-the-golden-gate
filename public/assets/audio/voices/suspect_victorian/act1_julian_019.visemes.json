@@ -1,0 +1,288 @@
+{
+  "lineId": "act1_julian_019",
+  "speakerId": "suspect_victorian",
+  "ttsContentHash": "5b29e7d21cda91658e6662a820e593dad1c600caf6a0caa005ae6c1ae8938b0a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "80d822cba0777cc7ce93e3a8eface7f4095a17bebd7b17412992d18be39a72f2",
+    "listCostUsd": 0.005296,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:42:07.383Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 269,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 444,
+      "word": "looked",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 795,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 912,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1146,
+      "word": "cellar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1497,
+      "word": "panel?!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1789,
+      "word": "Half",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2023,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2257,
+      "word": "mansion",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2666,
+      "word": "still",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2958,
+      "word": "runs",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3192,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3309,
+      "word": "cloth-wrapped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4011,
+      "word": "knob-and-tube",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4654,
+      "word": "110-volt",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5063,
+      "word": "wiring",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5414,
+      "word": "laid",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5648,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5999,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6174,
+      "word": "1906",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6408,
+      "word": "earthquake—and",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7168,
+      "word": "nobody",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7519,
+      "word": "touches",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7928,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8045,
+      "word": "basement",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8513,
+      "word": "junction",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8981,
+      "word": "box",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9156,
+      "word": "without",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9565,
+      "word": "knowing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9974,
+      "word": "Ohm's",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10266,
+      "word": "Law!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10441,
+      "word": "Gang",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10675,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10850,
+      "word": "dumbwaiter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11435,
+      "word": "hoist",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11727,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11902,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12019,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12370,
+      "word": "chandelier",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12955,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 13189,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13364,
+      "word": "wrong",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 13656,
+      "word": "rail,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 13890,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14065,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14182,
+      "word": "Edison",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14533,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14825,
+      "word": "fuse",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 15059,
+      "word": "pops",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 15293,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 15527,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15644,
+      "word": "flashbulb!",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 16210,
+      "mouthShape": "REST"
+    }
+  ]
+}

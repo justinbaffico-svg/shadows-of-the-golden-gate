@@ -1,0 +1,268 @@
+{
+  "lineId": "phone_cousins_late_072",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "8b9d12001cd2bdb64e8ada6bdeccadb8279b11283d5d4ece1781977085b72420",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "1393e51770ded39f9f168c030d219b5696df2d9e471b57daa0f5924b20f8f902",
+    "listCostUsd": 0.0053485,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-12-14T17:08:51.450Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Nine",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 281,
+      "word": "clean",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 588,
+      "word": "clicks",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 956,
+      "word": "match",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1447,
+      "word": "five",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1693,
+      "word": "packet",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2061,
+      "word": "checksums",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2613,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2920,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3043,
+      "word": "budget:",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3411,
+      "word": "step",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3657,
+      "word": "Socket",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4025,
+      "word": "1",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4148,
+      "word": "(+2)",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4271,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4394,
+      "word": "XOR",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4578,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4762,
+      "word": "0110,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5008,
+      "word": "Socket",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5376,
+      "word": "2",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5499,
+      "word": "(+2)",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5622,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5745,
+      "word": "NAND",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5991,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6175,
+      "word": "1110,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "Socket",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6789,
+      "word": "3",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6912,
+      "word": "(+2)",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7035,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7158,
+      "word": "XOR",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7342,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7526,
+      "word": "0110,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7772,
+      "word": "Socket",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8140,
+      "word": "4",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8263,
+      "word": "(+2)",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8386,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8509,
+      "word": "NAND",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8755,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8939,
+      "word": "1110,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9185,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9369,
+      "word": "Socket",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9737,
+      "word": "5",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9860,
+      "word": "(+1)",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9983,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10106,
+      "word": "OR",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10229,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10413,
+      "word": "0111—boom,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10904,
+      "word": "decrypted!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11496,
+      "mouthShape": "REST"
+    }
+  ]
+}

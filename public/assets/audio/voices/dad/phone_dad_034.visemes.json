@@ -1,0 +1,208 @@
+{
+  "lineId": "phone_dad_034",
+  "speakerId": "dad",
+  "ttsContentHash": "1f6a26fe5b7f1302b7ab8313557b6c2eb05347acb9a05f7aa9dd34472513912f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "43639ffbd52ad331cea450c0f5c1893c8c21b5ee8aa19b95df7003491fc339dc",
+    "listCostUsd": 0.00185325,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:12:38.792Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Meanwhile,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 587,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 955,
+      "word": "AI's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1201,
+      "word": "lead",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1447,
+      "word": "Series",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1815,
+      "word": "B",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1938,
+      "word": "auditors",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2429,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2675,
+      "word": "notified",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3166,
+      "word": "federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3596,
+      "word": "regulators",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4210,
+      "word": "about",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4517,
+      "word": "faked",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4824,
+      "word": "benchmark",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5376,
+      "word": "demos.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5683,
+      "word": "Both",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5929,
+      "word": "women",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6236,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6420,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6604,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6727,
+      "word": "runway",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7095,
+      "word": "tonight—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7709,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7832,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8078,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8262,
+      "word": "Coast",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8569,
+      "word": "Guard",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8876,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9060,
+      "word": "U.S.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9183,
+      "word": "Park",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9429,
+      "word": "Police",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9797,
+      "word": "inbound",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10227,
+      "word": "toward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10595,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11086,
+      "word": "dock",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11332,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11639,
+      "word": "now!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11863,
+      "mouthShape": "REST"
+    }
+  ]
+}

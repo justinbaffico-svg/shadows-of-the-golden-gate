@@ -1,0 +1,103 @@
+{
+  "lineId": "act3_1907_obscura_004",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "0ad0f4b3d8ec42948794c00f9d7ebb4821d5ccc41c77171310eed39d38d43a26",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "8ca8eead0ee74319963c8b0b82148e7096250b4d625245e42bb9eaf9410741b4",
+    "listCostUsd": 0.00069825,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-11-16T06:59:42.693Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Not",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 225,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 352,
+      "word": "glimmer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 795,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 922,
+      "word": "stray",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1238,
+      "word": "gaslight",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1744,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1934,
+      "word": "leak",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2187,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2440,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2693,
+      "word": "turret",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3389,
+      "word": "I'm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3579,
+      "word": "reading",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4022,
+      "word": "offshore",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4528,
+      "word": "flashes.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5011,
+      "mouthShape": "REST"
+    }
+  ]
+}

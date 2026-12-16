@@ -1,0 +1,148 @@
+{
+  "lineId": "bark_act3_1907_cliff_007",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "4841ec505719a861bcf956334eeec44795b3f8526c511b5e4550106526e94abf",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "1d5c589e0fcbe2ba6bab2523a85e3a16f37b2dfc95d79a2f4041d8b2aa8db40b",
+    "listCostUsd": 0.00115125,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:05:39.631Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Worn",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 278,
+      "word": "carbon",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 643,
+      "word": "brushes",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1068,
+      "word": "chattering",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1676,
+      "word": "against",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2101,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2283,
+      "word": "copper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2648,
+      "word": "commutator",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3256,
+      "word": "bars—if",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3621,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3743,
+      "word": "throw",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4047,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4229,
+      "word": "paralleling",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4898,
+      "word": "switch",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5263,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5506,
+      "word": "that,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5749,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5931,
+      "word": "reverse",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6356,
+      "word": "current",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6781,
+      "word": "will",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7024,
+      "word": "weld",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7267,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7449,
+      "word": "knife",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7753,
+      "word": "blades",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8118,
+      "word": "shut!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8401,
+      "mouthShape": "REST"
+    }
+  ]
+}

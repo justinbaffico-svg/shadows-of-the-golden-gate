@@ -1,0 +1,108 @@
+{
+  "lineId": "bark_act3_1907_cliff_015",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "95832ad3c9f28290492758bdf5690463fd496e675b554e3ba8ba969aa3d26ffd",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d98d281873c3a38645c2a32eebd6e895ccf9cc5f181a3f5c4774b9441d4a4645",
+    "listCostUsd": 0.00085625,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:06:23.971Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Crystal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 469,
+      "word": "clear",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 779,
+      "word": "even",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "driving",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "rain—Captain",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "Forsyth's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "cutter",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "dipped",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "bow",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4499,
+      "word": "lantern",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4933,
+      "word": "twice",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5243,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5367,
+      "word": "confirm",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "receipt!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6275,
+      "mouthShape": "REST"
+    }
+  ]
+}

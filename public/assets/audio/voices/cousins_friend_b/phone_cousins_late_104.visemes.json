@@ -1,0 +1,138 @@
+{
+  "lineId": "phone_cousins_late_104",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "2363c0e034cf1142d17b922bbed7d43817d7ad82ba704579b090017d8dfb46fd",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d61d77709549ed38b505bbf03d70626c2de3a4d4fc3f56bf18476a60aa35ea81",
+    "listCostUsd": 0.001183,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:10:06.691Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Nancy!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 336,
+      "word": "Bea",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 517,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 698,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 818,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1059,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1360,
+      "word": "browser",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1781,
+      "word": "tabs",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2022,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2142,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2383,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2684,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2985,
+      "word": "blueprints",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3587,
+      "word": "open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3828,
+      "word": "beside",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4370,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4852,
+      "word": "Autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5454,
+      "word": "compliance",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6056,
+      "word": "portal—what",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6658,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6839,
+      "word": "we",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6959,
+      "word": "checking?",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7481,
+      "mouthShape": "REST"
+    }
+  ]
+}

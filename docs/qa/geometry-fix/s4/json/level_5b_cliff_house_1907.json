@@ -1,0 +1,572 @@
+{
+ "levelId": "level_5b_cliff_house_1907",
+ "counts": {
+  "d5-uv-scale": 16,
+  "d7-open-floor": 3,
+  "d9-headroom": 1,
+  "d11-foliage": 41,
+  "d12-lamp-parity": 19
+ },
+ "warnings": [
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "-",
+   "object": "STATIC_cellar_laptop_pbr_paintedTimber_e8dcc4",
+   "message": "6% of 2 m2 of pbr:paintedTimber:e8dcc4 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "-",
+   "object": "STATIC_cellar_laptop_pbr_pierPlanks_8a6a48",
+   "message": "5% of 8 m2 of pbr:pierPlanks:8a6a48 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "-",
+   "object": "STATIC_cellar_mobile_pbr_paintedTimber_2e4a3a",
+   "message": "8% of 37 m2 of pbr:paintedTimber:2e4a3a has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "-",
+   "object": "STATIC_main_laptop_pbr_paintedTimber_e8dcc4",
+   "message": "8% of 11 m2 of pbr:paintedTimber:e8dcc4 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "-",
+   "object": "STATIC_main_laptop_pbr_pierPlanks_8a6a48",
+   "message": "5% of 42 m2 of pbr:pierPlanks:8a6a48 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "-",
+   "object": "STATIC_shell_laptop_pbr_concrete_5a5c5e",
+   "message": "67% of 81 m2 of pbr:concrete:5a5c5e has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "-",
+   "object": "STATIC_shell_laptop_pbr_paintedTimber_3e4c3c",
+   "message": "9% of 23 m2 of pbr:paintedTimber:3e4c3c has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "-",
+   "object": "STATIC_shell_laptop_pbr_paintedTimber_f0e8d4",
+   "message": "6% of 1716 m2 of pbr:paintedTimber:f0e8d4 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "-",
+   "object": "STATIC_shell_laptop_pbr_rock_6e665c",
+   "message": "60% of 7755 m2 of pbr:rock:6e665c has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "-",
+   "object": "STATIC_shell_mobile_pbr_concrete_5a5c5e",
+   "message": "62% of 2408 m2 of pbr:concrete:5a5c5e has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "-",
+   "object": "STATIC_shell_mobile_pbr_grass_6a744a",
+   "message": "16% of 127770 m2 of pbr:grass:6a744a has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "-",
+   "object": "STATIC_shell_mobile_pbr_paintedTimber_f0e8d4",
+   "message": "57% of 8572 m2 of pbr:paintedTimber:f0e8d4 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "-",
+   "object": "STATIC_shell_mobile_pbr_rock_6e665c",
+   "message": "38% of 49861 m2 of pbr:rock:6e665c has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "-",
+   "object": "STATIC_shell_ultra_pbr_paintedTimber_dcd0b4",
+   "message": "11% of 26 m2 of pbr:paintedTimber:dcd0b4 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "-",
+   "object": "STATIC_tower_laptop_pbr_paintedTimber_e8dcc4",
+   "message": "8% of 4 m2 of pbr:paintedTimber:e8dcc4 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "-",
+   "object": "STATIC_turret_laptop_pbr_paintedTimber_e8dcc4",
+   "message": "8% of 3 m2 of pbr:paintedTimber:e8dcc4 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d7-open-floor",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "zone_5b1_1907_ocean_parlor",
+   "message": "open floor circle of radius 5.4 m at (26.5, 1.1) (limit 3.0 m)"
+  },
+  {
+   "check": "d7-open-floor",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b2_1907_camera_obscura",
+   "object": "zone_5b2_1907_camera_obscura",
+   "message": "open floor circle of radius 3.4 m at (-14.7, 0.3) (limit 3.0 m)"
+  },
+  {
+   "check": "d7-open-floor",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b3_1907_edison_dynamo",
+   "object": "zone_5b3_1907_edison_dynamo",
+   "message": "open floor circle of radius 3.1 m at (28.3, -1.1) (limit 3.0 m)"
+  },
+  {
+   "check": "d9-headroom",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "-",
+   "object": "level_5b_cliff_house_1907.glb",
+   "message": "glb is 14.0 MB (limit 10 MB)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 2.09 m wide at (-7.6, 17.1, 7.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.07 m wide at (-8.0, 16.9, 7.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.50 m wide at (-7.4, 16.8, 8.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.46 m wide at (-7.2, 16.3, 7.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.52 m wide at (-8.2, 16.1, 8.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.85 m wide at (-6.8, 15.9, 7.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.52 m wide at (-7.8, 16.1, 7.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.27 m wide at (-5.6, 17.0, 7.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.25 m wide at (-6.1, 16.8, 7.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.26 m wide at (-5.8, 16.5, 8.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.14 m wide at (-5.4, 16.3, 7.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.58 m wide at (-6.2, 16.3, 7.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.12 m wide at (-5.3, 16.2, 7.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.72 m wide at (-6.3, 15.9, 7.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.48 m wide at (6.6, 17.4, 7.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.96 m wide at (6.1, 16.5, 6.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.60 m wide at (5.9, 16.6, 8.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.69 m wide at (6.3, 16.3, 7.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.85 m wide at (5.7, 16.0, 7.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.49 m wide at (6.7, 16.2, 8.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.41 m wide at (5.9, 16.3, 7.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.14 m wide at (5.0, 17.2, 7.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.18 m wide at (4.5, 16.7, 7.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.25 m wide at (4.6, 16.6, 8.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.58 m wide at (4.8, 16.2, 7.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.54 m wide at (4.1, 16.1, 8.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.45 m wide at (5.7, 16.0, 7.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.63 m wide at (4.1, 15.9, 7.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.56 m wide at (-8.2, 17.1, 10.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.51 m wide at (-8.1, 16.6, 11.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.19 m wide at (-7.9, 16.3, 10.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "-",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.27 m wide at (-8.9, 16.2, 10.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.31 m wide at (-7.9, 16.2, 11.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.64 m wide at (7.4, 17.4, 10.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.75 m wide at (6.5, 17.1, 10.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.27 m wide at (7.1, 16.8, 11.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.67 m wide at (7.2, 16.4, 10.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.37 m wide at (6.9, 16.3, 10.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.28 m wide at (7.8, 16.0, 11.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "STATIC_shell_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.58 m wide at (7.1, 16.0, 10.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "-",
+   "object": "STATIC_shell_laptop_pbr_foliage_3e5236",
+   "message": "34 crown-shell piece(s) on a laptop node (no crown shells above Mobile)"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "-",
+   "object": "STATIC_shell_mobile_lamp_ffc98a",
+   "message": "lamp mesh at (22.23, 22.90, 4.28) has no light marker within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "-",
+   "object": "STATIC_shell_mobile_lamp_ffc98a",
+   "message": "lamp mesh at (21.12, 22.90, 3.18) has no light marker within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "-",
+   "object": "STATIC_shell_mobile_lamp_ffc98a",
+   "message": "lamp mesh at (20.02, 22.90, 4.28) has no light marker within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "-",
+   "object": "STATIC_shell_mobile_lamp_ffc98a",
+   "message": "lamp mesh at (21.12, 22.90, 5.39) has no light marker within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "-",
+   "object": "STATIC_shell_mobile_lamp_ffc98a",
+   "message": "lamp mesh at (22.43, 23.10, -7.12) has no light marker within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "-",
+   "object": "STATIC_shell_mobile_lamp_ffc98a",
+   "message": "lamp mesh at (21.12, 23.10, -8.42) has no light marker within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "-",
+   "object": "STATIC_shell_mobile_lamp_ffc98a",
+   "message": "lamp mesh at (19.82, 23.10, -7.12) has no light marker within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "-",
+   "object": "STATIC_shell_mobile_lamp_ffc98a",
+   "message": "lamp mesh at (21.12, 23.10, -5.81) has no light marker within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "-",
+   "object": "STATIC_shell_mobile_lamp_ffc98a",
+   "message": "lamp mesh at (-19.41, 27.40, -7.12) has no light marker within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "-",
+   "object": "STATIC_shell_mobile_lamp_ffc98a",
+   "message": "lamp mesh at (-20.72, 27.40, -8.42) has no light marker within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "-",
+   "object": "STATIC_shell_mobile_lamp_ffc98a",
+   "message": "lamp mesh at (-22.02, 27.40, -7.12) has no light marker within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "-",
+   "object": "STATIC_shell_mobile_lamp_ffc98a",
+   "message": "lamp mesh at (-20.72, 27.40, -5.81) has no light marker within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "back_bar_glow",
+   "message": "light at (-16.00, 19.20, 2.60) has no lamp or emissive mesh within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "orchestrion_glow",
+   "message": "light at (18.00, 19.90, 3.20) has no lamp or emissive mesh within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b1_1907_ocean_parlor",
+   "object": "parlor_sconces",
+   "message": "light at (0.00, 19.40, 6.40) has no lamp or emissive mesh within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b3_1907_edison_dynamo",
+   "object": "switchboard_gauges",
+   "message": "light at (30.90, 14.52, -1.10) has no lamp or emissive mesh within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b2_1907_camera_obscura",
+   "object": "turret_desk",
+   "message": "light at (-6.60, 27.76, 0.90) has no lamp or emissive mesh within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b2_1907_camera_obscura",
+   "object": "turret_sconces",
+   "message": "light at (-10.10, 28.66, 3.36) has no lamp or emissive mesh within 0.5 m"
+  },
+  {
+   "check": "d12-lamp-parity",
+   "level": "level_5b_cliff_house_1907",
+   "zone": "zone_5b2_1907_camera_obscura",
+   "object": "turret_table_glow",
+   "message": "light at (-10.05, 28.56, -0.94) has no lamp or emissive mesh within 0.5 m"
+  }
+ ]
+}

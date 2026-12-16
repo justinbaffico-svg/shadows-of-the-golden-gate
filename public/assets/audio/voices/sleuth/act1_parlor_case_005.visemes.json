@@ -1,0 +1,218 @@
+{
+  "lineId": "act1_parlor_case_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "fbadd29d4700d93b0d98b40ce0022a784d16fd4f026106116c30ea97dd2ca1e5",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "425d64500714fc804d3e6cc97dda1ad71b5ac99f99757d23ee5895d82dff8467",
+    "listCostUsd": 0.0044825,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:44:09.625Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 160,
+      "word": "heavy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 473,
+      "word": "sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 974,
+      "word": "silver",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1350,
+      "word": "cufflink—and",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2039,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2227,
+      "word": "toggle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2603,
+      "word": "clasp",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2916,
+      "word": "isn't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3229,
+      "word": "even",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3480,
+      "word": "bent.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3731,
+      "word": "It's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3982,
+      "word": "stamped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4420,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4671,
+      "word": "crossed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5109,
+      "word": "twin",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5360,
+      "word": "tridents",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5861,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6112,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6613,
+      "word": "wave",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6864,
+      "word": "crest",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7177,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7365,
+      "word": "'1998",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7678,
+      "word": "Jubilee.'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8179,
+      "word": "Somebody",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8680,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9056,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9307,
+      "word": "house",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9620,
+      "word": "ought",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9933,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10058,
+      "word": "recognize",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10622,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10747,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10935,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 11499,
+      "word": "waterfront",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12125,
+      "word": "emblem",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12501,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12752,
+      "word": "this.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13043,
+      "mouthShape": "REST"
+    }
+  ]
+}

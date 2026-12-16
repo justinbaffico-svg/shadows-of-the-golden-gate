@@ -1,0 +1,178 @@
+{
+  "lineId": "doc_1907_dynamo_chart_001",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "c8e6542b4380d8ee8a24f250bc0dc1cb5b6d5363549bc3901737368b68cd9a43",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5ea2ed8937984a0f59b60997a90c7caea3934424762f845efc6cc06ff9013c25",
+    "listCostUsd": 0.0014455,
+    "truePeakDbtp": -3.3,
+    "synthesizedAtIso": "2026-11-16T07:06:45.752Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Seat",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 281,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 465,
+      "word": "fresh",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 772,
+      "word": "carbon",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1140,
+      "word": "brushes",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1570,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1693,
+      "word": "Dynamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2061,
+      "word": "Two,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2245,
+      "word": "rock",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2491,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2675,
+      "word": "brush",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2982,
+      "word": "yoke",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3228,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3535,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3719,
+      "word": "sparking",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4210,
+      "word": "stops,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4517,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4701,
+      "word": "hold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4947,
+      "word": "both",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5193,
+      "word": "Weston",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5561,
+      "word": "voltmeters",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6175,
+      "word": "steady",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6543,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6666,
+      "word": "115",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6850,
+      "word": "volts",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7157,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7525,
+      "word": "throwing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8016,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8200,
+      "word": "main",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8446,
+      "word": "paralleling",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9121,
+      "word": "switch.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9529,
+      "mouthShape": "REST"
+    }
+  ]
+}

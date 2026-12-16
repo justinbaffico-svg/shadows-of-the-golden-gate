@@ -1,0 +1,193 @@
+{
+  "lineId": "act3_sluice_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "86d9fddd5a5393aa8f1057cdd5a86384825741f8c2d5529451f2a1c0d25c7ae1",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e5d2998706034c0f65ddd635fdc19e928b0b59a79cfce879c530150e67e4c379",
+    "listCostUsd": 0.001653,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:02:21.812Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 283,
+      "word": "here",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 531,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 903,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "concrete",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "bath",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1833,
+      "word": "walls,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "feel",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "Pacific",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "wave",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "boom",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4003,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4995,
+      "word": "boots.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "Four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5553,
+      "word": "sluice",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "channels",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "link",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6669,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "upper,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7165,
+      "word": "middle,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7537,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7723,
+      "word": "west",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7971,
+      "word": "seawall",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8405,
+      "word": "basins",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8777,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8901,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9149,
+      "word": "flooded",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9583,
+      "word": "cave",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9831,
+      "word": "mouth.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10181,
+      "mouthShape": "REST"
+    }
+  ]
+}

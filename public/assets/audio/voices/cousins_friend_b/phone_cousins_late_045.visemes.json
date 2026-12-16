@@ -1,0 +1,188 @@
+{
+  "lineId": "phone_cousins_late_045",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "22cf31265c6296ef2448959e0f16724f43a4ee07e92d49b4c0efe6f736ee1749",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0866d095cc91daecb1bfac2a8de43c5b772daf1d6997b794ad4092ca5281b1c5",
+    "listCostUsd": 0.00164175,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-12-14T17:16:05.927Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Check",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 348,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 536,
+      "word": "Coast",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 849,
+      "word": "Guard",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1162,
+      "word": "wake",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1413,
+      "word": "book",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1664,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1789,
+      "word": "00:14",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2040,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2228,
+      "word": "flag",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2479,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2667,
+      "word": "impossible",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3293,
+      "word": "42-knot",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3669,
+      "word": "middle",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4045,
+      "word": "hop",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4233,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4484,
+      "word": "Bell",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4735,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4860,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4985,
+      "word": "Shoal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5298,
+      "word": "B—1.4",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5486,
+      "word": "nautical",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5987,
+      "word": "miles",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6300,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6425,
+      "word": "2",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6550,
+      "word": "minutes—where",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7302,
+      "word": "Shoal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7615,
+      "word": "B",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7740,
+      "word": "recorded",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8241,
+      "word": "no",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8366,
+      "word": "physical",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8867,
+      "word": "boat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9118,
+      "word": "wake.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9409,
+      "mouthShape": "REST"
+    }
+  ]
+}

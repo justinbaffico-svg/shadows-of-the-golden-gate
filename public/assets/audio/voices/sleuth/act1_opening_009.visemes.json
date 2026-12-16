@@ -1,0 +1,173 @@
+{
+  "lineId": "act1_opening_009",
+  "speakerId": "sleuth",
+  "ttsContentHash": "aeb5d924c4842b7166f823e1ab400e964bae37269de1d6855cb107d68982879b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "8868778ca09850815b7efe18826ef14a70c94571ad07e785354e52743aff2122",
+    "listCostUsd": 0.002502,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T06:44:04.867Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "My",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 158,
+      "word": "luggage",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 588,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 711,
+      "word": "upstairs",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1202,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1325,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1509,
+      "word": "guest",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1816,
+      "word": "bedroom",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2246,
+      "word": "whenever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2737,
+      "word": "I'm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2921,
+      "word": "ready",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3228,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3351,
+      "word": "unpack",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3719,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3842,
+      "word": "trunk",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4149,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4333,
+      "word": "check",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4640,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4763,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5009,
+      "word": "Prof.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5255,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5685,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6360,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6544,
+      "word": "hospital.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7035,
+      "word": "Time",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7281,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7404,
+      "word": "go",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7527,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7650,
+      "word": "work.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7936,
+      "mouthShape": "REST"
+    }
+  ]
+}

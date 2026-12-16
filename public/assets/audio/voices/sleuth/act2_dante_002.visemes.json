@@ -1,0 +1,103 @@
+{
+  "lineId": "act2_dante_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "091f60c278bcd4a86b8bbb53150dbda978ba76666853e6d0bfe9825fd3b37c3f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b1850026a10796d961d6a230e86169b146e230424525a6034228295e26ce984c",
+    "listCostUsd": 0.0007745,
+    "truePeakDbtp": -3.3,
+    "synthesizedAtIso": "2026-11-16T06:58:05.664Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Funny",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 345,
+      "word": "how",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 531,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 655,
+      "word": "Castellano",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "cufflink",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1771,
+      "word": "ended",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "next",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2701,
+      "word": "smashed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "heirloom",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "case",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4003,
+      "word": "Alamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "Square.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4725,
+      "mouthShape": "REST"
+    }
+  ]
+}

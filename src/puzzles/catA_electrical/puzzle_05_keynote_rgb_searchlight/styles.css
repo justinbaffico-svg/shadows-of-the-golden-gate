@@ -1,0 +1,462 @@
+/* Puzzle 05 — keynote searchlight & lagoon sequencer. Scoped under `.p05` (the board root). */
+
+.p05 .tk-board__face {
+  background: #0a0e1e;
+  color: #f1e6c8;
+}
+
+/* ------------------------------------------------------------- Scene */
+
+.p05-scene {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.p05-star {
+  fill: #ffffff;
+  opacity: 0.6;
+  animation: p05-twinkle 3.4s ease-in-out infinite;
+}
+
+.p05-star:nth-of-type(3n) {
+  animation-delay: -1.2s;
+}
+
+.p05-star:nth-of-type(3n + 1) {
+  animation-delay: -2.3s;
+}
+
+@keyframes p05-twinkle {
+  50% {
+    opacity: 0.15;
+  }
+}
+
+.p05-dome {
+  fill: #0b0f2c;
+  opacity: 0.9;
+}
+
+.p05-deck-rail {
+  fill: #b08a35;
+}
+
+.p05-flute {
+  fill: rgba(0, 0, 0, 0.3);
+}
+
+.p05-frieze {
+  fill: #15141a;
+}
+
+.p05-frieze-edge {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.22);
+  stroke-width: 1;
+  transition: stroke 240ms ease;
+}
+
+.p05-wash {
+  opacity: 0;
+  mix-blend-mode: screen;
+  transition: opacity 260ms ease;
+}
+
+.p05-wash.is-on {
+  opacity: 1;
+}
+
+.p05-relief {
+  fill: rgba(0, 0, 0, 0.36);
+}
+
+.p05-relief-line {
+  fill: none;
+  stroke: rgba(0, 0, 0, 0.5);
+  stroke-width: 1.5;
+}
+
+.p05-reflection {
+  transition:
+    fill 260ms ease,
+    opacity 260ms ease;
+}
+
+.p05-beam {
+  opacity: 0;
+  mix-blend-mode: screen;
+  transition: opacity 260ms ease;
+}
+
+.p05-beam.is-on {
+  opacity: 0.72;
+}
+
+.p05-beams.is-selected .p05-beam.is-on {
+  opacity: 1;
+}
+
+.p05-hood {
+  fill: #23252c;
+  stroke: #b08a35;
+  stroke-width: 1;
+}
+
+.p05.is-solved .p05-beam.is-on {
+  opacity: 1;
+  animation: p05-beam-breathe 1.4s ease-in-out infinite;
+}
+
+.p05.is-solved .p05-frieze-edge {
+  stroke: #ffe9a8;
+}
+
+@keyframes p05-beam-breathe {
+  50% {
+    opacity: 0.6;
+  }
+}
+
+/* ------------------------------------------------------ Column labels */
+
+.p05-col {
+  position: absolute;
+  top: 0;
+  width: 14.4cqw;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.p05-col__numeral {
+  position: absolute;
+  top: 0.15cqw;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-family: var(--hud-font-display, Georgia, serif);
+  font-size: 0.8em;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #e9cf86;
+  text-shadow: 0 1px 2px #000000;
+}
+
+.p05-col__info {
+  position: absolute;
+  top: 13.6cqw;
+  left: 50%;
+  transform: translateX(-50%);
+  display: grid;
+  justify-items: center;
+  gap: 0.25cqw;
+  padding: 0.5cqw 0.7cqw 0.4cqw;
+  border-radius: 3px;
+  background: rgba(8, 10, 22, 0.78);
+  box-shadow:
+    0 0 0 1px #7d5c1f,
+    0 2px 5px rgba(0, 0, 0, 0.6);
+  transition: box-shadow 240ms ease;
+}
+
+.p05-col__info.is-matched {
+  box-shadow:
+    0 0 0 1.5px #58d27c,
+    0 0 1.2cqw rgba(88, 210, 124, 0.55);
+}
+
+.p05-col__swatches {
+  display: flex;
+  align-items: center;
+  gap: 0.5cqw;
+}
+
+.p05-col__arrow {
+  font-size: 0.9em;
+  font-weight: 700;
+  color: #c9d2d6;
+}
+
+.p05-swatch {
+  display: inline-block;
+  width: 2.5cqw;
+  min-width: 13px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--swatch);
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.6),
+    0 0 0.9cqw var(--swatch);
+  transition:
+    background 260ms ease,
+    box-shadow 260ms ease;
+}
+
+.p05-swatch.is-dark {
+  background: #0b0b10;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.3);
+}
+
+.p05-col__name {
+  font-size: 0.7em;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.p05-col__tick {
+  position: absolute;
+  top: -1cqw;
+  right: -1cqw;
+  width: 2.2cqw;
+  min-width: 12px;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-size: 0.8em;
+  font-weight: 700;
+  color: #06210f;
+  background: #58d27c;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+  animation: p05-tick-in 260ms cubic-bezier(0.3, 1.8, 0.5, 1);
+}
+
+@keyframes p05-tick-in {
+  from {
+    transform: scale(0);
+  }
+}
+
+/* ---------------------------------------------------------- Projectors */
+
+.p05-projector {
+  position: absolute;
+  top: 67.2%;
+  transform: translateX(-50%);
+  display: grid;
+  justify-items: center;
+  gap: 0.5cqw;
+}
+
+.p05-gobo {
+  width: 11.8cqw;
+  min-width: 48px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 28%, #3a3d47, #17181e 70%);
+  box-shadow:
+    0 0 0 0.35cqw #7d5c1f,
+    0 0 0 0.5cqw #3b2a0c,
+    0 3px 7px rgba(0, 0, 0, 0.7);
+  transition: box-shadow 200ms ease;
+}
+
+.p05-projector.is-selected .p05-gobo {
+  box-shadow:
+    0 0 0 0.35cqw #f6e2a4,
+    0 0 0 0.5cqw #7d5c1f,
+    0 0 1.8cqw color-mix(in srgb, var(--beam) 75%, transparent);
+}
+
+.p05-gobo .tk-knob__turn {
+  transition: transform 260ms cubic-bezier(0.3, 1.45, 0.5, 1);
+}
+
+.p05-wheel,
+.p05-bezel {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.p05-bezel {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.p05-wheel__rim {
+  fill: #b08a35;
+  stroke: #4a3510;
+  stroke-width: 1.2;
+}
+
+.p05-wheel__disc {
+  fill: #14161c;
+  stroke: #000000;
+  stroke-width: 0.6;
+}
+
+.p05-wheel__glass {
+  opacity: 0.94;
+  stroke: rgba(255, 255, 255, 0.6);
+  stroke-width: 0.8;
+}
+
+.p05-wheel__glint {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.45);
+  stroke-width: 1.6;
+  stroke-dasharray: 9 60;
+  stroke-linecap: round;
+}
+
+.p05-wheel__blank {
+  fill: #2a2d36;
+  stroke: #0b0c10;
+  stroke-width: 0.8;
+}
+
+.p05-wheel__hub {
+  fill: #c9a14a;
+  stroke: #4a3510;
+  stroke-width: 1;
+}
+
+.p05-wheel__pin {
+  fill: #f6e2a4;
+  stroke: #4a3510;
+  stroke-width: 0.6;
+}
+
+.p05-wheel__slot {
+  fill: none;
+  stroke: #3b2a0c;
+  stroke-width: 1.2;
+  stroke-linecap: round;
+}
+
+.p05-bezel__ring {
+  fill: none;
+  stroke: rgba(246, 226, 164, 0.35);
+  stroke-width: 0.6;
+}
+
+.p05-bezel__numeral {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 7.6px;
+  font-weight: 700;
+  fill: #f6e2a4;
+  paint-order: stroke;
+  stroke: #0a0a0e;
+  stroke-width: 1.6px;
+}
+
+.p05-projector__plate {
+  font-size: 0.7em;
+  transition: color 200ms ease;
+}
+
+.p05-projector.is-selected .p05-projector__plate {
+  color: color-mix(in srgb, var(--beam) 70%, #ffffff);
+}
+
+/* ---------------------------------------------------- Maybeck's notes */
+
+.p05-notes {
+  position: absolute;
+  left: 35.6%;
+  width: 28.8%;
+  top: 64.2%;
+  bottom: 3%;
+  display: grid;
+  align-content: space-between;
+  padding: 0.9cqw 1.1cqw 0.8cqw;
+  border-radius: 2px;
+  color: var(--tk-ink);
+  background:
+    repeating-linear-gradient(0deg, rgba(120, 90, 40, 0.09) 0 1px, transparent 1px 1.5em),
+    linear-gradient(172deg, #f3e6c2, #d9c592);
+  box-shadow:
+    0 3px 8px rgba(0, 0, 0, 0.7),
+    inset 0 0 0 1px rgba(90, 60, 20, 0.4);
+  transform: rotate(-0.7deg);
+}
+
+.p05-notes__head {
+  margin: 0;
+  font-family: var(--hud-font-display, Georgia, serif);
+  font-size: 0.74em;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-align: center;
+  border-bottom: 1px solid rgba(60, 40, 15, 0.5);
+  padding-bottom: 0.3cqw;
+}
+
+.p05-notes__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.35cqw;
+}
+
+.p05-notes__list li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 0.6cqw;
+  font-size: 0.76em;
+  line-height: 1.18;
+}
+
+.p05-notes__list strong {
+  font-family: "Bradley Hand", "Segoe Print", cursive;
+  font-size: 1.08em;
+}
+
+.p05-notes__friezes {
+  grid-column: 2;
+  grid-row: 1;
+  font-style: italic;
+  white-space: nowrap;
+}
+
+.p05-notes__recipe {
+  grid-column: 1 / -1;
+  white-space: nowrap;
+}
+
+.p05-notes__recipe i {
+  display: inline-block;
+  width: 0.72em;
+  height: 0.72em;
+  margin-right: 0.25em;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.45);
+  vertical-align: -0.04em;
+}
+
+.p05-notes__foot {
+  margin: 0;
+  font-size: 0.66em;
+  font-style: italic;
+  text-align: center;
+  color: #5b4a32;
+}
+
+/* ------------------------------------------------------------- Solved */
+
+.p05-bloom {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 50% 20%, rgba(255, 240, 200, 0.75), rgba(255, 200, 120, 0.25) 45%, transparent 75%);
+  mix-blend-mode: screen;
+  animation: p05-bloom 1.6s ease-out forwards;
+}
+
+@keyframes p05-bloom {
+  0% {
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.25;
+  }
+}

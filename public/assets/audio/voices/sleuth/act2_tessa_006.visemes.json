@@ -1,0 +1,73 @@
+{
+  "lineId": "act2_tessa_006",
+  "speakerId": "sleuth",
+  "ttsContentHash": "15ece32ce67ad8c3501cb9f277927c81d54bef561fed6952ebad76db4cd60e40",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "2efbab0d25ff8a898b671ead4c52ac9138987342e5ed0e06d71e2aa96a7e2e01",
+    "listCostUsd": 0.00035075,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T06:59:21.697Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I'll",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 283,
+      "word": "let",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 469,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 655,
+      "word": "get",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 841,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "cataloging,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "Sterling.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2741,
+      "mouthShape": "REST"
+    }
+  ]
+}

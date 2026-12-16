@@ -1,0 +1,121 @@
+{
+  "id": "C11",
+  "treeId": "tree_act5_sunny_alamo_epilogue",
+  "startNodeId": "epilogue_closing_casebook_monologue",
+  "nodeIds": [
+    "epilogue_closing_casebook_monologue"
+  ],
+  "shots": [
+    {
+      "id": "sunny-parlor",
+      "kind": "ENGINE",
+      "syncLineIds": [
+        "act5_epilogue_020"
+      ],
+      "durationMs": "line",
+      "zoneId": "zone_1a_parlor",
+      "cameraNode": "parlor_bay_window",
+      "framing": {
+        "eye": [3.45, 1.53, 4.18],
+        "target": [-1.4, 1.12, 0.67]
+      },
+      "move": "drift",
+      "lineRange": [
+        0,
+        0.5
+      ],
+      "nodeId": "epilogue_closing_casebook_monologue"
+    },
+    {
+      "id": "city-layers",
+      "kind": "PANEL",
+      "syncLineIds": [
+        "act5_epilogue_020"
+      ],
+      "durationMs": "line",
+      "panelId": "P18_sf_layers_triptych",
+      "kenBurns": {
+        "from": {
+          "x": 50,
+          "y": 50,
+          "scale": 1
+        },
+        "to": {
+          "x": 50,
+          "y": 50,
+          "scale": 1.08
+        }
+      },
+      "lineRange": [
+        0.5,
+        1
+      ],
+      "nodeId": "epilogue_closing_casebook_monologue"
+    },
+    {
+      "id": "cleared-cast",
+      "kind": "PANEL",
+      "syncLineIds": [
+        "act5_epilogue_021"
+      ],
+      "durationMs": "line",
+      "panelId": "P19_cleared_cast_morning",
+      "kenBurns": {
+        "from": {
+          "x": 50,
+          "y": 50,
+          "scale": 1
+        },
+        "to": {
+          "x": 50,
+          "y": 50,
+          "scale": 1.08
+        }
+      },
+      "nodeId": "epilogue_closing_casebook_monologue"
+    },
+    {
+      "id": "next-mystery",
+      "kind": "PANEL",
+      "syncLineIds": [
+        "act5_epilogue_022"
+      ],
+      "durationMs": "line",
+      "panelId": "P20_lighthouse_postscript",
+      "kenBurns": {
+        "from": {
+          "x": 50,
+          "y": 50,
+          "scale": 1
+        },
+        "to": {
+          "x": 50,
+          "y": 50,
+          "scale": 1.08
+        }
+      },
+      "nodeId": "epilogue_closing_casebook_monologue"
+    },
+    {
+      "id": "case-closed",
+      "kind": "CARD",
+      "syncLineIds": [],
+      "durationMs": 2500,
+      "text": "Case Closed",
+      "style": "caseClosed",
+      "audioCue": "music_stem_01_fog_over_alamo"
+    },
+    {
+      "id": "credits",
+      "kind": "CARD",
+      "syncLineIds": [],
+      "durationMs": 6000,
+      "text": "{{meta.gameTitle}}\n{{meta.seriesLabel}}",
+      "style": "caseClosed",
+      "decoration": "credits"
+    }
+  ],
+  "handoff": {
+    "mode": "title"
+  }
+}

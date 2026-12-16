@@ -1,0 +1,218 @@
+{
+  "lineId": "act2_otis_011",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "a7ad2a57640c41236b202736e83b09c7b8c96e208476105142ce45d902b35be2",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f5ed60d5cc449b3112d66c4046867cfe01d2124cc7e60a7c2d1c72f397d4d6b6",
+    "listCostUsd": 0.0020395,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T06:59:11.357Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "My",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 163,
+      "word": "sciatica",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 674,
+      "word": "won't",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 994,
+      "word": "let",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1186,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1314,
+      "word": "climb",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1634,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1890,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2146,
+      "word": "ladder",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2530,
+      "word": "today,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2850,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3042,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3170,
+      "word": "don't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3490,
+      "word": "lend",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3746,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3874,
+      "word": "insulated",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4449,
+      "word": "T-handle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4896,
+      "word": "substation",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5535,
+      "word": "wrench",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5919,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6047,
+      "word": "tourists",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6558,
+      "word": "who",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6750,
+      "word": "don't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7070,
+      "word": "know",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7326,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7454,
+      "word": "double-clang",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8157,
+      "word": "bell",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8413,
+      "word": "clearance",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8988,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9244,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9372,
+      "word": "dinner",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9756,
+      "word": "triangle.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10267,
+      "word": "Plus—my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10651,
+      "word": "stomach's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11226,
+      "word": "been",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11482,
+      "word": "growling",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11993,
+      "word": "since",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12313,
+      "word": "five",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 12569,
+      "word": "AM.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12737,
+      "mouthShape": "REST"
+    }
+  ]
+}

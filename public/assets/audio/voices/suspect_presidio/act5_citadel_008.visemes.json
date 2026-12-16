@@ -1,0 +1,228 @@
+{
+  "lineId": "act5_citadel_008",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "9c93c3a25da02db9666988a955e5efccff340e3470e2888564da0f8216dd4bb4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a9e41f95ea6693637f585eb784a523bed69fae04f90e3c23dbe335ee8b4dbe28",
+    "listCostUsd": 0.00190125,
+    "truePeakDbtp": -2.6,
+    "synthesizedAtIso": "2026-11-16T07:03:43.785Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Do",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 152,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 327,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 561,
+      "word": "any",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 736,
+      "word": "idea",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 970,
+      "word": "how",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1145,
+      "word": "insultingly",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1788,
+      "word": "little",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2139,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2256,
+      "word": "federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2665,
+      "word": "curator",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3074,
+      "word": "makes",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3366,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3658,
+      "word": "tech",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3892,
+      "word": "founders",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4360,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4594,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4828,
+      "word": "Bellamy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5237,
+      "word": "raise",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5529,
+      "word": "sixty",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5821,
+      "word": "million",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6230,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6347,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6464,
+      "word": "slide",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6756,
+      "word": "deck?!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6990,
+      "word": "For",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7165,
+      "word": "twenty",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7516,
+      "word": "years",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7808,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7925,
+      "word": "guarded",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8334,
+      "word": "rusted",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8685,
+      "word": "ordnance",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9153,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9445,
+      "word": "Washington",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10030,
+      "word": "let",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10205,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10439,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10731,
+      "word": "crumble",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11140,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11374,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11549,
+      "word": "surf!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11823,
+      "mouthShape": "REST"
+    }
+  ]
+}

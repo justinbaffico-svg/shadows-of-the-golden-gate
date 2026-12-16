@@ -1,0 +1,148 @@
+{
+  "lineId": "act2_tessa_001",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "85562fc1e39c15b5bfaac4bd07bf1132684f749e403b594e68c0da657a8a3200",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "2a9e1e5f3fb9a128e812c743e528d9e51842a88f0eb6e9da4acc5699d8a5639d",
+    "listCostUsd": 0.002423,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:15:59.137Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 276,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 517,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 698,
+      "word": "headlands",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1240,
+      "word": "already,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1661,
+      "word": "Nancy?",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1962,
+      "word": "Please",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2323,
+      "word": "don't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2624,
+      "word": "drip",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2865,
+      "word": "salt",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3106,
+      "word": "mist",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3347,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3588,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3769,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4010,
+      "word": "muster",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4371,
+      "word": "rolls—federal",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5093,
+      "word": "conservation",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5815,
+      "word": "humidity",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "stays",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6598,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6718,
+      "word": "forty-five",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7260,
+      "word": "percent",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7681,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7801,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8042,
+      "word": "room.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8323,
+      "mouthShape": "REST"
+    }
+  ]
+}

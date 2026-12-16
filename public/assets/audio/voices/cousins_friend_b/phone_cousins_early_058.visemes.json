@@ -1,0 +1,203 @@
+{
+  "lineId": "phone_cousins_early_058",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "53080e7c9196b97526c20f13103d78cb4691eaabec7f438ab8740494985a00f3",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "925c2dbd20561db7c42232786a1f26e517168ba2901c2d2caf7a48b19117d501",
+    "listCostUsd": 0.0054575,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-12-14T17:04:49.935Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Turn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 286,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 474,
+      "word": "eccentric",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1038,
+      "word": "traverse",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1539,
+      "word": "wheel",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1852,
+      "word": "clockwise",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2416,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2667,
+      "word": "300",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2855,
+      "word": "degrees",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3293,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3418,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3543,
+      "word": "312°",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3731,
+      "word": "NW",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3856,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3981,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4169,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4420,
+      "word": "rail",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4671,
+      "word": "arc,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4859,
+      "word": "then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5110,
+      "word": "slide",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5423,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5611,
+      "word": "5.0-degree",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6112,
+      "word": "oak",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6300,
+      "word": "quoin",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6613,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6801,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6989,
+      "word": "2.5-degree",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7490,
+      "word": "oak",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7678,
+      "word": "quoin",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7991,
+      "word": "together",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8492,
+      "word": "beneath",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8930,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9118,
+      "word": "breech",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9494,
+      "word": "screw",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9807,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9995,
+      "word": "+7.5°.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10160,
+      "mouthShape": "REST"
+    }
+  ]
+}

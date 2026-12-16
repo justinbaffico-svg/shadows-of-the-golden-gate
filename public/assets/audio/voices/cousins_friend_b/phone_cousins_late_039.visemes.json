@@ -1,0 +1,223 @@
+{
+  "lineId": "phone_cousins_late_039",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "1b272083efd0ed74d0eb68864b6a65ba1c6b5bdd3326e8d465013276e7565d2d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5e8a67cde4ac2ab59f2a71a555c3e73e55c01ee148854b3af676bab2d5c6eb0e",
+    "listCostUsd": 0.0017685,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:09:42.562Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Step",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 281,
+      "word": "three:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 588,
+      "word": "slide",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 895,
+      "word": "aside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1202,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1386,
+      "word": "Battery",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1816,
+      "word": "Overlook",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2307,
+      "word": "map",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2491,
+      "word": "rack,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2737,
+      "word": "unlock",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3289,
+      "word": "blast",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3596,
+      "word": "door",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3842,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4088,
+      "word": "Zone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4334,
+      "word": "2C,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4457,
+      "word": "photograph",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5071,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5255,
+      "word": "Inspector",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5807,
+      "word": "General",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "embezzlement",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6974,
+      "word": "audit,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7281,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7465,
+      "word": "take",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7711,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7895,
+      "word": "four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8141,
+      "word": "1915",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8387,
+      "word": "tuned",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8694,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9001,
+      "word": "chimes",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9369,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9615,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9799,
+      "word": "stolen",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10167,
+      "word": "archive",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10597,
+      "word": "crate",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10904,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11272,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11456,
+      "word": "timer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11763,
+      "word": "runs",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12009,
+      "word": "out!",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 12233,
+      "mouthShape": "REST"
+    }
+  ]
+}

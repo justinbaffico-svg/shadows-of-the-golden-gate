@@ -1,0 +1,238 @@
+{
+  "lineId": "phone_cousins_early_011",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "b41f0834b48be84a2b18314346dd5c6e80fb83910007181068ec4a8b371c43f0",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a67190188fe1a2d2b018644a9a7b578aa084e03c0230b61e261953666888cace",
+    "listCostUsd": 0.004595,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-12-14T17:02:56.348Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 281,
+      "word": "screw",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 588,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 772,
+      "word": "heavy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1079,
+      "word": "30A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1570,
+      "word": "fuse",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1816,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2062,
+      "word": "Riser",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2369,
+      "word": "B",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2492,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2676,
+      "word": "throw",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2983,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3167,
+      "word": "remaining",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3719,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4026,
+      "word": "copper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4394,
+      "word": "switches",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4885,
+      "word": "downward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5376,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5622,
+      "word": "Riser",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5929,
+      "word": "B—Dumbwaiter",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6604,
+      "word": "Motor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6911,
+      "word": "(1,650W",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7218,
+      "word": "=",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7341,
+      "word": "15A),",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7525,
+      "word": "Hoist",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7832,
+      "word": "Brake",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8139,
+      "word": "Coil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8385,
+      "word": "(770W",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8631,
+      "word": "=",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8754,
+      "word": "7A),",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8877,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9061,
+      "word": "Back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9307,
+      "word": "Hall",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9553,
+      "word": "Lamps",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9860,
+      "word": "(330W",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10106,
+      "word": "=",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10229,
+      "word": "3A)",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10352,
+      "word": "hold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10598,
+      "word": "steady",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10966,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11089,
+      "word": "25",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11212,
+      "word": "amps!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11498,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "lineId": "act3_lidar_call_010",
+  "speakerId": "dad",
+  "ttsContentHash": "5ae7b779b5537779bae7bd153976a5db3cc65f622b82543261749babef2c824d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "74658bf4f5a7208b69f38c8460b05fab47c5acb4fac5e476921edf1cfeb9c514",
+    "listCostUsd": 0.001472,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:00:01.339Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Be",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 164,
+      "word": "careful",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 616,
+      "word": "around",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1004,
+      "word": "Mira,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1262,
+      "word": "Nancy.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1714,
+      "word": "cornered",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2231,
+      "word": "founder",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2683,
+      "word": "facing",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3071,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3200,
+      "word": "valuation",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3781,
+      "word": "audit",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4104,
+      "word": "takes",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4427,
+      "word": "big",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4621,
+      "word": "risks—and",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5138,
+      "word": "she",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5332,
+      "word": "couldn't",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5849,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6107,
+      "word": "accessed",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6624,
+      "word": "burned",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7012,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7529,
+      "word": "cipher",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7917,
+      "word": "fragments",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8498,
+      "word": "without",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8950,
+      "word": "someone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9402,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9531,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9725,
+      "word": "inside.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10153,
+      "mouthShape": "REST"
+    }
+  ]
+}

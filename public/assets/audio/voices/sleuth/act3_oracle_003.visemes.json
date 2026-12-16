@@ -1,0 +1,163 @@
+{
+  "lineId": "act3_oracle_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "a608c5ea24144c1b4eb47785662e424c6ad86705199c435030fd23358065811c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ff3c5136201ac0bc8279a647c409c563482151f647fa555d2e4f1363a6ff1672",
+    "listCostUsd": 0.0015305,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:00:11.491Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "One",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 221,
+      "word": "hundred",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 655,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 841,
+      "word": "nineteen",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "years",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "after",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "Vance",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "slipped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "five",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "cams,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4499,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4685,
+      "word": "Sea-Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "Ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5429,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5553,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5863,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5987,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "palm—along",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6669,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6917,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7289,
+      "word": "AI's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7537,
+      "word": "prototype",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8095,
+      "word": "board.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8445,
+      "mouthShape": "REST"
+    }
+  ]
+}

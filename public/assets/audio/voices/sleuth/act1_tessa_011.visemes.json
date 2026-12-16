@@ -1,0 +1,153 @@
+{
+  "lineId": "act1_tessa_011",
+  "speakerId": "sleuth",
+  "ttsContentHash": "b744fa4e6681fa7b28aa3a76638faf774b2e7586f22b2a8b135f73df140b7894",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "7d2e1620870889859cc0dc3dd3d927660ac5dfeafdf555240479eaa037acb31c",
+    "listCostUsd": 0.001531,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:57:31.226Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Does",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 286,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 537,
+      "word": "linen-backed",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1226,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1477,
+      "word": "chart",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1790,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2041,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2292,
+      "word": "'campfire",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2856,
+      "word": "folklore'",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3420,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3545,
+      "word": "you?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3733,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4171,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4484,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5048,
+      "word": "plotted",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5486,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5799,
+      "word": "coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "bearings",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6738,
+      "word": "converging",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7364,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7865,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8116,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8367,
+      "word": "Alcatraz's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8993,
+      "word": "buried",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9369,
+      "word": "brick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9682,
+      "word": "Citadel.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10160,
+      "mouthShape": "REST"
+    }
+  ]
+}

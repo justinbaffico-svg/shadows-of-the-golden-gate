@@ -1,0 +1,188 @@
+{
+  "lineId": "phone_nate_066",
+  "speakerId": "partner",
+  "ttsContentHash": "7f7426e7f074c13b228a3f512b9d64690f541d4eff18364d1fb10c72e46d4ec4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "dca8a67fe5fc67593b247456a15a998563c0c711f0ceba10a42739b99ca29432",
+    "listCostUsd": 0.0021595,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:12:58.487Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Picture",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 473,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 598,
+      "word": "towering",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1099,
+      "word": "eight-story",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1725,
+      "word": "French",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2101,
+      "word": "Château",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2477,
+      "word": "castle",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2853,
+      "word": "perched",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3291,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3604,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3729,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3917,
+      "word": "cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4230,
+      "word": "edge",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4481,
+      "word": "above",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4794,
+      "word": "Seal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5045,
+      "word": "Rocks—spires,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5734,
+      "word": "stained",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6172,
+      "word": "glass,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6485,
+      "word": "penny-arcade",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7174,
+      "word": "promenades,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7800,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7925,
+      "word": "eighth-story",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8614,
+      "word": "Camera",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8990,
+      "word": "Obscura",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9428,
+      "word": "turret,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9804,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9992,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10180,
+      "word": "own",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10368,
+      "word": "cliffside",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10932,
+      "word": "Edison",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11308,
+      "word": "DC",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11433,
+      "word": "dynamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11809,
+      "word": "plant!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12162,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "lineId": "act5_fail_citadel_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "3d9c5f6e1f21ba2defcf987dcef8b1b2bf194731808e9e0b80bf22eabb0fe22c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "213160e74989aa61ba433c657a78e6f37aec00efdbc71509eb46ef3110bcc681",
+    "listCostUsd": 0.001197,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:03:55.303Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Wait—that",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 482,
+      "word": "octagonal",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 985,
+      "word": "slug",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1208,
+      "word": "sank",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1431,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1543,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1711,
+      "word": "wrong",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1990,
+      "word": "balance",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2381,
+      "word": "notch!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2660,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2772,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2995,
+      "word": "slotted",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3386,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3554,
+      "word": "lead-cored",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4057,
+      "word": "counterfeit",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4671,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4894,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5285,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5899,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6122,
+      "word": "counterweight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6848,
+      "word": "rack!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7111,
+      "mouthShape": "REST"
+    }
+  ]
+}

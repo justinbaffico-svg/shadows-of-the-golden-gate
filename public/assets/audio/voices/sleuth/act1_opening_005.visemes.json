@@ -1,0 +1,218 @@
+{
+  "lineId": "act1_opening_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "38bf4bc8b8bf86c00b89d280209baaab03aaccef9d051f6cc65baffcb307acb5",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f4532368b0c4563ca8b5d008c73fbe1461dfbe2fbb80856101f9119f050ffdbc",
+    "listCostUsd": 0.003743,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T17:56:49.293Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Even",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 281,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 465,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 588,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 772,
+      "word": "curb,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1018,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1202,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1754,
+      "word": "feels",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2061,
+      "word": "caught",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2429,
+      "word": "between",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2859,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3043,
+      "word": "centuries—gaslit",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3964,
+      "word": "1886",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4210,
+      "word": "Queen",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4517,
+      "word": "Anne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4763,
+      "word": "Painted",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5193,
+      "word": "Ladies",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5561,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5684,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5868,
+      "word": "side,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6114,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6298,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "silent",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6789,
+      "word": "white",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7096,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7587,
+      "word": "Autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8201,
+      "word": "cruiser",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8631,
+      "word": "gliding",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9061,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9491,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9675,
+      "word": "fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9859,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10105,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10289,
+      "word": "roof",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10535,
+      "word": "LiDAR",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10842,
+      "word": "spinning",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11333,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11456,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11640,
+      "word": "other.",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11987,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "lineId": "act1_julian_033",
+  "speakerId": "suspect_victorian",
+  "ttsContentHash": "3c86590be9416cebfc9443d60ebd47a9733f70311191268c0848c03e1a5fa6eb",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "38e1f196767182b5f51489d0c8f96ea15655b759fb8ae28ac7b6dd446c7a9093",
+    "listCostUsd": 0.005896,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T06:42:17.442Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Surplus",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 448,
+      "word": "attic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 743,
+      "word": "offcuts!",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1156,
+      "word": "Only",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1392,
+      "word": "spare",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1687,
+      "word": "egg-and-dart",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2277,
+      "word": "moldings",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2749,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2926,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3044,
+      "word": "unmounted",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3575,
+      "word": "newel",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3870,
+      "word": "cap",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4047,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4283,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4460,
+      "word": "rafters—on",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4991,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5109,
+      "word": "thirty-day",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5640,
+      "word": "buyback",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6053,
+      "word": "ticket",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6407,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6525,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6643,
+      "word": "could",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6938,
+      "word": "redeem",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7292,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7587,
+      "word": "last",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7823,
+      "word": "inch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8059,
+      "word": "once",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8295,
+      "word": "Eleanor's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8826,
+      "word": "draw",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9062,
+      "word": "check",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9357,
+      "word": "cleared!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9770,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9888,
+      "word": "unclipped",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10419,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10596,
+      "word": "cellar",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10950,
+      "word": "magnet",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11304,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11422,
+      "word": "nine-thirty,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12012,
+      "word": "ran",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12189,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12366,
+      "word": "bundle",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12720,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12838,
+      "word": "Columbus",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13310,
+      "word": "Avenue",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13664,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13782,
+      "word": "nine-forty-five,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 14550,
+      "word": "and...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14727,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14845,
+      "word": "forgot",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 15199,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15317,
+      "word": "snap",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15553,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15730,
+      "word": "reed",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 15966,
+      "word": "contact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 16379,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 16615,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 16969,
+      "word": "putting",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 17382,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 17500,
+      "word": "headphones",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 18090,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 18208,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 18326,
+      "word": "ten.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 18543,
+      "mouthShape": "REST"
+    }
+  ]
+}

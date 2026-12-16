@@ -1,0 +1,88 @@
+{
+  "lineId": "bark_act4_palace_018",
+  "speakerId": "sleuth",
+  "ttsContentHash": "f0ef958d444888f00e13c37e50d4dd9614d7e98d722fcb517f308f3145ff01f9",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a1194688b1bf620bff90b4af0656ff9c2d5485e38779d05640836729715a8a88",
+    "listCostUsd": 0.00110625,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:06:33.816Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Unlogged",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 531,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "museum",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "crates",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1771,
+      "word": "marked",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "'DEACCESSIONED",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "WATER-DAMAGE'—except",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "everything",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5243,
+      "word": "bone-dry",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5677,
+      "word": "19th-century",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6359,
+      "word": "brass.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6709,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "lineId": "bark_act1_archive_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "f594e57123ebb4e59151620346e987aa579ed6973e2e69922650983c03d370c4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9552a4a5ae479b98d61af7359e703e885ff1cd6dd42262bcf639f096af22b152",
+    "listCostUsd": 0.00095275,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:04:01.102Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Better",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 415,
+      "word": "not",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 605,
+      "word": "mess",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 858,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1111,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1364,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1680,
+      "word": "someone's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2249,
+      "word": "watching.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2755,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2882,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3198,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3704,
+      "word": "guards",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4084,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4337,
+      "word": "mahogany",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4843,
+      "word": "pedestal",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5349,
+      "word": "drawer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5729,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5982,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6109,
+      "word": "hawk",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6362,
+      "word": "whenever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6868,
+      "word": "she's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7184,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7311,
+      "word": "duty.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7604,
+      "mouthShape": "REST"
+    }
+  ]
+}

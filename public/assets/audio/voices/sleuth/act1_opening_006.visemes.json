@@ -1,0 +1,153 @@
+{
+  "lineId": "act1_opening_006",
+  "speakerId": "sleuth",
+  "ttsContentHash": "0e8096488a1126817eb75855d4911837ebfea5b6a5292190dffa53c3eea22787",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d0ce501ffb3ec8a96851c05caad225c078bbcf64579e8124a3ee2f3b13d0f0b9",
+    "listCostUsd": 0.003182,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T06:44:04.647Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 407,
+      "word": "#714",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 593,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1151,
+      "word": "House.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "Old-growth",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "redwood",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "wainscoting,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "cold",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "gasoliers,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "beveled",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4871,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5181,
+      "word": "glittering",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5987,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "Eastlake",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6917,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7289,
+      "word": "rug.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7475,
+      "word": "Let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7785,
+      "word": "see",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7971,
+      "word": "where",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8281,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8529,
+      "word": "trail",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8839,
+      "word": "starts.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9251,
+      "mouthShape": "REST"
+    }
+  ]
+}

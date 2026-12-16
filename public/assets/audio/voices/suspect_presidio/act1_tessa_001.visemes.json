@@ -1,0 +1,238 @@
+{
+  "lineId": "act1_tessa_001",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "83d892248830bc3d3c6ffe2256c47f4c437eecf8508f8ebda5c3c234d3e27fd4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c8c8b7399aab75b66da8ca6be552af7c85e7e6918a470909147e1891c92d3f49",
+    "listCostUsd": 0.003738,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T17:56:49.297Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "White",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 330,
+      "word": "cotton",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 684,
+      "word": "gloves",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1038,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1392,
+      "word": "touching",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1864,
+      "word": "any",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2041,
+      "word": "folio",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2336,
+      "word": "older",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2631,
+      "word": "than",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2867,
+      "word": "1906,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3103,
+      "word": "sign",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3339,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3516,
+      "word": "federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3929,
+      "word": "register",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4401,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4519,
+      "word": "black",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4814,
+      "word": "ink,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4991,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5168,
+      "word": "keep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5404,
+      "word": "wet",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5581,
+      "word": "umbrellas",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6112,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6289,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6466,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6702,
+      "word": "harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7056,
+      "word": "relief",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7410,
+      "word": "table.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7705,
+      "word": "Can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7882,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8000,
+      "word": "help",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8236,
+      "word": "you,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8413,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8531,
+      "word": "did",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8708,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8826,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9298,
+      "word": "Autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9888,
+      "word": "drop",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10124,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10301,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10419,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10596,
+      "word": "wrong",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10891,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11363,
+      "word": "barracks?",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11875,
+      "mouthShape": "REST"
+    }
+  ]
+}

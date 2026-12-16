@@ -1,0 +1,333 @@
+{
+  "lineId": "phone_dad_009",
+  "speakerId": "dad",
+  "ttsContentHash": "86cbaae8966ddff4b21e36f9f6e72e9d28144621c473d95f77a93cc6aad8c055",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "08181b4b27b05178fa747943283a3f91e9bacddefb970b6f4866edec2f275b2a",
+    "listCostUsd": 0.00340275,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:12:28.906Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Set",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 219,
+      "word": "aside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 526,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 710,
+      "word": "single",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1078,
+      "word": "decoy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1385,
+      "word": "slug",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1631,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1877,
+      "word": "pushes",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2245,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2429,
+      "word": "cylinder",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2920,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3043,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3166,
+      "word": "7.5",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3289,
+      "word": "milliliters,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3964,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4148,
+      "word": "slot",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4394,
+      "word": "only",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4640,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4824,
+      "word": "seven",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5131,
+      "word": "genuine",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5561,
+      "word": "4.8-milliliter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6298,
+      "word": "1854",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6544,
+      "word": "slugs",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6851,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7097,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7281,
+      "word": "counterweight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8079,
+      "word": "cradle",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8447,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8570,
+      "word": "lock",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8816,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9000,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9184,
+      "word": "flood",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9491,
+      "word": "cistern.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9921,
+      "word": "Then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10167,
+      "word": "mount",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10474,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10658,
+      "word": "Bastion,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11088,
+      "word": "Sea-Cliff,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11579,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11763,
+      "word": "Sentinel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12254,
+      "word": "rings—remember",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 13052,
+      "word": "turning",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13482,
+      "word": "Outer",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 13789,
+      "word": "Ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 14035,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14158,
+      "word": "drives",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14526,
+      "word": "Middle",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14894,
+      "word": "Ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 15140,
+      "word": "B",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 15263,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15386,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15509,
+      "word": "two-to-one",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16000,
+      "word": "gear",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16246,
+      "word": "ratio—until",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 16860,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 17044,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 17412,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 17658,
+      "word": "relief",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 18026,
+      "word": "forms",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 18333,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 18517,
+      "word": "unbroken",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 19008,
+      "word": "line!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 19294,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "lineId": "act4_deepfake_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "0df89921c0b43c7dca1d30c7f952d3d3a158e47f7751e28291011d8787a09b02",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "3fcb511c0f7e08582fb58237a792a9a1367c901ae40e85a7b049f6ce152bdc90",
+    "listCostUsd": 0.00135475,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:02:45.207Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 225,
+      "word": "slow",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 478,
+      "word": "strikes",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 921,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1111,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1301,
+      "word": "brisk",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1617,
+      "word": "ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1870,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1997,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2187,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2440,
+      "word": "43",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2567,
+      "word": "bronze",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2947,
+      "word": "fog-bell...",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3390,
+      "word": "There",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3706,
+      "word": "goes",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3959,
+      "word": "Dante",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4275,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4465,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4718,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4908,
+      "word": "outer",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5224,
+      "word": "berth",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5540,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5793,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5920,
+      "word": "flashlight",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6553,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6680,
+      "word": "check",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6996,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7186,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7313,
+      "word": "night",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7629,
+      "word": "barge.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7985,
+      "mouthShape": "REST"
+    }
+  ]
+}

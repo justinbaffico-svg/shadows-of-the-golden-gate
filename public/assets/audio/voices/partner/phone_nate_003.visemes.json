@@ -1,0 +1,173 @@
+{
+  "lineId": "phone_nate_003",
+  "speakerId": "partner",
+  "ttsContentHash": "60df47bc80b05b6b07b41a59253b967a6341a27addb2246509ed36b779468a8b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b5de09d17a20d159fee186b0df454f4c30c18c43476d31c98a7559264d713398",
+    "listCostUsd": 0.0018035,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:12:39.142Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Rotate",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 403,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 587,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 894,
+      "word": "cipher",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1262,
+      "word": "disc",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1508,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1815,
+      "word": "Outer",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2122,
+      "word": "'A'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2306,
+      "word": "lines",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2613,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2736,
+      "word": "directly",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3227,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3473,
+      "word": "Inner",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3780,
+      "word": "'G',",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3964,
+      "word": "then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4210,
+      "word": "translate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4762,
+      "word": "each",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5008,
+      "word": "enciphered",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5622,
+      "word": "group—it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6052,
+      "word": "spells",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6420,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6604,
+      "word": "BASTION-SOUTH-TIER,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7586,
+      "word": "pointing",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8077,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8568,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8691,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8937,
+      "word": "Point's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9367,
+      "word": "upper",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9674,
+      "word": "cannon",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10042,
+      "word": "tier!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10328,
+      "mouthShape": "REST"
+    }
+  ]
+}

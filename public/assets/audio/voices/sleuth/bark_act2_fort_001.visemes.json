@@ -1,0 +1,153 @@
+{
+  "lineId": "bark_act2_fort_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "40a7dfc83f6ec1399a3b3eeddb64260307639abfe23038dedeed197561fefe00",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "663c1cb598538b1528d205ef473cd878a736eb8339a57a18741fd8355c124328",
+    "listCostUsd": 0.00145925,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:06:13.145Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Iron-studded",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 731,
+      "word": "white",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1047,
+      "word": "oak",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1237,
+      "word": "sally",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1553,
+      "word": "port",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1806,
+      "word": "doors",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2122,
+      "word": "built",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2438,
+      "word": "between",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2881,
+      "word": "1853",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3134,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3324,
+      "word": "1861",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3577,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3704,
+      "word": "guard",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4020,
+      "word": "Gold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4273,
+      "word": "Rush",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4526,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4716,
+      "word": "Francisco—the",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5475,
+      "word": "only",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5728,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6044,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6234,
+      "word": "masonry",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6677,
+      "word": "fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6930,
+      "word": "west",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7183,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7310,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7500,
+      "word": "Mississippi.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8236,
+      "mouthShape": "REST"
+    }
+  ]
+}

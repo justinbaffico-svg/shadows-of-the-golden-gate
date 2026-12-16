@@ -1,0 +1,603 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "targetSampleRateHz": {
+      "type": "number",
+      "const": 48000
+    },
+    "voiceDuckingAttenuationDb": {
+      "type": "number",
+      "const": -5
+    },
+    "buses": {
+      "minItems": 4,
+      "maxItems": 4,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "busId": {
+            "type": "string",
+            "enum": [
+              "voice",
+              "ambient_3d",
+              "foley_sfx",
+              "music"
+            ]
+          },
+          "defaultGainDb": {
+            "type": "number",
+            "minimum": -36,
+            "maximum": 6
+          },
+          "duckedByVoiceDb": {
+            "type": "number",
+            "minimum": -24,
+            "maximum": 0
+          },
+          "spatialPannerEnabled": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "busId",
+          "defaultGainDb",
+          "duckedByVoiceDb",
+          "spatialPannerEnabled"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "foghorns": {
+      "minItems": 5,
+      "maxItems": 5,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "cueId": {
+            "type": "string",
+            "enum": [
+              "foghorn_gg_south_tower",
+              "foghorn_gg_mid_span",
+              "foghorn_lime_point",
+              "foghorn_alcatraz_north",
+              "foghorn_pier43_harbor_bell"
+            ]
+          },
+          "bus": {
+            "type": "string",
+            "const": "ambient_3d"
+          },
+          "stationName": {
+            "type": "string",
+            "minLength": 1
+          },
+          "musicalPitch": {
+            "type": "string",
+            "pattern": "^[A-G](#|b)?[0-6]$"
+          },
+          "fundamentalHz": {
+            "type": "number",
+            "minimum": 30,
+            "maximum": 1000
+          },
+          "harmonicHzList": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            }
+          },
+          "blastPattern": {
+            "minItems": 2,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "type": "string",
+                  "enum": [
+                    "on",
+                    "off"
+                  ]
+                },
+                "durationSec": {
+                  "type": "number",
+                  "exclusiveMinimum": 0,
+                  "maximum": 60
+                }
+              },
+              "required": [
+                "state",
+                "durationSec"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "cyclePeriodSec": {
+            "type": "number",
+            "minimum": 4,
+            "maximum": 60
+          },
+          "originZoneId": {
+            "type": "string",
+            "enum": [
+              "zone_1a_parlor",
+              "zone_1b_turret_library",
+              "zone_1c_guest_bedroom",
+              "zone_1d_cellar_workshop",
+              "zone_1e_hidden_staircase",
+              "zone_2a_military_archive",
+              "zone_2b_battery_overlook",
+              "zone_2c_plotting_bunker",
+              "zone_3a_cable_turnaround",
+              "zone_3b_pier43_boardwalk",
+              "zone_3c_penny_arcade",
+              "zone_3d_chandlery_office",
+              "zone_3e_cable_sheave_vault",
+              "zone_4a_fort_courtyard",
+              "zone_4b_powder_magazine",
+              "zone_4c_barbette_roof",
+              "zone_4d_counterscarp_gallery",
+              "zone_5a1_lands_end_terrace",
+              "zone_5a2_sutro_baths_ruins",
+              "zone_5a3_basalt_sea_cave",
+              "zone_5b1_1907_ocean_parlor",
+              "zone_5b2_1907_camera_obscura",
+              "zone_5b3_1907_edison_dynamo",
+              "zone_6a_lagoon_pavilion",
+              "zone_6b_whispering_rotunda",
+              "zone_6c_sub_plinth_chamber",
+              "zone_7a_alcatraz_powerhouse",
+              "zone_7b_cellhouse_broadway",
+              "zone_7c_brick_citadel_vault"
+            ]
+          },
+          "audibleInZoneIds": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "zone_1a_parlor",
+                "zone_1b_turret_library",
+                "zone_1c_guest_bedroom",
+                "zone_1d_cellar_workshop",
+                "zone_1e_hidden_staircase",
+                "zone_2a_military_archive",
+                "zone_2b_battery_overlook",
+                "zone_2c_plotting_bunker",
+                "zone_3a_cable_turnaround",
+                "zone_3b_pier43_boardwalk",
+                "zone_3c_penny_arcade",
+                "zone_3d_chandlery_office",
+                "zone_3e_cable_sheave_vault",
+                "zone_4a_fort_courtyard",
+                "zone_4b_powder_magazine",
+                "zone_4c_barbette_roof",
+                "zone_4d_counterscarp_gallery",
+                "zone_5a1_lands_end_terrace",
+                "zone_5a2_sutro_baths_ruins",
+                "zone_5a3_basalt_sea_cave",
+                "zone_5b1_1907_ocean_parlor",
+                "zone_5b2_1907_camera_obscura",
+                "zone_5b3_1907_edison_dynamo",
+                "zone_6a_lagoon_pavilion",
+                "zone_6b_whispering_rotunda",
+                "zone_6c_sub_plinth_chamber",
+                "zone_7a_alcatraz_powerhouse",
+                "zone_7b_cellhouse_broadway",
+                "zone_7c_brick_citadel_vault"
+              ]
+            }
+          },
+          "spectrogramSignatureNote": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "cueId",
+          "bus",
+          "stationName",
+          "musicalPitch",
+          "fundamentalHz",
+          "harmonicHzList",
+          "blastPattern",
+          "cyclePeriodSec",
+          "originZoneId",
+          "audibleInZoneIds",
+          "spectrogramSignatureNote"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "ambientLoops": {
+      "minItems": 16,
+      "maxItems": 16,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "cueId": {
+            "type": "string",
+            "enum": [
+              "amb_victorian_parlor_clock_rain",
+              "amb_victorian_turret_fog_wind",
+              "amb_victorian_cellar_hum",
+              "amb_presidio_archive_quiet",
+              "amb_presidio_eucalyptus_wind_surf",
+              "amb_wharf_boardwalk_sealions_chowder",
+              "amb_cable_turnaround_rope_hum",
+              "amb_penny_arcade_calliope_murmur",
+              "amb_underground_sheave_machinery",
+              "amb_fort_point_bridge_girders_surf",
+              "amb_sutro_ruins_pacific_swells",
+              "amb_sea_cave_echoing_tide",
+              "amb_1907_cliff_house_thunder_gaslight",
+              "amb_1907_edison_dynamo_whine",
+              "amb_palace_lagoon_night_breeze",
+              "amb_alcatraz_midnight_fog_cistern"
+            ]
+          },
+          "bus": {
+            "type": "string",
+            "const": "ambient_3d"
+          },
+          "era": {
+            "type": "string",
+            "enum": [
+              "1907",
+              "2026"
+            ]
+          },
+          "zoneIds": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "zone_1a_parlor",
+                "zone_1b_turret_library",
+                "zone_1c_guest_bedroom",
+                "zone_1d_cellar_workshop",
+                "zone_1e_hidden_staircase",
+                "zone_2a_military_archive",
+                "zone_2b_battery_overlook",
+                "zone_2c_plotting_bunker",
+                "zone_3a_cable_turnaround",
+                "zone_3b_pier43_boardwalk",
+                "zone_3c_penny_arcade",
+                "zone_3d_chandlery_office",
+                "zone_3e_cable_sheave_vault",
+                "zone_4a_fort_courtyard",
+                "zone_4b_powder_magazine",
+                "zone_4c_barbette_roof",
+                "zone_4d_counterscarp_gallery",
+                "zone_5a1_lands_end_terrace",
+                "zone_5a2_sutro_baths_ruins",
+                "zone_5a3_basalt_sea_cave",
+                "zone_5b1_1907_ocean_parlor",
+                "zone_5b2_1907_camera_obscura",
+                "zone_5b3_1907_edison_dynamo",
+                "zone_6a_lagoon_pavilion",
+                "zone_6b_whispering_rotunda",
+                "zone_6c_sub_plinth_chamber",
+                "zone_7a_alcatraz_powerhouse",
+                "zone_7b_cellhouse_broadway",
+                "zone_7c_brick_citadel_vault"
+              ]
+            }
+          },
+          "loopDurationSec": {
+            "type": "number",
+            "minimum": 8,
+            "maximum": 180
+          },
+          "crossfadeSec": {
+            "type": "number",
+            "minimum": 0.5,
+            "maximum": 10
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "cueId",
+          "bus",
+          "era",
+          "zoneIds",
+          "loopDurationSec",
+          "crossfadeSec",
+          "description"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "musicStems": {
+      "minItems": 8,
+      "maxItems": 8,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "cueId": {
+            "type": "string",
+            "enum": [
+              "music_stem_01_fog_over_alamo",
+              "music_stem_02_presidio_brass_archive",
+              "music_stem_03_wharf_tide_and_bells",
+              "music_stem_04_fort_point_undertow",
+              "music_stem_05_1907_wax_cylinder_waltz",
+              "music_stem_06_cerebral_valley_pulse",
+              "music_stem_07_snooping_in_the_dark",
+              "music_stem_08_citadel_rising_tide"
+            ]
+          },
+          "bus": {
+            "type": "string",
+            "const": "music"
+          },
+          "era": {
+            "type": "string",
+            "enum": [
+              "1907",
+              "2026"
+            ]
+          },
+          "bpm": {
+            "type": "number",
+            "minimum": 48,
+            "maximum": 168
+          },
+          "timeSignature": {
+            "type": "string",
+            "enum": [
+              "4/4",
+              "3/4",
+              "6/8",
+              "5/4"
+            ]
+          },
+          "instrumentation": {
+            "minItems": 2,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "moodTag": {
+            "type": "string",
+            "enum": [
+              "parlor_mystery",
+              "military_archive",
+              "wharf_waterfront",
+              "coastal_suspense",
+              "victorian_1907_throwback",
+              "ai_tech_noir",
+              "stealth_snooping",
+              "citadel_finale"
+            ]
+          },
+          "activeInZones": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "zone_1a_parlor",
+                "zone_1b_turret_library",
+                "zone_1c_guest_bedroom",
+                "zone_1d_cellar_workshop",
+                "zone_1e_hidden_staircase",
+                "zone_2a_military_archive",
+                "zone_2b_battery_overlook",
+                "zone_2c_plotting_bunker",
+                "zone_3a_cable_turnaround",
+                "zone_3b_pier43_boardwalk",
+                "zone_3c_penny_arcade",
+                "zone_3d_chandlery_office",
+                "zone_3e_cable_sheave_vault",
+                "zone_4a_fort_courtyard",
+                "zone_4b_powder_magazine",
+                "zone_4c_barbette_roof",
+                "zone_4d_counterscarp_gallery",
+                "zone_5a1_lands_end_terrace",
+                "zone_5a2_sutro_baths_ruins",
+                "zone_5a3_basalt_sea_cave",
+                "zone_5b1_1907_ocean_parlor",
+                "zone_5b2_1907_camera_obscura",
+                "zone_5b3_1907_edison_dynamo",
+                "zone_6a_lagoon_pavilion",
+                "zone_6b_whispering_rotunda",
+                "zone_6c_sub_plinth_chamber",
+                "zone_7a_alcatraz_powerhouse",
+                "zone_7b_cellhouse_broadway",
+                "zone_7c_brick_citadel_vault"
+              ]
+            }
+          }
+        },
+        "required": [
+          "cueId",
+          "bus",
+          "era",
+          "bpm",
+          "timeSignature",
+          "instrumentation",
+          "moodTag",
+          "activeInZones"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "reverbImpulses": {
+      "minItems": 18,
+      "maxItems": 18,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "reverbId": {
+            "type": "string",
+            "enum": [
+              "victorian_wood_parlor",
+              "victorian_turret_glass",
+              "victorian_brick_cellar",
+              "narrow_wainscot_passage",
+              "presidio_archive_hall",
+              "coastal_open_air_fog",
+              "concrete_bunker_echo",
+              "wharf_pier_boardwalk",
+              "penny_arcade_wooden_hall",
+              "underground_cable_vault",
+              "fort_point_brick_casemate",
+              "basalt_sea_cave_surf",
+              "cliff_house_1907_parlor",
+              "turret_camera_obscura_1907",
+              "rotunda_whispering_dome",
+              "alcatraz_steel_cellhouse",
+              "citadel_flooded_masonry",
+              "phone_speaker_filter"
+            ]
+          },
+          "rt60DecaySec": {
+            "type": "number",
+            "minimum": 0.08,
+            "maximum": 6.5
+          },
+          "preDelayMs": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 120
+          },
+          "highFreqDampingHz": {
+            "type": "number",
+            "minimum": 800,
+            "maximum": 18000
+          },
+          "defaultWetMix": {
+            "type": "number",
+            "minimum": 0.02,
+            "maximum": 0.75
+          },
+          "acousticCharacter": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "reverbId",
+          "rt60DecaySec",
+          "preDelayMs",
+          "highFreqDampingHz",
+          "defaultWetMix",
+          "acousticCharacter"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "foleySfx": {
+      "minItems": 35,
+      "maxItems": 35,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "cueId": {
+            "type": "string",
+            "enum": [
+              "sfx_floorboard_creak_02",
+              "sfx_locked_latch_rattle",
+              "sfx_brass_key_unlock",
+              "sfx_knife_switch_clunk",
+              "sfx_glass_fuse_blow",
+              "sfx_electric_arc_buzz",
+              "sfx_dumbwaiter_pulley_glide",
+              "sfx_pocket_door_rumble",
+              "sfx_telegraph_paper_rustle",
+              "sfx_wigwag_disc_click",
+              "sfx_cable_car_bell_single",
+              "sfx_cable_car_bell_double",
+              "sfx_sourdough_timer_ding",
+              "sfx_coin_slot_clink",
+              "sfx_oracle_servo_whir",
+              "sfx_cannon_traverse_crank",
+              "sfx_munition_grate_slam",
+              "sfx_sluice_wheel_groan",
+              "sfx_stereoscope_thunder_transition",
+              "sfx_camera_obscura_lens_slide",
+              "sfx_safe_tumbler_click",
+              "sfx_exposition_chime_harmonic",
+              "sfx_drone_strobe_ambush",
+              "sfx_radar_crt_ping",
+              "sfx_synchroscope_breaker_lock",
+              "sfx_gold_slug_water_plunge",
+              "sfx_triad_vault_interlock",
+              "sfx_phone_ring_vintage",
+              "sfx_notebook_pencil_jot",
+              "sfx_wayfarer_ev_glide",
+              "sfx_coastal_trail_footsteps",
+              "sfx_puzzle_push_in_whoosh",
+              "sfx_puzzle_panel_settle",
+              "sfx_puzzle_panel_release",
+              "sfx_puzzle_camera_return_whoosh"
+            ]
+          },
+          "bus": {
+            "type": "string",
+            "const": "foley_sfx"
+          },
+          "durationMs": {
+            "type": "integer",
+            "minimum": 40,
+            "maximum": 10000
+          },
+          "isPositional3d": {
+            "type": "boolean"
+          },
+          "dualSenseHapticSync": {
+            "type": "boolean"
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "cueId",
+          "bus",
+          "durationMs",
+          "isPositional3d",
+          "dualSenseHapticSync",
+          "description"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "targetSampleRateHz",
+    "voiceDuckingAttenuationDb",
+    "buses",
+    "foghorns",
+    "ambientLoops",
+    "musicStems",
+    "reverbImpulses",
+    "foleySfx"
+  ],
+  "additionalProperties": false,
+  "$id": "https://shadows-golden-gate.local/schemas/sound-cue-manifest.schema.json",
+  "title": "SoundCueManifest"
+}

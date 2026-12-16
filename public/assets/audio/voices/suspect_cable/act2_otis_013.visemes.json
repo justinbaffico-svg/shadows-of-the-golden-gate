@@ -1,0 +1,248 @@
+{
+  "lineId": "act2_otis_013",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "fcfaf22e12abe94c24a51b4838b8cc5db176c7ac83a3c58c17a87e9b5618c6a6",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c5011548b0a6a99b2a07c4d2fd1ccd7d2235375f2533bd5c61cb0c4e73be3c24",
+    "listCostUsd": 0.0023805,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T06:59:12.930Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Alright,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 456,
+      "word": "deal's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 817,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 937,
+      "word": "deal.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1178,
+      "word": "Before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1539,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1720,
+      "word": "touch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2021,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2141,
+      "word": "600-volt",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2562,
+      "word": "vault",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2863,
+      "word": "hatch,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3164,
+      "word": "prove",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3465,
+      "word": "you've",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3826,
+      "word": "got",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4007,
+      "word": "true",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4248,
+      "word": "Gripman",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4669,
+      "word": "wrist",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4970,
+      "word": "rhythm",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5331,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5451,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5571,
+      "word": "trainer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5992,
+      "word": "bell—short",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6534,
+      "word": "tap",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6715,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6896,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7016,
+      "word": "crisp",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7317,
+      "word": "single",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7678,
+      "word": "ding,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7919,
+      "word": "hold-and-release",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8762,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8943,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9124,
+      "word": "double",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9485,
+      "word": "clang,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9786,
+      "word": "ending",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10147,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10267,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10448,
+      "word": "classic",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10869,
+      "word": "Union",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11170,
+      "word": "Square",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11531,
+      "word": "'Shave",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11892,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12073,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12193,
+      "word": "Haircut'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12675,
+      "word": "harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13036,
+      "word": "salute!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13437,
+      "mouthShape": "REST"
+    }
+  ]
+}

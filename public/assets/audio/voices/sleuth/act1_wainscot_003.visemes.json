@@ -1,0 +1,93 @@
+{
+  "lineId": "act1_wainscot_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "5099af9d6fa74ead572b56232b0005e2007a33359bc6ee712ad60c02ec399bf9",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a847084c1f9413cde860efc488b3c178637814af7ba9b712174dd2a47462998e",
+    "listCostUsd": 0.0007345,
+    "truePeakDbtp": -2.8,
+    "synthesizedAtIso": "2026-11-16T06:57:58.219Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 216,
+      "word": "dumbwaiter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 818,
+      "word": "counterweight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1601,
+      "word": "tripped",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2022,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2203,
+      "word": "hidden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2564,
+      "word": "pocket",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2925,
+      "word": "latch!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3226,
+      "word": "Quick—slip",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3768,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4129,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4490,
+      "word": "Julian",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4851,
+      "word": "turns",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5152,
+      "word": "around.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5553,
+      "mouthShape": "REST"
+    }
+  ]
+}

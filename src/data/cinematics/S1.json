@@ -1,0 +1,36 @@
+{
+  "id": "S1",
+  "treeId": "tree_act5_fail_substation_600v_arc",
+  "startNodeId": "fail_substation_arc",
+  "nodeIds": [
+    "fail_substation_arc"
+  ],
+  "shots": [
+    {
+      "id": "hazard",
+      "kind": "ENGINE",
+      "syncLineIds": [
+        "act5_fail_substation_001",
+        "act5_fail_substation_002"
+      ],
+      "durationMs": "line",
+      "zoneId": "zone_3e_cable_sheave_vault",
+      "cameraNode": "node_3e_600v_busbar_rack",
+      "move": "hold",
+      "letterbox": false,
+      "audioCue": "sfx_electric_arc_buzz",
+      "effects": [
+        "shakeSmall"
+      ],
+      "fadeIn": {
+        "color": "flash",
+        "ms": 200
+      },
+      "nodeId": "fail_substation_arc"
+    }
+  ],
+  "handoff": {
+    "mode": "secondChance"
+  },
+  "maxDurationMs": 6000
+}

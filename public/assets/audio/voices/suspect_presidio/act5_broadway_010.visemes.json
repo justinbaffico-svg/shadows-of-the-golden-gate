@@ -1,0 +1,128 @@
+{
+  "lineId": "act5_broadway_010",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "55cdee51c4115022647afe9c67c879fa0804f15a96a65a82c920083bdf269cab",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "87d4d8f6fbbb99db487a18c97a60da15564062a0b0c5521f032465989a67bf1a",
+    "listCostUsd": 0.001295,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:03:36.793Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "You",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 223,
+      "word": "synchronized",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 975,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1163,
+      "word": "1939",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1414,
+      "word": "powerhouse?!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2040,
+      "word": "Honestly,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2541,
+      "word": "Nancy...",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2854,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3042,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3230,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3418,
+      "word": "most",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3669,
+      "word": "maddeningly",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4358,
+      "word": "persistent",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4984,
+      "word": "amateur",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5422,
+      "word": "who",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5610,
+      "word": "ever",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5861,
+      "word": "set",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6049,
+      "word": "foot",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6300,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6425,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6550,
+      "word": "archive.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7028,
+      "mouthShape": "REST"
+    }
+  ]
+}

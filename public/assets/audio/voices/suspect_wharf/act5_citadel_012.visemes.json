@@ -1,0 +1,228 @@
+{
+  "lineId": "act5_citadel_012",
+  "speakerId": "suspect_wharf",
+  "ttsContentHash": "d5ee39b54c8fd91a165f45aa095099c41391cd093e143867704f98a5c2939be0",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "4321dde4438f3b5038b3af1bd59fa0bf3b5e974c4a272225b3aeddcdbdf75ba2",
+    "listCostUsd": 0.00179125,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:03:43.753Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Coast",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 333,
+      "word": "Guard",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 631,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 810,
+      "word": "National",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1287,
+      "word": "Park",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1525,
+      "word": "Service",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1942,
+      "word": "rangers",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2359,
+      "word": "coming",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2717,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2955,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3134,
+      "word": "Broadway",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3611,
+      "word": "ladder",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3969,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4267,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4625,
+      "word": "me,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4744,
+      "word": "Nancy!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5042,
+      "word": "Keep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5280,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5518,
+      "word": "soggy",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5816,
+      "word": "hands",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6114,
+      "word": "where",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6412,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6591,
+      "word": "marshals",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7068,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7247,
+      "word": "see",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7426,
+      "word": "'em,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7605,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7724,
+      "word": "Sterling—Mira's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8559,
+      "word": "already",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8976,
+      "word": "upstairs",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9453,
+      "word": "singing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9870,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10108,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10227,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10465,
+      "word": "39",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10584,
+      "word": "sea",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10763,
+      "word": "lion",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11001,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 11180,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11299,
+      "word": "plea",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11537,
+      "word": "deal!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11815,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "lineId": "phone_dad_024",
+  "speakerId": "dad",
+  "ttsContentHash": "17ce97f752706c0ae8cdd27b5c9c169f69a396e5a646d63b513bbc0f638575bb",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f281b7c46e0e491420f3286f17f5cfd36d6ad5d9c2eb845a1e2e7718718ce672",
+    "listCostUsd": 0.00179,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:12:33.933Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hang",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 293,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 551,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 809,
+      "word": "contract,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1326,
+      "word": "sweetheart.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1972,
+      "word": "If",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2101,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2295,
+      "word": "find",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2553,
+      "word": "physical",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3070,
+      "word": "hardware",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3587,
+      "word": "linking",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4039,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4427,
+      "word": "AI",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4556,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4685,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4879,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5396,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5525,
+      "word": "last",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5783,
+      "word": "night's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "break-in,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6687,
+      "word": "I'll",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6945,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7203,
+      "word": "probable",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7720,
+      "word": "cause",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8043,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8172,
+      "word": "wake",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8430,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8559,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8688,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8882,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9463,
+      "word": "Superior",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9980,
+      "word": "Court",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10303,
+      "word": "judge",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10626,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10820,
+      "word": "emergency",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11401,
+      "word": "telemetry",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11982,
+      "word": "subpoenas.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12603,
+      "mouthShape": "REST"
+    }
+  ]
+}

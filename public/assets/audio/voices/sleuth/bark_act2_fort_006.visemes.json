@@ -1,0 +1,138 @@
+{
+  "lineId": "bark_act2_fort_006",
+  "speakerId": "sleuth",
+  "ttsContentHash": "5aec8a21f1fb79c0c68cd8165499f392ea6a09a26e77e1a23ad2d02a63d952c8",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "bc236ecf41703653e7b004bb531a3d5e2c77682b1968fe2316b56bb8328ac23b",
+    "listCostUsd": 0.00114475,
+    "truePeakDbtp": -3.4,
+    "synthesizedAtIso": "2026-11-16T07:06:14.055Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "It's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 276,
+      "word": "locked.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 637,
+      "word": "Wrought-iron",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1299,
+      "word": "bar",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1480,
+      "word": "wedged",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1841,
+      "word": "tight",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2142,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2262,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2443,
+      "word": "outside—I'll",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3346,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3466,
+      "word": "angle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3767,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3887,
+      "word": "ramrod-and-pulley",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4790,
+      "word": "rig",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4971,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5392,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5573,
+      "word": "upper",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5874,
+      "word": "ventilation",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6536,
+      "word": "embrasure",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7078,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7198,
+      "word": "lift",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7439,
+      "word": "it.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7599,
+      "mouthShape": "REST"
+    }
+  ]
+}

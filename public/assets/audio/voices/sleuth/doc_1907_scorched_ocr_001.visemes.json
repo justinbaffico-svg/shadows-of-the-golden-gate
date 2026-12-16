@@ -1,0 +1,198 @@
+{
+  "lineId": "doc_1907_scorched_ocr_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "0dcbdd301513eead1abf2414f21f3b4722e8751b3f6af0f6c52ff2bad1649ebd",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e79af74cf1b7983934d97553a9219dea8e0240528595bf7953a0515615455314",
+    "listCostUsd": 0.00182575,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T07:06:45.578Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 276,
+      "word": "everything—Pythia",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1239,
+      "word": "AI's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1480,
+      "word": "infrared",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1962,
+      "word": "scan",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2203,
+      "word": "recovered",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2745,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2865,
+      "word": "burned",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3226,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3467,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3768,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4069,
+      "word": "fire",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4310,
+      "word": "fragment",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4792,
+      "word": "proving",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5213,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5394,
+      "word": "Vance",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5695,
+      "word": "sealed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6056,
+      "word": "something",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6598,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6959,
+      "word": "'The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7200,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7561,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7802,
+      "word": "Oracle'",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8223,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8524,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8885,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9066,
+      "word": "fire,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9307,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9488,
+      "word": "someone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9909,
+      "word": "suppressed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10511,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10692,
+      "word": "page",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10933,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 11174,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11355,
+      "word": "catalog!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11816,
+      "mouthShape": "REST"
+    }
+  ]
+}

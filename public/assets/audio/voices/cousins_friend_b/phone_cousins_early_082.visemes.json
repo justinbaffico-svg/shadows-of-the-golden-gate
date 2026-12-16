@@ -1,0 +1,133 @@
+{
+  "lineId": "phone_cousins_early_082",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "6b9c02af6af7838d6e77bbd1c6685100fbf561ba1ebc8fc1287201759a1097d4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d18a6fa1e44e43c3c35acab4eb71d54105f0c3f9a98ee1cc7b8a1e89e39c924f",
+    "listCostUsd": 0.000871,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:09:25.035Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "We've",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 342,
+      "word": "got",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 526,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 710,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 894,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1446,
+      "word": "charts",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1814,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1998,
+      "word": "frequency",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2550,
+      "word": "tabs",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2796,
+      "word": "open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3042,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3165,
+      "word": "speaker—what",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3840,
+      "word": "did",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4024,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4208,
+      "word": "uncover",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4638,
+      "word": "between",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5068,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5252,
+      "word": "Wharf",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5559,
+      "word": "turnaround",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6357,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6603,
+      "word": "Point?",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6950,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "lineId": "act1_julian_029",
+  "speakerId": "suspect_victorian",
+  "ttsContentHash": "8d8594cbe66c8b51a5529e66a23c8c83b7241457d8c1a08930fae02b3399bff9",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a86199fa66d900ab61887e4e1e857025a325554cfc0e3ad7fd2cf6d1341d2fbd",
+    "listCostUsd": 0.005193,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:43:07.805Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Wait—already?!",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 704,
+      "word": "You",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 886,
+      "word": "actually",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1372,
+      "word": "balanced",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1858,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2040,
+      "word": "emerald",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2465,
+      "word": "miters",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2830,
+      "word": "around",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3195,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3377,
+      "word": "central",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3802,
+      "word": "amber",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4106,
+      "word": "sunburst",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4592,
+      "word": "without",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5017,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5139,
+      "word": "single",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5504,
+      "word": "ruby",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5747,
+      "word": "border",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6112,
+      "word": "collision?",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6659,
+      "word": "Color",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6963,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7085,
+      "word": "impressed,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7632,
+      "word": "Nancy.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7936,
+      "word": "Go",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8058,
+      "word": "ahead",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8362,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8544,
+      "word": "examine",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8969,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9151,
+      "word": "porcelain",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9698,
+      "word": "knife-switch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10367,
+      "word": "box—just",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10792,
+      "word": "read",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11035,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11217,
+      "word": "cloth",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11521,
+      "word": "110-volt",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11946,
+      "word": "wattage",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12371,
+      "word": "tags",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12614,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12979,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13161,
+      "word": "throw",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13465,
+      "word": "anything,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13951,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 14073,
+      "word": "you'll",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14438,
+      "word": "pop",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14620,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14924,
+      "word": "spare",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15228,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15532,
+      "word": "fuse",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 15775,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15897,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16079,
+      "word": "tray.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16362,
+      "mouthShape": "REST"
+    }
+  ]
+}

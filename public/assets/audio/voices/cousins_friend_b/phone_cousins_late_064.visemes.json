@@ -1,0 +1,193 @@
+{
+  "lineId": "phone_cousins_late_064",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "514f655340b28b50ad4ec6417980e72a99317b537ce7a004eab3e24ad70d5084",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5ce793bb3000a6ba2a37274362369cdc8a130453177d558694f36fe45b788d05",
+    "listCostUsd": 0.0037435,
+    "truePeakDbtp": -3.4,
+    "synthesizedAtIso": "2026-12-14T17:08:14.707Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Check",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 345,
+      "word": "Bernard",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 779,
+      "word": "Maybeck's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "1915",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "lighting",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "notes:",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "Terra",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2701,
+      "word": "Cotta",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "Dawn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "blends",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "Red",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "plus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4065,
+      "word": "Amber,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "Lagoon",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "Violet",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "blends",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5491,
+      "word": "Red",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5677,
+      "word": "plus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "Cobalt",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "Blue,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6545,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6731,
+      "word": "Gilded",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "Ivory",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7413,
+      "word": "blends",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7785,
+      "word": "Amber,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8095,
+      "word": "Emerald,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8529,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8715,
+      "word": "Cobalt",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9087,
+      "word": "tint",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9335,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9707,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9893,
+      "word": "symmetry-paired",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10761,
+      "word": "colonnade",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11319,
+      "word": "piers!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11669,
+      "mouthShape": "REST"
+    }
+  ]
+}

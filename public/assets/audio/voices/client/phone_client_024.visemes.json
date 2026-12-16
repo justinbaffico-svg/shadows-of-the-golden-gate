@@ -1,0 +1,233 @@
+{
+  "lineId": "phone_client_024",
+  "speakerId": "client",
+  "ttsContentHash": "a59ac46ee65d8143599b523c08fe41c894782cc37a2b5f60d529552032b76fe0",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b720938926475fee5a4aa1675c8da911f52dce8998381fa2ab522c7d005c6294",
+    "listCostUsd": 0.00226025,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:09:02.346Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Impossible!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 674,
+      "word": "At",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 802,
+      "word": "1:30",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 994,
+      "word": "AM",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1122,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1250,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1442,
+      "word": "flat",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1698,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1826,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1954,
+      "word": "gurney",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2338,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2466,
+      "word": "St.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2594,
+      "word": "Mary's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2978,
+      "word": "radiology",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3553,
+      "word": "wing",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3809,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4129,
+      "word": "mild",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4385,
+      "word": "sedation",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4896,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5216,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5408,
+      "word": "paramedics",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6047,
+      "word": "argued",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6431,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6687,
+      "word": "Giants",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7071,
+      "word": "pitching!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7582,
+      "word": "Whoever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8029,
+      "word": "phoned",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8413,
+      "word": "Castellano's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9180,
+      "word": "dock",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9436,
+      "word": "used",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9692,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9948,
+      "word": "synthetic",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10523,
+      "word": "voice",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10843,
+      "word": "model",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11163,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11291,
+      "word": "lure",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11547,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11675,
+      "word": "Wharf",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11995,
+      "word": "boat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12251,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12507,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12635,
+      "word": "frame-up.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 13122,
+      "mouthShape": "REST"
+    }
+  ]
+}

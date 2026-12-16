@@ -1,0 +1,108 @@
+{
+  "lineId": "phone_brothers_033",
+  "speakerId": "brother_b",
+  "ttsContentHash": "b5987293f483e6c1eb1dd4064502dfe40642e044ca5499995b2945f1fbda62b7",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ca10c120b63d544c31f104e7309767c604b15c792ba5f017d5034dc0d577bb6b",
+    "listCostUsd": 0.000537,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:07:02.375Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "We're",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 333,
+      "word": "monitoring",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 929,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1108,
+      "word": "bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1287,
+      "word": "channel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1704,
+      "word": "feeds",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2002,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2240,
+      "word": "shore,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2538,
+      "word": "Nancy—what",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3075,
+      "word": "do",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3194,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3373,
+      "word": "need",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3611,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3969,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4148,
+      "word": "hit",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4327,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4506,
+      "word": "Rock?",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4784,
+      "mouthShape": "REST"
+    }
+  ]
+}

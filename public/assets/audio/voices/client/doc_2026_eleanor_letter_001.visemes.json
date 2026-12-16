@@ -1,0 +1,183 @@
+{
+  "lineId": "doc_2026_eleanor_letter_001",
+  "speakerId": "client",
+  "ttsContentHash": "624cbee180f90fb38de0962ca5d0df031b9a39283085bbcd34b2fd3ade23b49e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9d4e469c83996b769be48ab75b5cf4b7ab0be40d2ac393fde55ad2f49a2c2363",
+    "listCostUsd": 0.00129775,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:06:50.835Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Dear",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 293,
+      "word": "Nancy,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 616,
+      "word": "if",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 745,
+      "word": "you're",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1133,
+      "word": "reading",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1843,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1972,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2166,
+      "word": "flight",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2554,
+      "word": "west,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2812,
+      "word": "thank",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "goodness",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3652,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3846,
+      "word": "came.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4104,
+      "word": "Keep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4362,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4620,
+      "word": "wits",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4878,
+      "word": "about",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5201,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5395,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5524,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6105,
+      "word": "House—San",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6622,
+      "word": "Francisco's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7332,
+      "word": "fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7526,
+      "word": "hides",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7849,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7978,
+      "word": "lot",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8172,
+      "word": "more",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8430,
+      "word": "than",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8688,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8882,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9270,
+      "word": "Gate.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9568,
+      "mouthShape": "REST"
+    }
+  ]
+}

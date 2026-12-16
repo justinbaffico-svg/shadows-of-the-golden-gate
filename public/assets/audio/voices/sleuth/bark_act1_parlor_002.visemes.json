@@ -1,0 +1,128 @@
+{
+  "lineId": "bark_act1_parlor_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "400fbaf161f6dd38479a48e8ecbc117e9d0ec6a9530473fd1b6e827c7d84ac14",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "cb114093e9c6c129bbc85b16fec212ea46189cefca70221532bfe9a75a811ee1",
+    "listCostUsd": 0.00131775,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:06:07.744Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 473,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 786,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1475,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1726,
+      "word": "Columbiad",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2290,
+      "word": "sight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2603,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2728,
+      "word": "gone,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2979,
+      "word": "leaving",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3417,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3793,
+      "word": "Union",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4106,
+      "word": "Signal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4482,
+      "word": "Corps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4795,
+      "word": "Index",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5108,
+      "word": "Key",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5296,
+      "word": "'G'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5484,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5609,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5797,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6110,
+      "word": "museum",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6486,
+      "word": "plate.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6839,
+      "mouthShape": "REST"
+    }
+  ]
+}

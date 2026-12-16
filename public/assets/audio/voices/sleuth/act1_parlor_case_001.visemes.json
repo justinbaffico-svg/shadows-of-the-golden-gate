@@ -1,0 +1,213 @@
+{
+  "lineId": "act1_parlor_case_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "f0bddfeb2249c8a5429b01e7e85404ffc7ba880cdfff97aef8f75ef6a1bf455a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5e33b6ee0e0001becf218126fe61071e7318a6bca1aba56ee911249a79b6e0db",
+    "listCostUsd": 0.0039615,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T06:44:05.849Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "This",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 286,
+      "word": "mahogany",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 787,
+      "word": "shadowbox",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1351,
+      "word": "held",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1602,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2040,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2353,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3042,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3293,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3606,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3794,
+      "word": "artillery",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4358,
+      "word": "sight.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4671,
+      "word": "Notice",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5047,
+      "word": "how",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5235,
+      "word": "most",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5486,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5611,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5799,
+      "word": "beveled",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6550,
+      "word": "fell",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6801,
+      "word": "inward—whoever",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7615,
+      "word": "pried",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7928,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8116,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8429,
+      "word": "mortise",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8867,
+      "word": "lock",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9118,
+      "word": "braced",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9494,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9682,
+      "word": "pane",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9933,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10184,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10309,
+      "word": "gloved",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10685,
+      "word": "palm",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10936,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11061,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11186,
+      "word": "wouldn't",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11687,
+      "word": "echo",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11938,
+      "word": "upstairs.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12479,
+      "mouthShape": "REST"
+    }
+  ]
+}

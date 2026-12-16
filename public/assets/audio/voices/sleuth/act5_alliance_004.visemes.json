@@ -1,0 +1,98 @@
+{
+  "lineId": "act5_alliance_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "bb824986f38a4cb14aff4f782706c7deb355b14ff7bce97834246b21fed045c1",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "2a517011635023af7084f0fb3de8a565c8d3677121ac916e854b692f468199a5",
+    "listCostUsd": 0.001253,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T06:44:40.467Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 278,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 521,
+      "word": "mooring",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 946,
+      "word": "line",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1189,
+      "word": "thirty",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1554,
+      "word": "seconds,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1979,
+      "word": "Dante—let",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2465,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2587,
+      "word": "double-check",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3256,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3378,
+      "word": "notebook",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3864,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4229,
+      "word": "we",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4351,
+      "word": "cast",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4594,
+      "word": "off.",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4816,
+      "mouthShape": "REST"
+    }
+  ]
+}

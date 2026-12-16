@@ -1,0 +1,133 @@
+{
+  "lineId": "bark_act3_1907_cliff_013",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "c35e1a63fdb322ad7fcbd3216ecc003159b2ad6f1ee04efdee427f716b3cba5a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "3d644452aba0c83e5acbec304b2eda81c94098e289c92fec84095886fd18fff8",
+    "listCostUsd": 0.00100075,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:05:39.614Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Without",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 482,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 674,
+      "word": "secondary",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1249,
+      "word": "meniscus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1760,
+      "word": "lens",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2016,
+      "word": "seated",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2400,
+      "word": "overhead,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2911,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3103,
+      "word": "storm",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3423,
+      "word": "breakers",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3934,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4126,
+      "word": "lantern",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4573,
+      "word": "flashes",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5020,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5212,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5468,
+      "word": "blurred",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5915,
+      "word": "ribbons",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6362,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6490,
+      "word": "silver",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6874,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7258,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7450,
+      "word": "plaster.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7937,
+      "mouthShape": "REST"
+    }
+  ]
+}

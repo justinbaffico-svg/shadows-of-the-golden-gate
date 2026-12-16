@@ -1,0 +1,113 @@
+{
+  "lineId": "act1_julian_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "b85b5dea0f445de3e5d93987ff11dad7845cc54078b7f9402855b203da651f7b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "6da4102971c9687532e788a754b529ea439618491b62c412e1e8b35532b223ae",
+    "listCostUsd": 0.001374,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T06:40:07.507Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I'm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 221,
+      "word": "Nancy",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 531,
+      "word": "Drew.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 779,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "asked",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1523,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1771,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "last",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "night's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "break-in",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "she",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "recovers",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4499,
+      "word": "St.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "Mary's.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5035,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "lineId": "act1_tessa_008",
+  "speakerId": "sleuth",
+  "ttsContentHash": "fe47de84c63728a432e910f647263ccb10e9ffdfb2dc66941f3bd04f4fb02345",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "de3ebac4c692f4836321cf4b277c5750eba9deed6efb26ad19a851e46396c1a3",
+    "listCostUsd": 0.00168975,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:57:28.829Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Why",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 221,
+      "word": "break",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 531,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 779,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 903,
+      "word": "Victorian",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "mansion",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "solely",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2825,
+      "word": "Columbiad",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3383,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "quadrant—especially",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4809,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4995,
+      "word": "whose",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "plaque",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5677,
+      "word": "lists",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5987,
+      "word": "Union",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "Signal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6669,
+      "word": "Corps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "Index",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7289,
+      "word": "Key",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7475,
+      "word": "'G'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7661,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7847,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8281,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8591,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9273,
+      "word": "Triad",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9583,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9707,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9893,
+      "word": "Gate?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10181,
+      "mouthShape": "REST"
+    }
+  ]
+}

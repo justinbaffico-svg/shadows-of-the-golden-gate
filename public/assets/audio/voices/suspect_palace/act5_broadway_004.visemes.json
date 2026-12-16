@@ -1,0 +1,178 @@
+{
+  "lineId": "act5_broadway_004",
+  "speakerId": "suspect_palace",
+  "ttsContentHash": "390ae034155074d7f7878985345dc2e21bc5ca6a3679e3da93ca75660c640bbd",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "66540d9cee83996adc11e064117c131ea78f1735420d1650539e1a09c939e069",
+    "listCostUsd": 0.0024785,
+    "truePeakDbtp": -3.3,
+    "synthesizedAtIso": "2026-11-16T06:44:46.729Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 269,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 503,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 678,
+      "word": "center",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1029,
+      "word": "aisle—Tessa's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1731,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2023,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2140,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2315,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2549,
+      "word": "Citadel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2958,
+      "word": "floor",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3250,
+      "word": "grating",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3659,
+      "word": "trying",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4010,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "force",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4419,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4594,
+      "word": "1859",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4828,
+      "word": "lock!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5062,
+      "word": "What",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5296,
+      "word": "else",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5530,
+      "word": "do",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5647,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5822,
+      "word": "need",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6056,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "hear",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6407,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6758,
+      "word": "she",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6933,
+      "word": "floods",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7284,
+      "word": "half",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7518,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7693,
+      "word": "Rock?",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7967,
+      "mouthShape": "REST"
+    }
+  ]
+}

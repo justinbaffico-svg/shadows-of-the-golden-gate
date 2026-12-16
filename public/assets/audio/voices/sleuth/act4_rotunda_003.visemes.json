@@ -1,0 +1,128 @@
+{
+  "lineId": "act4_rotunda_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "7452a283a02b9cbb6de6a1575ab8cef26ff22b5808fe81df78599abd35a5926f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "99d9fb4343b455fa7083cda1967fd99aa14f1e19f43b65010119527ed3b940f7",
+    "listCostUsd": 0.001494,
+    "truePeakDbtp": -3.1,
+    "synthesizedAtIso": "2026-11-16T07:03:29.380Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 286,
+      "word": "tuned",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 599,
+      "word": "1915",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 850,
+      "word": "bronze-brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1539,
+      "word": "tubes",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1852,
+      "word": "set",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2040,
+      "word": "along",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2353,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2541,
+      "word": "inward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2917,
+      "word": "parabolic",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3481,
+      "word": "diagonals.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4045,
+      "word": "Let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4358,
+      "word": "see",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4546,
+      "word": "if",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4671,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4859,
+      "word": "Vance's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5297,
+      "word": "century-old",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5923,
+      "word": "acoustic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6424,
+      "word": "lock",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6675,
+      "word": "still",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6988,
+      "word": "sings.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7341,
+      "mouthShape": "REST"
+    }
+  ]
+}

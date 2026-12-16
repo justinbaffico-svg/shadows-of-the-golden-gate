@@ -1,0 +1,113 @@
+{
+  "lineId": "act3_1907_arcade_003",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "bea66abadcc4837c405f8dd3d98b76e46ec97b23fd70052ac46f45f56604b51f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "8363cf62431da548aac795d12438499d201555309c3bea56f034412efcfb84ce",
+    "listCostUsd": 0.00068925,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T06:59:34.049Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Let",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 221,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 345,
+      "word": "make",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 593,
+      "word": "certain",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "schematic",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "scrap",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "leather",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "satchel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "bolt",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "cabinet",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4809,
+      "word": "apron.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5159,
+      "mouthShape": "REST"
+    }
+  ]
+}

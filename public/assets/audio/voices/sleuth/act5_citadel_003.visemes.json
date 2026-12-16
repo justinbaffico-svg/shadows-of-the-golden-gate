@@ -1,0 +1,243 @@
+{
+  "lineId": "act5_citadel_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "765d1d0b97dd6a6a94160730447c7d4daf9622eee16a5dd05cca444cd5ad5896",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ae4fd41ff1c5789c356e5e0609a1a7736bbb94427e31cf39569a69572f06614b",
+    "listCostUsd": 0.00251425,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-11-16T07:03:42.859Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Because",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 452,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 869,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1406,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1704,
+      "word": "Union",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2002,
+      "word": "Chief",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2300,
+      "word": "Ordnance",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2777,
+      "word": "Engineer,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3254,
+      "word": "Tessa!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3552,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3790,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3909,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4147,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4385,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4683,
+      "word": "specific-gravity",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5577,
+      "word": "plate",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5875,
+      "word": "beside",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6233,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6412,
+      "word": "eight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6710,
+      "word": "octagonal",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7247,
+      "word": "$50",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7366,
+      "word": "gold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7604,
+      "word": "slugs—you",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8081,
+      "word": "mixed",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8379,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8617,
+      "word": "buyer's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9034,
+      "word": "lead-cored",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9571,
+      "word": "counterfeit",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10227,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10465,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10644,
+      "word": "casket,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11002,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11181,
+      "word": "only",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11419,
+      "word": "disarming",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11956,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12135,
+      "word": "true",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12373,
+      "word": "Triad",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12671,
+      "word": "lock",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12909,
+      "word": "will",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 13147,
+      "word": "shut",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13385,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13564,
+      "word": "tidal",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13862,
+      "word": "sluice!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14260,
+      "mouthShape": "REST"
+    }
+  ]
+}

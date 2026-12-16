@@ -1,0 +1,98 @@
+{
+  "lineId": "act2_fort_016",
+  "speakerId": "sleuth",
+  "ttsContentHash": "0270fa94849dc75dd14972f8d3c878e5248f2b6d5fea6b8dd381d0fc5d69fbc1",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9c1efd41468022ea347317ab1c11d581e8df4707be7eec40fda653f6176f5dd5",
+    "listCostUsd": 0.0013575,
+    "truePeakDbtp": -2.6,
+    "synthesizedAtIso": "2026-11-16T06:58:39.404Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Triad",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 351,
+      "word": "Artifact",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 857,
+      "word": "Number",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1237,
+      "word": "One—the",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1617,
+      "word": "Bastion",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2060,
+      "word": "Ring!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2313,
+      "word": "Solid",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2629,
+      "word": "1854",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2882,
+      "word": "California",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3515,
+      "word": "electrum-gold",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4274,
+      "word": "interlocked",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4970,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5223,
+      "word": "geared",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5603,
+      "word": "ordnance",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6109,
+      "word": "brass.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6465,
+      "mouthShape": "REST"
+    }
+  ]
+}

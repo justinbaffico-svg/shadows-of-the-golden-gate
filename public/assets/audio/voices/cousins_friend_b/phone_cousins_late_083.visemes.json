@@ -1,0 +1,198 @@
+{
+  "lineId": "phone_cousins_late_083",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "d3631b55b0cb3f39eb06c16494f5f9d9759e467fe9cffc80fbb063297ca685c6",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "92de7f05d88969dd29cc4f43e3ef65ca9410d87f2f51779d332f23339b80fe59",
+    "listCostUsd": 0.0030085,
+    "truePeakDbtp": -2.6,
+    "synthesizedAtIso": "2026-12-14T17:09:39.060Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Watch",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 339,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 521,
+      "word": "EAST",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 764,
+      "word": "SET",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 946,
+      "word": "current",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1371,
+      "word": "indicator",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1918,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2040,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2222,
+      "word": "radar",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2526,
+      "word": "scope—the",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3012,
+      "word": "tide",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3255,
+      "word": "pushes",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3620,
+      "word": "eastward",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4106,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4471,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4653,
+      "word": "channel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5078,
+      "word": "toward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5443,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5625,
+      "word": "patrol",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5990,
+      "word": "sweep",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6294,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6476,
+      "word": "eastern",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6901,
+      "word": "shoals,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7266,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7388,
+      "word": "crab",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7631,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7874,
+      "word": "bow",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8056,
+      "word": "west",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8299,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8421,
+      "word": "port",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8664,
+      "word": "instead",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9089,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9211,
+      "word": "pointing",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9697,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10183,
+      "word": "north!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10527,
+      "mouthShape": "REST"
+    }
+  ]
+}

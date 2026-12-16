@@ -1,0 +1,113 @@
+{
+  "lineId": "phone_dad_026",
+  "speakerId": "dad",
+  "ttsContentHash": "275a15235bcb707c24354010d23ce9fc56f964b347cafcc09e0f707e99e3357b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d5e933d8836fe156b3987bec0acbbae264365a7b575304839ce9fcb628f78101",
+    "listCostUsd": 0.00065425,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T07:12:34.347Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Nancy,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 351,
+      "word": "I've",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 604,
+      "word": "got",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 794,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 921,
+      "word": "briefcase",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1490,
+      "word": "open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1743,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2059,
+      "word": "beside",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2439,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2629,
+      "word": "fax",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2819,
+      "word": "line—what",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3325,
+      "word": "do",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3452,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3642,
+      "word": "need",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3895,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4148,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4338,
+      "word": "law",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4528,
+      "word": "office?",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4948,
+      "mouthShape": "REST"
+    }
+  ]
+}

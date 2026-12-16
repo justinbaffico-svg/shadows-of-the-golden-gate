@@ -1,0 +1,2124 @@
+{
+ "levelId": "level_2_presidio",
+ "counts": {
+  "d2-support": 188,
+  "d5-uv-scale": 18,
+  "d11-foliage": 96
+ },
+ "warnings": [
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_battery_laptop_pbr_castIron",
+   "message": "floating island at (-5.09, 15.68, -3.09), 0.01 x 0.04 x 0.07 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_battery_laptop_pbr_castIron",
+   "message": "floating island at (-5.09, 15.61, -3.18), 0.01 x 0.04 x 0.07 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_battery_laptop_pbr_castIron",
+   "message": "floating island at (-5.09, 15.55, -3.29), 0.01 x 0.04 x 0.07 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_battery_laptop_pbr_castIron",
+   "message": "floating island at (-5.09, 15.51, -3.38), 0.01 x 0.04 x 0.07 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_battery_laptop_pbr_castIron",
+   "message": "floating island at (-5.09, 15.50, -3.49), 0.01 x 0.04 x 0.07 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_battery_laptop_pbr_castIron",
+   "message": "floating island at (-5.09, 15.51, -3.59), 0.01 x 0.04 x 0.07 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_battery_laptop_pbr_castIron",
+   "message": "floating island at (-5.09, 15.55, -3.68), 0.01 x 0.04 x 0.07 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_battery_laptop_pbr_castIron",
+   "message": "floating island at (-5.09, 15.61, -3.79), 0.01 x 0.04 x 0.07 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_battery_laptop_pbr_castIron",
+   "message": "floating island at (-5.09, 15.68, -3.88), 0.01 x 0.04 x 0.07 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_battery_mobile_pbr_varnishedWood_4e2c1c",
+   "message": "floating island at (-5.20, 15.32, -3.80), 0.02 x 0.32 x 0.60 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_battery_mobile_pbr_wroughtIron_4a5052",
+   "message": "bar 22.9 m long at (1.05, 15.71, 8.40) has a 2.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_battery_mobile_pbr_wroughtIron_4a5052",
+   "message": "bar 22.9 m long at (1.05, 15.21, 8.40) has a 2.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_laptop_pbr_paintedTimber_e8dcc4",
+   "message": "bar 29.1 m long at (-45.55, 13.45, 83.58) has a 4.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_laptop_pbr_paintedTimber_e8dcc4",
+   "message": "bar 29.1 m long at (-45.55, 16.60, 83.58) has a 4.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_laptop_pbr_paintedTimber_e8dcc4",
+   "message": "bar 25.1 m long at (-11.55, 13.45, 83.58) has a 3.4 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_laptop_pbr_paintedTimber_e8dcc4",
+   "message": "bar 25.1 m long at (-11.55, 16.60, 83.58) has a 3.4 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_laptop_pbr_paintedTimber_e8dcc4",
+   "message": "bar 29.1 m long at (18.45, 13.45, 83.58) has a 4.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_laptop_pbr_paintedTimber_e8dcc4",
+   "message": "bar 29.1 m long at (18.45, 16.60, 83.58) has a 4.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-19.87, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-19.57, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-19.27, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-18.97, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-18.67, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-18.37, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (0.13, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (0.43, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (0.73, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (1.03, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (1.33, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (1.63, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (2.13, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (2.43, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (2.73, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (3.03, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (3.33, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (3.63, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (4.13, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (4.43, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (4.73, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (5.03, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (5.33, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (5.63, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (6.13, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (6.43, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (6.73, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (7.03, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (7.33, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (7.63, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (8.13, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (8.43, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (8.73, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (9.03, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (9.33, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (9.63, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (10.13, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (10.43, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (10.73, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (11.03, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (11.33, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (11.63, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (12.13, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (12.43, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (12.73, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (13.03, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (13.33, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (13.63, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (14.13, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (14.43, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (14.73, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (15.03, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (15.33, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (15.63, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (16.13, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (16.43, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (16.73, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (17.03, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (17.33, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (17.63, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (18.13, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (18.43, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (18.73, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (19.03, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (19.33, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (19.63, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-17.87, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-17.57, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-17.27, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-16.97, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-16.67, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-16.37, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-15.87, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-15.57, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-15.27, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-14.97, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-14.67, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-14.37, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-13.87, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-13.57, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-13.27, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-12.97, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-12.67, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-12.37, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-11.87, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-11.57, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-11.27, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-10.97, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-10.67, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-10.37, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-9.87, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-9.57, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-9.27, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-8.97, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-8.67, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-8.37, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-7.87, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-7.57, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-7.27, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-6.97, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-6.67, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-6.37, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-5.87, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-5.57, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-5.27, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-4.97, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-4.67, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-4.37, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-3.87, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-3.57, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-3.27, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-2.97, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-2.67, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-2.37, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-1.87, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-1.57, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-1.27, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-0.97, 12.43, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-0.67, 12.47, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_laptop_pbr_wroughtIron_4a5052",
+   "message": "floating island at (-0.37, 12.52, 71.64), 0.24 x 0.02 x 0.02 m touches nothing"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 6.1 m long at (-45.64, 12.50, 83.51) has a 3.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 6.1 m long at (-41.48, 12.50, 83.51) has a 3.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 6.1 m long at (-37.33, 12.50, 83.51) has a 3.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 6.1 m long at (-33.17, 12.50, 83.51) has a 3.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 6.1 m long at (-29.01, 12.50, 83.51) has a 3.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 6.1 m long at (-24.85, 12.50, 83.51) has a 3.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 6.1 m long at (-20.70, 12.50, 83.51) has a 3.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 6.1 m long at (-16.54, 12.50, 83.51) has a 3.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 6.1 m long at (-11.64, 12.50, 83.51) has a 3.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 6.1 m long at (-8.05, 12.50, 83.51) has a 3.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 6.1 m long at (-4.47, 12.50, 83.51) has a 3.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 6.1 m long at (-0.88, 12.50, 83.51) has a 3.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 6.1 m long at (2.70, 12.50, 83.51) has a 3.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 6.1 m long at (6.29, 12.50, 83.51) has a 3.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 6.1 m long at (9.87, 12.50, 83.51) has a 3.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 6.1 m long at (13.46, 12.50, 83.51) has a 3.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 6.1 m long at (18.36, 12.50, 83.51) has a 3.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 6.1 m long at (22.52, 12.50, 83.51) has a 3.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 6.1 m long at (26.67, 12.50, 83.51) has a 3.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 6.1 m long at (30.83, 12.50, 83.51) has a 3.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 6.1 m long at (34.99, 12.50, 83.51) has a 3.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 6.1 m long at (39.15, 12.50, 83.51) has a 3.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 6.1 m long at (43.30, 12.50, 83.51) has a 3.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 6.1 m long at (47.46, 12.50, 83.51) has a 3.0 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_post_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 2.2 m long at (-2.46, 13.04, 61.19) has a 1.8 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_post_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 2.2 m long at (-1.04, 13.04, 61.19) has a 2.2 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_post_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 2.2 m long at (0.95, 13.04, 61.19) has a 2.2 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_post_mobile_pbr_paintedTimber_e8dcc4",
+   "message": "bar 2.2 m long at (2.38, 13.04, 61.19) has a 1.8 m run with no support (limit 1.6 m)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "DOOR_bunker_map_rack",
+   "message": "door leaf touches 0 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "DOOR_bunker_map_rack",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "DOOR_bunker_map_rack",
+   "message": "door leaf touches 0 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "DOOR_bunker_map_rack",
+   "message": "door leaf touches 0 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "DOOR_bunker_map_rack",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "DOOR_bunker_map_rack",
+   "message": "door leaf touches 0 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "DOOR_bunker_map_rack",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "DOOR_bunker_map_rack",
+   "message": "door leaf touches 1 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "DOOR_bunker_map_rack",
+   "message": "door leaf touches 0 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "DOOR_bunker_map_rack",
+   "message": "door leaf touches 0 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "DOOR_bunker_map_rack",
+   "message": "door leaf touches 0 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "DOOR_bunker_map_rack",
+   "message": "door leaf touches 0 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "DOOR_bunker_map_rack",
+   "message": "door leaf touches 0 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "DOOR_bunker_map_rack",
+   "message": "door leaf touches 0 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "DOOR_bunker_map_rack",
+   "message": "door leaf touches 0 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "DOOR_bunker_map_rack",
+   "message": "door leaf touches 0 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "DOOR_bunker_map_rack",
+   "message": "door leaf touches 0 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "DOOR_bunker_map_rack",
+   "message": "door leaf touches 0 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "DOOR_bunker_map_rack",
+   "message": "door leaf touches 0 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "DOOR_bunker_map_rack",
+   "message": "door leaf touches 0 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "DOOR_bunker_map_rack",
+   "message": "door leaf touches 0 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d2-support",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "DOOR_bunker_map_rack",
+   "message": "door leaf touches 0 frame piece(s) within 0.03 m (needs 2)"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_battery_laptop_pbr_concrete_9a978e",
+   "message": "41% of 1 m2 of pbr:concrete:9a978e has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_battery_laptop_pbr_rustedSteel",
+   "message": "6% of 4 m2 of pbr:rustedSteel has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_battery_mobile_pbr_grass_6a7a4a",
+   "message": "34% of 1258 m2 of pbr:grass:6a7a4a has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_battery_mobile_pbr_rock_857b6e",
+   "message": "78% of 5875 m2 of pbr:rock:857b6e has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_battery_mobile_pbr_rustedSteel",
+   "message": "6% of 49 m2 of pbr:rustedSteel has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_bunker_laptop_pbr_concrete_9a978e",
+   "message": "6% of 10 m2 of pbr:concrete:9a978e has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_bunker_laptop_pbr_rustedSteel",
+   "message": "13% of 23 m2 of pbr:rustedSteel has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_laptop_pbr_concrete_7a4234",
+   "message": "45% of 53 m2 of pbr:concrete:7a4234 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_mobile_pbr_concrete_7a4234",
+   "message": "100% of 2692 m2 of pbr:concrete:7a4234 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_front_mobile_pbr_paintedTimber_2e4a5a",
+   "message": "9% of 1 m2 of pbr:paintedTimber:2e4a5a has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_post_laptop_pbr_concrete_7a4234",
+   "message": "48% of 32 m2 of pbr:concrete:7a4234 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_post_laptop_pbr_concrete_b0aa9c",
+   "message": "34% of 1 m2 of pbr:concrete:b0aa9c has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_post_laptop_pbr_paintedTimber_a8987a",
+   "message": "7% of 4 m2 of pbr:paintedTimber:a8987a has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_post_laptop_pbr_paintedTimber_e8dcc4",
+   "message": "9% of 46 m2 of pbr:paintedTimber:e8dcc4 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_post_mobile_pbr_concrete_7a4234",
+   "message": "95% of 826 m2 of pbr:concrete:7a4234 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_post_mobile_pbr_rock_857b6e",
+   "message": "15% of 209 m2 of pbr:rock:857b6e has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_post_mobile_pbr_stucco_a8946a",
+   "message": "10% of 7 m2 of pbr:stucco:a8946a has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d5-uv-scale",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_post_ultra_pbr_paintedTimber_e8dcc4",
+   "message": "24% of 1 m2 of pbr:paintedTimber:e8dcc4 has UV density outside 0.9 to 1.1 per m2"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_battery_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 0.99 m wide at (-6.7, 16.4, 6.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_battery_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.09 m wide at (-6.5, 15.9, 6.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_battery_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 0.99 m wide at (-6.0, 16.1, 2.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_battery_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 0.97 m wide at (-6.4, 16.8, -1.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_battery_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.11 m wide at (-7.0, 16.1, -0.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_battery_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 0.99 m wide at (-5.5, 15.9, -0.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_battery_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.02 m wide at (-6.5, 16.6, -2.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_battery_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.13 m wide at (-7.1, 16.1, -3.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_battery_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.23 m wide at (25.7, 13.0, 2.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_battery_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.24 m wide at (25.5, 12.5, 0.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "-",
+   "object": "STATIC_battery_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.24 m wide at (24.7, 12.0, 1.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.11 m wide at (-7.1, 16.4, 9.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.02 m wide at (-6.1, 16.3, 10.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.11 m wide at (-8.0, 16.8, 10.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 0.93 m wide at (-7.1, 16.7, 10.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_laptop_pbr_foliageCard_3c5131",
+   "message": "leaf card 0.93 m wide at (13.1, 16.8, 10.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.08 m wide at (-6.9, 16.6, 10.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.10 m wide at (-6.6, 16.3, 10.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.10 m wide at (14.3, 16.7, 11.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 0.93 m wide at (0.8, 12.6, 37.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 0.98 m wide at (-4.7, 12.8, 26.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.04 m wide at (-4.1, 12.3, 27.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.02 m wide at (-5.1, 12.2, 18.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 0.96 m wide at (-3.8, 12.0, 18.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.16 m wide at (1.8, 12.8, 14.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 0.98 m wide at (1.0, 12.3, 14.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.01 m wide at (5.9, 12.3, 30.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 0.98 m wide at (6.3, 11.9, 31.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 0.96 m wide at (-8.0, 12.7, 22.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.12 m wide at (-8.2, 12.6, 20.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.09 m wide at (4.0, 12.5, 40.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 0.93 m wide at (4.5, 12.1, 41.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.07 m wide at (-1.8, 12.4, 39.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.01 m wide at (10.8, 12.0, 28.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.01 m wide at (15.4, 13.4, 47.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.15 m wide at (15.7, 12.7, 48.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.15 m wide at (15.7, 13.3, 45.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 0.96 m wide at (17.4, 12.9, 44.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.28 m wide at (15.2, 12.4, 44.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.19 m wide at (16.4, 13.4, 16.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.15 m wide at (16.0, 12.8, 14.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.08 m wide at (15.7, 13.5, 13.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.10 m wide at (17.6, 13.1, 12.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.08 m wide at (15.2, 12.4, 11.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.33 m wide at (15.2, 13.1, 41.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 0.92 m wide at (17.4, 12.8, 41.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.06 m wide at (16.9, 13.2, 38.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.03 m wide at (17.3, 12.4, 38.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.11 m wide at (15.2, 13.4, 34.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.17 m wide at (16.2, 12.6, 36.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 0.95 m wide at (17.0, 13.3, 31.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.13 m wide at (15.2, 12.9, 31.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.22 m wide at (16.6, 12.4, 33.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 0.96 m wide at (15.4, 13.2, 28.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 0.90 m wide at (16.0, 12.4, 27.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.19 m wide at (16.4, 13.6, 25.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.13 m wide at (15.5, 12.5, 25.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.01 m wide at (16.0, 13.2, 21.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.15 m wide at (14.8, 12.7, 22.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.11 m wide at (15.6, 13.5, 19.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.14 m wide at (17.1, 13.0, 19.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 0.99 m wide at (15.7, 12.4, 18.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.06 m wide at (-13.5, 13.2, 42.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.20 m wide at (-13.8, 12.6, 43.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 0.94 m wide at (-14.2, 13.4, 40.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.15 m wide at (-12.8, 13.3, 10.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.19 m wide at (-12.5, 13.2, 36.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.00 m wide at (-14.2, 12.7, 35.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.14 m wide at (-14.1, 13.5, 32.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.15 m wide at (-14.1, 12.8, 34.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 0.93 m wide at (-12.4, 12.5, 32.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.10 m wide at (-14.2, 13.4, 30.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.12 m wide at (-12.2, 12.6, 30.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 0.94 m wide at (-14.4, 12.5, 29.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.11 m wide at (-14.4, 13.6, 26.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.03 m wide at (-12.3, 13.0, 27.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.28 m wide at (-14.1, 12.4, 25.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.16 m wide at (-13.4, 13.4, 24.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.30 m wide at (-13.0, 13.4, 20.3) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.02 m wide at (-14.3, 12.9, 19.6) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.32 m wide at (-13.5, 12.4, 21.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.23 m wide at (-13.1, 13.4, 17.7) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.16 m wide at (-13.7, 12.8, 15.8) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.00 m wide at (-13.0, 13.6, 13.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_flora_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 0.98 m wide at (-14.3, 13.0, 13.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 0.93 m wide at (-5.1, 12.6, 59.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.06 m wide at (2.7, 12.6, 59.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.01 m wide at (3.8, 12.6, 59.1) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.07 m wide at (6.3, 12.7, 56.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 0.94 m wide at (6.8, 12.1, 57.4) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2a_military_archive",
+   "object": "STATIC_front_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 0.91 m wide at (8.7, 12.7, 51.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_front_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.09 m wide at (-14.5, 13.0, 50.2) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_front_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 0.99 m wide at (-13.1, 12.3, 50.0) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_front_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 0.94 m wide at (-14.3, 12.2, 49.5) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_front_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.01 m wide at (-13.5, 12.6, 44.9) near a support (limit 0.9 m)"
+  },
+  {
+   "check": "d11-foliage",
+   "level": "level_2_presidio",
+   "zone": "zone_2b_battery_overlook",
+   "object": "STATIC_front_mobile_pbr_foliageCard_3c5131",
+   "message": "leaf card 1.00 m wide at (-14.4, 12.4, 45.0) near a support (limit 0.9 m)"
+  }
+ ]
+}

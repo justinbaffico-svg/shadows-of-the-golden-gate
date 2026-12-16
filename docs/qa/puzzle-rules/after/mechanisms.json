@@ -1,0 +1,236 @@
+{
+  "network": [
+    {
+      "n": 1,
+      "module": "/src/puzzles/catA_electrical/puzzle_01_victorian_fuse_box/logic.ts",
+      "devStatus": 200,
+      "explicitTestSolver": true,
+      "productionHelper": true
+    },
+    {
+      "n": 2,
+      "module": "/src/puzzles/catA_electrical/puzzle_02_substation_sheave_tensioner/logic.ts",
+      "devStatus": 200,
+      "explicitTestSolver": true,
+      "productionHelper": false
+    },
+    {
+      "n": 3,
+      "module": "/src/puzzles/catA_electrical/puzzle_03_cable_car_bell_rhythm/logic.ts",
+      "devStatus": 200,
+      "explicitTestSolver": true,
+      "productionHelper": true
+    },
+    {
+      "n": 4,
+      "module": "/src/puzzles/catA_electrical/puzzle_04_1907_edison_dynamo_balancer/logic.ts",
+      "devStatus": 200,
+      "explicitTestSolver": true,
+      "productionHelper": false
+    },
+    {
+      "n": 5,
+      "module": "/src/puzzles/catA_electrical/puzzle_05_keynote_rgb_searchlight/logic.ts",
+      "devStatus": 200,
+      "explicitTestSolver": true,
+      "productionHelper": true
+    },
+    {
+      "n": 6,
+      "module": "/src/puzzles/catA_electrical/puzzle_06_alcatraz_powerhouse_manifold/logic.ts",
+      "devStatus": 200,
+      "explicitTestSolver": true,
+      "productionHelper": false
+    },
+    {
+      "n": 7,
+      "module": "/src/puzzles/catB_history/model.ts",
+      "devStatus": 200,
+      "explicitTestSolver": false,
+      "productionHelper": false
+    },
+    {
+      "n": 8,
+      "module": "/src/puzzles/catB_history/model.ts",
+      "devStatus": 200,
+      "explicitTestSolver": false,
+      "productionHelper": false
+    },
+    {
+      "n": 9,
+      "module": "/src/puzzles/catB_history/model.ts",
+      "devStatus": 200,
+      "explicitTestSolver": false,
+      "productionHelper": false
+    },
+    {
+      "n": 10,
+      "module": "/src/puzzles/catB_history/model.ts",
+      "devStatus": 200,
+      "explicitTestSolver": false,
+      "productionHelper": false
+    },
+    {
+      "n": 11,
+      "module": "/src/puzzles/catB_history/model.ts",
+      "devStatus": 200,
+      "explicitTestSolver": false,
+      "productionHelper": false
+    },
+    {
+      "n": 12,
+      "module": "/src/puzzles/catB_history/model.ts",
+      "devStatus": 200,
+      "explicitTestSolver": false,
+      "productionHelper": false
+    },
+    {
+      "n": 13,
+      "module": "/src/puzzles/catB_history/model.ts",
+      "devStatus": 200,
+      "explicitTestSolver": false,
+      "productionHelper": false
+    },
+    {
+      "n": 14,
+      "module": "/src/puzzles/catC_city1/puzzle_14_pier43_chowder_matcha_rush/logic.ts",
+      "devStatus": 200,
+      "explicitTestSolver": true,
+      "productionHelper": true
+    },
+    {
+      "n": 15,
+      "module": "/src/puzzles/catC_city1/puzzle_15_stained_glass_transom/logic.ts",
+      "devStatus": 200,
+      "explicitTestSolver": true,
+      "productionHelper": true
+    },
+    {
+      "n": 16,
+      "module": "/src/puzzles/catC_city1/puzzle_16_gas_sconce_dumbwaiter_passage/logic.ts",
+      "devStatus": 200,
+      "explicitTestSolver": true,
+      "productionHelper": true
+    },
+    {
+      "n": 17,
+      "module": "/src/puzzles/catC_city1/puzzle_17_sutro_tide_sluice_wheel/logic.ts",
+      "devStatus": 200,
+      "explicitTestSolver": true,
+      "productionHelper": false
+    },
+    {
+      "n": 18,
+      "module": "/src/puzzles/catC_city1/puzzle_18_hacked_golden_gate_oracle/logic.ts",
+      "devStatus": 200,
+      "explicitTestSolver": true,
+      "productionHelper": true
+    },
+    {
+      "n": 19,
+      "module": "/src/puzzles/catC_tech2/puzzle_19_ais_transponder_spoof_trace/model.ts",
+      "devStatus": 200,
+      "explicitTestSolver": false,
+      "productionHelper": false
+    },
+    {
+      "n": 20,
+      "module": "/src/puzzles/catC_tech2/puzzle_20_wayfarer_lidar_forensics/model.ts",
+      "devStatus": 200,
+      "explicitTestSolver": false,
+      "productionHelper": false
+    },
+    {
+      "n": 21,
+      "module": "/src/puzzles/catC_tech2/puzzle_21_clipper_ship_safe/model.ts",
+      "devStatus": 200,
+      "explicitTestSolver": false,
+      "productionHelper": false
+    },
+    {
+      "n": 22,
+      "module": "/src/puzzles/catC_tech2/puzzle_22_deepfake_foghorn_spectrogram/model.ts",
+      "devStatus": 200,
+      "explicitTestSolver": false,
+      "productionHelper": false
+    },
+    {
+      "n": 23,
+      "module": "/src/puzzles/catC_tech2/puzzle_23_pythia_tensor_firewall/model.ts",
+      "devStatus": 200,
+      "explicitTestSolver": false,
+      "productionHelper": false
+    },
+    {
+      "n": 24,
+      "module": "/src/puzzles/catC_tech2/puzzle_24_midnight_bay_radar_navigation/model.ts",
+      "devStatus": 200,
+      "explicitTestSolver": false,
+      "productionHelper": false
+    }
+  ],
+  "optics": [
+    {
+      "mode": "amateur",
+      "guesses": 25,
+      "outcome": "Playing"
+    },
+    {
+      "mode": "master",
+      "guesses": 25,
+      "outcome": "Playing"
+    }
+  ],
+  "hazards": [
+    {
+      "mode": "amateur",
+      "action": "wait",
+      "outcome": "Second Chance"
+    },
+    {
+      "mode": "amateur",
+      "action": "stepBack",
+      "outcome": "Second Chance"
+    },
+    {
+      "mode": "master",
+      "action": "wait",
+      "outcome": "Second Chance"
+    },
+    {
+      "mode": "master",
+      "action": "stepBack",
+      "outcome": "Second Chance"
+    }
+  ],
+  "touch": [
+    {
+      "n": 15,
+      "variant": "baseline",
+      "top": -69,
+      "bottom": -21,
+      "tapped": false
+    },
+    {
+      "n": 15,
+      "variant": "prototype",
+      "top": 17,
+      "bottom": 61,
+      "tapped": true
+    },
+    {
+      "n": 1,
+      "variant": "baseline",
+      "top": -46,
+      "bottom": 11,
+      "tapped": false
+    },
+    {
+      "n": 1,
+      "variant": "prototype",
+      "top": 38,
+      "bottom": 94,
+      "tapped": true
+    }
+  ]
+}

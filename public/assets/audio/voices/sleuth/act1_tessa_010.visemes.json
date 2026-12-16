@@ -1,0 +1,168 @@
+{
+  "lineId": "act1_tessa_010",
+  "speakerId": "sleuth",
+  "ttsContentHash": "72d0a2d1bf1434587283ee227dc8baea7549af726730f1a52484b0d9097d2036",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "686464ee34b8971c48ca72f06f3d2c9dd0d616beb2c40db4ada4576800b965ad",
+    "listCostUsd": 0.00169775,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T06:57:30.315Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "You",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 223,
+      "word": "visited",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 661,
+      "word": "#714",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 849,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1413,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1726,
+      "word": "last",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1977,
+      "word": "Thursday",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2478,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2729,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2854,
+      "word": "engineer",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3355,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3606,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3982,
+      "word": "AI—right",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4420,
+      "word": "after",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4733,
+      "word": "signing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5171,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5296,
+      "word": "contract",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5797,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6048,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6299,
+      "word": "Bellamy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6737,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6862,
+      "word": "run",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7050,
+      "word": "neural",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7426,
+      "word": "handwriting",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8115,
+      "word": "recovery",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8616,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8741,
+      "word": "burned",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9117,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9368,
+      "word": "fragments.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9972,
+      "mouthShape": "REST"
+    }
+  ]
+}

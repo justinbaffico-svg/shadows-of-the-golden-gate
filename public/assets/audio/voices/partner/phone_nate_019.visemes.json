@@ -1,0 +1,158 @@
+{
+  "lineId": "phone_nate_019",
+  "speakerId": "partner",
+  "ttsContentHash": "a6e78b51acc303986a769f1e7388c891f8075446a4a804ad7b3c9adc6fe0c547",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "801e061cd635497ac05ce5a84fe6513212170df77350a487bd3ef1349c5b851d",
+    "listCostUsd": 0.00109725,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:12:43.416Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Classic",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 465,
+      "word": "hydraulic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1017,
+      "word": "head",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "puzzle!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1631,
+      "word": "First",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1938,
+      "word": "make",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2184,
+      "word": "sure",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2430,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2614,
+      "word": "mount",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2921,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3167,
+      "word": "rusted",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3535,
+      "word": "cast-iron",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4026,
+      "word": "valve",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4333,
+      "word": "wheel",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4640,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4886,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5070,
+      "word": "Lands",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5377,
+      "word": "End",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5561,
+      "word": "terrace",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5991,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "bare",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6667,
+      "word": "square",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7035,
+      "word": "stem",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7281,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7404,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7650,
+      "word": "4.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7813,
+      "mouthShape": "REST"
+    }
+  ]
+}

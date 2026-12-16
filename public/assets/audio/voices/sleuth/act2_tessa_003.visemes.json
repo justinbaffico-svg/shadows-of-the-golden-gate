@@ -1,0 +1,188 @@
+{
+  "lineId": "act2_tessa_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "0d6781946de6d68de7476d69719d414ba0c568f584136f419e339df6bbe49d67",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5f5baaa70cd7fa8d3f04f94770f7345d656754fb4f16b5e24e7423e2d35e4cc9",
+    "listCostUsd": 0.001708,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:59:19.809Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Remember",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 526,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 833,
+      "word": "scorched",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1324,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1570,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1877,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2184,
+      "word": "fragments",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2736,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3104,
+      "word": "AI",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3227,
+      "word": "processed",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3779,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3963,
+      "word": "you?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4147,
+      "word": "Today",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4454,
+      "word": "'The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4700,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5068,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5314,
+      "word": "Oracle'",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5744,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5867,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6051,
+      "word": "Penny",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6358,
+      "word": "Arcade",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6726,
+      "word": "tracked",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7156,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7279,
+      "word": "face",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7525,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7709,
+      "word": "threatened",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8323,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8446,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8569,
+      "word": "Prof.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8815,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9245,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9920,
+      "word": "synthesized",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10595,
+      "word": "voice.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10942,
+      "mouthShape": "REST"
+    }
+  ]
+}

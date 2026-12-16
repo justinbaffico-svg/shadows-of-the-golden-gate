@@ -1,0 +1,21 @@
+{
+  "id": "A2",
+  "shots": [
+    {
+      "id": "act-card",
+      "kind": "CARD",
+      "syncLineIds": [],
+      "durationMs": 2500,
+      "text": "Act II \u2014 The Triangle of Fire",
+      "style": "act",
+      "audioCue": "music_stem_03_wharf_tide_and_bells"
+    }
+  ],
+  "handoff": {
+    "mode": "gameplay"
+  },
+  "trigger": {
+    "kind": "act",
+    "id": "act2_started"
+  }
+}

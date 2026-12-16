@@ -1,0 +1,133 @@
+{
+  "lineId": "phone_nate_010",
+  "speakerId": "sleuth",
+  "ttsContentHash": "0d569fdec9e30025d7732d0d8ad9f61c68e607caeb8782fded412ae7807fc0f6",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0c694c25938b428d7bb7d96b99ccacfe9c750f16359c55f3166deb65054f8563",
+    "listCostUsd": 0.00107575,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:12:39.637Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I'm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 219,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 342,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 465,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 711,
+      "word": "Point's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1141,
+      "word": "barbette",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1632,
+      "word": "roof",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1878,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2185,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2492,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2676,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3044,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3290,
+      "word": "Bridge",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3658,
+      "word": "girders—how",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4272,
+      "word": "do",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4395,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4518,
+      "word": "set",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4702,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4948,
+      "word": "giant",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5255,
+      "word": "10-inch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5623,
+      "word": "Columbiad",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6175,
+      "word": "mount?",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6522,
+      "mouthShape": "REST"
+    }
+  ]
+}

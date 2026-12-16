@@ -1,0 +1,133 @@
+{
+  "lineId": "bark_act2_turnaround_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "bbf3576b8c937c06aaac377ca66fe9998c799c07cbbf3ad2ddc3b25fcc983d04",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "10a92befbba5534e58834e3bb7714303df132009d2d95e1080d28f94c0416011",
+    "listCostUsd": 0.0022105,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T17:56:50.655Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Another",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 469,
+      "word": "silent",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 841,
+      "word": "white",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1151,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "Autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "EV",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "gliding",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2825,
+      "word": "past",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "cable-car",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "slot,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4003,
+      "word": "roof",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "LiDAR",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4561,
+      "word": "dome",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4809,
+      "word": "spinning",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "ninety",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5677,
+      "word": "miles",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5987,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "minute",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6917,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "mist.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7391,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "lineId": "act2_oracle_017",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "cf19f5a152c7447b049a8b653ee69eda4240791aa66022ee545a3a1de9b429b9",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "120d3b121185dbbd2aeec14c902ac9e63c11b559e7690049693489cf230db34b",
+    "listCostUsd": 0.00291,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T06:58:58.359Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Fair",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 286,
+      "word": "warning,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 724,
+      "word": "though:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1100,
+      "word": "whoever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1538,
+      "word": "rigged",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1914,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2165,
+      "word": "board",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2478,
+      "word": "wired",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2791,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2916,
+      "word": "electric",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3417,
+      "word": "solenoid",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3918,
+      "word": "latch",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4231,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4482,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4670,
+      "word": "inner",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4983,
+      "word": "5-cam",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5234,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5547,
+      "word": "vault.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5860,
+      "word": "Every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "time",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6424,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6675,
+      "word": "pinhole",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7113,
+      "word": "lens",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7364,
+      "word": "spots",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7677,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7802,
+      "word": "face—or",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8178,
+      "word": "gets",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8429,
+      "word": "fed",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8617,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8742,
+      "word": "wrong",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9055,
+      "word": "voice",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9368,
+      "word": "prompt—it",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9869,
+      "word": "snaps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10182,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10370,
+      "word": "deadbolt",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10871,
+      "word": "tighter.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11309,
+      "word": "Plus,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11560,
+      "word": "I've",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11811,
+      "word": "got",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11999,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12124,
+      "word": "stalled",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12562,
+      "word": "cable",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12875,
+      "word": "car",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13063,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 13188,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13313,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13501,
+      "word": "Aquatic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13939,
+      "word": "Park",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14190,
+      "word": "turntable",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14754,
+      "word": "pulling",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 15192,
+      "word": "weird",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 15505,
+      "word": "current",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15943,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 16256,
+      "word": "now",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 16444,
+      "word": "if",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16569,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16757,
+      "word": "want",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 17008,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 17133,
+      "word": "see",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 17321,
+      "word": "where",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 17634,
+      "word": "they're",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 18072,
+      "word": "stealing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 18573,
+      "word": "their",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 18886,
+      "word": "juice.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 19239,
+      "mouthShape": "REST"
+    }
+  ]
+}

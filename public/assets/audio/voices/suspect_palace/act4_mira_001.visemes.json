@@ -1,0 +1,193 @@
+{
+  "lineId": "act4_mira_001",
+  "speakerId": "suspect_palace",
+  "ttsContentHash": "42daf3c456c24e40b0b17bd67f41fafb927020c6036fe7b07fde5691c1c013db",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "80601084e49acc911afec51b49c8048938ac2c0466b4086bfdd81930f05bcb58",
+    "listCostUsd": 0.002191,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:02:51.325Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Picture",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 465,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 649,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1201,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1324,
+      "word": "April",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1631,
+      "word": "seventeenth,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2306,
+      "word": "nineteen-oh-six—not",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3288,
+      "word": "as",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3411,
+      "word": "faded",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3718,
+      "word": "sepia",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4025,
+      "word": "static,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4393,
+      "word": "but",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4577,
+      "word": "as",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4700,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4823,
+      "word": "living",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5191,
+      "word": "trillion-point",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5989,
+      "word": "spatial",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6419,
+      "word": "mesh",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6665,
+      "word": "powered",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7095,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7218,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7402,
+      "word": "ground-truth",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8077,
+      "word": "heritage",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8568,
+      "word": "models.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8936,
+      "word": "Welcome",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9366,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9489,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9857,
+      "word": "AI:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9980,
+      "word": "where",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10287,
+      "word": "civic",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10594,
+      "word": "memory",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10962,
+      "word": "meets",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11269,
+      "word": "foundation",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 11883,
+      "word": "scale.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12230,
+      "mouthShape": "REST"
+    }
+  ]
+}

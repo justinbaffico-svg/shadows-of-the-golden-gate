@@ -1,0 +1,273 @@
+{
+  "lineId": "act3_lidar_scrub_008",
+  "speakerId": "sleuth",
+  "ttsContentHash": "9d96aaeacc48ebb3b1858fe7acb9be5a812675dae9cf5c9d097c7b55fc2c5cd3",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ee2a4c7100d8205e75f42af113685926c0ed7f06890e509dfe073a19b0ff8982",
+    "listCostUsd": 0.002471,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:00:06.565Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 155,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 456,
+      "word": "Sterling!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 938,
+      "word": "She",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1119,
+      "word": "had",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1300,
+      "word": "federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1721,
+      "word": "vehicle",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2142,
+      "word": "access,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2503,
+      "word": "she",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2684,
+      "word": "knew",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2925,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3166,
+      "word": "Point's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3587,
+      "word": "powder",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3948,
+      "word": "magazine",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4430,
+      "word": "layout,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4791,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4972,
+      "word": "she",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5153,
+      "word": "signed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5514,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5695,
+      "word": "archive",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6116,
+      "word": "scanning",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6598,
+      "word": "contract",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7080,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7321,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7562,
+      "word": "Bellamy's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8104,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8465,
+      "word": "AI!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8585,
+      "word": "First",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8886,
+      "word": "we",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9006,
+      "word": "snoop",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9307,
+      "word": "Tessa's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9728,
+      "word": "locked",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10089,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10571,
+      "word": "desk",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10812,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11113,
+      "word": "it's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11354,
+      "word": "still",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11655,
+      "word": "daylight—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12317,
+      "word": "tonight,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12738,
+      "word": "we",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12858,
+      "word": "crash",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13159,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13520,
+      "word": "AI's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13761,
+      "word": "keynote",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14182,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 14483,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14664,
+      "word": "Palace",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 15025,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 15145,
+      "word": "Fine",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 15386,
+      "word": "Arts!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15667,
+      "mouthShape": "REST"
+    }
+  ]
+}

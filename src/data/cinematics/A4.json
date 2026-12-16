@@ -1,0 +1,21 @@
+{
+  "id": "A4",
+  "shots": [
+    {
+      "id": "act-card",
+      "kind": "CARD",
+      "syncLineIds": [],
+      "durationMs": 2500,
+      "text": "Act IV \u2014 Whispering Rotunda",
+      "style": "act",
+      "audioCue": "music_stem_06_cerebral_valley_pulse"
+    }
+  ],
+  "handoff": {
+    "mode": "gameplay"
+  },
+  "trigger": {
+    "kind": "act",
+    "id": "act4_started"
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "lineId": "doc_1859_assay_plate_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "9cf5fd1c900c5c8a5a5dc9ce2728bb40aa3ebf5c497eed2fd63046834ea84ef3",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d72694441243460f3378609fde4444488eb46b5193b49329b48bc3f71f0c2b5a",
+    "listCostUsd": 0.0019235,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:06:44.558Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 153,
+      "word": "lead-core",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 625,
+      "word": "counterfeit",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "weighs",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1629,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1806,
+      "word": "same",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2042,
+      "word": "83.5",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2219,
+      "word": "grams",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2514,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2632,
+      "word": "air,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2809,
+      "word": "but",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2986,
+      "word": "lead",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3222,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3340,
+      "word": "way",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3517,
+      "word": "less",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3753,
+      "word": "dense",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4048,
+      "word": "than",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4284,
+      "word": "gold—so",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4638,
+      "word": "it'll",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4933,
+      "word": "displace",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5405,
+      "word": "7.5",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5523,
+      "word": "milliliters",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6291,
+      "word": "water",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6586,
+      "word": "instead",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6999,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7117,
+      "word": "4.8!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7235,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7412,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7589,
+      "word": "Triad",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7884,
+      "word": "rings",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8179,
+      "word": "turn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8415,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8533,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8651,
+      "word": "two-to-one",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9123,
+      "word": "gear",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9359,
+      "word": "ratio.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9694,
+      "mouthShape": "REST"
+    }
+  ]
+}

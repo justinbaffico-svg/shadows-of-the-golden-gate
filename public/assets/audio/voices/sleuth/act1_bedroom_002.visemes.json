@@ -1,0 +1,113 @@
+{
+  "lineId": "act1_bedroom_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "1cbb4e2904fd7cd8d59e1eb8c200e79c424e4d04f3bfa1d08d986e6ecc5d976a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a63b899f1412a289040e85718da13eac8119f04b98a65b1b13e8499b24f7b86f",
+    "listCostUsd": 0.001947,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:38:38.299Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "First",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 339,
+      "word": "things",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 704,
+      "word": "first:",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1008,
+      "word": "unpack",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1373,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1495,
+      "word": "Detective",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2042,
+      "word": "Trunk",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2346,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2528,
+      "word": "wind",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2771,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3014,
+      "word": "twin-bell",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3500,
+      "word": "Victorian",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4047,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4351,
+      "word": "alarm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4655,
+      "word": "clock",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4959,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5081,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5263,
+      "word": "nightstand.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5911,
+      "mouthShape": "REST"
+    }
+  ]
+}

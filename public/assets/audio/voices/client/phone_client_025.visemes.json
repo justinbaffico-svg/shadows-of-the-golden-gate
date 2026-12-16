@@ -1,0 +1,98 @@
+{
+  "lineId": "phone_client_025",
+  "speakerId": "client",
+  "ttsContentHash": "a390b26664a9cd74bb99b41f5fa46e7e8a54dd0a66ca5b169f9c40a8dca6634d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "3d118556365a3d2addb87ef46961a217e4c76636a5a96ccafa4f5e1ddc610cc0",
+    "listCostUsd": 0.00069425,
+    "truePeakDbtp": -3.4,
+    "synthesizedAtIso": "2026-11-16T07:09:01.844Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Nancy,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 345,
+      "word": "I'm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 531,
+      "word": "watching",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "searchlights",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "hospital",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "window—what",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "do",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "need",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "know?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4601,
+      "mouthShape": "REST"
+    }
+  ]
+}

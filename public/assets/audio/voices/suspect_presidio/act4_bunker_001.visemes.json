@@ -1,0 +1,118 @@
+{
+  "lineId": "act4_bunker_001",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "a59796caf381d6e3ef24d92a615f32fd683841ab02d276003d47b579c79c1adb",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "bb17c672230b3603a1c96b1b4b26187264adab9b9e77872e962258b50c05e5d4",
+    "listCostUsd": 0.0008025,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:02:35.342Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 273,
+      "word": "again,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 571,
+      "word": "Nancy?",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 869,
+      "word": "Unless",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1227,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1406,
+      "word": "brought",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1823,
+      "word": "fresh",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2121,
+      "word": "Signal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2479,
+      "word": "Corps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2777,
+      "word": "provenance",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3373,
+      "word": "notes,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3671,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3790,
+      "word": "afternoon",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4327,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4446,
+      "word": "spoken",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4804,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4983,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5102,
+      "word": "federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5519,
+      "word": "inventory.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6096,
+      "mouthShape": "REST"
+    }
+  ]
+}

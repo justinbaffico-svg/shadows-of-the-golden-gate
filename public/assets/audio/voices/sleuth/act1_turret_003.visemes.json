@@ -1,0 +1,73 @@
+{
+  "lineId": "act1_turret_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "56c8b277d9b22dcb8b2e3a16dd16fc8f89035681d65a8f4eaf008147d4b39309",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b38771ce797295b5d2fde3d35cdd3a636b19f51db6caec069537bfca10ffca88",
+    "listCostUsd": 0.00050325,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T06:57:53.070Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 342,
+      "word": "see",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 526,
+      "word": "if",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 649,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1079,
+      "word": "left",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1325,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1509,
+      "word": "observatory",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2184,
+      "word": "rolltop",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2614,
+      "word": "desk",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2860,
+      "word": "unlocked.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3391,
+      "mouthShape": "REST"
+    }
+  ]
+}

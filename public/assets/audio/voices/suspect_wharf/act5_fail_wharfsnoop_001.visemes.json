@@ -1,0 +1,133 @@
+{
+  "lineId": "act5_fail_wharfsnoop_001",
+  "speakerId": "suspect_wharf",
+  "ttsContentHash": "48b48f2424f3df7767b1a8d8a0c2b33b7a54f0c0c46197758bbd3a24bce023a8",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d9d4f77d9b68d5655995ec5c8a39cfd5c3492ed75e0c584b654c83e537973eca",
+    "listCostUsd": 0.00109275,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:04:00.493Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "False",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 348,
+      "word": "alarm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 661,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 786,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 974,
+      "word": "fog-bell—hey!",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1600,
+      "word": "Who",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1788,
+      "word": "left",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2039,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2164,
+      "word": "clipper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2602,
+      "word": "painting",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3103,
+      "word": "swung",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3416,
+      "word": "open?!",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3667,
+      "word": "Well,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3918,
+      "word": "well,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4169,
+      "word": "detective...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4733,
+      "word": "lose",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4984,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5235,
+      "word": "way",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5423,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5548,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5736,
+      "word": "sourdough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6300,
+      "word": "counter?",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6778,
+      "mouthShape": "REST"
+    }
+  ]
+}

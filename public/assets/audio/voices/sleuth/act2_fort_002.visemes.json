@@ -1,0 +1,133 @@
+{
+  "lineId": "act2_fort_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "837f2a1dedbec91f17349e783cda18471c31bc393e55e122cf2164102621ba1f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "75562fd1c749782f66d78858425709ecad04690f1f4263a7dac1bee9a941b2ce",
+    "listCostUsd": 0.00103425,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-11-16T06:58:29.537Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 158,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 465,
+      "word": "Sterling's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1079,
+      "word": "clearance",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1631,
+      "word": "lanyard",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2061,
+      "word": "gets",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2307,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2430,
+      "word": "past",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2676,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2860,
+      "word": "rope",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3106,
+      "word": "barrier—let's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3843,
+      "word": "check",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4150,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4334,
+      "word": "Tier",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4580,
+      "word": "II",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4703,
+      "word": "gunners'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5194,
+      "word": "racks",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5501,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5685,
+      "word": "graded",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6053,
+      "word": "oak",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "elevation",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6789,
+      "word": "wedges.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7197,
+      "mouthShape": "REST"
+    }
+  ]
+}

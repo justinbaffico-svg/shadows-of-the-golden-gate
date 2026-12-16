@@ -1,0 +1,128 @@
+{
+  "lineId": "bark_act4_palace_016",
+  "speakerId": "sleuth",
+  "ttsContentHash": "27ae89d486ff143b338fc9a8e9a03fb21c045ce0345dc0122696f0a6d32da43f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "4569f0d8a035bf39e262d127d35aaa098a8390243fefe1a9d1815a4b9abf448f",
+    "listCostUsd": 0.00160925,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:06:33.186Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Engraved",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 557,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 688,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1014,
+      "word": "beneath",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1471,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1667,
+      "word": "velvet",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2059,
+      "word": "ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2320,
+      "word": "cradle:",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2712,
+      "word": "'FOR",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2973,
+      "word": "THE",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3169,
+      "word": "GUARDIANS",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3756,
+      "word": "OF",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3887,
+      "word": "THE",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4083,
+      "word": "GATE—LEST",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4605,
+      "word": "GOLD",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4866,
+      "word": "OUTWEIGH",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5388,
+      "word": "HONOR.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5714,
+      "word": "A.V.,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5845,
+      "word": "PANAMA-PACIFIC",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6693,
+      "word": "EXPOSITION,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7346,
+      "word": "1915.'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7712,
+      "mouthShape": "REST"
+    }
+  ]
+}

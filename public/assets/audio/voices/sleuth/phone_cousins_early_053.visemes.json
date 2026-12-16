@@ -1,0 +1,148 @@
+{
+  "lineId": "phone_cousins_early_053",
+  "speakerId": "sleuth",
+  "ttsContentHash": "eddc170f3730dfa164450880d83044fa697871d49d1951db2e3144e53968a835",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5bb5894b5120de4d0e6801c6501d295674ce8abfdacaeae5b342f9f8e1df5a72",
+    "listCostUsd": 0.001133,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:09:17.708Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I'm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 219,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 342,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 465,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 711,
+      "word": "Point's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1141,
+      "word": "barbette",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1632,
+      "word": "roof",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1878,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2185,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2492,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2676,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3044,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3290,
+      "word": "Bridge",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3658,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3904,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4027,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4334,
+      "word": "Helmholtz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4886,
+      "word": "acoustic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5377,
+      "word": "gauge",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5684,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5868,
+      "word": "zero",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6114,
+      "word": "visibility",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6728,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6851,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7035,
+      "word": "fog.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7259,
+      "mouthShape": "REST"
+    }
+  ]
+}

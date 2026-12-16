@@ -1,0 +1,103 @@
+{
+  "lineId": "act1_turret_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "9360c5d2688ca1828a28b61da68093a5ea0d50b01db424724e327765e32b6448",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e2e8776f941298e154693da8f9db35fe6e300c30abe71dbfdc7e6525964337b6",
+    "listCostUsd": 0.0007935,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T06:57:52.799Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 345,
+      "word": "take",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 593,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 717,
+      "word": "closer",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "other",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "1886",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "family",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "portraits.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4849,
+      "mouthShape": "REST"
+    }
+  ]
+}

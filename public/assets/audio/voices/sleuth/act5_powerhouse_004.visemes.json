@@ -1,0 +1,103 @@
+{
+  "lineId": "act5_powerhouse_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "7377afdcd97938c0b97372fff11696551b661a216b0fe2cb3b582124e9571d35",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "57d7308a9eda2114f4e97e1ead5cf169ec5f73ef94d5bc096deb1f910d0f5ddc",
+    "listCostUsd": 0.000807,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:04:00.416Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Auxiliary",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 566,
+      "word": "diesel",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 920,
+      "word": "bus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1097,
+      "word": "live...",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1333,
+      "word": "Wait",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1569,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1746,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1923,
+      "word": "rotating",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2395,
+      "word": "phase",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2690,
+      "word": "needle",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3044,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3162,
+      "word": "kiss",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3398,
+      "word": "twelve",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3752,
+      "word": "o'clock",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4165,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4637,
+      "word": "up—NOW!",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4972,
+      "mouthShape": "REST"
+    }
+  ]
+}

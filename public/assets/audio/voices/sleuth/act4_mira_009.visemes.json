@@ -1,0 +1,168 @@
+{
+  "lineId": "act4_mira_009",
+  "speakerId": "sleuth",
+  "ttsContentHash": "fd811ca1698c5d0807c0b44f22e3cae5c97e5ae4fe2d7429fcf660149243e44e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "48418f5d6d36cc9a415f183fbe1f7db3e9d9b5dc971a2d718e937a58af9c23d2",
+    "listCostUsd": 0.00160475,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:03:22.826Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Care",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 281,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 404,
+      "word": "explain",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 834,
+      "word": "why",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1018,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1264,
+      "word": "edge-AI",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1632,
+      "word": "camera",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2000,
+      "word": "board—stamped",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2737,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2983,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3351,
+      "word": "AI's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3597,
+      "word": "Marina",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3965,
+      "word": "lab",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4149,
+      "word": "asset",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4456,
+      "word": "tag—was",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4824,
+      "word": "wired",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5131,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5499,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5683,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5990,
+      "word": "eye",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6174,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6481,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6727,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7095,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7341,
+      "word": "Oracle",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7709,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7832,
+      "word": "Fisherman's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8507,
+      "word": "Wharf?",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8854,
+      "mouthShape": "REST"
+    }
+  ]
+}

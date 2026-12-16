@@ -1,0 +1,253 @@
+{
+  "lineId": "act2_oracle_007",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "c8d8b113ff7cbf5e4482a6200686502e8cfe57ce516da5319f2d4a801bff9182",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ed7ea42075252db952bfd3722abedece84384c89a86bad426388aea6876e3adf",
+    "listCostUsd": 0.00257675,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:58:49.828Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "See?!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 212,
+      "word": "Did",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 389,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 566,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 802,
+      "word": "hear",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1038,
+      "word": "that?!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1274,
+      "word": "Thing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1569,
+      "word": "gave",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1805,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1982,
+      "word": "Des",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2159,
+      "word": "Moines",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2513,
+      "word": "tourists",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2985,
+      "word": "heart",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3280,
+      "word": "palpitations",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3989,
+      "word": "yesterday!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4520,
+      "word": "Forty",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4815,
+      "word": "years",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5110,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5228,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5405,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5700,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5995,
+      "word": "basement",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6467,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6703,
+      "word": "lady",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6939,
+      "word": "ran",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7116,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7234,
+      "word": "pure",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7470,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7706,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8001,
+      "word": "cams",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8237,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8414,
+      "word": "honest",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8768,
+      "word": "grease—now",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9299,
+      "word": "some",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9535,
+      "word": "'Cerebral",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10066,
+      "word": "Valley'",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10479,
+      "word": "hoodie",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10833,
+      "word": "rat",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11010,
+      "word": "hot-glues",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11482,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11600,
+      "word": "blinking",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12072,
+      "word": "microchip",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12603,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12957,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13134,
+      "word": "left",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 13370,
+      "word": "eyeball!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13823,
+      "mouthShape": "REST"
+    }
+  ]
+}

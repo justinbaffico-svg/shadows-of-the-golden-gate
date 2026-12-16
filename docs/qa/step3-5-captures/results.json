@@ -1,0 +1,2575 @@
+[
+  {
+    "name": "desktop-normal",
+    "durationMs": 91369,
+    "screenshots": [
+      "desktop-normal-act-one.png",
+      "desktop-normal-case-desk.png",
+      "desktop-normal-alamo-arrival.png",
+      "desktop-normal-steiner-ride.png",
+      "desktop-normal-house-gate.png",
+      "desktop-normal-parlor-threshold.png",
+      "desktop-normal-smashed-case.png",
+      "desktop-normal-opened-chimney-and-contractor.png",
+      "desktop-normal-contractor-at-dialogue-anchor.png",
+      "desktop-normal-choices.png",
+      "desktop-normal-gameplay.png"
+    ],
+    "voices": [
+      "act1_opening_001",
+      "act1_opening_002",
+      "act1_opening_003",
+      "act1_opening_004",
+      "act1_opening_005",
+      "act1_opening_006"
+    ],
+    "threshold": {
+      "phase": "playing",
+      "progress": {
+        "sleuthMode": "amateur",
+        "era": "2026",
+        "timeOfDay": "day",
+        "zoneId": "zone_1a_parlor",
+        "flags": [
+          "act1_started",
+          "time_is_day"
+        ],
+        "everSetFlags": [
+          "act1_started",
+          "time_is_day"
+        ],
+        "inventory": [],
+        "acquiredItemIds": [],
+        "clues": [
+          "clue_eleanor_flight_letter"
+        ],
+        "solvedPuzzleIds": [],
+        "completedNodeIds": [
+          "act1_arrival_parlor"
+        ],
+        "triggeredNodeIds": [],
+        "dialogueHistory": [
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_case_desk_letter",
+            "lineIds": [
+              "act1_opening_001",
+              "act1_opening_002",
+              "act1_opening_003"
+            ]
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_alamo_twilight_arrival",
+            "lineIds": [
+              "act1_opening_004",
+              "act1_opening_005"
+            ]
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_parlor_threshold_assessment",
+            "lineIds": [
+              "act1_opening_006"
+            ]
+          }
+        ],
+        "completedTreeIds": [],
+        "seenChoiceKeys": [],
+        "readDocumentIds": [],
+        "revealedHintTiers": {},
+        "playSeconds": 85.17839999997612
+      },
+      "dialogue": {
+        "treeId": "act1_opening_case_desk_and_arrival",
+        "source": "cinematic",
+        "nodeId": "opening_parlor_threshold_assessment",
+        "lineIndex": 0,
+        "phase": "choices",
+        "completed": false
+      },
+      "cinematic": null,
+      "engine": {
+        "navMode": "classic",
+        "rigState": "classic",
+        "inputModality": "mouse_keyboard",
+        "focusedHotspotId": null,
+        "freeRoamAvailable": true,
+        "graphicsTier": "mobile",
+        "fps": 92,
+        "trianglesPerSecond": 348295,
+        "shimmerPulse": 0,
+        "availableSteps": [],
+        "touchStick": null,
+        "navDiagnostics": []
+      },
+      "nav": {
+        "zoneId": "zone_1a_parlor",
+        "mode": "classic",
+        "nodeId": "parlor_center_rug",
+        "pan": {
+          "yaw": 0,
+          "pitch": 0
+        },
+        "quarterTurns": 0,
+        "yaw": 0,
+        "pitch": -0.04
+      },
+      "autosave": {
+        "version": 1,
+        "slotId": "autosave",
+        "savedAtIso": "2026-11-13T05:31:12.976Z",
+        "progress": {
+          "sleuthMode": "amateur",
+          "era": "2026",
+          "timeOfDay": "day",
+          "zoneId": "zone_1a_parlor",
+          "flags": [
+            "act1_started",
+            "time_is_day"
+          ],
+          "everSetFlags": [
+            "act1_started",
+            "time_is_day"
+          ],
+          "inventory": [],
+          "acquiredItemIds": [],
+          "clues": [
+            "clue_eleanor_flight_letter"
+          ],
+          "solvedPuzzleIds": [],
+          "completedNodeIds": [
+            "act1_arrival_parlor"
+          ],
+          "triggeredNodeIds": [],
+          "dialogueHistory": [
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_case_desk_letter",
+              "lineIds": [
+                "act1_opening_001",
+                "act1_opening_002",
+                "act1_opening_003"
+              ]
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_alamo_twilight_arrival",
+              "lineIds": [
+                "act1_opening_004",
+                "act1_opening_005"
+              ]
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_parlor_threshold_assessment",
+              "lineIds": [
+                "act1_opening_006"
+              ]
+            }
+          ],
+          "completedTreeIds": [],
+          "seenChoiceKeys": [],
+          "readDocumentIds": [],
+          "revealedHintTiers": {},
+          "playSeconds": 85.17839999997612
+        },
+        "nav": {
+          "zoneId": "zone_1a_parlor",
+          "mode": "classic",
+          "nodeId": "parlor_center_rug",
+          "pan": {
+            "yaw": 0,
+            "pitch": 0
+          },
+          "quarterTurns": 0,
+          "yaw": 0,
+          "pitch": -0.04
+        },
+        "secondChance": null,
+        "seenCinematics": [
+          "C1"
+        ],
+        "secondChanceFailure": null,
+        "dialogue": {
+          "treeId": "act1_opening_case_desk_and_arrival",
+          "source": "cinematic",
+          "nodeId": "opening_parlor_threshold_assessment",
+          "lineIndex": 0,
+          "phase": "choices",
+          "completed": false
+        }
+      },
+      "voices": [
+        "act1_opening_001",
+        "act1_opening_002",
+        "act1_opening_003",
+        "act1_opening_004",
+        "act1_opening_005",
+        "act1_opening_006"
+      ]
+    },
+    "final": {
+      "phase": "playing",
+      "progress": {
+        "sleuthMode": "amateur",
+        "era": "2026",
+        "timeOfDay": "day",
+        "zoneId": "zone_1a_parlor",
+        "flags": [
+          "act1_started",
+          "time_is_day"
+        ],
+        "everSetFlags": [
+          "act1_started",
+          "time_is_day"
+        ],
+        "inventory": [],
+        "acquiredItemIds": [],
+        "clues": [
+          "clue_eleanor_flight_letter"
+        ],
+        "solvedPuzzleIds": [],
+        "completedNodeIds": [
+          "act1_arrival_parlor"
+        ],
+        "triggeredNodeIds": [],
+        "dialogueHistory": [
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_case_desk_letter",
+            "lineIds": [
+              "act1_opening_001",
+              "act1_opening_002",
+              "act1_opening_003"
+            ]
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_alamo_twilight_arrival",
+            "lineIds": [
+              "act1_opening_004",
+              "act1_opening_005"
+            ]
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_parlor_threshold_assessment",
+            "lineIds": [
+              "act1_opening_006"
+            ]
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_parlor_threshold_assessment",
+            "lineIds": [
+              "act1_opening_007"
+            ],
+            "choiceId": "focus_smashed_case"
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_parlor_ready_exit",
+            "lineIds": [
+              "act1_opening_009"
+            ]
+          }
+        ],
+        "completedTreeIds": [
+          "act1_opening_case_desk_and_arrival"
+        ],
+        "seenChoiceKeys": [
+          "act1_opening_case_desk_and_arrival:focus_smashed_case"
+        ],
+        "readDocumentIds": [],
+        "revealedHintTiers": {},
+        "playSeconds": 90.18529999995226
+      },
+      "dialogue": null,
+      "cinematic": null,
+      "engine": {
+        "navMode": "classic",
+        "rigState": "classic",
+        "inputModality": "mouse_keyboard",
+        "focusedHotspotId": null,
+        "freeRoamAvailable": true,
+        "graphicsTier": "mobile",
+        "fps": 77,
+        "trianglesPerSecond": 359565,
+        "shimmerPulse": 0,
+        "availableSteps": [
+          "forward",
+          "back",
+          "left",
+          "right"
+        ],
+        "touchStick": null,
+        "navDiagnostics": []
+      },
+      "nav": {
+        "zoneId": "zone_1a_parlor",
+        "mode": "classic",
+        "nodeId": "parlor_center_rug",
+        "pan": {
+          "yaw": 0,
+          "pitch": 0
+        },
+        "quarterTurns": 0,
+        "yaw": 0,
+        "pitch": -0.04
+      },
+      "autosave": {
+        "version": 1,
+        "slotId": "autosave",
+        "savedAtIso": "2026-11-13T05:31:14.240Z",
+        "progress": {
+          "sleuthMode": "amateur",
+          "era": "2026",
+          "timeOfDay": "day",
+          "zoneId": "zone_1a_parlor",
+          "flags": [
+            "act1_started",
+            "time_is_day"
+          ],
+          "everSetFlags": [
+            "act1_started",
+            "time_is_day"
+          ],
+          "inventory": [],
+          "acquiredItemIds": [],
+          "clues": [
+            "clue_eleanor_flight_letter"
+          ],
+          "solvedPuzzleIds": [],
+          "completedNodeIds": [
+            "act1_arrival_parlor"
+          ],
+          "triggeredNodeIds": [],
+          "dialogueHistory": [
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_case_desk_letter",
+              "lineIds": [
+                "act1_opening_001",
+                "act1_opening_002",
+                "act1_opening_003"
+              ]
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_alamo_twilight_arrival",
+              "lineIds": [
+                "act1_opening_004",
+                "act1_opening_005"
+              ]
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_parlor_threshold_assessment",
+              "lineIds": [
+                "act1_opening_006"
+              ]
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_parlor_threshold_assessment",
+              "lineIds": [
+                "act1_opening_007"
+              ],
+              "choiceId": "focus_smashed_case"
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_parlor_ready_exit",
+              "lineIds": [
+                "act1_opening_009"
+              ]
+            }
+          ],
+          "completedTreeIds": [
+            "act1_opening_case_desk_and_arrival"
+          ],
+          "seenChoiceKeys": [
+            "act1_opening_case_desk_and_arrival:focus_smashed_case"
+          ],
+          "readDocumentIds": [],
+          "revealedHintTiers": {},
+          "playSeconds": 85.17839999997612
+        },
+        "nav": {
+          "zoneId": "zone_1a_parlor",
+          "mode": "classic",
+          "nodeId": "parlor_center_rug",
+          "pan": {
+            "yaw": 0,
+            "pitch": 0
+          },
+          "quarterTurns": 0,
+          "yaw": 0,
+          "pitch": -0.04
+        },
+        "secondChance": null,
+        "seenCinematics": [
+          "C1"
+        ],
+        "secondChanceFailure": null,
+        "dialogue": null
+      },
+      "voices": [
+        "act1_opening_001",
+        "act1_opening_002",
+        "act1_opening_003",
+        "act1_opening_004",
+        "act1_opening_005",
+        "act1_opening_006",
+        "act1_opening_007",
+        "act1_opening_009"
+      ]
+    },
+    "errors": [],
+    "finalInsertCaptures": [
+      "desktop-insert-chimney-final.png",
+      "desktop-insert-fog-final.png"
+    ]
+  },
+  {
+    "name": "touch-normal",
+    "durationMs": 89429,
+    "screenshots": [
+      "touch-normal-title.png",
+      "touch-normal-act-one.png",
+      "touch-normal-case-desk.png",
+      "touch-normal-alamo-arrival.png",
+      "touch-normal-steiner-ride.png",
+      "touch-normal-house-gate.png",
+      "touch-normal-parlor-threshold.png",
+      "touch-normal-smashed-case.png",
+      "touch-normal-opened-chimney-and-contractor.png",
+      "touch-normal-contractor-at-dialogue-anchor.png",
+      "touch-normal-choices.png",
+      "touch-normal-gameplay.png"
+    ],
+    "voices": [
+      "act1_opening_001",
+      "act1_opening_002",
+      "act1_opening_003",
+      "act1_opening_004",
+      "act1_opening_005",
+      "act1_opening_006"
+    ],
+    "threshold": {
+      "phase": "playing",
+      "progress": {
+        "sleuthMode": "amateur",
+        "era": "2026",
+        "timeOfDay": "day",
+        "zoneId": "zone_1a_parlor",
+        "flags": [
+          "act1_started",
+          "time_is_day"
+        ],
+        "everSetFlags": [
+          "act1_started",
+          "time_is_day"
+        ],
+        "inventory": [],
+        "acquiredItemIds": [],
+        "clues": [
+          "clue_eleanor_flight_letter"
+        ],
+        "solvedPuzzleIds": [],
+        "completedNodeIds": [
+          "act1_arrival_parlor"
+        ],
+        "triggeredNodeIds": [],
+        "dialogueHistory": [
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_case_desk_letter",
+            "lineIds": [
+              "act1_opening_001",
+              "act1_opening_002",
+              "act1_opening_003"
+            ]
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_alamo_twilight_arrival",
+            "lineIds": [
+              "act1_opening_004",
+              "act1_opening_005"
+            ]
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_parlor_threshold_assessment",
+            "lineIds": [
+              "act1_opening_006"
+            ]
+          }
+        ],
+        "completedTreeIds": [],
+        "seenChoiceKeys": [],
+        "readDocumentIds": [],
+        "revealedHintTiers": {},
+        "playSeconds": 85.0859000000951
+      },
+      "dialogue": {
+        "treeId": "act1_opening_case_desk_and_arrival",
+        "source": "cinematic",
+        "nodeId": "opening_parlor_threshold_assessment",
+        "lineIndex": 0,
+        "phase": "choices",
+        "completed": false
+      },
+      "cinematic": null,
+      "engine": {
+        "navMode": "free",
+        "rigState": "free",
+        "inputModality": "mobile_touch",
+        "focusedHotspotId": null,
+        "freeRoamAvailable": true,
+        "graphicsTier": "mobile",
+        "fps": 120,
+        "trianglesPerSecond": 473027,
+        "shimmerPulse": 0,
+        "availableSteps": [],
+        "touchStick": null,
+        "navDiagnostics": []
+      },
+      "nav": {
+        "zoneId": "zone_1a_parlor",
+        "mode": "free",
+        "nodeId": "parlor_center_rug",
+        "pan": {
+          "yaw": 0,
+          "pitch": 0
+        },
+        "quarterTurns": 0,
+        "feet": [
+          0,
+          0.002,
+          0.8521
+        ],
+        "yaw": 0,
+        "pitch": -0.04
+      },
+      "autosave": {
+        "version": 1,
+        "slotId": "autosave",
+        "savedAtIso": "2026-11-13T05:32:53.038Z",
+        "progress": {
+          "sleuthMode": "amateur",
+          "era": "2026",
+          "timeOfDay": "day",
+          "zoneId": "zone_1a_parlor",
+          "flags": [
+            "act1_started",
+            "time_is_day"
+          ],
+          "everSetFlags": [
+            "act1_started",
+            "time_is_day"
+          ],
+          "inventory": [],
+          "acquiredItemIds": [],
+          "clues": [
+            "clue_eleanor_flight_letter"
+          ],
+          "solvedPuzzleIds": [],
+          "completedNodeIds": [
+            "act1_arrival_parlor"
+          ],
+          "triggeredNodeIds": [],
+          "dialogueHistory": [
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_case_desk_letter",
+              "lineIds": [
+                "act1_opening_001",
+                "act1_opening_002",
+                "act1_opening_003"
+              ]
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_alamo_twilight_arrival",
+              "lineIds": [
+                "act1_opening_004",
+                "act1_opening_005"
+              ]
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_parlor_threshold_assessment",
+              "lineIds": [
+                "act1_opening_006"
+              ]
+            }
+          ],
+          "completedTreeIds": [],
+          "seenChoiceKeys": [],
+          "readDocumentIds": [],
+          "revealedHintTiers": {},
+          "playSeconds": 85.0859000000951
+        },
+        "nav": {
+          "zoneId": "zone_1a_parlor",
+          "mode": "free",
+          "nodeId": "parlor_center_rug",
+          "pan": {
+            "yaw": 0,
+            "pitch": 0
+          },
+          "quarterTurns": 0,
+          "feet": [
+            0,
+            0.002,
+            0.8521
+          ],
+          "yaw": 0,
+          "pitch": -0.04
+        },
+        "secondChance": null,
+        "seenCinematics": [
+          "C1"
+        ],
+        "secondChanceFailure": null,
+        "dialogue": {
+          "treeId": "act1_opening_case_desk_and_arrival",
+          "source": "cinematic",
+          "nodeId": "opening_parlor_threshold_assessment",
+          "lineIndex": 0,
+          "phase": "choices",
+          "completed": false
+        }
+      },
+      "voices": [
+        "act1_opening_001",
+        "act1_opening_002",
+        "act1_opening_003",
+        "act1_opening_004",
+        "act1_opening_005",
+        "act1_opening_006"
+      ]
+    },
+    "final": {
+      "phase": "playing",
+      "progress": {
+        "sleuthMode": "amateur",
+        "era": "2026",
+        "timeOfDay": "day",
+        "zoneId": "zone_1a_parlor",
+        "flags": [
+          "act1_started",
+          "time_is_day"
+        ],
+        "everSetFlags": [
+          "act1_started",
+          "time_is_day"
+        ],
+        "inventory": [],
+        "acquiredItemIds": [],
+        "clues": [
+          "clue_eleanor_flight_letter"
+        ],
+        "solvedPuzzleIds": [],
+        "completedNodeIds": [
+          "act1_arrival_parlor"
+        ],
+        "triggeredNodeIds": [],
+        "dialogueHistory": [
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_case_desk_letter",
+            "lineIds": [
+              "act1_opening_001",
+              "act1_opening_002",
+              "act1_opening_003"
+            ]
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_alamo_twilight_arrival",
+            "lineIds": [
+              "act1_opening_004",
+              "act1_opening_005"
+            ]
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_parlor_threshold_assessment",
+            "lineIds": [
+              "act1_opening_006"
+            ]
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_parlor_threshold_assessment",
+            "lineIds": [
+              "act1_opening_007"
+            ],
+            "choiceId": "focus_smashed_case"
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_parlor_ready_exit",
+            "lineIds": [
+              "act1_opening_009"
+            ]
+          }
+        ],
+        "completedTreeIds": [
+          "act1_opening_case_desk_and_arrival"
+        ],
+        "seenChoiceKeys": [
+          "act1_opening_case_desk_and_arrival:focus_smashed_case"
+        ],
+        "readDocumentIds": [],
+        "revealedHintTiers": {},
+        "playSeconds": 90.09440000009508
+      },
+      "dialogue": null,
+      "cinematic": null,
+      "engine": {
+        "navMode": "free",
+        "rigState": "free",
+        "inputModality": "mobile_touch",
+        "focusedHotspotId": null,
+        "freeRoamAvailable": true,
+        "graphicsTier": "mobile",
+        "fps": 119,
+        "trianglesPerSecond": 510605,
+        "shimmerPulse": 0,
+        "availableSteps": [],
+        "touchStick": null,
+        "navDiagnostics": []
+      },
+      "nav": {
+        "zoneId": "zone_1a_parlor",
+        "mode": "free",
+        "nodeId": "parlor_center_rug",
+        "pan": {
+          "yaw": 0,
+          "pitch": 0
+        },
+        "quarterTurns": 0,
+        "feet": [
+          0,
+          0.002,
+          0.8521
+        ],
+        "yaw": 0,
+        "pitch": -0.04
+      },
+      "autosave": {
+        "version": 1,
+        "slotId": "autosave",
+        "savedAtIso": "2026-11-13T05:32:53.388Z",
+        "progress": {
+          "sleuthMode": "amateur",
+          "era": "2026",
+          "timeOfDay": "day",
+          "zoneId": "zone_1a_parlor",
+          "flags": [
+            "act1_started",
+            "time_is_day"
+          ],
+          "everSetFlags": [
+            "act1_started",
+            "time_is_day"
+          ],
+          "inventory": [],
+          "acquiredItemIds": [],
+          "clues": [
+            "clue_eleanor_flight_letter"
+          ],
+          "solvedPuzzleIds": [],
+          "completedNodeIds": [
+            "act1_arrival_parlor"
+          ],
+          "triggeredNodeIds": [],
+          "dialogueHistory": [
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_case_desk_letter",
+              "lineIds": [
+                "act1_opening_001",
+                "act1_opening_002",
+                "act1_opening_003"
+              ]
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_alamo_twilight_arrival",
+              "lineIds": [
+                "act1_opening_004",
+                "act1_opening_005"
+              ]
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_parlor_threshold_assessment",
+              "lineIds": [
+                "act1_opening_006"
+              ]
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_parlor_threshold_assessment",
+              "lineIds": [
+                "act1_opening_007"
+              ],
+              "choiceId": "focus_smashed_case"
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_parlor_ready_exit",
+              "lineIds": [
+                "act1_opening_009"
+              ]
+            }
+          ],
+          "completedTreeIds": [
+            "act1_opening_case_desk_and_arrival"
+          ],
+          "seenChoiceKeys": [
+            "act1_opening_case_desk_and_arrival:focus_smashed_case"
+          ],
+          "readDocumentIds": [],
+          "revealedHintTiers": {},
+          "playSeconds": 85.0859000000951
+        },
+        "nav": {
+          "zoneId": "zone_1a_parlor",
+          "mode": "free",
+          "nodeId": "parlor_center_rug",
+          "pan": {
+            "yaw": 0,
+            "pitch": 0
+          },
+          "quarterTurns": 0,
+          "feet": [
+            0,
+            0.002,
+            0.8521
+          ],
+          "yaw": 0,
+          "pitch": -0.04
+        },
+        "secondChance": null,
+        "seenCinematics": [
+          "C1"
+        ],
+        "secondChanceFailure": null,
+        "dialogue": null
+      },
+      "voices": [
+        "act1_opening_001",
+        "act1_opening_002",
+        "act1_opening_003",
+        "act1_opening_004",
+        "act1_opening_005",
+        "act1_opening_006",
+        "act1_opening_007",
+        "act1_opening_009"
+      ]
+    },
+    "errors": [],
+    "finalInsertCaptures": [
+      "touch-insert-chimney-final.png",
+      "touch-insert-fog-final.png"
+    ]
+  },
+  {
+    "name": "missing-art",
+    "durationMs": 8310,
+    "screenshots": [
+      "missing-art-fallback.png",
+      "missing-art-choices.png",
+      "missing-art-gameplay.png"
+    ],
+    "voices": [
+      "act1_opening_001"
+    ],
+    "threshold": {
+      "phase": "playing",
+      "progress": {
+        "sleuthMode": "amateur",
+        "era": "2026",
+        "timeOfDay": "day",
+        "zoneId": "zone_1a_parlor",
+        "flags": [
+          "act1_started",
+          "time_is_day"
+        ],
+        "everSetFlags": [
+          "act1_started",
+          "time_is_day"
+        ],
+        "inventory": [],
+        "acquiredItemIds": [],
+        "clues": [
+          "clue_eleanor_flight_letter"
+        ],
+        "solvedPuzzleIds": [],
+        "completedNodeIds": [
+          "act1_arrival_parlor"
+        ],
+        "triggeredNodeIds": [],
+        "dialogueHistory": [
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_case_desk_letter",
+            "lineIds": [
+              "act1_opening_001",
+              "act1_opening_002",
+              "act1_opening_003"
+            ]
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_alamo_twilight_arrival",
+            "lineIds": [
+              "act1_opening_004",
+              "act1_opening_005"
+            ]
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_parlor_threshold_assessment",
+            "lineIds": [
+              "act1_opening_006"
+            ]
+          }
+        ],
+        "completedTreeIds": [],
+        "seenChoiceKeys": [],
+        "readDocumentIds": [],
+        "revealedHintTiers": {},
+        "playSeconds": 5.01719999992847
+      },
+      "dialogue": {
+        "treeId": "act1_opening_case_desk_and_arrival",
+        "source": "cinematic",
+        "nodeId": "opening_parlor_threshold_assessment",
+        "lineIndex": 0,
+        "phase": "choices",
+        "completed": false
+      },
+      "cinematic": null,
+      "engine": {
+        "navMode": "classic",
+        "rigState": "classic",
+        "inputModality": "mouse_keyboard",
+        "focusedHotspotId": null,
+        "freeRoamAvailable": true,
+        "graphicsTier": "mobile",
+        "fps": 52,
+        "trianglesPerSecond": 371846,
+        "shimmerPulse": 0,
+        "availableSteps": [],
+        "touchStick": null,
+        "navDiagnostics": []
+      },
+      "nav": {
+        "zoneId": "zone_1a_parlor",
+        "mode": "classic",
+        "nodeId": "parlor_center_rug",
+        "pan": {
+          "yaw": 0,
+          "pitch": 0
+        },
+        "quarterTurns": 0,
+        "yaw": 0,
+        "pitch": -0.04
+      },
+      "autosave": {
+        "version": 1,
+        "slotId": "autosave",
+        "savedAtIso": "2026-11-13T05:36:39.968Z",
+        "progress": {
+          "sleuthMode": "amateur",
+          "era": "2026",
+          "timeOfDay": "day",
+          "zoneId": "zone_1a_parlor",
+          "flags": [
+            "act1_started",
+            "time_is_day"
+          ],
+          "everSetFlags": [
+            "act1_started",
+            "time_is_day"
+          ],
+          "inventory": [],
+          "acquiredItemIds": [],
+          "clues": [
+            "clue_eleanor_flight_letter"
+          ],
+          "solvedPuzzleIds": [],
+          "completedNodeIds": [
+            "act1_arrival_parlor"
+          ],
+          "triggeredNodeIds": [],
+          "dialogueHistory": [
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_case_desk_letter",
+              "lineIds": [
+                "act1_opening_001",
+                "act1_opening_002",
+                "act1_opening_003"
+              ]
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_alamo_twilight_arrival",
+              "lineIds": [
+                "act1_opening_004",
+                "act1_opening_005"
+              ]
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_parlor_threshold_assessment",
+              "lineIds": [
+                "act1_opening_006"
+              ]
+            }
+          ],
+          "completedTreeIds": [],
+          "seenChoiceKeys": [],
+          "readDocumentIds": [],
+          "revealedHintTiers": {},
+          "playSeconds": 5.01719999992847
+        },
+        "nav": {
+          "zoneId": "zone_1a_parlor",
+          "mode": "classic",
+          "nodeId": "parlor_center_rug",
+          "pan": {
+            "yaw": 0,
+            "pitch": 0
+          },
+          "quarterTurns": 0,
+          "yaw": 0,
+          "pitch": -0.04
+        },
+        "secondChance": null,
+        "seenCinematics": [
+          "C1"
+        ],
+        "secondChanceFailure": null,
+        "dialogue": {
+          "treeId": "act1_opening_case_desk_and_arrival",
+          "source": "cinematic",
+          "nodeId": "opening_parlor_threshold_assessment",
+          "lineIndex": 0,
+          "phase": "choices",
+          "completed": false
+        }
+      },
+      "voices": [
+        "act1_opening_001"
+      ]
+    },
+    "final": {
+      "phase": "playing",
+      "progress": {
+        "sleuthMode": "amateur",
+        "era": "2026",
+        "timeOfDay": "day",
+        "zoneId": "zone_1a_parlor",
+        "flags": [
+          "act1_started",
+          "time_is_day"
+        ],
+        "everSetFlags": [
+          "act1_started",
+          "time_is_day"
+        ],
+        "inventory": [],
+        "acquiredItemIds": [],
+        "clues": [
+          "clue_eleanor_flight_letter"
+        ],
+        "solvedPuzzleIds": [],
+        "completedNodeIds": [
+          "act1_arrival_parlor"
+        ],
+        "triggeredNodeIds": [],
+        "dialogueHistory": [
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_case_desk_letter",
+            "lineIds": [
+              "act1_opening_001",
+              "act1_opening_002",
+              "act1_opening_003"
+            ]
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_alamo_twilight_arrival",
+            "lineIds": [
+              "act1_opening_004",
+              "act1_opening_005"
+            ]
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_parlor_threshold_assessment",
+            "lineIds": [
+              "act1_opening_006"
+            ]
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_parlor_threshold_assessment",
+            "lineIds": [
+              "act1_opening_007"
+            ],
+            "choiceId": "focus_smashed_case"
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_parlor_ready_exit",
+            "lineIds": [
+              "act1_opening_009"
+            ]
+          }
+        ],
+        "completedTreeIds": [
+          "act1_opening_case_desk_and_arrival"
+        ],
+        "seenChoiceKeys": [
+          "act1_opening_case_desk_and_arrival:focus_smashed_case"
+        ],
+        "readDocumentIds": [],
+        "revealedHintTiers": {},
+        "playSeconds": 5.01719999992847
+      },
+      "dialogue": null,
+      "cinematic": null,
+      "engine": {
+        "navMode": "classic",
+        "rigState": "classic",
+        "inputModality": "mouse_keyboard",
+        "focusedHotspotId": null,
+        "freeRoamAvailable": true,
+        "graphicsTier": "mobile",
+        "fps": 60,
+        "trianglesPerSecond": 276245,
+        "shimmerPulse": 0,
+        "availableSteps": [
+          "forward",
+          "back",
+          "left",
+          "right"
+        ],
+        "touchStick": null,
+        "navDiagnostics": []
+      },
+      "nav": {
+        "zoneId": "zone_1a_parlor",
+        "mode": "classic",
+        "nodeId": "parlor_center_rug",
+        "pan": {
+          "yaw": 0,
+          "pitch": 0
+        },
+        "quarterTurns": 0,
+        "yaw": 0,
+        "pitch": -0.04
+      },
+      "autosave": {
+        "version": 1,
+        "slotId": "autosave",
+        "savedAtIso": "2026-11-13T05:36:41.405Z",
+        "progress": {
+          "sleuthMode": "amateur",
+          "era": "2026",
+          "timeOfDay": "day",
+          "zoneId": "zone_1a_parlor",
+          "flags": [
+            "act1_started",
+            "time_is_day"
+          ],
+          "everSetFlags": [
+            "act1_started",
+            "time_is_day"
+          ],
+          "inventory": [],
+          "acquiredItemIds": [],
+          "clues": [
+            "clue_eleanor_flight_letter"
+          ],
+          "solvedPuzzleIds": [],
+          "completedNodeIds": [
+            "act1_arrival_parlor"
+          ],
+          "triggeredNodeIds": [],
+          "dialogueHistory": [
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_case_desk_letter",
+              "lineIds": [
+                "act1_opening_001",
+                "act1_opening_002",
+                "act1_opening_003"
+              ]
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_alamo_twilight_arrival",
+              "lineIds": [
+                "act1_opening_004",
+                "act1_opening_005"
+              ]
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_parlor_threshold_assessment",
+              "lineIds": [
+                "act1_opening_006"
+              ]
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_parlor_threshold_assessment",
+              "lineIds": [
+                "act1_opening_007"
+              ],
+              "choiceId": "focus_smashed_case"
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_parlor_ready_exit",
+              "lineIds": [
+                "act1_opening_009"
+              ]
+            }
+          ],
+          "completedTreeIds": [
+            "act1_opening_case_desk_and_arrival"
+          ],
+          "seenChoiceKeys": [
+            "act1_opening_case_desk_and_arrival:focus_smashed_case"
+          ],
+          "readDocumentIds": [],
+          "revealedHintTiers": {},
+          "playSeconds": 5.01719999992847
+        },
+        "nav": {
+          "zoneId": "zone_1a_parlor",
+          "mode": "classic",
+          "nodeId": "parlor_center_rug",
+          "pan": {
+            "yaw": 0,
+            "pitch": 0
+          },
+          "quarterTurns": 0,
+          "yaw": 0,
+          "pitch": -0.04
+        },
+        "secondChance": null,
+        "seenCinematics": [
+          "C1"
+        ],
+        "secondChanceFailure": null,
+        "dialogue": null
+      },
+      "voices": [
+        "act1_opening_001",
+        "act1_opening_007",
+        "act1_opening_009"
+      ]
+    },
+    "errors": [
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: net::ERR_FAILED"
+    ]
+  },
+  {
+    "name": "simulated-circle",
+    "durationMs": 5591,
+    "screenshots": [
+      "simulated-circle-choices.png",
+      "simulated-circle-gameplay.png"
+    ],
+    "voices": [],
+    "threshold": {
+      "phase": "playing",
+      "progress": {
+        "sleuthMode": "amateur",
+        "era": "2026",
+        "timeOfDay": "day",
+        "zoneId": "zone_1a_parlor",
+        "flags": [
+          "act1_started",
+          "time_is_day"
+        ],
+        "everSetFlags": [
+          "act1_started",
+          "time_is_day"
+        ],
+        "inventory": [],
+        "acquiredItemIds": [],
+        "clues": [
+          "clue_eleanor_flight_letter"
+        ],
+        "solvedPuzzleIds": [],
+        "completedNodeIds": [
+          "act1_arrival_parlor"
+        ],
+        "triggeredNodeIds": [],
+        "dialogueHistory": [
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_case_desk_letter",
+            "lineIds": [
+              "act1_opening_001",
+              "act1_opening_002",
+              "act1_opening_003"
+            ]
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_alamo_twilight_arrival",
+            "lineIds": [
+              "act1_opening_004",
+              "act1_opening_005"
+            ]
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_parlor_threshold_assessment",
+            "lineIds": [
+              "act1_opening_006"
+            ]
+          }
+        ],
+        "completedTreeIds": [],
+        "seenChoiceKeys": [],
+        "readDocumentIds": [],
+        "revealedHintTiers": {},
+        "playSeconds": 0
+      },
+      "dialogue": {
+        "treeId": "act1_opening_case_desk_and_arrival",
+        "source": "cinematic",
+        "nodeId": "opening_parlor_threshold_assessment",
+        "lineIndex": 0,
+        "phase": "choices",
+        "completed": false
+      },
+      "cinematic": null,
+      "engine": {
+        "navMode": "classic",
+        "rigState": "classic",
+        "inputModality": "mouse_keyboard",
+        "focusedHotspotId": null,
+        "freeRoamAvailable": true,
+        "graphicsTier": "laptop",
+        "fps": 31,
+        "trianglesPerSecond": 465964,
+        "shimmerPulse": 0,
+        "availableSteps": [],
+        "touchStick": null,
+        "navDiagnostics": []
+      },
+      "nav": {
+        "zoneId": "zone_1a_parlor",
+        "mode": "classic",
+        "nodeId": "parlor_center_rug",
+        "pan": {
+          "yaw": 0,
+          "pitch": 0
+        },
+        "quarterTurns": 0,
+        "yaw": 0,
+        "pitch": -0.04
+      },
+      "autosave": {
+        "version": 1,
+        "slotId": "autosave",
+        "savedAtIso": "2026-11-13T05:36:46.375Z",
+        "progress": {
+          "sleuthMode": "amateur",
+          "era": "2026",
+          "timeOfDay": "day",
+          "zoneId": "zone_1a_parlor",
+          "flags": [
+            "act1_started",
+            "time_is_day"
+          ],
+          "everSetFlags": [
+            "act1_started",
+            "time_is_day"
+          ],
+          "inventory": [],
+          "acquiredItemIds": [],
+          "clues": [
+            "clue_eleanor_flight_letter"
+          ],
+          "solvedPuzzleIds": [],
+          "completedNodeIds": [
+            "act1_arrival_parlor"
+          ],
+          "triggeredNodeIds": [],
+          "dialogueHistory": [
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_case_desk_letter",
+              "lineIds": [
+                "act1_opening_001",
+                "act1_opening_002",
+                "act1_opening_003"
+              ]
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_alamo_twilight_arrival",
+              "lineIds": [
+                "act1_opening_004",
+                "act1_opening_005"
+              ]
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_parlor_threshold_assessment",
+              "lineIds": [
+                "act1_opening_006"
+              ]
+            }
+          ],
+          "completedTreeIds": [],
+          "seenChoiceKeys": [],
+          "readDocumentIds": [],
+          "revealedHintTiers": {},
+          "playSeconds": 0
+        },
+        "nav": {
+          "zoneId": "zone_1a_parlor",
+          "mode": "classic",
+          "nodeId": "parlor_center_rug",
+          "pan": {
+            "yaw": 0,
+            "pitch": 0
+          },
+          "quarterTurns": 0,
+          "yaw": 0,
+          "pitch": -0.04
+        },
+        "secondChance": null,
+        "seenCinematics": [
+          "C1"
+        ],
+        "secondChanceFailure": null,
+        "dialogue": {
+          "treeId": "act1_opening_case_desk_and_arrival",
+          "source": "cinematic",
+          "nodeId": "opening_parlor_threshold_assessment",
+          "lineIndex": 0,
+          "phase": "choices",
+          "completed": false
+        }
+      },
+      "voices": []
+    },
+    "final": {
+      "phase": "playing",
+      "progress": {
+        "sleuthMode": "amateur",
+        "era": "2026",
+        "timeOfDay": "day",
+        "zoneId": "zone_1a_parlor",
+        "flags": [
+          "act1_started",
+          "time_is_day"
+        ],
+        "everSetFlags": [
+          "act1_started",
+          "time_is_day"
+        ],
+        "inventory": [],
+        "acquiredItemIds": [],
+        "clues": [
+          "clue_eleanor_flight_letter"
+        ],
+        "solvedPuzzleIds": [],
+        "completedNodeIds": [
+          "act1_arrival_parlor"
+        ],
+        "triggeredNodeIds": [],
+        "dialogueHistory": [
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_case_desk_letter",
+            "lineIds": [
+              "act1_opening_001",
+              "act1_opening_002",
+              "act1_opening_003"
+            ]
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_alamo_twilight_arrival",
+            "lineIds": [
+              "act1_opening_004",
+              "act1_opening_005"
+            ]
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_parlor_threshold_assessment",
+            "lineIds": [
+              "act1_opening_006"
+            ]
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_parlor_threshold_assessment",
+            "lineIds": [
+              "act1_opening_007"
+            ],
+            "choiceId": "focus_smashed_case"
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_parlor_ready_exit",
+            "lineIds": [
+              "act1_opening_009"
+            ]
+          }
+        ],
+        "completedTreeIds": [
+          "act1_opening_case_desk_and_arrival"
+        ],
+        "seenChoiceKeys": [
+          "act1_opening_case_desk_and_arrival:focus_smashed_case"
+        ],
+        "readDocumentIds": [],
+        "revealedHintTiers": {},
+        "playSeconds": 5.010299999952316
+      },
+      "dialogue": null,
+      "cinematic": null,
+      "engine": {
+        "navMode": "classic",
+        "rigState": "classic",
+        "inputModality": "mouse_keyboard",
+        "focusedHotspotId": null,
+        "freeRoamAvailable": true,
+        "graphicsTier": "mobile",
+        "fps": 51,
+        "trianglesPerSecond": 236640,
+        "shimmerPulse": 0,
+        "availableSteps": [
+          "forward",
+          "back",
+          "left",
+          "right"
+        ],
+        "touchStick": null,
+        "navDiagnostics": []
+      },
+      "nav": {
+        "zoneId": "zone_1a_parlor",
+        "mode": "classic",
+        "nodeId": "parlor_center_rug",
+        "pan": {
+          "yaw": 0,
+          "pitch": 0
+        },
+        "quarterTurns": 0,
+        "yaw": 0,
+        "pitch": -0.04
+      },
+      "autosave": {
+        "version": 1,
+        "slotId": "autosave",
+        "savedAtIso": "2026-11-13T05:36:48.765Z",
+        "progress": {
+          "sleuthMode": "amateur",
+          "era": "2026",
+          "timeOfDay": "day",
+          "zoneId": "zone_1a_parlor",
+          "flags": [
+            "act1_started",
+            "time_is_day"
+          ],
+          "everSetFlags": [
+            "act1_started",
+            "time_is_day"
+          ],
+          "inventory": [],
+          "acquiredItemIds": [],
+          "clues": [
+            "clue_eleanor_flight_letter"
+          ],
+          "solvedPuzzleIds": [],
+          "completedNodeIds": [
+            "act1_arrival_parlor"
+          ],
+          "triggeredNodeIds": [],
+          "dialogueHistory": [
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_case_desk_letter",
+              "lineIds": [
+                "act1_opening_001",
+                "act1_opening_002",
+                "act1_opening_003"
+              ]
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_alamo_twilight_arrival",
+              "lineIds": [
+                "act1_opening_004",
+                "act1_opening_005"
+              ]
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_parlor_threshold_assessment",
+              "lineIds": [
+                "act1_opening_006"
+              ]
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_parlor_threshold_assessment",
+              "lineIds": [
+                "act1_opening_007"
+              ],
+              "choiceId": "focus_smashed_case"
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_parlor_ready_exit",
+              "lineIds": [
+                "act1_opening_009"
+              ]
+            }
+          ],
+          "completedTreeIds": [
+            "act1_opening_case_desk_and_arrival"
+          ],
+          "seenChoiceKeys": [
+            "act1_opening_case_desk_and_arrival:focus_smashed_case"
+          ],
+          "readDocumentIds": [],
+          "revealedHintTiers": {},
+          "playSeconds": 0
+        },
+        "nav": {
+          "zoneId": "zone_1a_parlor",
+          "mode": "classic",
+          "nodeId": "parlor_center_rug",
+          "pan": {
+            "yaw": 0,
+            "pitch": 0
+          },
+          "quarterTurns": 0,
+          "yaw": 0,
+          "pitch": -0.04
+        },
+        "secondChance": null,
+        "seenCinematics": [
+          "C1"
+        ],
+        "secondChanceFailure": null,
+        "dialogue": null
+      },
+      "voices": [
+        "act1_opening_007",
+        "act1_opening_009"
+      ]
+    },
+    "errors": []
+  },
+  {
+    "name": "desktop-skip",
+    "durationMs": 6820,
+    "screenshots": [
+      "desktop-skip-choices.png",
+      "desktop-skip-gameplay.png"
+    ],
+    "voices": [],
+    "threshold": {
+      "phase": "playing",
+      "progress": {
+        "sleuthMode": "amateur",
+        "era": "2026",
+        "timeOfDay": "day",
+        "zoneId": "zone_1a_parlor",
+        "flags": [
+          "act1_started",
+          "time_is_day"
+        ],
+        "everSetFlags": [
+          "act1_started",
+          "time_is_day"
+        ],
+        "inventory": [],
+        "acquiredItemIds": [],
+        "clues": [
+          "clue_eleanor_flight_letter"
+        ],
+        "solvedPuzzleIds": [],
+        "completedNodeIds": [
+          "act1_arrival_parlor"
+        ],
+        "triggeredNodeIds": [],
+        "dialogueHistory": [
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_case_desk_letter",
+            "lineIds": [
+              "act1_opening_001",
+              "act1_opening_002",
+              "act1_opening_003"
+            ]
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_alamo_twilight_arrival",
+            "lineIds": [
+              "act1_opening_004",
+              "act1_opening_005"
+            ]
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_parlor_threshold_assessment",
+            "lineIds": [
+              "act1_opening_006"
+            ]
+          }
+        ],
+        "completedTreeIds": [],
+        "seenChoiceKeys": [],
+        "readDocumentIds": [],
+        "revealedHintTiers": {},
+        "playSeconds": 0
+      },
+      "dialogue": {
+        "treeId": "act1_opening_case_desk_and_arrival",
+        "source": "cinematic",
+        "nodeId": "opening_parlor_threshold_assessment",
+        "lineIndex": 0,
+        "phase": "choices",
+        "completed": false
+      },
+      "cinematic": null,
+      "engine": {
+        "navMode": "classic",
+        "rigState": "classic",
+        "inputModality": "mouse_keyboard",
+        "focusedHotspotId": null,
+        "freeRoamAvailable": true,
+        "graphicsTier": "laptop",
+        "fps": 20,
+        "trianglesPerSecond": 324378,
+        "shimmerPulse": 0,
+        "availableSteps": [],
+        "touchStick": null,
+        "navDiagnostics": []
+      },
+      "nav": {
+        "zoneId": "zone_1a_parlor",
+        "mode": "classic",
+        "nodeId": "parlor_center_rug",
+        "pan": {
+          "yaw": 0,
+          "pitch": 0
+        },
+        "quarterTurns": 0,
+        "yaw": 0,
+        "pitch": -0.04
+      },
+      "autosave": {
+        "version": 1,
+        "slotId": "autosave",
+        "savedAtIso": "2026-11-13T05:38:34.439Z",
+        "progress": {
+          "sleuthMode": "amateur",
+          "era": "2026",
+          "timeOfDay": "day",
+          "zoneId": "zone_1a_parlor",
+          "flags": [
+            "act1_started",
+            "time_is_day"
+          ],
+          "everSetFlags": [
+            "act1_started",
+            "time_is_day"
+          ],
+          "inventory": [],
+          "acquiredItemIds": [],
+          "clues": [
+            "clue_eleanor_flight_letter"
+          ],
+          "solvedPuzzleIds": [],
+          "completedNodeIds": [
+            "act1_arrival_parlor"
+          ],
+          "triggeredNodeIds": [],
+          "dialogueHistory": [
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_case_desk_letter",
+              "lineIds": [
+                "act1_opening_001",
+                "act1_opening_002",
+                "act1_opening_003"
+              ]
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_alamo_twilight_arrival",
+              "lineIds": [
+                "act1_opening_004",
+                "act1_opening_005"
+              ]
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_parlor_threshold_assessment",
+              "lineIds": [
+                "act1_opening_006"
+              ]
+            }
+          ],
+          "completedTreeIds": [],
+          "seenChoiceKeys": [],
+          "readDocumentIds": [],
+          "revealedHintTiers": {},
+          "playSeconds": 0
+        },
+        "nav": {
+          "zoneId": "zone_1a_parlor",
+          "mode": "classic",
+          "nodeId": "parlor_center_rug",
+          "pan": {
+            "yaw": 0,
+            "pitch": 0
+          },
+          "quarterTurns": 0,
+          "yaw": 0,
+          "pitch": -0.04
+        },
+        "secondChance": null,
+        "seenCinematics": [
+          "C1"
+        ],
+        "secondChanceFailure": null,
+        "dialogue": {
+          "treeId": "act1_opening_case_desk_and_arrival",
+          "source": "cinematic",
+          "nodeId": "opening_parlor_threshold_assessment",
+          "lineIndex": 0,
+          "phase": "choices",
+          "completed": false
+        }
+      },
+      "voices": []
+    },
+    "final": {
+      "phase": "playing",
+      "progress": {
+        "sleuthMode": "amateur",
+        "era": "2026",
+        "timeOfDay": "day",
+        "zoneId": "zone_1a_parlor",
+        "flags": [
+          "act1_started",
+          "time_is_day"
+        ],
+        "everSetFlags": [
+          "act1_started",
+          "time_is_day"
+        ],
+        "inventory": [],
+        "acquiredItemIds": [],
+        "clues": [
+          "clue_eleanor_flight_letter"
+        ],
+        "solvedPuzzleIds": [],
+        "completedNodeIds": [
+          "act1_arrival_parlor"
+        ],
+        "triggeredNodeIds": [],
+        "dialogueHistory": [
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_case_desk_letter",
+            "lineIds": [
+              "act1_opening_001",
+              "act1_opening_002",
+              "act1_opening_003"
+            ]
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_alamo_twilight_arrival",
+            "lineIds": [
+              "act1_opening_004",
+              "act1_opening_005"
+            ]
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_parlor_threshold_assessment",
+            "lineIds": [
+              "act1_opening_006"
+            ]
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_parlor_threshold_assessment",
+            "lineIds": [
+              "act1_opening_007"
+            ],
+            "choiceId": "focus_smashed_case"
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_parlor_ready_exit",
+            "lineIds": [
+              "act1_opening_009"
+            ]
+          }
+        ],
+        "completedTreeIds": [
+          "act1_opening_case_desk_and_arrival"
+        ],
+        "seenChoiceKeys": [
+          "act1_opening_case_desk_and_arrival:focus_smashed_case"
+        ],
+        "readDocumentIds": [],
+        "revealedHintTiers": {},
+        "playSeconds": 5.016100000023843
+      },
+      "dialogue": null,
+      "cinematic": null,
+      "engine": {
+        "navMode": "classic",
+        "rigState": "classic",
+        "inputModality": "mouse_keyboard",
+        "focusedHotspotId": null,
+        "freeRoamAvailable": true,
+        "graphicsTier": "mobile",
+        "fps": 40,
+        "trianglesPerSecond": 187571,
+        "shimmerPulse": 0,
+        "availableSteps": [
+          "forward",
+          "back",
+          "left",
+          "right"
+        ],
+        "touchStick": null,
+        "navDiagnostics": []
+      },
+      "nav": {
+        "zoneId": "zone_1a_parlor",
+        "mode": "classic",
+        "nodeId": "parlor_center_rug",
+        "pan": {
+          "yaw": 0,
+          "pitch": 0
+        },
+        "quarterTurns": 0,
+        "yaw": 0,
+        "pitch": -0.04
+      },
+      "autosave": {
+        "version": 1,
+        "slotId": "autosave",
+        "savedAtIso": "2026-11-13T05:38:36.521Z",
+        "progress": {
+          "sleuthMode": "amateur",
+          "era": "2026",
+          "timeOfDay": "day",
+          "zoneId": "zone_1a_parlor",
+          "flags": [
+            "act1_started",
+            "time_is_day"
+          ],
+          "everSetFlags": [
+            "act1_started",
+            "time_is_day"
+          ],
+          "inventory": [],
+          "acquiredItemIds": [],
+          "clues": [
+            "clue_eleanor_flight_letter"
+          ],
+          "solvedPuzzleIds": [],
+          "completedNodeIds": [
+            "act1_arrival_parlor"
+          ],
+          "triggeredNodeIds": [],
+          "dialogueHistory": [
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_case_desk_letter",
+              "lineIds": [
+                "act1_opening_001",
+                "act1_opening_002",
+                "act1_opening_003"
+              ]
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_alamo_twilight_arrival",
+              "lineIds": [
+                "act1_opening_004",
+                "act1_opening_005"
+              ]
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_parlor_threshold_assessment",
+              "lineIds": [
+                "act1_opening_006"
+              ]
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_parlor_threshold_assessment",
+              "lineIds": [
+                "act1_opening_007"
+              ],
+              "choiceId": "focus_smashed_case"
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_parlor_ready_exit",
+              "lineIds": [
+                "act1_opening_009"
+              ]
+            }
+          ],
+          "completedTreeIds": [
+            "act1_opening_case_desk_and_arrival"
+          ],
+          "seenChoiceKeys": [
+            "act1_opening_case_desk_and_arrival:focus_smashed_case"
+          ],
+          "readDocumentIds": [],
+          "revealedHintTiers": {},
+          "playSeconds": 0
+        },
+        "nav": {
+          "zoneId": "zone_1a_parlor",
+          "mode": "classic",
+          "nodeId": "parlor_center_rug",
+          "pan": {
+            "yaw": 0,
+            "pitch": 0
+          },
+          "quarterTurns": 0,
+          "yaw": 0,
+          "pitch": -0.04
+        },
+        "secondChance": null,
+        "seenCinematics": [
+          "C1"
+        ],
+        "secondChanceFailure": null,
+        "dialogue": null
+      },
+      "voices": [
+        "act1_opening_007",
+        "act1_opening_009"
+      ]
+    },
+    "navigationAfterMove": {
+      "zoneId": "zone_1a_parlor",
+      "mode": "classic",
+      "nodeId": "parlor_center_rug",
+      "pan": {
+        "yaw": 0,
+        "pitch": 0
+      },
+      "quarterTurns": -1,
+      "yaw": -1.5707128061986353,
+      "pitch": -0.039999999999999994
+    },
+    "navigationAfterToggle": {
+      "zoneId": "zone_1a_parlor",
+      "mode": "free",
+      "nodeId": "parlor_center_rug",
+      "pan": {
+        "yaw": 0,
+        "pitch": 0
+      },
+      "quarterTurns": 0,
+      "feet": [
+        0,
+        0.002,
+        0.8521
+      ],
+      "yaw": -1.5707858087403281,
+      "pitch": -0.04
+    },
+    "errors": []
+  },
+  {
+    "name": "touch-skip",
+    "durationMs": 4084,
+    "screenshots": [
+      "touch-skip-choices.png",
+      "touch-skip-gameplay.png"
+    ],
+    "voices": [],
+    "threshold": {
+      "phase": "playing",
+      "progress": {
+        "sleuthMode": "amateur",
+        "era": "2026",
+        "timeOfDay": "day",
+        "zoneId": "zone_1a_parlor",
+        "flags": [
+          "act1_started",
+          "time_is_day"
+        ],
+        "everSetFlags": [
+          "act1_started",
+          "time_is_day"
+        ],
+        "inventory": [],
+        "acquiredItemIds": [],
+        "clues": [
+          "clue_eleanor_flight_letter"
+        ],
+        "solvedPuzzleIds": [],
+        "completedNodeIds": [
+          "act1_arrival_parlor"
+        ],
+        "triggeredNodeIds": [],
+        "dialogueHistory": [
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_case_desk_letter",
+            "lineIds": [
+              "act1_opening_001",
+              "act1_opening_002",
+              "act1_opening_003"
+            ]
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_alamo_twilight_arrival",
+            "lineIds": [
+              "act1_opening_004",
+              "act1_opening_005"
+            ]
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_parlor_threshold_assessment",
+            "lineIds": [
+              "act1_opening_006"
+            ]
+          }
+        ],
+        "completedTreeIds": [],
+        "seenChoiceKeys": [],
+        "readDocumentIds": [],
+        "revealedHintTiers": {},
+        "playSeconds": 0
+      },
+      "dialogue": {
+        "treeId": "act1_opening_case_desk_and_arrival",
+        "source": "cinematic",
+        "nodeId": "opening_parlor_threshold_assessment",
+        "lineIndex": 0,
+        "phase": "choices",
+        "completed": false
+      },
+      "cinematic": null,
+      "engine": {
+        "navMode": "free",
+        "rigState": "free",
+        "inputModality": "mobile_touch",
+        "focusedHotspotId": null,
+        "freeRoamAvailable": true,
+        "graphicsTier": "mobile",
+        "fps": 89,
+        "trianglesPerSecond": 621125,
+        "shimmerPulse": 0,
+        "availableSteps": [],
+        "touchStick": null,
+        "navDiagnostics": []
+      },
+      "nav": {
+        "zoneId": "zone_1a_parlor",
+        "mode": "free",
+        "nodeId": "parlor_center_rug",
+        "pan": {
+          "yaw": 0,
+          "pitch": 0
+        },
+        "quarterTurns": 0,
+        "feet": [
+          0,
+          0.002,
+          0.8521
+        ],
+        "yaw": 0,
+        "pitch": -0.04
+      },
+      "autosave": {
+        "version": 1,
+        "slotId": "autosave",
+        "savedAtIso": "2026-11-13T05:38:42.625Z",
+        "progress": {
+          "sleuthMode": "amateur",
+          "era": "2026",
+          "timeOfDay": "day",
+          "zoneId": "zone_1a_parlor",
+          "flags": [
+            "act1_started",
+            "time_is_day"
+          ],
+          "everSetFlags": [
+            "act1_started",
+            "time_is_day"
+          ],
+          "inventory": [],
+          "acquiredItemIds": [],
+          "clues": [
+            "clue_eleanor_flight_letter"
+          ],
+          "solvedPuzzleIds": [],
+          "completedNodeIds": [
+            "act1_arrival_parlor"
+          ],
+          "triggeredNodeIds": [],
+          "dialogueHistory": [
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_case_desk_letter",
+              "lineIds": [
+                "act1_opening_001",
+                "act1_opening_002",
+                "act1_opening_003"
+              ]
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_alamo_twilight_arrival",
+              "lineIds": [
+                "act1_opening_004",
+                "act1_opening_005"
+              ]
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_parlor_threshold_assessment",
+              "lineIds": [
+                "act1_opening_006"
+              ]
+            }
+          ],
+          "completedTreeIds": [],
+          "seenChoiceKeys": [],
+          "readDocumentIds": [],
+          "revealedHintTiers": {},
+          "playSeconds": 0
+        },
+        "nav": {
+          "zoneId": "zone_1a_parlor",
+          "mode": "free",
+          "nodeId": "parlor_center_rug",
+          "pan": {
+            "yaw": 0,
+            "pitch": 0
+          },
+          "quarterTurns": 0,
+          "feet": [
+            0,
+            0.002,
+            0.8521
+          ],
+          "yaw": 0,
+          "pitch": -0.04
+        },
+        "secondChance": null,
+        "seenCinematics": [
+          "C1"
+        ],
+        "secondChanceFailure": null,
+        "dialogue": {
+          "treeId": "act1_opening_case_desk_and_arrival",
+          "source": "cinematic",
+          "nodeId": "opening_parlor_threshold_assessment",
+          "lineIndex": 0,
+          "phase": "choices",
+          "completed": false
+        }
+      },
+      "voices": []
+    },
+    "final": {
+      "phase": "playing",
+      "progress": {
+        "sleuthMode": "amateur",
+        "era": "2026",
+        "timeOfDay": "day",
+        "zoneId": "zone_1a_parlor",
+        "flags": [
+          "act1_started",
+          "time_is_day"
+        ],
+        "everSetFlags": [
+          "act1_started",
+          "time_is_day"
+        ],
+        "inventory": [],
+        "acquiredItemIds": [],
+        "clues": [
+          "clue_eleanor_flight_letter"
+        ],
+        "solvedPuzzleIds": [],
+        "completedNodeIds": [
+          "act1_arrival_parlor"
+        ],
+        "triggeredNodeIds": [],
+        "dialogueHistory": [
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_case_desk_letter",
+            "lineIds": [
+              "act1_opening_001",
+              "act1_opening_002",
+              "act1_opening_003"
+            ]
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_alamo_twilight_arrival",
+            "lineIds": [
+              "act1_opening_004",
+              "act1_opening_005"
+            ]
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_parlor_threshold_assessment",
+            "lineIds": [
+              "act1_opening_006"
+            ]
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_parlor_threshold_assessment",
+            "lineIds": [
+              "act1_opening_007"
+            ],
+            "choiceId": "focus_smashed_case"
+          },
+          {
+            "treeId": "act1_opening_case_desk_and_arrival",
+            "nodeId": "opening_parlor_ready_exit",
+            "lineIds": [
+              "act1_opening_009"
+            ]
+          }
+        ],
+        "completedTreeIds": [
+          "act1_opening_case_desk_and_arrival"
+        ],
+        "seenChoiceKeys": [
+          "act1_opening_case_desk_and_arrival:focus_smashed_case"
+        ],
+        "readDocumentIds": [],
+        "revealedHintTiers": {},
+        "playSeconds": 0
+      },
+      "dialogue": null,
+      "cinematic": null,
+      "engine": {
+        "navMode": "free",
+        "rigState": "free",
+        "inputModality": "mobile_touch",
+        "focusedHotspotId": null,
+        "freeRoamAvailable": true,
+        "graphicsTier": "mobile",
+        "fps": 117,
+        "trianglesPerSecond": 682869,
+        "shimmerPulse": 0,
+        "availableSteps": [],
+        "touchStick": null,
+        "navDiagnostics": []
+      },
+      "nav": {
+        "zoneId": "zone_1a_parlor",
+        "mode": "free",
+        "nodeId": "parlor_center_rug",
+        "pan": {
+          "yaw": 0,
+          "pitch": 0
+        },
+        "quarterTurns": 0,
+        "feet": [
+          0,
+          0.002,
+          0.8521
+        ],
+        "yaw": 0,
+        "pitch": -0.04
+      },
+      "autosave": {
+        "version": 1,
+        "slotId": "autosave",
+        "savedAtIso": "2026-11-13T05:38:43.244Z",
+        "progress": {
+          "sleuthMode": "amateur",
+          "era": "2026",
+          "timeOfDay": "day",
+          "zoneId": "zone_1a_parlor",
+          "flags": [
+            "act1_started",
+            "time_is_day"
+          ],
+          "everSetFlags": [
+            "act1_started",
+            "time_is_day"
+          ],
+          "inventory": [],
+          "acquiredItemIds": [],
+          "clues": [
+            "clue_eleanor_flight_letter"
+          ],
+          "solvedPuzzleIds": [],
+          "completedNodeIds": [
+            "act1_arrival_parlor"
+          ],
+          "triggeredNodeIds": [],
+          "dialogueHistory": [
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_case_desk_letter",
+              "lineIds": [
+                "act1_opening_001",
+                "act1_opening_002",
+                "act1_opening_003"
+              ]
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_alamo_twilight_arrival",
+              "lineIds": [
+                "act1_opening_004",
+                "act1_opening_005"
+              ]
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_parlor_threshold_assessment",
+              "lineIds": [
+                "act1_opening_006"
+              ]
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_parlor_threshold_assessment",
+              "lineIds": [
+                "act1_opening_007"
+              ],
+              "choiceId": "focus_smashed_case"
+            },
+            {
+              "treeId": "act1_opening_case_desk_and_arrival",
+              "nodeId": "opening_parlor_ready_exit",
+              "lineIds": [
+                "act1_opening_009"
+              ]
+            }
+          ],
+          "completedTreeIds": [
+            "act1_opening_case_desk_and_arrival"
+          ],
+          "seenChoiceKeys": [
+            "act1_opening_case_desk_and_arrival:focus_smashed_case"
+          ],
+          "readDocumentIds": [],
+          "revealedHintTiers": {},
+          "playSeconds": 0
+        },
+        "nav": {
+          "zoneId": "zone_1a_parlor",
+          "mode": "free",
+          "nodeId": "parlor_center_rug",
+          "pan": {
+            "yaw": 0,
+            "pitch": 0
+          },
+          "quarterTurns": 0,
+          "feet": [
+            0,
+            0.002,
+            0.8521
+          ],
+          "yaw": 0,
+          "pitch": -0.04
+        },
+        "secondChance": null,
+        "seenCinematics": [
+          "C1"
+        ],
+        "secondChanceFailure": null,
+        "dialogue": null
+      },
+      "voices": [
+        "act1_opening_007",
+        "act1_opening_009"
+      ]
+    },
+    "navigationAfterMove": {
+      "zoneId": "zone_1a_parlor",
+      "mode": "free",
+      "nodeId": "parlor_center_rug",
+      "pan": {
+        "yaw": 0,
+        "pitch": 0
+      },
+      "quarterTurns": 0,
+      "feet": [
+        0,
+        0.002,
+        0.852
+      ],
+      "yaw": 0,
+      "pitch": -0.04
+    },
+    "navigationAfterToggle": {
+      "zoneId": "zone_1a_parlor",
+      "mode": "classic",
+      "nodeId": "parlor_center_rug",
+      "pan": {
+        "yaw": 0,
+        "pitch": 0
+      },
+      "quarterTurns": 0,
+      "yaw": 0,
+      "pitch": -0.04
+    },
+    "errors": []
+  },
+  {
+    "name": "stinger",
+    "elapsedMs": 5936.799999952316,
+    "errors": [],
+    "screenshots": [
+      "stinger-engine.png",
+      "stinger-second-chance.png"
+    ]
+  }
+]

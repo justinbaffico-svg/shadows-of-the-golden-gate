@@ -1,0 +1,67 @@
+import type { DialogueTree } from "../../../contracts/index.js";
+import {
+  ACT3_LANDS_END_SUTRO_TREES,
+  ACT3_LANDS_END_TERRACE_TREE,
+  ACT3_SEA_CAVE_STEREOSCOPE_TRANSITION_TREE,
+  ACT3_SUTRO_SLUICE_SEQUENCE_TREE,
+} from "./lands_end_and_sea_cave.js";
+import {
+  ACT3_1907_CAMERA_OBSCURA_TREE,
+  ACT3_1907_EDISON_DYNAMO_TREE,
+  ACT3_1907_ORACLE_HIDE_AND_EXIT_TREE,
+  ACT3_1907_PARLOR_ARRIVAL_TREE,
+  ACT3_1907_THROWBACK_TREES,
+} from "./cliff_house_1907_throwback.js";
+import {
+  ACT3_ARCADE_AND_LIDAR_TREES,
+  ACT3_HACKED_ORACLE_OVERRIDE_TREE,
+  ACT3_OTIS_FAMILY_SECRET_TREE,
+  ACT3_WAYFARER_LIDAR_CALL_TREE,
+  ACT3_WAYFARER_LIDAR_FORENSICS_TREE,
+} from "./arcade_override_and_lidar.js";
+import {
+  ACT3_1907_INSPECTION_BARKS,
+  ACT3_2026_INSPECTION_BARKS,
+  ACT3_INSPECTION_BARKS,
+} from "./barks.js";
+
+export type { Act3InspectionBark, InspectionBark } from "./types.js";
+
+export {
+  ACT3_LANDS_END_TERRACE_TREE,
+  ACT3_SUTRO_SLUICE_SEQUENCE_TREE,
+  ACT3_SEA_CAVE_STEREOSCOPE_TRANSITION_TREE,
+  ACT3_LANDS_END_SUTRO_TREES,
+  ACT3_1907_PARLOR_ARRIVAL_TREE,
+  ACT3_1907_EDISON_DYNAMO_TREE,
+  ACT3_1907_CAMERA_OBSCURA_TREE,
+  ACT3_1907_ORACLE_HIDE_AND_EXIT_TREE,
+  ACT3_1907_THROWBACK_TREES,
+  ACT3_OTIS_FAMILY_SECRET_TREE,
+  ACT3_HACKED_ORACLE_OVERRIDE_TREE,
+  ACT3_WAYFARER_LIDAR_CALL_TREE,
+  ACT3_WAYFARER_LIDAR_FORENSICS_TREE,
+  ACT3_ARCADE_AND_LIDAR_TREES,
+  ACT3_2026_INSPECTION_BARKS,
+  ACT3_1907_INSPECTION_BARKS,
+  ACT3_INSPECTION_BARKS,
+};
+
+/**
+ * Complete ordered Act III interactive dialogue & playable 1907 throwback script collection.
+ */
+export const ACT3_DIALOGUE_TREES: readonly DialogueTree[] = [
+  ...ACT3_LANDS_END_SUTRO_TREES,
+  ...ACT3_1907_THROWBACK_TREES,
+  ...ACT3_ARCADE_AND_LIDAR_TREES,
+];
+
+/**
+ * Standard module alias expected by `scripts/generate-voices.ts` and `continuity-verifier`.
+ */
+export const DIALOGUE_TREES: readonly DialogueTree[] = ACT3_DIALOGUE_TREES;
+
+/**
+ * Standard module alias expected by `scripts/generate-voices.ts` and `continuity-verifier`.
+ */
+export const INSPECTION_BARKS = ACT3_INSPECTION_BARKS;

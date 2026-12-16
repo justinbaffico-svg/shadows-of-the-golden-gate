@@ -1,0 +1,163 @@
+{
+  "lineId": "bark_act1_turret_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "aebdb126cf4cde5b2fece69af651acbd2be53d8ae23dcc0e32a74705873e3ac4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0bc33f2508319a4bfa4a594bf6d44ad3ee5b17fa4918a40c7150c9989cbedf97",
+    "listCostUsd": 0.001341,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:06:08.376Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Locals",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 415,
+      "word": "aren't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 795,
+      "word": "kidding",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1238,
+      "word": "about",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1554,
+      "word": "'Karl",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1870,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2060,
+      "word": "Fog.'",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2313,
+      "word": "Ribbons",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2756,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2883,
+      "word": "silver",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3263,
+      "word": "mist",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3516,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3706,
+      "word": "pouring",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4149,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4655,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5098,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5288,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5668,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5921,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "wrapping",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6617,
+      "word": "around",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6997,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7187,
+      "word": "Painted",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7630,
+      "word": "Ladies",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8010,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8263,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8390,
+      "word": "wool",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8643,
+      "word": "scarf.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8999,
+      "mouthShape": "REST"
+    }
+  ]
+}

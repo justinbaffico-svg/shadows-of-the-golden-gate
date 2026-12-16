@@ -1,0 +1,98 @@
+{
+  "lineId": "act3_sluice_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "4fe187278bab24066f68250b4badfbe115b560a9be39dcecf8457370c189ddcd",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "7a24b9c4469616a8928bf8ffee8bb94155d9de6b6c44e81477e8f1138624494f",
+    "listCostUsd": 0.00055825,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:02:23.102Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Better",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 407,
+      "word": "watch",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 717,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 903,
+      "word": "sneaker",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "waves",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "along",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "outer",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "wall",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "double-check",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4003,
+      "word": "tide",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "notes.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4601,
+      "mouthShape": "REST"
+    }
+  ]
+}

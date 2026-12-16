@@ -1,0 +1,253 @@
+{
+  "lineId": "act2_tessa_010",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "65de22ed73835d39504d77ebc36c1a7635e4b82f94525ee0bbbcb9eff367b277",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e9d99958ae72eabbed678f3ad87bab7b2bd2c19d5187d8bdadcb36a5d6a7ea21",
+    "listCostUsd": 0.002122,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:59:28.432Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 214,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 691,
+      "word": "Trust",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 989,
+      "word": "hired",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1287,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1645,
+      "word": "AI",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1764,
+      "word": "strictly",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2241,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2420,
+      "word": "multispectral",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3195,
+      "word": "handwriting",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3851,
+      "word": "recovery",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4328,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4447,
+      "word": "1906",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4685,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4864,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5102,
+      "word": "fire",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5340,
+      "word": "fragments—at",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5996,
+      "word": "zero",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6234,
+      "word": "cost",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6472,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6591,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6770,
+      "word": "stretched",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7307,
+      "word": "endowment,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7844,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7963,
+      "word": "might",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8261,
+      "word": "add.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8440,
+      "word": "What",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8678,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8916,
+      "word": "Bellamy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9333,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9452,
+      "word": "some",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9690,
+      "word": "Wharf",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9988,
+      "word": "carnival",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10465,
+      "word": "prankster",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11002,
+      "word": "does",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11240,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11478,
+      "word": "synthetic",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12015,
+      "word": "audio",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12313,
+      "word": "models",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12671,
+      "word": "has",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12850,
+      "word": "nothing",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 13267,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13386,
+      "word": "do",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13505,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 13743,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13981,
+      "word": "archive.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14438,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "lineId": "bark_act5_alcatraz_011",
+  "speakerId": "sleuth",
+  "ttsContentHash": "0cbebc8203181e3fbb7c7966557d0c63c6e79061ac252a8b2ca8effd7a2493a5",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0d95fda3f3f2f9c4d5126845b01c42c41c82be3e69c9ec352ba907b24c00fa40",
+    "listCostUsd": 0.00104775,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:06:37.797Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Icy",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 212,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 389,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 920,
+      "word": "Bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1097,
+      "word": "water",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1392,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1510,
+      "word": "creeping",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1982,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2100,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2513,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2690,
+      "word": "1859",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2926,
+      "word": "moat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3162,
+      "word": "sluices",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3575,
+      "word": "inch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3811,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3929,
+      "word": "inch.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4165,
+      "word": "Better",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4519,
+      "word": "not",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4696,
+      "word": "dawdle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5050,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5168,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5345,
+      "word": "assay",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5640,
+      "word": "scale!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5975,
+      "mouthShape": "REST"
+    }
+  ]
+}

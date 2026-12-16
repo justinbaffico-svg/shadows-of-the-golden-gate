@@ -1,0 +1,78 @@
+{
+  "id": "C2",
+  "treeId": "act2_penny_arcade_oracle_and_otis",
+  "startNodeId": "oracle_cloned_voice_warning",
+  "nodeIds": [
+    "oracle_cloned_voice_warning"
+  ],
+  "shots": [
+    {
+      "id": "oracle-wakes",
+      "emptyStage": true,
+      "kind": "ENGINE",
+      "syncLineIds": [],
+      "durationMs": 1200,
+      "zoneId": "zone_3c_penny_arcade",
+      "cameraNode": "node_3c_oracle_booth_front",
+      "move": "push",
+      "meters": 0.5,
+      "audioCue": "sfx_oracle_servo_whir",
+      "propCues": [
+        {
+          "prop": "prop-golden_gate_oracle",
+          "action": "head_track_player"
+        }
+      ]
+    },
+    {
+      "id": "oracle-warning",
+      "emptyStage": true,
+      "kind": "ENGINE",
+      "syncLineIds": [
+        "act2_oracle_005",
+        "act2_oracle_006"
+      ],
+      "durationMs": "line",
+      "zoneId": "zone_3c_penny_arcade",
+      "cameraNode": "node_3c_oracle_booth_front",
+      "move": "hold",
+      "pitchDeg": 4,
+      "propCues": [
+        {
+          "prop": "prop-golden_gate_oracle",
+          "action": "eyes_glow"
+        }
+      ],
+      "nodeId": "oracle_cloned_voice_warning"
+    },
+    {
+      "id": "gripman-arrives",
+      "kind": "ENGINE",
+      "syncLineIds": [
+        "act2_oracle_007"
+      ],
+      "durationMs": "line",
+      "zoneId": "zone_3c_penny_arcade",
+      "cameraNode": "node_3c_central_promenade",
+      "framing": {
+        "eye": [1.3, 1.45, -0.65],
+        "target": [-0.31, 1.15, -2.72]
+      },
+      "move": "cut",
+      "standees": [
+        {
+          "characterId": "suspect_cable",
+          "pose": "otis_grease_rag_agitated",
+          "at": "node_3c_central_promenade"
+        }
+      ],
+      "nodeId": "oracle_cloned_voice_warning"
+    }
+  ],
+  "handoff": {
+    "mode": "dialogue",
+    "zoneId": "zone_3c_penny_arcade",
+    "cameraNode": "node_3c_central_promenade",
+    "nodeId": "otis_arcade_hub"
+  }
+}

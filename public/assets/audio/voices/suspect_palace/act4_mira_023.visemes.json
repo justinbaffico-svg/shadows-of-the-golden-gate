@@ -1,0 +1,178 @@
+{
+  "lineId": "act4_mira_023",
+  "speakerId": "suspect_palace",
+  "ttsContentHash": "cf8b635c801996738c289b577414dc19ba239e81949862a16f06b992c493e720",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "93a137f27dcf6cb695ab7744f43f9bd6b056621cfefc58917b704297d592543c",
+    "listCostUsd": 0.00172975,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:03:29.765Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Careful,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 452,
+      "word": "Nancy.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 750,
+      "word": "Half",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 988,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1107,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1465,
+      "word": "AI's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1703,
+      "word": "heritage",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2180,
+      "word": "pitch",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2478,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2597,
+      "word": "synthesizing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3312,
+      "word": "historical",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3908,
+      "word": "voices",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4266,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4445,
+      "word": "museum",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4803,
+      "word": "audio",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5101,
+      "word": "tours—which",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5697,
+      "word": "means",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5995,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6114,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6412,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6889,
+      "word": "had",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7068,
+      "word": "full",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7306,
+      "word": "API",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7485,
+      "word": "credentials",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8141,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8260,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8439,
+      "word": "acoustic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8916,
+      "word": "sandbox",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9333,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9452,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9631,
+      "word": "Presidio.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10148,
+      "mouthShape": "REST"
+    }
+  ]
+}

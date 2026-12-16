@@ -1,0 +1,218 @@
+{
+  "lineId": "act5_epilogue_011",
+  "speakerId": "suspect_wharf",
+  "ttsContentHash": "02f57fe8424f013e7c932a14c8bbbe392eed1fc46949a3b1bcd7f856145a47e8",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "113d17a3e93cbf888415aada78292664be65c47fb9092bd1ba3b8b7070f48478",
+    "listCostUsd": 0.0018545,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T07:03:51.278Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Brought",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 465,
+      "word": "hot",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 649,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 895,
+      "word": "43",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1018,
+      "word": "sourdough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1570,
+      "word": "boules",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1938,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2122,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2306,
+      "word": "whole",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2613,
+      "word": "house,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2920,
+      "word": "Nancy.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3227,
+      "word": "Coast",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3534,
+      "word": "Guard",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3841,
+      "word": "officially",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4455,
+      "word": "expunged",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4946,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5253,
+      "word": "spoofed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5683,
+      "word": "night",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5990,
+      "word": "citation",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6481,
+      "word": "against",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6911,
+      "word": "Castellano",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7525,
+      "word": "Bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7709,
+      "word": "Shipping—and",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8384,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8568,
+      "word": "Maritime",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9059,
+      "word": "Museum",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9427,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9673,
+      "word": "hired",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9980,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10103,
+      "word": "sister's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10594,
+      "word": "crew",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10840,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10963,
+      "word": "run",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11147,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11331,
+      "word": "official",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11822,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12313,
+      "word": "Citadel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12743,
+      "word": "history",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13173,
+      "word": "launch!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 13581,
+      "mouthShape": "REST"
+    }
+  ]
+}

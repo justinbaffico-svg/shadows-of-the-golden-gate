@@ -1,0 +1,238 @@
+{
+  "lineId": "act1_opening_002",
+  "speakerId": "client",
+  "ttsContentHash": "573882dc4ff1863e95933715ebe3aa2e9ff6362d636b2e4e7f77fd00166db833",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c7622af9cf230c2987319cbae0ba5df13847dfbf5ef8f12e83581550dd011b08",
+    "listCostUsd": 0.004969,
+    "truePeakDbtp": -3.4,
+    "synthesizedAtIso": "2026-11-16T06:43:10.496Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Dear",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 299,
+      "word": "Nancy,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 629,
+      "word": "if",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 761,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 959,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1157,
+      "word": "reading",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1619,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1883,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2015,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2213,
+      "word": "flight",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2609,
+      "word": "west—thank",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3203,
+      "word": "goodness",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3731,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3929,
+      "word": "came.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4193,
+      "word": "For",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4391,
+      "word": "forty",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4721,
+      "word": "years",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5051,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5183,
+      "word": "believed",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5711,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5843,
+      "word": "great-grandfather",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6898,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7360,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7690,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8416,
+      "word": "Triad",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8746,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8878,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9076,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9340,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9538,
+      "word": "nothing",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10000,
+      "word": "more",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10264,
+      "word": "than",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10528,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10924,
+      "word": "folklore...",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 11452,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11782,
+      "word": "seismic",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12244,
+      "word": "retrofitting",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 13035,
+      "word": "opened",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 13431,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 13629,
+      "word": "chimney",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14091,
+      "word": "wall",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 14355,
+      "word": "last",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 14619,
+      "word": "Tuesday.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15121,
+      "mouthShape": "REST"
+    }
+  ]
+}

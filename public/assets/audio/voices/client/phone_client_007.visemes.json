@@ -1,0 +1,153 @@
+{
+  "lineId": "phone_client_007",
+  "speakerId": "client",
+  "ttsContentHash": "53079543c432e8082cd76b81559fa9277079af388d76680bffe95f17c661074e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a7abc504fbc04da596e0a0b404c5d13d01c56b0115bea6919a909110b0b83d8a",
+    "listCostUsd": 0.00142225,
+    "truePeakDbtp": -2.6,
+    "synthesizedAtIso": "2026-11-16T06:57:15.938Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Nancy,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 365,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 497,
+      "word": "dear!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 761,
+      "word": "Forgive",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1223,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1421,
+      "word": "hospital",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1949,
+      "word": "monitor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2411,
+      "word": "beeping",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2873,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3005,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3203,
+      "word": "background—St.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3994,
+      "word": "Mary's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4390,
+      "word": "nurses",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4786,
+      "word": "wrapped",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5248,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5380,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5710,
+      "word": "wrist",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6040,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6172,
+      "word": "enough",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6568,
+      "word": "plaster",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7030,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7162,
+      "word": "retrofit",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7690,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7888,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8284,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8548,
+      "word": "Bridge.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8984,
+      "mouthShape": "REST"
+    }
+  ]
+}

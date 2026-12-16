@@ -1,0 +1,143 @@
+{
+  "lineId": "phone_cousins_late_047",
+  "speakerId": "sleuth",
+  "ttsContentHash": "c876707d1fd1651eaa2afaaa51fed0d7a2f96bdb4dc3dda3c55945d5584ebb2a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "43636ae51e75f6ae00ee6f18e736a810f9d0c439cb0de30d11de86211025cacd",
+    "listCostUsd": 0.00115125,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:09:48.182Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 158,
+      "word": "need",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 404,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 527,
+      "word": "check",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 834,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1018,
+      "word": "backlit",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1448,
+      "word": "SF",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1571,
+      "word": "Bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1755,
+      "word": "AIS",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1939,
+      "word": "chart",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2246,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2614,
+      "word": "Castellano's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3351,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3597,
+      "word": "43",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3720,
+      "word": "chandlery",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4272,
+      "word": "office",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4640,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4824,
+      "word": "trace",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5131,
+      "word": "whoever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5561,
+      "word": "faked",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5868,
+      "word": "his",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6052,
+      "word": "midnight",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6543,
+      "word": "boat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6789,
+      "word": "runs.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7075,
+      "mouthShape": "REST"
+    }
+  ]
+}

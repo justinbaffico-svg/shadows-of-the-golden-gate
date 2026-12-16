@@ -1,0 +1,193 @@
+{
+  "lineId": "phone_nate_014",
+  "speakerId": "partner",
+  "ttsContentHash": "1f4d67c306b8c59384a64155c4ed86cd10537835ec4159246f27e5adbdd47c8d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "004a29d84d930699aa8620d82023dd7611642265d8335d8739b3cef5ca5f0143",
+    "listCostUsd": 0.0011355,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:12:39.408Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Grab",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 276,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 457,
+      "word": "wooden",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 818,
+      "word": "ordnance",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1300,
+      "word": "sponge-ramrod",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2022,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2263,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2444,
+      "word": "bench",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2745,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2926,
+      "word": "lash",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3167,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3348,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3589,
+      "word": "pulley",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3950,
+      "word": "hook",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4191,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4432,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4613,
+      "word": "tip",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4794,
+      "word": "using",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5095,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5276,
+      "word": "spool",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5577,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5697,
+      "word": "copper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6058,
+      "word": "percussion-cap",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6841,
+      "word": "fuze",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7082,
+      "word": "wire",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7323,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7443,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7624,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7805,
+      "word": "reach",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8106,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8287,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8708,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8949,
+      "word": "upper",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9250,
+      "word": "slot.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9531,
+      "mouthShape": "REST"
+    }
+  ]
+}

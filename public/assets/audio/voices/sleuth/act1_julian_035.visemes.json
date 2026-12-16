@@ -1,0 +1,183 @@
+{
+  "lineId": "act1_julian_035",
+  "speakerId": "sleuth",
+  "ttsContentHash": "5bb60d4c3e17c319620a8e1a4890614dad9a5a2c9241c81e844fceb2fc885434",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "488c1182f811ccbb88fc0da0d4f49ef5210beb622708aaf598947d2f920b5f3c",
+    "listCostUsd": 0.0027305,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T06:43:04.628Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "You're",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 407,
+      "word": "telling",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 841,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "about",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "stick",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "trim",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "pawned",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "moment",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3693,
+      "word": "she's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4003,
+      "word": "discharged.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "Right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4933,
+      "word": "now,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "tell",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5367,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5491,
+      "word": "who",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5677,
+      "word": "else",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "knew",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "what",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6607,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7227,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7599,
+      "word": "display",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8033,
+      "word": "case—and",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8467,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8839,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9025,
+      "word": "wall",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9273,
+      "word": "cavity.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9685,
+      "mouthShape": "REST"
+    }
+  ]
+}

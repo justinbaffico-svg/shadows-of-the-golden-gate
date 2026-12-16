@@ -1,0 +1,163 @@
+{
+  "lineId": "doc_1864_citadel_manifest_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "73be1d90b139218f350cfa5be282d012d054222b5098691955186f08d462e167",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "610610b7edda670e43d39e97b553981f6c1be038cfc4e1d92ca9fd5e707cfe46",
+    "listCostUsd": 0.002,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:06:44.592Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Here",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 293,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 422,
+      "word": "is—Silas",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 874,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1584,
+      "word": "complete",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2101,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2359,
+      "word": "treasury",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2876,
+      "word": "manifest",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3393,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3587,
+      "word": "harbor-mine",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4233,
+      "word": "blueprints,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4879,
+      "word": "preserved",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5460,
+      "word": "untouched",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6041,
+      "word": "beneath",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6493,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7010,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7204,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7462,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7591,
+      "word": "hundred",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8043,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8237,
+      "word": "sixty",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8560,
+      "word": "years,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8883,
+      "word": "dedicated",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9464,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9593,
+      "word": "all",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9787,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9916,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10110,
+      "word": "Francisco.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10731,
+      "mouthShape": "REST"
+    }
+  ]
+}

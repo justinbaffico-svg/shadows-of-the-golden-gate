@@ -1,0 +1,108 @@
+{
+  "lineId": "act1_julian_009",
+  "speakerId": "sleuth",
+  "ttsContentHash": "9d277b3cbffa4b7de5fa21c5a50a2ff6c07e7d0982fe0e5f5f8457ba4c85c3c5",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e7635bac31038e0637a154576a602523e3cee1afd861285a6d43cd7ffadc17b8",
+    "listCostUsd": 0.0015765,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T06:40:09.509Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Did",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 219,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 403,
+      "word": "spot",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 649,
+      "word": "anyone",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1017,
+      "word": "casing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1385,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1569,
+      "word": "block",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1876,
+      "word": "yesterday—or",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2551,
+      "word": "any",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2735,
+      "word": "cars",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2981,
+      "word": "idling",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3349,
+      "word": "outside",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3779,
+      "word": "when",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4025,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4209,
+      "word": "lights",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4577,
+      "word": "went",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4823,
+      "word": "out?",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5047,
+      "mouthShape": "REST"
+    }
+  ]
+}

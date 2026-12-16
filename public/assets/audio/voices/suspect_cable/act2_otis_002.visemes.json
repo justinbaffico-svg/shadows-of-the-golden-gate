@@ -1,0 +1,98 @@
+{
+  "lineId": "act2_otis_002",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "3e98667ba600e71900edc078ffcc21c77dda2bf1611931ef2b8b78fbffd4334d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "49669581d44ee4922b653314b418f57625742ef07a38df3fd7f81a505097428e",
+    "listCostUsd": 0.00066225,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T06:59:02.910Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "What",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 288,
+      "word": "do",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 415,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 605,
+      "word": "need",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 858,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 985,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1175,
+      "word": "Gripman",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1618,
+      "word": "kiosk,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1934,
+      "word": "detective?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2503,
+      "word": "Speak",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2819,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2946,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3199,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3389,
+      "word": "sheave",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3769,
+      "word": "hum.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3999,
+      "mouthShape": "REST"
+    }
+  ]
+}

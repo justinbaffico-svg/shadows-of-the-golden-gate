@@ -1,0 +1,323 @@
+{
+  "lineId": "act1_julian_017",
+  "speakerId": "suspect_victorian",
+  "ttsContentHash": "ca90bbdb9c11b17daf6f0043f185437e765dbc64529218fbbed5c1b413b33619",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "8e2e9fb5ad2a763324859eff65abca723b7621802c2c0c63dec1fb123c9a7c82",
+    "listCostUsd": 0.0059545,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T06:42:08.273Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 157,
+      "word": "bolted",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 522,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 704,
+      "word": "front",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1008,
+      "word": "vestibule",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1555,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1677,
+      "word": "ten",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1859,
+      "word": "sharp,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2163,
+      "word": "retreated",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2710,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2832,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2954,
+      "word": "drafting",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3440,
+      "word": "table",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3744,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3866,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4048,
+      "word": "carriage",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4534,
+      "word": "annex,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4838,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5020,
+      "word": "put",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5202,
+      "word": "noise-canceling",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6053,
+      "word": "headphones",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6661,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6783,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7087,
+      "word": "hand-burnishing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7938,
+      "word": "copper",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8303,
+      "word": "transom",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8728,
+      "word": "cames.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9032,
+      "word": "Right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9336,
+      "word": "around",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9701,
+      "word": "midnight,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10187,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10491,
+      "word": "circuit",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10916,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11038,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11220,
+      "word": "main",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11463,
+      "word": "house",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11767,
+      "word": "blinked",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12192,
+      "word": "dead.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12435,
+      "word": "Next",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12678,
+      "word": "thing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12982,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13104,
+      "word": "heard",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13408,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 13590,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14015,
+      "word": "calling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14440,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 14683,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14865,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 15108,
+      "word": "landing—she'd",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 15837,
+      "word": "tripped",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16262,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16384,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16566,
+      "word": "dark",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16809,
+      "word": "chasing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 17234,
+      "word": "whoever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 17659,
+      "word": "sprinted",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 18145,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 18388,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 18570,
+      "word": "tradesman's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 19239,
+      "word": "alley.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 19583,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "lineId": "act1_staircase_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "a8af2f3b7656be802474bed42ff7fc83a795b6ccbdf8a1cc92f258e9c75b328a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e34e4167774bdd52b31ce33cf0d0b2559b3b2553a30c16eb181595e94cfe1d3b",
+    "listCostUsd": 0.00123425,
+    "truePeakDbtp": -2.9,
+    "synthesizedAtIso": "2026-11-16T06:57:22.061Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "There's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 473,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 598,
+      "word": "braided",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1036,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1349,
+      "word": "pull-cord",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1850,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2163,
+      "word": "beside",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2539,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2727,
+      "word": "dumbwaiter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3353,
+      "word": "guide",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3666,
+      "word": "rail",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3917,
+      "word": "labeled",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4355,
+      "word": "'CELLAR",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4793,
+      "word": "CALL",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5044,
+      "word": "BELL.'",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5357,
+      "word": "One",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5545,
+      "word": "sharp",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5858,
+      "word": "ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6109,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6360,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6485,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6673,
+      "word": "basement",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7174,
+      "word": "should",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7550,
+      "word": "pull",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7801,
+      "word": "Julian",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8177,
+      "word": "away",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8428,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8679,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8867,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9243,
+      "word": "hall.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9534,
+      "mouthShape": "REST"
+    }
+  ]
+}

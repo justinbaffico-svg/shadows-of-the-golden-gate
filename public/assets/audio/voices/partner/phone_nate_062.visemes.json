@@ -1,0 +1,258 @@
+{
+  "lineId": "phone_nate_062",
+  "speakerId": "partner",
+  "ttsContentHash": "fa6c86f22084037335921b51d164b200c4545475d3f63e83a79e23e9c9dd7095",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5d3728840313891dd4626cb60a3dc9c03aa23c2b3c9455b370dcd5487544ae88",
+    "listCostUsd": 0.00310825,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:12:55.095Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 281,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 588,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 711,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 895,
+      "word": "only",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1141,
+      "word": "Third",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1448,
+      "word": "System",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1816,
+      "word": "brick",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2123,
+      "word": "fortress",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2614,
+      "word": "west",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2860,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2983,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3167,
+      "word": "Mississippi—built",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4149,
+      "word": "between",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4579,
+      "word": "1853",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4825,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5009,
+      "word": "1861",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5255,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5501,
+      "word": "seven-foot-thick",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6360,
+      "word": "walls",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6667,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6790,
+      "word": "mount",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7097,
+      "word": "126",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7281,
+      "word": "Rodman",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7649,
+      "word": "smoothbore",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8263,
+      "word": "Columbiads!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8877,
+      "word": "Thomas",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9245,
+      "word": "Rodman",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9613,
+      "word": "cast",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9859,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10166,
+      "word": "10-inch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10534,
+      "word": "barrels",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10964,
+      "word": "hollow",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11332,
+      "word": "around",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11700,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11823,
+      "word": "water-cooled",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12498,
+      "word": "core",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12744,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12867,
+      "word": "they",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13113,
+      "word": "wouldn't",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 13604,
+      "word": "crack",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13911,
+      "word": "firing",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 14279,
+      "word": "128-pound",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14770,
+      "word": "shells",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15138,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15506,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15690,
+      "word": "narrows.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 16160,
+      "mouthShape": "REST"
+    }
+  ]
+}

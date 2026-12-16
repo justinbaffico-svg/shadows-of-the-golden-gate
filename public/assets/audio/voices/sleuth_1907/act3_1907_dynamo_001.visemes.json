@@ -1,0 +1,183 @@
+{
+  "lineId": "act3_1907_dynamo_001",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "58f4fff35202dc78a8e7d544872992da9d5f8f25b2a2b22ecdd3d9620e9df13d",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b559cda8b6940e5011753841d17eb57f573ccdecc50c3ac218e1ebd9417a7065",
+    "listCostUsd": 0.001391,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:59:39.360Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hear",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 283,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 531,
+      "word": "uneven",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 903,
+      "word": "whine",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "off",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "flywheels?",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "Every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "time",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "lightning",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "lashes",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "cliffside",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4685,
+      "word": "feeder,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5243,
+      "word": "upstairs",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "arc",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "lamps",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "surge",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6545,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6731,
+      "word": "pull",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "Dynamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7351,
+      "word": "B",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7475,
+      "word": "ten",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7661,
+      "word": "volts",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7971,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8157,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8281,
+      "word": "phase",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8591,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8839,
+      "word": "Dynamo",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9211,
+      "word": "A.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9375,
+      "mouthShape": "REST"
+    }
+  ]
+}

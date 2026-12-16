@@ -1,0 +1,126 @@
+{
+  "atlas": "/assets/art/clues/lands-end-decals.webp",
+  "atlasWidth": 2048,
+  "atlasHeight": 2048,
+  "gutter": 8,
+  "origin": "top-left",
+  "tiles": {
+    "tide_table_plaque": {
+      "rect": [
+        616,
+        1090,
+        820,
+        500
+      ],
+      "aspectRatio": 1.64
+    },
+    "cliff_house_1907_photo": {
+      "rect": [
+        8,
+        790,
+        468,
+        400
+      ],
+      "aspectRatio": 1.17
+    },
+    "timeline_tablet": {
+      "rect": [
+        8,
+        8,
+        568,
+        400
+      ],
+      "aspectRatio": 1.42
+    },
+    "cliff_house_plaque": {
+      "rect": [
+        592,
+        8,
+        684,
+        450
+      ],
+      "aspectRatio": 1.52
+    },
+    "trail_lectern": {
+      "rect": [
+        1202,
+        1606,
+        660,
+        400
+      ],
+      "aspectRatio": 1.65
+    },
+    "wayfarer_curb_kiosk": {
+      "rect": [
+        1648,
+        374,
+        340,
+        500
+      ],
+      "aspectRatio": 0.68
+    },
+    "coast_trail_caution": {
+      "rect": [
+        8,
+        1206,
+        592,
+        370
+      ],
+      "aspectRatio": 1.6
+    },
+    "sutro_stairs_sign": {
+      "rect": [
+        8,
+        1592,
+        496,
+        400
+      ],
+      "aspectRatio": 1.24
+    },
+    "headland_bay_plaque": {
+      "rect": [
+        520,
+        1606,
+        666,
+        300
+      ],
+      "aspectRatio": 2.22
+    },
+    "tide_gauge_staff": {
+      "rect": [
+        1452,
+        1090,
+        285,
+        500
+      ],
+      "aspectRatio": 0.57
+    },
+    "portal_keystone_marks": {
+      "rect": [
+        1292,
+        8,
+        616,
+        350
+      ],
+      "aspectRatio": 1.76
+    },
+    "survey_benchmark_basalt": {
+      "rect": [
+        8,
+        474,
+        750,
+        300
+      ],
+      "aspectRatio": 2.5
+    },
+    "diary_open_spread": {
+      "rect": [
+        774,
+        474,
+        858,
+        600
+      ],
+      "aspectRatio": 1.43
+    }
+  }
+}

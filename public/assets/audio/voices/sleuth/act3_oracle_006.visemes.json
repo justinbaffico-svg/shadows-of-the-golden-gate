@@ -1,0 +1,163 @@
+{
+  "lineId": "act3_oracle_006",
+  "speakerId": "sleuth",
+  "ttsContentHash": "77d0c9c785a11c2300ca14b68573fd65fec46f3b4d5fd2c642363201d600a9da",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "4d5a4a3238d14602f7d5789c821be9db329c257cb981fce0eed30223e75de536",
+    "listCostUsd": 0.00173825,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:00:12.863Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Trick",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 330,
+      "word": "question!",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 802,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 979,
+      "word": "Victorian",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1510,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1805,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2100,
+      "word": "survived",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2572,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2749,
+      "word": "April",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3044,
+      "word": "1906",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3280,
+      "word": "earthquake—it",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3989,
+      "word": "burned",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4343,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4461,
+      "word": "September",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4992,
+      "word": "7th,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5169,
+      "word": "1907!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5405,
+      "word": "Force",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5700,
+      "word": "maintenance",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6350,
+      "word": "bypass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6704,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6881,
+      "word": "mesh",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7117,
+      "word": "cams",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7353,
+      "word": "17,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7471,
+      "word": "11,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7589,
+      "word": "23,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7707,
+      "word": "13,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7825,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8002,
+      "word": "19!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8160,
+      "mouthShape": "REST"
+    }
+  ]
+}

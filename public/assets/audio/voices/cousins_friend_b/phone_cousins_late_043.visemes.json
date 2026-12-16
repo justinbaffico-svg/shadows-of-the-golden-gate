@@ -1,0 +1,218 @@
+{
+  "lineId": "phone_cousins_late_043",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "627d52e4ea12a05a150a792974c312ba0df7f6a6e6fcac734ad1f9c63a67132c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "fae1babaa9dec950e56850ccbc27f925ff0b16a01688b5656d4f4909226141bf",
+    "listCostUsd": 0.00192575,
+    "truePeakDbtp": -2.9,
+    "synthesizedAtIso": "2026-11-16T07:09:43.004Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "First,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 339,
+      "word": "make",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 582,
+      "word": "sure",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 825,
+      "word": "it's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1068,
+      "word": "Night",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1372,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1554,
+      "word": "ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1797,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1979,
+      "word": "bronze",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2344,
+      "word": "harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2709,
+      "word": "fog-bell",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3134,
+      "word": "outside",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3559,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3802,
+      "word": "43",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3924,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4046,
+      "word": "draw",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4289,
+      "word": "Dante",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4593,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4775,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5018,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5200,
+      "word": "dock—then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5686,
+      "word": "compare",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6293,
+      "word": "digital",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6718,
+      "word": "GPS",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6900,
+      "word": "speed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7204,
+      "word": "tracks",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7569,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7691,
+      "word": "his",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7873,
+      "word": "chart",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8177,
+      "word": "table",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8481,
+      "word": "against",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8906,
+      "word": "real",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9149,
+      "word": "physical",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9635,
+      "word": "Coast",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9939,
+      "word": "Guard",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10243,
+      "word": "bell-buoy",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10729,
+      "word": "wake",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10972,
+      "word": "logs!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11255,
+      "mouthShape": "REST"
+    }
+  ]
+}

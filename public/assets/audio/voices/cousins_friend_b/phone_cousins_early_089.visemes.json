@@ -1,0 +1,238 @@
+{
+  "lineId": "phone_cousins_early_089",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "1a3651a354c3b1535394660e490e5e70cd515e3845364d7eb566920595f91fe3",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "33d33a901670be13f7fe69e40ed959a74191b224c952432b4a1526586af5ceae",
+    "listCostUsd": 0.002246,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:09:30.077Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 221,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 407,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 717,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 903,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1523,
+      "word": "Bridge,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2081,
+      "word": "Coast",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "Guard",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2701,
+      "word": "still",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "tunes",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "South",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "Tower,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "Mid-Span,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "Lime",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "Point,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4933,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "North",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6049,
+      "word": "distinct",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6545,
+      "word": "musical",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "pitches",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7413,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7599,
+      "word": "blast",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7909,
+      "word": "intervals",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8467,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8591,
+      "word": "harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8963,
+      "word": "pilots—and",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9521,
+      "word": "audio",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9831,
+      "word": "engineers—can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10575,
+      "word": "tell",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10823,
+      "word": "which",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11133,
+      "word": "cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11443,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11567,
+      "word": "echo",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11815,
+      "word": "came",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12063,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 12311,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12559,
+      "word": "their",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12869,
+      "word": "eyes",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13117,
+      "word": "closed.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13529,
+      "mouthShape": "REST"
+    }
+  ]
+}

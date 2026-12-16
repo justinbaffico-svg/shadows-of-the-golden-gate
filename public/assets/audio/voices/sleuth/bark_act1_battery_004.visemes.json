@@ -1,0 +1,168 @@
+{
+  "lineId": "bark_act1_battery_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "42327a006787b0fa4d34c38cd9281a99c5dd05607d4d46716b5c6f7221a47aa1",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "7967ea6ffd3142e036bda9948162ad7eebb3b16a2827226d31dd764531f31842",
+    "listCostUsd": 0.00154475,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-11-16T07:04:06.061Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Blue-gum",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 473,
+      "word": "eucalyptus",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1099,
+      "word": "planted",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1537,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1662,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1850,
+      "word": "US",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1975,
+      "word": "Army",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2226,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2351,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2539,
+      "word": "1880s—the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3040,
+      "word": "wet",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3228,
+      "word": "bark",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3479,
+      "word": "smells",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3855,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4106,
+      "word": "camphor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4544,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4732,
+      "word": "sea",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4920,
+      "word": "salt,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5171,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5359,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5547,
+      "word": "leaves",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5923,
+      "word": "hiss",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6174,
+      "word": "distinctly",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6800,
+      "word": "whenever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7301,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7426,
+      "word": "gust",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7677,
+      "word": "hits",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7928,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8116,
+      "word": "bluff.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8469,
+      "mouthShape": "REST"
+    }
+  ]
+}

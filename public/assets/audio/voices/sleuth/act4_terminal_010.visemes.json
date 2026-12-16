@@ -1,0 +1,193 @@
+{
+  "lineId": "act4_terminal_010",
+  "speakerId": "sleuth",
+  "ttsContentHash": "7d2e805592b3cae4261ed8446976be89763a1b514e52e70375856040ea3aec73",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "533e9b2ec11eb98c395cf70d4602b317f7d66e3ab30fff0c29206389b1be14bb",
+    "listCostUsd": 0.001687,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T07:03:35.490Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Their",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 327,
+      "word": "last",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 561,
+      "word": "message",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 970,
+      "word": "says",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1204,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1379,
+      "word": "third",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1671,
+      "word": "Triad",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1963,
+      "word": "ring—the",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2372,
+      "word": "Sentinel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2840,
+      "word": "Ring—is",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3191,
+      "word": "hidden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3542,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3834,
+      "word": "beneath",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4243,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4418,
+      "word": "Great",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4710,
+      "word": "Whispering",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5295,
+      "word": "Rotunda,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5704,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5879,
+      "word": "their",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6171,
+      "word": "speedboat",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6697,
+      "word": "leaves",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7048,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7223,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7691,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7808,
+      "word": "midnight.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8276,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8393,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8627,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8744,
+      "word": "open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8978,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9153,
+      "word": "Vance's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9562,
+      "word": "1915",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9796,
+      "word": "vault",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10088,
+      "word": "first!",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10420,
+      "mouthShape": "REST"
+    }
+  ]
+}

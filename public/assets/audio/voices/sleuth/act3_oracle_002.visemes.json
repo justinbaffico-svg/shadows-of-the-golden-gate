@@ -1,0 +1,133 @@
+{
+  "lineId": "act3_oracle_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "fabb4ca6ee0a9bde2a2ab965dc6f8c57011509abb3d995110b3a3b3528bd8a47",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b685393a08af67e6a2bdf5d11eef77c5bad5d61b404c95db9ad15adda9f72f9d",
+    "listCostUsd": 0.0013105,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:00:07.425Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Nice",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 276,
+      "word": "try,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 457,
+      "word": "silicon",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 878,
+      "word": "impostor—let's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1661,
+      "word": "see",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1842,
+      "word": "how",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2023,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2264,
+      "word": "facial",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2625,
+      "word": "tracker",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3046,
+      "word": "likes",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3347,
+      "word": "its",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3528,
+      "word": "own",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3709,
+      "word": "850-nanometer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4431,
+      "word": "infrared",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4913,
+      "word": "beam",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5154,
+      "word": "reflected",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5696,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6178,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6419,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6840,
+      "word": "Eleanor's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7382,
+      "word": "crown-glass",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7984,
+      "word": "prism!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8325,
+      "mouthShape": "REST"
+    }
+  ]
+}

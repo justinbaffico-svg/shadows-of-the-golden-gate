@@ -1,0 +1,143 @@
+{
+  "lineId": "bark_act2_fort_010",
+  "speakerId": "sleuth",
+  "ttsContentHash": "bc5369a459e3ef9044547a84cd481dd62f67772b872cef01878ed0b861e25204",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f02774320e9244d7144c303c583a844d171ba484ba6b59f9468ce44cd7fc2603",
+    "listCostUsd": 0.00132,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:06:14.092Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "One",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 223,
+      "word": "Triad",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 536,
+      "word": "ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 787,
+      "word": "recovered,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1351,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1539,
+      "word": "still",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1852,
+      "word": "hidden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2228,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2604,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2792,
+      "word": "Francisco—and",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3544,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3732,
+      "word": "Bastion",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4170,
+      "word": "Ring's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4546,
+      "word": "low-tide",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4984,
+      "word": "bearing",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5422,
+      "word": "points",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5798,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6299,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6424,
+      "word": "Adolph",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6800,
+      "word": "Sutro's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7238,
+      "word": "sea-cave",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7676,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7801,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8114,
+      "word": "Lobos.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8467,
+      "mouthShape": "REST"
+    }
+  ]
+}

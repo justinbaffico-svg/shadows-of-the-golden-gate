@@ -1,0 +1,268 @@
+{
+  "lineId": "phone_cousins_late_116",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "962dfee2d89adaed1288ac2143dbf69a06bc32a486678dec88797e7c3dc0215f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ceb6b86f6f4b6be5dc6532b61120cb4b7b029928178b7ea6ab27003df9040584",
+    "listCostUsd": 0.0027725,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:12:23.111Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Architect",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 587,
+      "word": "Bernard",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1017,
+      "word": "Maybeck",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1447,
+      "word": "designed",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1938,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2122,
+      "word": "1915",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2368,
+      "word": "Palace",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2736,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2859,
+      "word": "Fine",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3105,
+      "word": "Arts",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3351,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3474,
+      "word": "evoke",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3781,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3904,
+      "word": "melancholic",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4579,
+      "word": "Roman",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4886,
+      "word": "ruin",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5132,
+      "word": "reflected",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5684,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5807,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5930,
+      "word": "still",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6237,
+      "word": "lagoon—built",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6912,
+      "word": "originally",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7526,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7710,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7833,
+      "word": "temporary",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8385,
+      "word": "plaster-and-burlap",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9367,
+      "word": "staff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9674,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9858,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10042,
+      "word": "World's",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10472,
+      "word": "Fair",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10718,
+      "word": "until",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11025,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11209,
+      "word": "Franciscans",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 11884,
+      "word": "loved",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12191,
+      "word": "it",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12314,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12437,
+      "word": "much",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12683,
+      "word": "they",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12929,
+      "word": "recast",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 13297,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13481,
+      "word": "entire",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13849,
+      "word": "rotunda",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 14279,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14402,
+      "word": "permanent",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14954,
+      "word": "concrete",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 15445,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15568,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15752,
+      "word": "1960s!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16099,
+      "mouthShape": "REST"
+    }
+  ]
+}

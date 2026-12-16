@@ -1,0 +1,133 @@
+{
+  "lineId": "phone_cousins_early_052",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "01728b796d3ef437eb26359febf346ec1b261b8b3c0baf052762e196c13df2e8",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "ee3a30d285c5326b7711c1d4f75810f3eecf31b5ee668bb8dcf56ddcc9967507",
+    "listCostUsd": 0.0023575,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-12-14T17:04:39.716Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Dial",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 281,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 465,
+      "word": "pointer",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 895,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1141,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1325,
+      "word": "intersection",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2062,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2185,
+      "word": "312",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2369,
+      "word": "degrees",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2799,
+      "word": "NW—matching",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3413,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3597,
+      "word": "seawall",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4027,
+      "word": "counterscarp",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4764,
+      "word": "bearing",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5194,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5440,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5686,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6177,
+      "word": "artillery",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6729,
+      "word": "plaque—and",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7281,
+      "word": "lock",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7527,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7711,
+      "word": "bearing!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8181,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,477 @@
+/* Puzzle 03 — cable car bell & pendulum ring. Scoped under `.p03` (the board root). */
+
+.p03 .tk-board__face {
+  display: grid;
+  grid-template-columns: 27cqw minmax(0, 1fr) 13cqw;
+  gap: 1.6cqw;
+  padding: 2.4cqw 2.4cqw 1.8cqw;
+}
+
+/* ------------------------------------------------------ Signal cards */
+
+.p03-cards {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  min-height: 0;
+  display: grid;
+  grid-template-rows: repeat(4, minmax(0, 1fr)) auto;
+  gap: 0.9cqw;
+}
+
+.p03-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-rows: auto auto;
+  align-items: center;
+  align-content: center;
+  gap: 0.2cqw 1.1cqw;
+  padding: 0.6cqw 1cqw 0.6cqw 1.2cqw;
+  border-radius: 3px;
+  color: var(--tk-ink);
+  background:
+    repeating-linear-gradient(0deg, rgba(120, 90, 40, 0.08) 0 1px, transparent 1px 3px),
+    linear-gradient(175deg, var(--tk-paper), var(--tk-paper-lo));
+  box-shadow:
+    0 2px 3px rgba(0, 0, 0, 0.5),
+    inset 0 0 0 1px rgba(90, 60, 20, 0.4);
+  opacity: 0.72;
+  transition:
+    opacity 200ms ease,
+    transform 200ms ease,
+    box-shadow 200ms ease;
+}
+
+.p03-card.is-current {
+  opacity: 1;
+  transform: translateX(0.6cqw);
+  box-shadow:
+    0 3px 6px rgba(0, 0, 0, 0.55),
+    inset 0 0 0 1.5px #7d5c1f,
+    0 0 1.4cqw rgba(255, 200, 100, 0.45);
+}
+
+.p03-card.is-done {
+  opacity: 0.95;
+}
+
+.p03-card .tk-lamp {
+  grid-row: 1 / 3;
+}
+
+.p03-card__text {
+  display: grid;
+  line-height: 1.15;
+}
+
+.p03-card__text strong {
+  font-family: var(--hud-font-display, Georgia, serif);
+  font-size: 0.88em;
+}
+
+.p03-card__text em {
+  font-size: 0.72em;
+  color: #5b4a32;
+}
+
+.p03-notation {
+  grid-column: 2;
+  display: flex;
+  align-items: center;
+  gap: 0.9cqw;
+}
+
+.p03-note {
+  position: relative;
+  display: inline-block;
+  width: 1.15cqw;
+  min-width: 6px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #6a1a10;
+  vertical-align: middle;
+}
+
+/* Twin dots: the double clang. */
+.p03-note--double {
+  margin-right: 1.4cqw;
+}
+
+.p03-note--double::after {
+  content: "";
+  position: absolute;
+  left: 118%;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: inherit;
+}
+
+.p03-key {
+  display: grid;
+  gap: 0.3cqw;
+  padding: 0.5cqw 0.8cqw;
+  font-size: 0.7em;
+  color: #e9dcc0;
+  border-radius: 3px;
+  background: rgba(0, 0, 0, 0.32);
+  box-shadow: inset 0 0 0 1px rgba(255, 220, 170, 0.18);
+}
+
+.p03-key .p03-note {
+  background: #f6e2a4;
+  margin-right: 0.5cqw;
+}
+
+.p03-key .p03-note--double {
+  margin-right: 1.9cqw;
+}
+
+/* --------------------------------------------------- Bell and the ring */
+
+.p03-stage {
+  position: relative;
+  min-height: 0;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  justify-items: center;
+  gap: 0.6cqw;
+}
+
+.p03-status {
+  font-size: 0.8em;
+  transition: background 200ms ease;
+}
+
+.p03-status--echo {
+  color: #fbf8ee;
+  background: linear-gradient(180deg, #3f9b5c, #1d5a33);
+  text-shadow: none;
+  animation: p03-status-pulse 1s ease-in-out infinite;
+}
+
+.p03-status--pass {
+  color: #1c2530;
+  background: linear-gradient(180deg, #fbf8ee, #e6dfcc);
+  text-shadow: none;
+}
+
+@keyframes p03-status-pulse {
+  50% {
+    filter: brightness(1.25);
+  }
+}
+
+.p03-ring {
+  display: block;
+  height: 100%;
+  max-width: 100%;
+  aspect-ratio: 1;
+  overflow: visible;
+}
+
+.p03-ring__hoop-shadow {
+  fill: none;
+  stroke: rgba(0, 0, 0, 0.5);
+  stroke-width: 9.5;
+  stroke-linecap: round;
+  transform: translate(0.8px, 1.6px);
+}
+
+.p03-ring__hoop {
+  fill: none;
+  stroke: #b08a35;
+  stroke-width: 7.5;
+  stroke-linecap: round;
+}
+
+.p03-ring__hoop-glint {
+  fill: none;
+  stroke: #f6e2a4;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  opacity: 0.75;
+  transform: translate(-0.6px, -1.2px);
+}
+
+.p03-ring__band {
+  fill: none;
+  stroke: rgba(88, 210, 124, 0.42);
+  stroke-width: 13;
+  stroke-linecap: butt;
+}
+
+.p03-ring__band.is-hit {
+  stroke: rgba(88, 210, 124, 0.2);
+}
+
+.p03-pip,
+.p03-pip circle {
+  fill: #3b2a0c;
+  stroke: #f6e2a4;
+  stroke-width: 1.5;
+  transition: fill 90ms ease;
+}
+
+.p03-pip.is-lit,
+.p03-pip.is-lit circle {
+  fill: #ffd166;
+  stroke: #fff6d8;
+  filter: drop-shadow(0 0 4px rgba(255, 200, 90, 0.95));
+}
+
+.p03-pip.is-echo,
+.p03-pip.is-echo circle {
+  fill: #20140c;
+  stroke: #d9f5e0;
+  stroke-dasharray: 2 1.6;
+}
+
+.p03-pip.is-echo.is-lit,
+.p03-pip.is-echo.is-lit circle {
+  fill: #58d27c;
+  stroke: #eafff0;
+  stroke-dasharray: none;
+  filter: drop-shadow(0 0 4px rgba(88, 210, 124, 0.95));
+}
+
+.p03-strike,
+.p03-strike circle {
+  fill: #fff3cf;
+  stroke: #2a1f16;
+  stroke-width: 0.9;
+}
+
+.p03-bob__rod {
+  stroke: #d6b25c;
+  stroke-width: 1.3;
+  opacity: 0.75;
+}
+
+.p03-bob__weight {
+  fill: #fff3cf;
+  stroke: #3b2a0c;
+  stroke-width: 1.4;
+  filter: drop-shadow(0 0 3px rgba(255, 230, 160, 0.9));
+}
+
+.p03-bob.is-parked {
+  animation: p03-bob-wait 0.9s ease-in-out infinite;
+}
+
+@keyframes p03-bob-wait {
+  50% {
+    opacity: 0.35;
+  }
+}
+
+.p03-ripple {
+  fill: none;
+  stroke: #ffe9a8;
+  stroke-width: 2.2;
+  opacity: 0;
+  transform-origin: 100px 108px;
+  animation: p03-ripple 620ms ease-out;
+}
+
+.p03-ripple--second {
+  animation-delay: 170ms;
+}
+
+@keyframes p03-ripple {
+  0% {
+    opacity: 0.85;
+    transform: scale(0.8);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(2.5);
+  }
+}
+
+.p03-bell {
+  transform-origin: 100px 52px;
+  filter: drop-shadow(0 4px 4px rgba(0, 0, 0, 0.55));
+}
+
+.p03-bell.is-struck {
+  animation: p03-swing 560ms cubic-bezier(0.3, 0.7, 0.4, 1);
+}
+
+@keyframes p03-swing {
+  0% {
+    transform: rotate(0deg);
+  }
+  18% {
+    transform: rotate(-9deg);
+  }
+  46% {
+    transform: rotate(6deg);
+  }
+  72% {
+    transform: rotate(-3deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+.p03-bell__yoke {
+  fill: #5d4215;
+  stroke: #2a1c06;
+  stroke-width: 0.8;
+}
+
+.p03-bell__body {
+  fill: url(#p03-brass);
+  stroke: #4a3510;
+  stroke-width: 1.4;
+}
+
+.p03-bell__glint {
+  fill: none;
+  stroke: #fff6d8;
+  stroke-width: 3;
+  stroke-linecap: round;
+  opacity: 0.55;
+}
+
+.p03-bell__lip {
+  fill: #b08a35;
+  stroke: #4a3510;
+  stroke-width: 1.2;
+}
+
+.p03-bell__clapper {
+  fill: #6d4f18;
+  stroke: #2a1c06;
+  stroke-width: 1;
+}
+
+.p03-again {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  min-height: 46px;
+  min-width: 14cqw;
+  display: grid;
+  place-items: center;
+  transition: opacity 160ms ease;
+}
+
+.p03-again .tk-plate {
+  font-size: 0.74em;
+}
+
+.p03-again:disabled {
+  opacity: 0.35;
+}
+
+/* ------------------------------------------------------------ The cord */
+
+.p03-cord {
+  position: relative;
+  min-width: 56px;
+  min-height: 56px;
+  height: 100%;
+  touch-action: none;
+  border-radius: 8px;
+}
+
+.p03-cord__rope {
+  position: absolute;
+  left: 50%;
+  top: -2cqw;
+  width: 1.5cqw;
+  min-width: 7px;
+  height: calc(56% + 2cqw);
+  transform: translateX(-50%);
+  border-radius: 0 0 1cqw 1cqw;
+  background:
+    repeating-linear-gradient(48deg, #f3ead6 0 0.5cqw, #cbbf9f 0.5cqw 0.72cqw, #f3ead6 0.72cqw 1.2cqw),
+    #e9dfc6;
+  box-shadow:
+    1px 0 2px rgba(0, 0, 0, 0.5),
+    inset -1px 0 1px rgba(90, 70, 30, 0.4);
+  transition: height 70ms ease-out;
+}
+
+.p03-cord__handle {
+  position: absolute;
+  left: 50%;
+  top: 56%;
+  width: 78%;
+  aspect-ratio: 3 / 1;
+  transform: translateX(-50%);
+  border-radius: 999px;
+  background:
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.12) 0 1px, transparent 1px 0.7cqw),
+    linear-gradient(180deg, #c98a52, #8a5226 55%, #4f2a10);
+  box-shadow:
+    0 3px 5px rgba(0, 0, 0, 0.6),
+    inset 0 1px 0 rgba(255, 220, 170, 0.55);
+  transition:
+    top 70ms ease-out,
+    box-shadow 160ms ease;
+}
+
+/* The brass ferrule the rope is knotted through. */
+.p03-cord__handle i {
+  position: absolute;
+  left: 50%;
+  top: -18%;
+  width: 22%;
+  height: 136%;
+  transform: translateX(-50%);
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--tk-brass-lo), var(--tk-brass-hi) 45%, var(--tk-brass) 70%, var(--tk-brass-lo));
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.p03-cord.is-live .p03-cord__handle {
+  box-shadow:
+    0 3px 5px rgba(0, 0, 0, 0.6),
+    inset 0 1px 0 rgba(255, 220, 170, 0.55),
+    0 0 1.6cqw rgba(88, 210, 124, 0.7);
+}
+
+.p03-cord.is-pulled .p03-cord__rope {
+  height: calc(64% + 2cqw);
+}
+
+.p03-cord.is-pulled .p03-cord__handle {
+  top: 64%;
+}
+
+.p03-cord.is-clang .p03-cord__handle {
+  box-shadow:
+    0 3px 5px rgba(0, 0, 0, 0.6),
+    inset 0 1px 0 rgba(255, 220, 170, 0.55),
+    0 0 2cqw 0.3cqw rgba(255, 190, 80, 0.95);
+}
+
+.p03-cord.is-clang .p03-cord__rope {
+  animation: p03-rope-taut 90ms linear infinite;
+}
+
+@keyframes p03-rope-taut {
+  50% {
+    transform: translateX(calc(-50% + 1px));
+  }
+}
+
+.p03-cord__hint {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 80%;
+  font-size: 0.72em;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-align: center;
+  color: #e9dcc0;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+}

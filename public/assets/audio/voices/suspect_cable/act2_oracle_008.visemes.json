@@ -1,0 +1,193 @@
+{
+  "lineId": "act2_oracle_008",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "3775d0b59119272978b1d8ce6db9b1b458a467e2429ec49a3b33b94c8b983ce9",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "291574ad00116809214c373632a93df3b3a449768aa7bd9dd44ffca4ab580923",
+    "listCostUsd": 0.00200825,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T06:58:50.209Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Name's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 415,
+      "word": "Otis",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 668,
+      "word": "'Grip'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1048,
+      "word": "Kowalski.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1554,
+      "word": "Thirty-two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2123,
+      "word": "years",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2439,
+      "word": "pulling",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2882,
+      "word": "grip",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "levers",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3515,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3642,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3832,
+      "word": "Powell-Hyde",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4465,
+      "word": "line,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4718,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4908,
+      "word": "ten",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5098,
+      "word": "years",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5414,
+      "word": "keeping",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5857,
+      "word": "these",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "1900s",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6489,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6805,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7121,
+      "word": "beauties",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7627,
+      "word": "oiled—until",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8260,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8450,
+      "word": "microchips",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9083,
+      "word": "invaded.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9526,
+      "word": "What",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9779,
+      "word": "do",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9906,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10096,
+      "word": "make",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10349,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10476,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10729,
+      "word": "racket,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11109,
+      "word": "kid?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11339,
+      "mouthShape": "REST"
+    }
+  ]
+}

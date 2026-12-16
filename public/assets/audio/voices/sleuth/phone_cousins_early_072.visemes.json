@@ -1,0 +1,163 @@
+{
+  "lineId": "phone_cousins_early_072",
+  "speakerId": "sleuth",
+  "ttsContentHash": "07a75ca2f76d0704d1f1a4d5965dfe379673ceba180103b724426984ba4d760f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f75f42649592135bf0bd66e398d74a6bedd7464f469e5f6b4613cdc6e08ae9fb",
+    "listCostUsd": 0.00142425,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-11-16T07:09:24.062Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Someone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 465,
+      "word": "cut",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 649,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 833,
+      "word": "Victorian's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1508,
+      "word": "power",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1815,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1999,
+      "word": "stole",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2306,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2429,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2675,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2982,
+      "word": "sight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3289,
+      "word": "built",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3596,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3719,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4149,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4456,
+      "word": "Hawthorne.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5008,
+      "word": "Can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5192,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5376,
+      "word": "dig",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5560,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5806,
+      "word": "'Castellano",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6481,
+      "word": "Bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6665,
+      "word": "Shipping'",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7217,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7401,
+      "word": "'Mira",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7708,
+      "word": "Bellamy's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8260,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8628,
+      "word": "AI'?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8852,
+      "mouthShape": "REST"
+    }
+  ]
+}

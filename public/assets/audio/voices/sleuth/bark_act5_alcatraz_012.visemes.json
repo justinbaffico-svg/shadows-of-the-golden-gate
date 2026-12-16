@@ -1,0 +1,168 @@
+{
+  "lineId": "bark_act5_alcatraz_012",
+  "speakerId": "sleuth",
+  "ttsContentHash": "85ba81df70bb91da41aa7abbee6d51dc2c2336c06d8224770e36e42bfe4a904f",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "675b4f58dafbc33d3569c4f63a419efce075d3cc0a693e9ec688e6874fc34491",
+    "listCostUsd": 0.00216425,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:06:39.096Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hmm...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 217,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 460,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 582,
+      "word": "that.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 825,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1250,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1554,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2223,
+      "word": "1864",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2466,
+      "word": "ordnance",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2952,
+      "word": "plate:",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3256,
+      "word": "genuine",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3681,
+      "word": "1854",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3924,
+      "word": "California",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4532,
+      "word": "gold-electrum",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5261,
+      "word": "slugs",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5565,
+      "word": "displace",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6051,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6355,
+      "word": "milliliter",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6963,
+      "word": "marks,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7267,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7571,
+      "word": "inner",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7875,
+      "word": "ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8118,
+      "word": "B",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8240,
+      "word": "turns",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8544,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8666,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8788,
+      "word": "two-to-one",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9274,
+      "word": "gear",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9517,
+      "word": "ratio!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9861,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "S8",
+  "treeId": "tree_act5_fail_palace_drone_catch",
+  "startNodeId": "fail_palace_snoop_drone",
+  "nodeIds": [
+    "fail_palace_snoop_drone"
+  ],
+  "shots": [
+    {
+      "id": "hazard",
+      "kind": "ENGINE",
+      "syncLineIds": [
+        "act5_fail_drone_001",
+        "act5_fail_drone_002"
+      ],
+      "durationMs": "line",
+      "zoneId": "zone_6a_lagoon_pavilion",
+      "cameraNode": "node_6a_vip_backstage_rack",
+      "move": "hold",
+      "letterbox": false,
+      "audioCue": "sfx_drone_strobe_ambush",
+      "effects": [
+        "strobe"
+      ],
+      "standees": [
+        {
+          "characterId": "suspect_palace",
+          "pose": "mira_keynote_blazer",
+          "at": "node_6a_vip_backstage_rack"
+        }
+      ],
+      "nodeId": "fail_palace_snoop_drone"
+    }
+  ],
+  "handoff": {
+    "mode": "secondChance"
+  },
+  "maxDurationMs": 6000
+}

@@ -1,0 +1,168 @@
+{
+  "lineId": "act4_bunker_008",
+  "speakerId": "suspect_presidio",
+  "ttsContentHash": "bcd1cffe8ef720ee7efe0cdde740703b60eb0b5c37d19a71c8af7e8d863a355b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9165f3375035a0a777bb4d59f6afb8d33bd7b142a871ade9469069517367c7da",
+    "listCostUsd": 0.0014725,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:02:37.009Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "World's",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 456,
+      "word": "Fair",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 697,
+      "word": "novelty",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1118,
+      "word": "brass?",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1419,
+      "word": "Hardly",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1780,
+      "word": "coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2201,
+      "word": "artillery,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2743,
+      "word": "Nancy.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3044,
+      "word": "Anything",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3526,
+      "word": "left",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3767,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4008,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4249,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4430,
+      "word": "1915",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4671,
+      "word": "Exposition",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5273,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5454,
+      "word": "either",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5815,
+      "word": "melted",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6176,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6357,
+      "word": "scrap",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6658,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6778,
+      "word": "sealed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7139,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7259,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7440,
+      "word": "Battery",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7861,
+      "word": "storage",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8282,
+      "word": "vaults",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8643,
+      "word": "decades",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9064,
+      "word": "ago.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9285,
+      "mouthShape": "REST"
+    }
+  ]
+}

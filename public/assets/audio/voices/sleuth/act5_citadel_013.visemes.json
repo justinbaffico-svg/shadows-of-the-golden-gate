@@ -1,0 +1,178 @@
+{
+  "lineId": "act5_citadel_013",
+  "speakerId": "sleuth",
+  "ttsContentHash": "40e7a27c95ac2e5a7f12b3141d9150a6ac50b11697d8e35b0ebb77a1a694161c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "6ba90ff365a14bf65e745e4a057a5559ee14150355bc6d6f4f1f4a66bba0eaa6",
+    "listCostUsd": 0.00143175,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:03:43.630Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "One",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 227,
+      "word": "hundred",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 674,
+      "word": "sixty",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 994,
+      "word": "years",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1314,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1442,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1826,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2082,
+      "word": "fog,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2274,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2466,
+      "word": "eras",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2722,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2850,
+      "word": "fearless",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3361,
+      "word": "women",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3681,
+      "word": "engineers,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4256,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4448,
+      "word": "not",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4640,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4768,
+      "word": "single",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5152,
+      "word": "missing",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5599,
+      "word": "ingot.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5919,
+      "word": "Let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6239,
+      "word": "bring",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6559,
+      "word": "Prof.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6815,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7262,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7837,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8029,
+      "word": "good",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8285,
+      "word": "news",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8541,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8669,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8861,
+      "word": "morning.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9348,
+      "mouthShape": "REST"
+    }
+  ]
+}

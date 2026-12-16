@@ -1,0 +1,123 @@
+{
+  "lineId": "phone_cousins_late_032",
+  "speakerId": "cousins_friend_a",
+  "ttsContentHash": "aa0a66bcdbfc6fc8a7d42b4afd1752cf267ae41da0fa59619d50f19bd99529fb",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a997ae2512082a5952df9e278078c97b4016221e122f005ba31ae91e0b636da8",
+    "listCostUsd": 0.001318,
+    "truePeakDbtp": -2.4,
+    "synthesizedAtIso": "2026-12-14T17:16:05.860Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Finally",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 456,
+      "word": "scrub",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 757,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 877,
+      "word": "00:04:23.0",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1298,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1479,
+      "word": "tag",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1660,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1841,
+      "word": "getaway",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2262,
+      "word": "SUV's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2563,
+      "word": "federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2984,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3466,
+      "word": "rooftop",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3887,
+      "word": "scanner",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4308,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4489,
+      "word": "permit—proof",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5151,
+      "word": "positive",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5633,
+      "word": "Dante",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5934,
+      "word": "Castellano",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6536,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6717,
+      "word": "framed!",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7118,
+      "mouthShape": "REST"
+    }
+  ]
+}

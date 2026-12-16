@@ -1,0 +1,268 @@
+{
+  "lineId": "phone_client_015",
+  "speakerId": "client",
+  "ttsContentHash": "3f862d3e0c49d4770e48aa1fea633eb50a62c73bfbd1c12f6f5d0fa1b06cc4a9",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "6e9c6f381cdf5166e7a913e20b79f322a42d28669aeab89217f6390fd380d5bc",
+    "listCostUsd": 0.00284875,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:08:02.184Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 361,
+      "word": "people",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 753,
+      "word": "saw",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 949,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1210,
+      "word": "case",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1471,
+      "word": "up",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1602,
+      "word": "close",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1928,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2189,
+      "word": "week:",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2450,
+      "word": "Julian",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2842,
+      "word": "Croft,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3168,
+      "word": "who's",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3494,
+      "word": "been",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "living",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4147,
+      "word": "downstairs",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4800,
+      "word": "restoring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5387,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5518,
+      "word": "redwood",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5975,
+      "word": "woodwork;",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6497,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6628,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6954,
+      "word": "Sterling,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7476,
+      "word": "who",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7672,
+      "word": "insisted",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8194,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8455,
+      "word": "Bellamy's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9042,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9434,
+      "word": "AI",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9565,
+      "word": "scan",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9826,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10022,
+      "word": "burned",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10414,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10675,
+      "word": "papers;",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11067,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11263,
+      "word": "young",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11589,
+      "word": "Dante",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11915,
+      "word": "Castellano,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12568,
+      "word": "who",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 12764,
+      "word": "argued",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13156,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 13287,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13418,
+      "word": "porch",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 13744,
+      "word": "Tuesday",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14201,
+      "word": "begging",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14658,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 14854,
+      "word": "19th-century",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15572,
+      "word": "harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 15964,
+      "word": "tunnel",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16356,
+      "word": "maps.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 16657,
+      "mouthShape": "REST"
+    }
+  ]
+}

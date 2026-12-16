@@ -1,0 +1,193 @@
+{
+  "lineId": "act3_lidar_scrub_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "21d9727d8d068e0c0f432b49f57040c2d87a8e2c875b875ec3cd61dfb02b99ad",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "8aaefb2454d19ae22d0acf94d8aabf7edfdd9dea2b9603267df5bcb91ca49460",
+    "listCostUsd": 0.00158925,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:00:04.470Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 339,
+      "word": "laser",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 643,
+      "word": "pulse",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 947,
+      "word": "maps",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1190,
+      "word": "exact",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1494,
+      "word": "millimeter",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2102,
+      "word": "geometry",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2588,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3013,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3195,
+      "word": "mist:",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3438,
+      "word": "tag",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3620,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3802,
+      "word": "stolen",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4167,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4471,
+      "word": "sight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4775,
+      "word": "case,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5018,
+      "word": "trace",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5322,
+      "word": "what",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5565,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5747,
+      "word": "burglar",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6172,
+      "word": "drops",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6476,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6598,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6780,
+      "word": "curb,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7023,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7205,
+      "word": "read",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7448,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7630,
+      "word": "rooftop",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8055,
+      "word": "silhouette",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8663,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8785,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9028,
+      "word": "waiting",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9453,
+      "word": "getaway",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9878,
+      "word": "SUV!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10100,
+      "mouthShape": "REST"
+    }
+  ]
+}

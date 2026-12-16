@@ -1,0 +1,123 @@
+{
+  "lineId": "phone_nate_016",
+  "speakerId": "sleuth",
+  "ttsContentHash": "84ce5d6f2f2eaf317ad49d7420190e063abc9c85247a28b690570ac8d8e6ad99",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "60eeca876253c7b71f2c2559e388c87b0d5d824c16caa46606a918902bb86446",
+    "listCostUsd": 0.0008445,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:12:43.330Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Nate,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 281,
+      "word": "I've",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 527,
+      "word": "got",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 711,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 895,
+      "word": "bar",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1079,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1202,
+      "word": "signal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1570,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2000,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2184,
+      "word": "embrasure—someone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3166,
+      "word": "slammed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3596,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3780,
+      "word": "iron",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4026,
+      "word": "munition",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4517,
+      "word": "grate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4824,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4947,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5070,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5438,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5684,
+      "word": "Point!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6031,
+      "mouthShape": "REST"
+    }
+  ]
+}

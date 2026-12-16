@@ -1,0 +1,73 @@
+{
+  "lineId": "act2_battery_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "d60c737297c7046ebde67f9cd094c29cdd359188b30b24eac8b21b4d25ae9778",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "08017882fea689caaadc9673498cc4385b77c31e1cce1584d3b2438a58816940",
+    "listCostUsd": 0.0004305,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T06:58:02.601Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Time",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 281,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 404,
+      "word": "hike",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 650,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 896,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1080,
+      "word": "coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1510,
+      "word": "trail",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1817,
+      "word": "toward",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2185,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2431,
+      "word": "Point.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2778,
+      "mouthShape": "REST"
+    }
+  ]
+}

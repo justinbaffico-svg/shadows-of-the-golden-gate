@@ -1,0 +1,223 @@
+{
+  "lineId": "act3_1907_obscura_001",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "60022c3c1cb899637b03c39fcfb312b0d279b347696c55a43bb86f8bae6ef6fb",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a3d5510abb1dea119537a565484fbe72dfaf85af86870d3ac802910e764080d3",
+    "listCostUsd": 0.0022035,
+    "truePeakDbtp": -3.6,
+    "synthesizedAtIso": "2026-11-16T06:59:41.588Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 227,
+      "word": "hundred",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 674,
+      "word": "feet",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 930,
+      "word": "above",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1250,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1442,
+      "word": "Pacific",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1889,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2273,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2465,
+      "word": "eighth-story",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3168,
+      "word": "turret,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3552,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3744,
+      "word": "wind",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4000,
+      "word": "makes",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4320,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4512,
+      "word": "whole",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4832,
+      "word": "timber",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5216,
+      "word": "tower",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5536,
+      "word": "hum",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5728,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5984,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6112,
+      "word": "cello.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6432,
+      "word": "Once",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6688,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6880,
+      "word": "shutter",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7327,
+      "word": "closes,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7711,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7903,
+      "word": "roof",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8159,
+      "word": "periscope",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8734,
+      "word": "turns",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9054,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9310,
+      "word": "white",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9630,
+      "word": "concave",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10077,
+      "word": "table",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10397,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10653,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10781,
+      "word": "living",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11165,
+      "word": "window",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11549,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11805,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11997,
+      "word": "storm.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12357,
+      "mouthShape": "REST"
+    }
+  ]
+}

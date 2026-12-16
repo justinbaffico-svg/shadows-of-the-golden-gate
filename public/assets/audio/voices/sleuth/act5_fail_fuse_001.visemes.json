@@ -1,0 +1,143 @@
+{
+  "lineId": "act5_fail_fuse_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "cce019b984b1afd1e2c1826eab264a10ad113949df8a0e7b7a20e0bfc927e298",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "a62c1e4168453065573e84d76899681ee781cc0cffb39f660662fc9080b646c2",
+    "listCostUsd": 0.0016125,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:03:56.256Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "POP!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 209,
+      "word": "Yikes—routing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 904,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1078,
+      "word": "1,650-watt",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1542,
+      "word": "dumbwaiter",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2121,
+      "word": "motor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2411,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2585,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2933,
+      "word": "sconces",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3339,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3571,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3687,
+      "word": "tiny",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3919,
+      "word": "ten-amp",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4267,
+      "word": "Edison",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4615,
+      "word": "glass",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4905,
+      "word": "fuse",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5137,
+      "word": "just",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5369,
+      "word": "plunged",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5775,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5949,
+      "word": "whole",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6239,
+      "word": "Victorian",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6760,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6992,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7224,
+      "word": "midnight!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7728,
+      "mouthShape": "REST"
+    }
+  ]
+}

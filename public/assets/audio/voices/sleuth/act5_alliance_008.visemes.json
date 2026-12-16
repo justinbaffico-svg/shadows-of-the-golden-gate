@@ -1,0 +1,168 @@
+{
+  "lineId": "act5_alliance_008",
+  "speakerId": "sleuth",
+  "ttsContentHash": "03da991d7ca5b3e6a3fc62e8d15f3c9e4c7c9da8354b1181cdd89f3f7fcb22c5",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "7992df288061982b2cf5b87d2ad7e5f36ec28cfb3174741fe428db0fd3ffa5e4",
+    "listCostUsd": 0.0025305,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T06:44:41.752Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Once",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 273,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 452,
+      "word": "drop",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 690,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 809,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 928,
+      "word": "Alcatraz's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1524,
+      "word": "powerhouse",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2120,
+      "word": "dock,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2358,
+      "word": "get",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2537,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2656,
+      "word": "VHF",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2835,
+      "word": "Channel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3252,
+      "word": "16",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3371,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3609,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3847,
+      "word": "LiDAR",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4145,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4324,
+      "word": "spectrogram",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4980,
+      "word": "copies—bring",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5636,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5815,
+      "word": "Coast",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6113,
+      "word": "Guard",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6411,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6590,
+      "word": "federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7007,
+      "word": "park",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7245,
+      "word": "rangers",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7662,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7960,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8318,
+      "word": "us!",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8477,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "lineId": "phone_cousins_late_038",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "5c63d186c17edf68afbe037edfef70cdb053a7c92546b48f3175f7f95d93cece",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "2c4a393d62310fd37fdeb15ba4fc9db5def2dd56e74074bb2ea09e54c17f963d",
+    "listCostUsd": 0.00152675,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:09:42.153Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Step",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 283,
+      "word": "one:",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 469,
+      "word": "set",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 655,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 841,
+      "word": "guest-bedroom",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "alarm",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "clock",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "Day",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2701,
+      "word": "trigger",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "Bea's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "Crissy",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "Field",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "call.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "Step",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "two:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4809,
+      "word": "grab",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5243,
+      "word": "Signal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "Corps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "Plotting",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "Bunker",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6793,
+      "word": "Key",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7227,
+      "word": "Tessa's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7661,
+      "word": "archive",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8095,
+      "word": "desk.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8383,
+      "mouthShape": "REST"
+    }
+  ]
+}

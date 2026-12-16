@@ -1,0 +1,143 @@
+{
+  "lineId": "act5_broadway_002",
+  "speakerId": "sleuth",
+  "ttsContentHash": "d67643b9b13e1fc82d64e286047d2964d4fc71125af14b563fcf62d175cd4281",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "adda2dec491285e72b2ae25a3b195a6aab7d2888e4c73aacc71d22c8c1cf977e",
+    "listCostUsd": 0.0033935,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T06:44:46.023Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Mira",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 286,
+      "word": "Bellamy—locked",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1100,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1476,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1601,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2102,
+      "word": "solitary",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2603,
+      "word": "cell",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2854,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2979,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3104,
+      "word": "bespoke",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3542,
+      "word": "keynote",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3980,
+      "word": "blazer.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4356,
+      "word": "Let",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4544,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4669,
+      "word": "guess:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4982,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5233,
+      "word": "'ground-truth",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5985,
+      "word": "heritage",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6486,
+      "word": "partnership'",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7238,
+      "word": "didn't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7614,
+      "word": "survive",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8052,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8240,
+      "word": "boat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8491,
+      "word": "ride?",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8782,
+      "mouthShape": "REST"
+    }
+  ]
+}

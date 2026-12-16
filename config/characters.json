@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "gameTitle": "Shadows of the Golden Gate",
+    "gameSubtitle": "A Fog City Mystery",
+    "seriesLabel": "Case File #01",
+    "note": "All character names and recurring series references are loaded dynamically from this file so the game can be shared freely or customized locally."
+  },
+  "protagonist": {
+    "id": "sleuth",
+    "firstName": "Nancy",
+    "lastName": "Drew",
+    "fullName": "Nancy Drew",
+    "hometown": "Riverview",
+    "voiceProfile": "confident_curious_alto",
+    "catchphrases": {
+      "locked": "It's locked.",
+      "needKey": "I need the right key—or a very clever mechanism—to open this.",
+      "cantTouchYet": "Better not mess with that while someone's watching.",
+      "clueFound": "Hmm... look at that."
+    }
+  },
+  "throwbackProtagonist": {
+    "id": "sleuth_1907",
+    "firstName": "Ada",
+    "lastName": "Vance",
+    "fullName": "Ada Vance",
+    "era": "September 6, 1907",
+    "role": "Electrical Drafter & Sutro Estate Archivist",
+    "voiceProfile": "poised_victorian_mezzo"
+  },
+  "phoneFriends": {
+    "dad": {
+      "id": "dad",
+      "firstName": "Carson",
+      "lastName": "Drew",
+      "fullName": "Carson Drew",
+      "label": "Dad (Law Office)",
+      "specialty": "Maritime law, 19th-century California land grants, syndicate shell companies"
+    },
+    "partner": {
+      "id": "partner",
+      "firstName": "Nate",
+      "lastName": "Nickels",
+      "fullName": "Nate Nickels",
+      "label": "Nate",
+      "specialty": "Engineering history, moral support, Civil War artillery trivia"
+    },
+    "bestFriends": {
+      "id": "cousins",
+      "duoLabel": "Bea & Frankie",
+      "friendA": {
+        "firstName": "Bea",
+        "lastName": "Marlowe",
+        "personality": "Warm, social, society gala gossip, Fisherman's Wharf foodie"
+      },
+      "friendB": {
+        "firstName": "Frankie",
+        "lastName": "Fayne",
+        "personality": "Pragmatic, tech-savvy, traces encrypted radios, electrical schematics, and port manifests"
+      }
+    },
+    "brotherDetectives": {
+      "id": "brothers",
+      "duoLabel": "Grant & Leo Harper",
+      "brotherA": "Grant Harper",
+      "brotherB": "Leo Harper",
+      "specialty": "Investigating West Coast antiquities smuggling and the Castellano-Bellamy crime family"
+    }
+  },
+  "hostClient": {
+    "id": "client",
+    "firstName": "Eleanor",
+    "lastName": "Hawthorne",
+    "fullName": "Prof. Eleanor Hawthorne",
+    "role": "Owner of the Alamo Square Painted Lady & Bay Heritage Historian (hospitalized/off-site after the break-in, reachable by phone)"
+  },
+  "suspects": [
+    {
+      "id": "suspect_victorian",
+      "firstName": "Julian",
+      "lastName": "Croft",
+      "fullName": "Julian Croft",
+      "stationLocation": "Hawthorne Painted Lady Mansion (Parlor & Restoration Study)",
+      "role": "Architectural Preservationist & Live-In Restoration Contractor",
+      "publicPersona": "Meticulous, slightly fussy expert on Victorian millwork, gasoliers, and 1906 earthquake retrofits."
+    },
+    {
+      "id": "suspect_presidio",
+      "title": "Dr.",
+      "firstName": "Tessa",
+      "lastName": "Sterling",
+      "fullName": "Dr. Tessa Sterling",
+      "stationLocation": "The Presidio (Coastal Defense Archive & Fort Point Liaison Desk)",
+      "role": "Chief Curator of Golden Gate Military & Gold Rush Antiquities",
+      "publicPersona": "Sharp, overworked historian guarding Civil War armaments and Fort Point restoration budgets."
+    },
+    {
+      "id": "suspect_wharf",
+      "firstName": "Dante",
+      "lastName": "Castellano",
+      "fullName": "Dante Castellano",
+      "stationLocation": "Fisherman's Wharf (Pier 43 Maritime Chandlery & Chowder Pier)",
+      "role": "Heir to Castellano Bay Shipping & Harbor Charter Operator",
+      "publicPersona": "Charming, street-smart waterfront boss trying to 'legitimize' a family rumored to have deep smuggling ties."
+    },
+    {
+      "id": "suspect_palace",
+      "firstName": "Mira",
+      "lastName": "Bellamy",
+      "fullName": "Mira Bellamy",
+      "companyName": "Pythia AI",
+      "stationLocation": "Palace of Fine Arts (Pythia AI Heritage Keynote Dome & VIP Pavilion)",
+      "role": "Founder & CEO of Pythia AI / Bellamy Family Heiress",
+      "publicPersona": "Charismatic 'Cerebral Valley' tech founder in a tailored blazer, pitching AI that reconstructs lost historical manuscripts and 3D-scans cities—hiding a desperate valuation crisis."
+    },
+    {
+      "id": "suspect_cable",
+      "firstName": "Otis",
+      "lastName": "Kowalski",
+      "fullName": "Otis 'Grip' Kowalski",
+      "stationLocation": "Cable Car Turnaround / Substation & Wharf Penny Arcade",
+      "role": "Retired Master Cable Car Mechanic & Volunteer Automaton Restorer",
+      "publicPersona": "Gruff, fog-weathered tinkerer furious that someone secretly wired sneaky AI circuit boards into his beloved 1900s Cliff House penny-arcade machines."
+    }
+  ],
+  "seriesEasterEggs": {
+    "eccentricTempName": "Sammy Moon",
+    "collectibleSnack": "Coco Fog Sourdough Crisp Bar",
+    "autonomousTaxiBrand": "Wayfarer Autonomous",
+    "collectibleToken": "Brass Cable Car Bell Charm",
+    "shippingCompany": "White Squirrel Maritime Co."
+  }
+}

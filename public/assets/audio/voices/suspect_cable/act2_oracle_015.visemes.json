@@ -1,0 +1,248 @@
+{
+  "lineId": "act2_oracle_015",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "1a538992578fe8057b780010f1446b4301a8d1200f81d3b1c444c6e63f8314ee",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b9b11038a0a4df92bb35bd296b49f0bd7ed2982ba79323e87fabe22c8b442efa",
+    "listCostUsd": 0.002624,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T06:58:56.857Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 221,
+      "word": "nights",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 593,
+      "word": "ago",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 779,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 903,
+      "word": "caught",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "someone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1709,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1833,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "tailored",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "blazer",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2825,
+      "word": "poking",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3197,
+      "word": "around",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4003,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4127,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "45",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4499,
+      "word": "after",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4809,
+      "word": "closing,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5243,
+      "word": "smelling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "like",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5987,
+      "word": "expensive",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6545,
+      "word": "matcha",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6917,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "ozone.",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7413,
+      "word": "Next",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7661,
+      "word": "morning,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8095,
+      "word": "three",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8405,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8715,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9025,
+      "word": "cabinets",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9521,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9707,
+      "word": "whispering",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10327,
+      "word": "riddles",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10761,
+      "word": "AND",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10947,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11071,
+      "word": "Powell-Hyde",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11691,
+      "word": "cable",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12001,
+      "word": "car",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12187,
+      "word": "substation",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12807,
+      "word": "starts",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13179,
+      "word": "throwing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13675,
+      "word": "phantom",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14109,
+      "word": "voltage",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 14543,
+      "word": "spikes!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14955,
+      "mouthShape": "REST"
+    }
+  ]
+}

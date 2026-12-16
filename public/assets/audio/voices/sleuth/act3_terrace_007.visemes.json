@@ -1,0 +1,103 @@
+{
+  "lineId": "act3_terrace_007",
+  "speakerId": "sleuth",
+  "ttsContentHash": "02b8e7ac3731a2b4956e69cddcb42a871acdc872979488688528e0b04d1ee607",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "50694aa1925bb17f7c6f3af75fd555f29d50e1a4795f06574ac77593d5acea75",
+    "listCostUsd": 0.0005355,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:02:28.261Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Time",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 278,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 400,
+      "word": "get",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 582,
+      "word": "down",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 825,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 947,
+      "word": "sea",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1129,
+      "word": "level",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1433,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1737,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1919,
+      "word": "ebb",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2101,
+      "word": "tide",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2344,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2466,
+      "word": "working",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2891,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3013,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "favor.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3479,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "lineId": "phone_cousins_late_016",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "410da45a14f38324f152cea7bbd90e1c01473d7b3bd5fc41ff33583186164e7e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "06f031d6a650963c91cf0b05e494fdace3aa680e23beef0d25cdfe6f36eec0e2",
+    "listCostUsd": 0.003378,
+    "truePeakDbtp": -3.2,
+    "synthesizedAtIso": "2026-12-14T17:06:05.805Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 221,
+      "word": "upper",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 531,
+      "word": "meniscus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "slider",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "sets",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1647,
+      "word": "positive",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "focal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "reach",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "while",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "lower",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "meniscus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4065,
+      "word": "vernier",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4499,
+      "word": "cancels",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4933,
+      "word": "negative",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5429,
+      "word": "field",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "curvature—balance",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6731,
+      "word": "them",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "opposite",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7599,
+      "word": "directions,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8219,
+      "word": "open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8467,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8653,
+      "word": "cutter",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9025,
+      "word": "shutter,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9459,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9645,
+      "word": "plot",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9893,
+      "word": "each",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10141,
+      "word": "flashing",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10637,
+      "word": "grid",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10885,
+      "word": "square",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11257,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 11381,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11567,
+      "word": "coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12001,
+      "word": "pins!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12289,
+      "mouthShape": "REST"
+    }
+  ]
+}

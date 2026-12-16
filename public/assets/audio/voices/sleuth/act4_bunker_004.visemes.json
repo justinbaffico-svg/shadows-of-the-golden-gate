@@ -1,0 +1,83 @@
+{
+  "lineId": "act4_bunker_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "f80bfc70663ae0dae2584c73b1bb6e44e27a4ac64fbebbd93d9ea8597d1f156c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0941337f923129601ce755d1ac8a4f291864cb7651d7499b3bde9ee17bbb5652",
+    "listCostUsd": 0.00053675,
+    "truePeakDbtp": -3.2,
+    "synthesizedAtIso": "2026-11-16T07:02:35.762Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Bea",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 217,
+      "word": "&",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 339,
+      "word": "Frankie,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 764,
+      "word": "we're",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1068,
+      "word": "set—cue",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1433,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1676,
+      "word": "Crissy",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2041,
+      "word": "Field",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2345,
+      "word": "beach-jogger",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3014,
+      "word": "call",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3257,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3561,
+      "word": "now.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3783,
+      "mouthShape": "REST"
+    }
+  ]
+}

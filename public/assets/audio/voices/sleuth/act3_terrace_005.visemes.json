@@ -1,0 +1,138 @@
+{
+  "lineId": "act3_terrace_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "787ab2b25af533aa072a157bc70d33e9b5834a6b3f779bd78fac2c67a5bc29ff",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e75408122837e9434256151b0cdd8a5a69d6152c315568ab2f4faa8b510be888",
+    "listCostUsd": 0.00102975,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:02:27.353Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Good",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 276,
+      "word": "thing",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 577,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 697,
+      "word": "earned",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1058,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1178,
+      "word": "roll",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1419,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1539,
+      "word": "silver",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1900,
+      "word": "quarters",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2382,
+      "word": "slinging",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2864,
+      "word": "chowder",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3285,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3405,
+      "word": "Pier",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3646,
+      "word": "43.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3766,
+      "word": "Let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4067,
+      "word": "take",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4308,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4428,
+      "word": "closer",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4789,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5030,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5150,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5391,
+      "word": "basalt",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5752,
+      "word": "headland.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6274,
+      "mouthShape": "REST"
+    }
+  ]
+}

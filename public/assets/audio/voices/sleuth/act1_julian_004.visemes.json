@@ -1,0 +1,93 @@
+{
+  "lineId": "act1_julian_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "1acf4af5127be5eea4f01c46259a080c38728fcdf63974319e960bdb57071f8b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f67d5adf86b278e8e59310a56fc274838fdc1f4f9ecfaac2c0f63a1264adb027",
+    "listCostUsd": 0.001216,
+    "truePeakDbtp": -3.9,
+    "synthesizedAtIso": "2026-11-16T06:41:02.636Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Got",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 219,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 342,
+      "word": "second,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 710,
+      "word": "Julian?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1078,
+      "word": "A",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1201,
+      "word": "few",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1385,
+      "word": "details",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1815,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1938,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2122,
+      "word": "house",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2429,
+      "word": "still",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2736,
+      "word": "don't",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3043,
+      "word": "add",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3227,
+      "word": "up.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3390,
+      "mouthShape": "REST"
+    }
+  ]
+}

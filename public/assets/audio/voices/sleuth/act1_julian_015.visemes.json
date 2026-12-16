@@ -1,0 +1,98 @@
+{
+  "lineId": "act1_julian_015",
+  "speakerId": "sleuth",
+  "ttsContentHash": "7a4c1f8d3e7dcb087732f9b839bd8f03c69c91ec34790f52523a457ff17f70de",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "424e9e84ea46a3f760b27711e029333432060fb12e1729b39428fcfeeea19cb2",
+    "listCostUsd": 0.0015305,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T06:41:03.570Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Tell",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 283,
+      "word": "me",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 407,
+      "word": "everything",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "remember",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1709,
+      "word": "about",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "Dr.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "Sterling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "visiting",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4003,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4623,
+      "word": "AI.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4787,
+      "mouthShape": "REST"
+    }
+  ]
+}

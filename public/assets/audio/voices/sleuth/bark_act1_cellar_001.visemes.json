@@ -1,0 +1,133 @@
+{
+  "lineId": "bark_act1_cellar_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "b48fab1bf2f04d59d4770a38e96b5d26cfd11e51aee86c5dde4b33db61c482d7",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b8a74f15460769d87cc3153e7da597f4c81347abd067e20a4190d896068e6de0",
+    "listCostUsd": 0.00120925,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-11-16T07:04:06.342Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Twenty",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 407,
+      "word": "beveled",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 841,
+      "word": "ruby,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "amber,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "emerald",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "fanlight",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2515,
+      "word": "shards",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "waiting",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "Julian's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "lightbox.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "No",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4561,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "matching",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5243,
+      "word": "colors",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "share",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6731,
+      "word": "lead",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "edge.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7267,
+      "mouthShape": "REST"
+    }
+  ]
+}

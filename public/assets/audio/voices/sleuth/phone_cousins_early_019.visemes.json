@@ -1,0 +1,148 @@
+{
+  "lineId": "phone_cousins_early_019",
+  "speakerId": "sleuth",
+  "ttsContentHash": "aa57573356fc16f9855676384ef50e6feeb32a4cef0b4aa4c2f7f8b2ff4810df",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "5d4c20540803747f8922d4e4ecf3f892fbe57b79c0a1f38a5173e2bb4408540f",
+    "listCostUsd": 0.0015215,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:09:07.801Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Prof.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 281,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 711,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1386,
+      "word": "letter",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1754,
+      "word": "said",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2000,
+      "word": "seismic",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2430,
+      "word": "work",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2676,
+      "word": "exposed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3106,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3229,
+      "word": "hidden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3597,
+      "word": "cavity",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3965,
+      "word": "behind",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4333,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4517,
+      "word": "Eastlake",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5008,
+      "word": "parlor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5376,
+      "word": "wainscoting,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6051,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "there's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6665,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6788,
+      "word": "draft",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7095,
+      "word": "near",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7341,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7525,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7832,
+      "word": "gas",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8016,
+      "word": "sconces.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8486,
+      "mouthShape": "REST"
+    }
+  ]
+}

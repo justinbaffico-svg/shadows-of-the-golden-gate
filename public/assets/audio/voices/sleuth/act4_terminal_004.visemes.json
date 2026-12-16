@@ -1,0 +1,143 @@
+{
+  "lineId": "act4_terminal_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "363db448dea4e32ddde084e8586acf327d38759a1226f8703587108e4004cf3c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0e17f82acbc3fa0538121f6d106596f9b246a8054a1958cd18a5d688b30164bc",
+    "listCostUsd": 0.001413,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:03:35.089Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hardware",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 512,
+      "word": "logic-gate",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1049,
+      "word": "lock",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1287,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1406,
+      "word": "Mira's",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1764,
+      "word": "private",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2181,
+      "word": "server",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2539,
+      "word": "blade—AND,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3016,
+      "word": "OR,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "XOR,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3314,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3493,
+      "word": "NOT",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3672,
+      "word": "nodes.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3970,
+      "word": "Keep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4208,
+      "word": "one",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4387,
+      "word": "eye",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4566,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4685,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4864,
+      "word": "perimeter",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5401,
+      "word": "drone",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5699,
+      "word": "telemetry",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6236,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6415,
+      "word": "route",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6713,
+      "word": "clean!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7051,
+      "mouthShape": "REST"
+    }
+  ]
+}

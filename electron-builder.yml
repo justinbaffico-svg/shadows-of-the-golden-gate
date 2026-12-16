@@ -1,0 +1,42 @@
+appId: me.baffico.shadows-of-the-golden-gate
+productName: Shadows of the Golden Gate
+directories:
+  output: release
+  buildResources: build
+files:
+  - desktop/*.cjs
+  - dist/**/*
+  # Electron's Chromium always decodes the Opus voices; the MP3 copies are the web Safari fallback.
+  - "!dist/**/*.mp3"
+  - "!node_modules/**/*"
+asarUnpack:
+  - dist/**/*
+npmRebuild: false
+publish: null
+mac:
+  icon: build/icon.icns
+  # Ad-hoc signature: unsigned beta, but a valid seal so Apple Silicon does not report "damaged".
+  identity: "-"
+  hardenedRuntime: false
+  notarize: false
+  category: public.app-category.adventure-games
+  target:
+    - target: dmg
+      arch: [arm64]
+dmg:
+  sign: false
+win:
+  icon: build/icon.ico
+  # Keep the beta unsigned while allowing electron-builder to embed the icon.
+  signExecutable: false
+  target:
+    # One-time installer; portable re-extracts ~600 MB to temp on every launch.
+    - target: nsis
+      arch: [x64]
+nsis:
+  installerIcon: icon.ico
+  uninstallerIcon: icon.ico
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+artifactName: Shadows-of-the-Golden-Gate-${version}-${os}-${arch}.${ext}

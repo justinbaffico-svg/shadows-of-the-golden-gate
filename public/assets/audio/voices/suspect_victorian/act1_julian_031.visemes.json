@@ -1,0 +1,208 @@
+{
+  "lineId": "act1_julian_031",
+  "speakerId": "suspect_victorian",
+  "ttsContentHash": "01424885b4ddcbeedace75bbc3a9f8509492d119f26813e5b6cd831ac70a9c6b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0c26354f4fefaa6b393008651eb2c674a8eca3f789dc2d79194847b2f824ecc0",
+    "listCostUsd": 0.003878,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T06:43:05.895Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "You—you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 389,
+      "word": "went",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 625,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 979,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1097,
+      "word": "blueprint",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1628,
+      "word": "closet?!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1982,
+      "word": "Shh—keep",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2395,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2631,
+      "word": "voice",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2926,
+      "word": "down!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3162,
+      "word": "Okay,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3398,
+      "word": "yes!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3575,
+      "word": "That",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3811,
+      "word": "Napa",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4047,
+      "word": "vineyard",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4519,
+      "word": "seismic",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4932,
+      "word": "job",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5109,
+      "word": "bled",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5345,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5463,
+      "word": "firm",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5699,
+      "word": "eighty-four",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6289,
+      "word": "thousand",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6761,
+      "word": "dollars",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7174,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7410,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7587,
+      "word": "red,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7764,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7941,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8118,
+      "word": "surety",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8472,
+      "word": "receiver",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8944,
+      "word": "threatened",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9534,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9652,
+      "word": "auction",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10065,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10183,
+      "word": "chisels",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10596,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10714,
+      "word": "Friday.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 11108,
+      "mouthShape": "REST"
+    }
+  ]
+}

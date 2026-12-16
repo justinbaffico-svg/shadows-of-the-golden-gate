@@ -1,0 +1,143 @@
+{
+  "lineId": "act1_tessa_012",
+  "speakerId": "sleuth",
+  "ttsContentHash": "82cb2a3be29529016cae1d318f4d8380aeb1731e6a02deec940cacf8149ee41e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e556d42f9a2a424e1a5e2d216a08b1f1ce778998b338c1e7e4bffe6e8b664300",
+    "listCostUsd": 0.00132675,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T06:57:35.982Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 159,
+      "word": "found",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 469,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 593,
+      "word": "silver",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 965,
+      "word": "cufflink",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1461,
+      "word": "stamped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2143,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "Castellano",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2949,
+      "word": "Bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "Shipping",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "crest",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "beside",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4313,
+      "word": "Eleanor's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4871,
+      "word": "smashed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "case.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5553,
+      "word": "Ever",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "run",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5987,
+      "word": "into",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "Dante",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6545,
+      "word": "Castellano",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7165,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7289,
+      "word": "antiquities",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7971,
+      "word": "circles?",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8445,
+      "mouthShape": "REST"
+    }
+  ]
+}

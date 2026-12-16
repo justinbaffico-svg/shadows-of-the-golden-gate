@@ -1,0 +1,288 @@
+{
+  "lineId": "phone_cousins_early_045",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "92fc041fb5e8c5106a48b6bf2416a511e624331c5a18f61ca4b50b9d3d60bd76",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "aa58365240b24ffad58b85542b0337490ed3889e644df914605ab7030f53ff0a",
+    "listCostUsd": 0.0073095,
+    "truePeakDbtp": -4.1,
+    "synthesizedAtIso": "2026-12-14T17:04:24.409Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Trip",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 286,
+      "word": "Feeder",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 662,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 787,
+      "word": "(#151-F),",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1038,
+      "word": "Feeder",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 1414,
+      "word": "II",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1539,
+      "word": "(#217-F),",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1790,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1978,
+      "word": "Feeder",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2354,
+      "word": "III",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2542,
+      "word": "(#305-F)",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2793,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2918,
+      "word": "order",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3231,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3356,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3544,
+      "word": "busbar",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3920,
+      "word": "drops",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4233,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4358,
+      "word": "0A,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4483,
+      "word": "then",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4734,
+      "word": "pull",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4985,
+      "word": "Main",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5236,
+      "word": "Disconnect",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5862,
+      "word": "#402-DC!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6175,
+      "word": "Next,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6426,
+      "word": "disengage",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6990,
+      "word": "idlers",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7366,
+      "word": "B",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7491,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7679,
+      "word": "D,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7804,
+      "word": "engage",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8180,
+      "word": "sheaves",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8618,
+      "word": "A,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8743,
+      "word": "C,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8868,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9056,
+      "word": "E",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9181,
+      "word": "(2.9x",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9369,
+      "word": "ratio),",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9682,
+      "word": "trim",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9933,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10121,
+      "word": "hydraulic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10685,
+      "word": "counterweight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11499,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11624,
+      "word": "5,000",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11875,
+      "word": "lbs,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 12063,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12251,
+      "word": "throw",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12564,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12752,
+      "word": "clutch",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13128,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13253,
+      "word": "lock",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 13504,
+      "word": "14,500",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13817,
+      "word": "lbs!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 14045,
+      "mouthShape": "REST"
+    }
+  ]
+}

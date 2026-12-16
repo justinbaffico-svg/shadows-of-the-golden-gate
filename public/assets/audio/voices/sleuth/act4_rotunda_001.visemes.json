@@ -1,0 +1,148 @@
+{
+  "lineId": "act4_rotunda_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "8ee56a72ac14dbfdee591b4e711ed4557b27eadbb749a64f4de60793c13b0ae3",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "e40356e66cbbf97cd7d22aba2793190cfa2fcfddccf0c82efc6d1d6e763a34c6",
+    "listCostUsd": 0.00143425,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:03:29.685Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Listen",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 423,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 552,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 746,
+      "word": "slapback",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "echo",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1521,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1844,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2102,
+      "word": "octagonal",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2683,
+      "word": "coffered",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3200,
+      "word": "dome...",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3458,
+      "word": "Even",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3716,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3845,
+      "word": "footsteps",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4426,
+      "word": "focus",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4749,
+      "word": "cleanly",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5201,
+      "word": "onto",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5459,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5653,
+      "word": "opposite",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6170,
+      "word": "diagonal",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6687,
+      "word": "arch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6945,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7074,
+      "word": "hundred",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7526,
+      "word": "twenty",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7914,
+      "word": "feet",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8172,
+      "word": "away.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8470,
+      "mouthShape": "REST"
+    }
+  ]
+}

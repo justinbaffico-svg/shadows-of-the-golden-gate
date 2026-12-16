@@ -1,0 +1,75 @@
+{
+  "_comment": "Fixed outdoor cameras for scripts/qa-level-captures.mjs. Level space, three.js metres (Blender x, z, -y). Taken from each level script's --previews SHOTS so they frame authored review views. storyReachable=false marks a time of day the story never shows for that level (reference only).",
+  "levels": [
+    {
+      "key": "presidio",
+      "levelId": "level_2_presidio",
+      "times": [{ "name": "day", "timeOfDay": "day" }, { "name": "night", "timeOfDay": "night" }],
+      "shots": [
+        { "name": "01-post-front", "zone": "zone_2a_military_archive", "eye": [-14, 14, 78.5], "look": [2, 15, 55] },
+        { "name": "02-trail", "zone": "zone_2b_battery_overlook", "eye": [-5.8, 13.7, 31], "look": [-3, 13.5, 21] }
+      ]
+    },
+    {
+      "key": "wharf",
+      "levelId": "level_3_wharf",
+      "times": [{ "name": "day", "timeOfDay": "day" }, { "name": "night", "timeOfDay": "night" }],
+      "shots": [
+        { "name": "01-plaza", "zone": "zone_3a_cable_turnaround", "eye": [0, 1.7, 12.5], "look": [0, 1.6, -6] },
+        { "name": "02-street-west", "zone": "zone_3a_cable_turnaround", "eye": [-9, 1.7, -4.5], "look": [-26, 2.2, 4] }
+      ]
+    },
+    {
+      "key": "fort-point",
+      "levelId": "level_4_fort_point",
+      "times": [{ "name": "day", "timeOfDay": "day" }, { "name": "night", "timeOfDay": "night" }],
+      "shots": [
+        { "name": "01-courtyard", "zone": "zone_4a_fort_courtyard", "eye": [0, 1.65, 10.4], "look": [0, 4, -11] },
+        { "name": "02-plaza", "zone": "zone_4a_fort_courtyard", "eye": [-6, 1.7, 27], "look": [0, 6, 10] }
+      ]
+    },
+    {
+      "key": "lands-end",
+      "levelId": "level_5a_lands_end",
+      "times": [{ "name": "day", "timeOfDay": "day" }, { "name": "night", "timeOfDay": "night" }],
+      "shots": [
+        { "name": "01-grove", "zone": "zone_5a1_lands_end_terrace", "eye": [-8, 13.7, 6], "look": [-20, 13.4, -3] },
+        { "name": "02-baths-cliffs", "zone": "zone_5a2_sutro_baths_ruins", "eye": [23, 3.8, -13], "look": [34, 0, -28] },
+        { "name": "03-sea-cave", "zone": "zone_5a3_basalt_sea_cave", "eye": [45.2, 1.26, -24.2], "look": [58, 0.5, -24.2] }
+      ]
+    },
+    {
+      "key": "cliff-house-1907",
+      "levelId": "level_5b_cliff_house_1907",
+      "times": [
+        { "name": "day", "timeOfDay": "day", "storyReachable": false },
+        { "name": "night", "timeOfDay": "storm_1907" }
+      ],
+      "shots": [
+        { "name": "01-forecourt", "zone": "zone_5b1_1907_ocean_parlor", "eye": [6, 18.11, 19.5], "look": [-3, 23, 6] },
+        { "name": "02-terrace", "zone": "zone_5b1_1907_ocean_parlor", "eye": [31, 18.65, -7], "look": [0, 23, 2] }
+      ]
+    },
+    {
+      "key": "palace",
+      "levelId": "level_6_palace",
+      "times": [{ "name": "day", "timeOfDay": "day" }, { "name": "night", "timeOfDay": "night" }],
+      "shots": [
+        { "name": "01-promenade", "zone": "zone_6a_lagoon_pavilion", "eye": [0, 1.7, 14], "look": [0, 3, -10] },
+        { "name": "02-colonnade", "zone": "zone_6b_whispering_rotunda", "eye": [-24, 2.0, -8.5], "look": [-40, 3.3, -20] }
+      ]
+    },
+    {
+      "key": "alcatraz",
+      "levelId": "level_7_alcatraz",
+      "times": [
+        { "name": "day", "timeOfDay": "day", "storyReachable": false },
+        { "name": "night", "timeOfDay": "night" }
+      ],
+      "shots": [
+        { "name": "01-dock", "zone": "zone_7a_alcatraz_powerhouse", "eye": [-6, 1.7, 9.5], "look": [8, 3, 2] },
+        { "name": "02-road", "zone": "zone_7a_alcatraz_powerhouse", "eye": [-14, 8.5, -34], "look": [-40, 9, -40] }
+      ]
+    }
+  ]
+}

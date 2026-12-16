@@ -1,0 +1,248 @@
+{
+  "lineId": "act5_broadway_013",
+  "speakerId": "sleuth",
+  "ttsContentHash": "f8c4828352ae037168be2ad5e82f23b0fc91c577bb300ba55f3dd8865454d902",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "be16289cb8715c7e2ae85073232d22d1bbebe22046cf7515321313a50e21e989",
+    "listCostUsd": 0.002081,
+    "truePeakDbtp": -1.9,
+    "synthesizedAtIso": "2026-11-16T07:03:37.064Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "She",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 209,
+      "word": "caught",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 557,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 731,
+      "word": "coat",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 963,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1079,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1253,
+      "word": "Broadway",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1717,
+      "word": "grate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2007,
+      "word": "bar—dropped",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2586,
+      "word": "both",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2818,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2992,
+      "word": "snatched",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3456,
+      "word": "Sentinel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3920,
+      "word": "Ring",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4152,
+      "word": "AND",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4326,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4500,
+      "word": "1859",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4732,
+      "word": "wrought-iron",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5369,
+      "word": "Citadel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5775,
+      "word": "hatch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6065,
+      "word": "key!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6239,
+      "word": "Hold",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6471,
+      "word": "tight",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6761,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6877,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7051,
+      "word": "upper",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7341,
+      "word": "tier,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7573,
+      "word": "Mira—Coast",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8094,
+      "word": "Guard",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8384,
+      "word": "cutters",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8790,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8964,
+      "word": "inbound,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9370,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9544,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9660,
+      "word": "have",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9892,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10008,
+      "word": "stop",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10240,
+      "word": "Tessa",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10530,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10878,
+      "word": "she",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11052,
+      "word": "trips",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11342,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11458,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11748,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11922,
+      "word": "flood-trap!",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 12483,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "lineId": "bark_act1_turret_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "58f6f038d86802d702bc0d52886083bd2b2fe5349b755120ce9a1599fc5c306e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "4ad4030d369dc879499fabe1a7a3c8bf7817cbc70015acb185eb30604b1c656b",
+    "listCostUsd": 0.00134,
+    "truePeakDbtp": -3,
+    "synthesizedAtIso": "2026-11-16T07:06:08.378Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "An",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 159,
+      "word": "antique",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 593,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 903,
+      "word": "optical",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1337,
+      "word": "reading",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1771,
+      "word": "lamp",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "with",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2267,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2391,
+      "word": "calibrated",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3011,
+      "word": "prism",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3321,
+      "word": "mount—Eleanor",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4065,
+      "word": "clearly",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4499,
+      "word": "uses",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "crown-glass",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5367,
+      "word": "optics",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5863,
+      "word": "examine",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "faded",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6607,
+      "word": "19th-century",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7289,
+      "word": "ink.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7515,
+      "mouthShape": "REST"
+    }
+  ]
+}

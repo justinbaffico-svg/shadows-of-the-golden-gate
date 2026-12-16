@@ -1,0 +1,128 @@
+{
+  "lineId": "act4_bunker_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "9bba89335a0857b3ac22dd29ddbc9a82d3a9fdb9f03ce3cb6e81574098a08b83",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "10480866b96be757e353c08a1170a5ee2d14bff739ca5c821b6a5e12f47880f2",
+    "listCostUsd": 0.002329,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T06:45:57.169Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "When",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 281,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 465,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 649,
+      "word": "Department",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "ceded",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1570,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1754,
+      "word": "Marina",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2122,
+      "word": "fairgrounds",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2797,
+      "word": "after",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3104,
+      "word": "1915,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3350,
+      "word": "did",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3534,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3718,
+      "word": "Signal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4086,
+      "word": "Corps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4393,
+      "word": "archive",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4823,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5007,
+      "word": "Vance's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5437,
+      "word": "tuned",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5744,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6051,
+      "word": "exposition",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6665,
+      "word": "chimes?",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7073,
+      "mouthShape": "REST"
+    }
+  ]
+}

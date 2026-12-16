@@ -1,0 +1,203 @@
+{
+  "lineId": "act4_deepfake_006",
+  "speakerId": "automaton_oracle",
+  "ttsContentHash": "45138d9115ae35b1c06350ae9d3cbd24ba9563d7ca37bdff47da627adfadb534",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "848240b76f72f2cb5c029a7dd9bfc61140c0df9709ce19ee3f089b619718b245",
+    "listCostUsd": 0.002359,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T07:02:48.504Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Castellano",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 688,
+      "word": "Charter",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1145,
+      "word": "Dispatch—this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1928,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2059,
+      "word": "Prof.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2320,
+      "word": "Eleanor",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2777,
+      "word": "Hawthorne.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3364,
+      "word": "Bring",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3690,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3951,
+      "word": "thirty-two-foot",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4799,
+      "word": "launch,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5191,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5387,
+      "word": "M/V",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5518,
+      "word": "Rosa",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5779,
+      "word": "del",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5975,
+      "word": "Mar,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6171,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6497,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6758,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7084,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7215,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7411,
+      "word": "o'clock",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7868,
+      "word": "sharp.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8194,
+      "word": "Tell",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8455,
+      "word": "no",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8586,
+      "word": "one,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8782,
+      "word": "or",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8913,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9044,
+      "word": "family's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9566,
+      "word": "survey",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9958,
+      "word": "charts",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10350,
+      "word": "go",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10481,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10612,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10808,
+      "word": "federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 11265,
+      "word": "marshal.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11762,
+      "mouthShape": "REST"
+    }
+  ]
+}

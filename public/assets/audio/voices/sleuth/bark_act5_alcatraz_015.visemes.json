@@ -1,0 +1,138 @@
+{
+  "lineId": "bark_act5_alcatraz_015",
+  "speakerId": "sleuth",
+  "ttsContentHash": "7b15f2d1ebafa7e4334f38296794808d8fcfa67d345f52b794edfc32320f74b7",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "328fa9ef99847de9e46934b1fb95ff14e2d32a45412975502d6139b0585bdb29",
+    "listCostUsd": 0.00112375,
+    "truePeakDbtp": -2.7,
+    "synthesizedAtIso": "2026-11-16T07:06:39.028Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Sealed",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 423,
+      "word": "during",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 811,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1005,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1328,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1522,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1651,
+      "word": "keep",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1909,
+      "word": "San",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2103,
+      "word": "Francisco",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2684,
+      "word": "Bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2878,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3072,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3201,
+      "word": "privateer",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3782,
+      "word": "hands—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4299,
+      "word": "preserved",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4880,
+      "word": "without",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5332,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5461,
+      "word": "scratch",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5913,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6107,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6236,
+      "word": "hundred",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6688,
+      "word": "sixty-two",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7205,
+      "word": "years.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7568,
+      "mouthShape": "REST"
+    }
+  ]
+}

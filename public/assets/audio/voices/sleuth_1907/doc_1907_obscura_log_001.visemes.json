@@ -1,0 +1,143 @@
+{
+  "lineId": "doc_1907_obscura_log_001",
+  "speakerId": "sleuth_1907",
+  "ttsContentHash": "ec52d17c5b80e84fd3175de09426338c0f15a5fc55cdc2fe4f1d6634ee936ab0",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "7e3646137e0a1ec590a9cb72d3d5e84d1faf982772e0ea24cb523c120aa85c17",
+    "listCostUsd": 0.00155825,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:06:45.472Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "There's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 469,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 655,
+      "word": "revenue",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "cutter's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "lantern",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2329,
+      "word": "across",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2701,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "projection",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "table!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3817,
+      "word": "Seventeen,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4375,
+      "word": "eleven,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "twenty-three,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5429,
+      "word": "thirteen,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5925,
+      "word": "nineteen—five",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6669,
+      "word": "prime",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "cam",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7165,
+      "word": "gears",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7475,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7723,
+      "word": "nobody",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8095,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8281,
+      "word": "brute-force",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8901,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9273,
+      "word": "dawn.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9561,
+      "mouthShape": "REST"
+    }
+  ]
+}

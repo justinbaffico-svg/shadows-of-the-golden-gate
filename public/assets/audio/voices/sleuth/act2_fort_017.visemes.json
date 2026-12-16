@@ -1,0 +1,193 @@
+{
+  "lineId": "act2_fort_017",
+  "speakerId": "sleuth",
+  "ttsContentHash": "7c71b5d780570ce001828baea21b09bd761f37396c4b1ef947833ae4dac842ab",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "c231d6d94950a53b5e3a0ff12b2489fde89e48c7a1402b919aec58e1c0467b4d",
+    "listCostUsd": 0.00180225,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T06:58:40.113Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 219,
+      "word": "there's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 649,
+      "word": "micro-engraving",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1508,
+      "word": "inside",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1876,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2060,
+      "word": "bevel:",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2367,
+      "word": "'POINT",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2735,
+      "word": "LOBOS",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3042,
+      "word": "SEA-CAVE",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3472,
+      "word": "—",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3595,
+      "word": "DRAIN",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3902,
+      "word": "SUTRO",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4209,
+      "word": "SLUICE",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4577,
+      "word": "BASINS",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4945,
+      "word": "BELOW",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5252,
+      "word": "1.5",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5375,
+      "word": "FEET",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5621,
+      "word": "AT",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5744,
+      "word": "EBB",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5928,
+      "word": "TIDE.'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6235,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6419,
+      "word": "second",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6787,
+      "word": "ring's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7155,
+      "word": "trail",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7462,
+      "word": "starts",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7830,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8014,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8137,
+      "word": "Lands",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8444,
+      "word": "End",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8628,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8812,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8996,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9303,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9610,
+      "word": "ruins!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9957,
+      "mouthShape": "REST"
+    }
+  ]
+}

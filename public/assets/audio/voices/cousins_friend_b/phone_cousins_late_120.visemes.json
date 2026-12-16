@@ -1,0 +1,188 @@
+{
+  "lineId": "phone_cousins_late_120",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "53657f82f3c20f6be30b2954b41f819c2a9ca772bd9e92358eb64891a573b77e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "591e88dcd34d583101b08a58e003211d96c77e018b9781b108dd6fa9caafebef",
+    "listCostUsd": 0.001203,
+    "truePeakDbtp": -4,
+    "synthesizedAtIso": "2026-11-16T07:12:22.611Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 273,
+      "word": "dad",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 452,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 631,
+      "word": "Grant",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 929,
+      "word": "&",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1048,
+      "word": "Leo",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1227,
+      "word": "Harper",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "already",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2002,
+      "word": "patched",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2419,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2657,
+      "word": "decrypted",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3194,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3552,
+      "word": "AI",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3671,
+      "word": "emails",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4029,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4208,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4685,
+      "word": "audit",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4983,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5460,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5579,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5758,
+      "word": "Coast",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6056,
+      "word": "Guard",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6354,
+      "word": "cutter",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6712,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6831,
+      "word": "Yerba",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7129,
+      "word": "Buena",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7427,
+      "word": "Island—they're",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8202,
+      "word": "scrambling",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8798,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9215,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9394,
+      "word": "fog",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9573,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9871,
+      "word": "now!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10090,
+      "mouthShape": "REST"
+    }
+  ]
+}

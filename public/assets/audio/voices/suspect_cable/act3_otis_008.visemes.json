@@ -1,0 +1,193 @@
+{
+  "lineId": "act3_otis_008",
+  "speakerId": "suspect_cable",
+  "ttsContentHash": "c37788d6843b5ba8841c0872d4e4fa1ac0ad6bf4e40e98638f51002ed81c98a3",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "4f470cbff438bc0b5247be85ccd34f139d68e12ca4fc29d825d85f203f13b5b4",
+    "listCostUsd": 0.00220725,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:00:18.150Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hmph.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 299,
+      "word": "Figured",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 761,
+      "word": "if",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 893,
+      "word": "anybody",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1355,
+      "word": "cracked",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1817,
+      "word": "those",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2147,
+      "word": "four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2411,
+      "word": "Sutro",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2741,
+      "word": "tide",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3005,
+      "word": "gates",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3335,
+      "word": "without",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3797,
+      "word": "flooding",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4325,
+      "word": "Ocean",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4655,
+      "word": "Beach,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4985,
+      "word": "they'd",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5381,
+      "word": "earned",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5777,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5975,
+      "word": "whole",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6305,
+      "word": "story.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6635,
+      "word": "Yeah—my",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7031,
+      "word": "grandmother,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7757,
+      "word": "Magda",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8087,
+      "word": "Kowalski,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8615,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8813,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9011,
+      "word": "Vance's",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9473,
+      "word": "seventeen-year-old",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10528,
+      "word": "coil-winder",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11188,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11320,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11518,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11848,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12178,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12310,
+      "word": "1907.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12614,
+      "mouthShape": "REST"
+    }
+  ]
+}

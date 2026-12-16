@@ -1,0 +1,108 @@
+{
+  "lineId": "act3_lidar_scrub_003",
+  "speakerId": "sleuth",
+  "ttsContentHash": "c742af46f9192f520e4060bbd43720a672b43e8c009b877e8a21898a7dee5781",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "be496cd1c9205777820220f166347c72e3f3e456c2759f538e9747081e72bfbc",
+    "listCostUsd": 0.000871,
+    "truePeakDbtp": -1.7,
+    "synthesizedAtIso": "2026-11-16T07:00:03.440Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Frankie,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 448,
+      "word": "are",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 625,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 802,
+      "word": "seeing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1156,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1274,
+      "word": "screen",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1628,
+      "word": "share?",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1923,
+      "word": "That",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2159,
+      "word": "three-point",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2749,
+      "word": "turn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2985,
+      "word": "caught",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3339,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3516,
+      "word": "entire",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3870,
+      "word": "frame-up",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4283,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4401,
+      "word": "millimeter",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4991,
+      "word": "3D!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5149,
+      "mouthShape": "REST"
+    }
+  ]
+}

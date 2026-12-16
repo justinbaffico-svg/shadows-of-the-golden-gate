@@ -1,0 +1,125 @@
+{
+  "id": "C9",
+  "treeId": "tree_act4_whispering_rotunda_and_drone_escape",
+  "startNodeId": "sub_plinth_sentinel_ring_and_drone_ambush",
+  "nodeIds": [
+    "sub_plinth_sentinel_ring_and_drone_ambush"
+  ],
+  "trigger": {
+    "kind": "dag",
+    "id": "act4_claim_sentinel_ring_and_drone_ambush"
+  },
+  "shots": [
+    {
+      "id": "ring-deduction",
+      "kind": "ENGINE",
+      "syncLineIds": [
+        "act4_rotunda_006"
+      ],
+      "durationMs": "line",
+      "zoneId": "zone_6c_sub_plinth_chamber",
+      "cameraNode": "node_6c_triad_time_capsule_cradle",
+      "framing": { "eye": [-0.22, 2.12, -2.53], "target": [0, 1.4, -3.4] },
+      "move": "hold",
+      "nodeId": "sub_plinth_sentinel_ring_and_drone_ambush"
+    },
+    {
+      "id": "drone-ambush",
+      "kind": "ENGINE",
+      "syncLineIds": [
+        "act4_rotunda_007"
+      ],
+      "durationMs": "line",
+      "zoneId": "zone_6c_sub_plinth_chamber",
+      "cameraNode": "node_6c_triad_time_capsule_cradle",
+      "framing": { "eye": [0.05, 1.97, -1.56], "target": [0.05, 1.74, -3.4] },
+      "move": "cut",
+      "effects": [
+        "strobe",
+        "shakeSmall"
+      ],
+      "audioCue": "sfx_drone_strobe_ambush",
+      "nodeId": "sub_plinth_sentinel_ring_and_drone_ambush"
+    },
+    {
+      "id": "slicker-snatch",
+      "kind": "ENGINE",
+      "syncLineIds": [
+        "act4_rotunda_008"
+      ],
+      "durationMs": "line",
+      "zoneId": "zone_6c_sub_plinth_chamber",
+      "cameraNode": "node_6c_triad_time_capsule_cradle",
+      "framing": { "eye": [0.05, 1.97, -1.56], "target": [0.05, 1.74, -3.4] },
+      "move": "hold",
+      "effects": [
+        "strobe"
+      ],
+      "standees": [
+        {
+          "characterId": "hooded_slicker",
+          "pose": "slicker_snatch",
+          "at": "node_6c_triad_time_capsule_cradle",
+          "stand": [0.76, 0.36, -3.17]
+        }
+      ],
+      "propCues": [
+        { "prop": "prop-sentinel_ring", "action": "snatch" }
+      ],
+      "nodeId": "sub_plinth_sentinel_ring_and_drone_ambush"
+    },
+    {
+      "id": "speedboat-wakes",
+      "kind": "PANEL",
+      "syncLineIds": [
+        "act4_rotunda_009"
+      ],
+      "durationMs": "line",
+      "panelId": "P17_speedboat_wakes_to_alcatraz",
+      "kenBurns": {
+        "from": {
+          "x": 50,
+          "y": 50,
+          "scale": 1
+        },
+        "to": {
+          "x": 50,
+          "y": 50,
+          "scale": 1.08
+        }
+      },
+      "nodeId": "sub_plinth_sentinel_ring_and_drone_ambush"
+    },
+    {
+      "id": "act-five",
+      "kind": "CARD",
+      "syncLineIds": [],
+      "durationMs": 2500,
+      "text": "Act V — Beneath the Rock",
+      "style": "act",
+      "audioCue": "music_stem_08_citadel_rising_tide"
+    },
+    {
+      "id": "night-launch",
+      "kind": "ENGINE",
+      "syncLineIds": [],
+      "durationMs": 2000,
+      "zoneId": "zone_3b_pier43_boardwalk",
+      "cameraNode": "node_3b_fog_bell_slip",
+      "move": "drift",
+      "audioCue": "foghorn_pier43_harbor_bell",
+      "standees": [
+        {
+          "characterId": "suspect_wharf",
+          "pose": "dante_launch_ready",
+          "at": "node_3b_fog_bell_slip"
+        }
+      ]
+    }
+  ],
+  "handoff": {
+    "mode": "gameplay",
+    "zoneId": "zone_3b_pier43_boardwalk",
+    "cameraNode": "node_3b_fog_bell_slip"
+  }
+}

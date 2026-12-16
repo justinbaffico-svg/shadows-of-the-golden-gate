@@ -1,0 +1,278 @@
+{
+  "lineId": "act5_citadel_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "4f586ee66aa90331ec75aa78d3e41787c3491e5822be2b99a2747f8de552c96a",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "15cf1f876fb80d08c4b5ea5c759d5f679be161e0de820aafa80850992e67f0d6",
+    "listCostUsd": 0.00290075,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:03:42.993Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "While",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 339,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 461,
+      "word": "calibrate",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1008,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1251,
+      "word": "balance",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1676,
+      "word": "beam,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1919,
+      "word": "let's",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2223,
+      "word": "get",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2405,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2587,
+      "word": "truth",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2891,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3013,
+      "word": "tape:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3256,
+      "word": "you",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3438,
+      "word": "embezzled",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3985,
+      "word": "four",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 4228,
+      "word": "hundred",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4653,
+      "word": "twelve",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5018,
+      "word": "thousand",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5504,
+      "word": "eight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5808,
+      "word": "hundred",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6233,
+      "word": "dollars",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6658,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6901,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7083,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7326,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7630,
+      "word": "endowment,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8177,
+      "word": "used",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8420,
+      "word": "Pythia",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8785,
+      "word": "AI's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9028,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9271,
+      "word": "OCR",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9453,
+      "word": "breakthrough,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10182,
+      "word": "cut",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10364,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10911,
+      "word": "House's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11336,
+      "word": "power,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11640,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11822,
+      "word": "planted",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12247,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12369,
+      "word": "pawnshop",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12855,
+      "word": "Castellano",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 13463,
+      "word": "cufflink—right",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 14253,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14375,
+      "word": "front",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 14679,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 14801,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14923,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 15409,
+      "word": "Autonomous",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16017,
+      "word": "905-nanometer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 16746,
+      "word": "LiDAR",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 17050,
+      "word": "scanner!",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 17515,
+      "mouthShape": "REST"
+    }
+  ]
+}

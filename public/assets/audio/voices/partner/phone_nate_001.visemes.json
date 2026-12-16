@@ -1,0 +1,183 @@
+{
+  "lineId": "phone_nate_001",
+  "speakerId": "partner",
+  "ttsContentHash": "1cd66a7daa90ad61a978023c8ceb9bd7ffa65697ecd51e878a8c4fb4e2a0db5c",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f8a0e0cbdc41695e4faaf7cbad24f959aaee8d070640614ea54c3edcb3f523f7",
+    "listCostUsd": 0.0013115,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:12:38.626Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Ooh,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 219,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 342,
+      "word": "genuine",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 772,
+      "word": "Albert",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1140,
+      "word": "J.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1263,
+      "word": "Myer",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1509,
+      "word": "Signal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1877,
+      "word": "Corps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2184,
+      "word": "disc!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2430,
+      "word": "Start",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2737,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2860,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3044,
+      "word": "archive",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3474,
+      "word": "lightbox:",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3965,
+      "word": "match",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4272,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4456,
+      "word": "diagonal",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4947,
+      "word": "torn",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5193,
+      "word": "paper",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5500,
+      "word": "fibers",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5868,
+      "word": "first",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6175,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6298,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6482,
+      "word": "Morse",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6789,
+      "word": "dot-and-dash",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7403,
+      "word": "groups",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7771,
+      "word": "read",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8017,
+      "word": "left",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8263,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8386,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8693,
+      "word": "without",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9123,
+      "word": "gaps.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9409,
+      "mouthShape": "REST"
+    }
+  ]
+}

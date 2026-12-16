@@ -1,0 +1,68 @@
+{
+  "lineId": "act2_oracle_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "8e4afa23ded87efff6838a96079e4df37b8615676851d4d9815ed5b0488d3a26",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9ca1fd18789583a7715122ac2ee97d609b9e0679e7dd485a9eadf13d6ab9dce1",
+    "listCostUsd": 0.00033175,
+    "truePeakDbtp": -3.4,
+    "synthesizedAtIso": "2026-11-16T06:58:48.325Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "I'll",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 283,
+      "word": "come",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 531,
+      "word": "back",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 779,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 903,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1151,
+      "word": "cabinet",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1585,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1709,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1833,
+      "word": "moment.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2245,
+      "mouthShape": "REST"
+    }
+  ]
+}

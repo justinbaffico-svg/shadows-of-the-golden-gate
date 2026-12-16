@@ -1,0 +1,148 @@
+{
+  "lineId": "phone_dad_017",
+  "speakerId": "sleuth",
+  "ttsContentHash": "473d5e1a84b446c24e2bf3ea35619d13d2b9a0c997d4e1964b060df582a97050",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "40f9de114b06ca496ec1d7f70ec3cccfcc90067f815218909e46bdada48641d4",
+    "listCostUsd": 0.0012965,
+    "truePeakDbtp": -1.6,
+    "synthesizedAtIso": "2026-11-16T07:12:28.860Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Hypothetically,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 894,
+      "word": "Dad—if",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1201,
+      "word": "Julian",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1569,
+      "word": "Croft",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1876,
+      "word": "owes",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 2122,
+      "word": "eighty-four",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2736,
+      "word": "grand",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3043,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3166,
+      "word": "Napa",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3412,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3596,
+      "word": "has",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3780,
+      "word": "been",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4026,
+      "word": "pawning",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4456,
+      "word": "Eleanor's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5008,
+      "word": "redwood",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5438,
+      "word": "moldings",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5929,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6052,
+      "word": "North",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6359,
+      "word": "Beach,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6666,
+      "word": "how",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6850,
+      "word": "much",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7096,
+      "word": "trouble",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7526,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7649,
+      "word": "he",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7772,
+      "word": "in?",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7935,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "lineId": "doc_1907_ada_diary_001",
+  "speakerId": "sleuth",
+  "ttsContentHash": "284dd26c3ac8f21f8a4b870cf2977c11d522afa656ee91d13a022d330ad3cac4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "21133d2954e7a764687c90ce4e5fa57a0359ec450e50ca76edd4de80c498bebf",
+    "listCostUsd": 0.00225025,
+    "truePeakDbtp": -4.2,
+    "synthesizedAtIso": "2026-11-16T07:06:45.257Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "September",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 616,
+      "word": "6th,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 810,
+      "word": "1907,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1068,
+      "word": "eleven",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1456,
+      "word": "o'clock",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1908,
+      "word": "PM...",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2037,
+      "word": "'If",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2231,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2425,
+      "word": "Hawthorne",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3006,
+      "word": "family",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3394,
+      "word": "ever",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3652,
+      "word": "finds",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3975,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4233,
+      "word": "chest,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4556,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4814,
+      "word": "through",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5266,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5460,
+      "word": "glass—and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5977,
+      "word": "trace",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6300,
+      "word": "every",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6623,
+      "word": "switch",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7011,
+      "word": "my",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7140,
+      "word": "hands",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7463,
+      "word": "touch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7786,
+      "word": "tonight.'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8303,
+      "word": "Ada",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8497,
+      "word": "Vance",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8820,
+      "word": "wrote",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9143,
+      "word": "this",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9401,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9595,
+      "word": "night",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9918,
+      "word": "before",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10306,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10500,
+      "word": "Victorian",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 11081,
+      "word": "Cliff",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11404,
+      "word": "House",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11727,
+      "word": "burned!",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 12155,
+      "mouthShape": "REST"
+    }
+  ]
+}

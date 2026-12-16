@@ -1,0 +1,208 @@
+{
+  "lineId": "act3_lidar_scrub_007",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "492fa17a5f2a0640835ee87adb1e49f844be81e1cd62065c18de64288655bcaf",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "0d418ed7adf43b4243c777b717eee9314332de25c0080dfb0395d98700a35586",
+    "listCostUsd": 0.00179225,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-11-16T07:00:05.635Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Dante",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 327,
+      "word": "Castellano",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 912,
+      "word": "was",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1087,
+      "word": "telling",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1496,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1671,
+      "word": "truth—somebody",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2431,
+      "word": "staged",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2782,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3016,
+      "word": "cufflink",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3484,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3601,
+      "word": "send",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3835,
+      "word": "everyone",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4303,
+      "word": "chasing",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4712,
+      "word": "Wharf",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5004,
+      "word": "ghosts!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5355,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5530,
+      "word": "look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5764,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5881,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6056,
+      "word": "getaway",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6465,
+      "word": "SUV's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6757,
+      "word": "roof",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6991,
+      "word": "rack",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7225,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7342,
+      "word": "00:04:24:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7693,
+      "word": "dual",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7927,
+      "word": "survey",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8278,
+      "word": "beacon",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8629,
+      "word": "mounts",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8980,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9155,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9272,
+      "word": "federal",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 9681,
+      "word": "Presidio",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10149,
+      "word": "Coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10558,
+      "word": "Defense",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10967,
+      "word": "transponder",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11610,
+      "word": "housing!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12059,
+      "mouthShape": "REST"
+    }
+  ]
+}

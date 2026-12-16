@@ -1,0 +1,153 @@
+{
+  "lineId": "phone_dad_001",
+  "speakerId": "dad",
+  "ttsContentHash": "935792ede4d9f75bc6c4f1fd52533a486f1b26ebf18ac206a2e753c02eb9a4f8",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "d5978e24298c0a9f350f4e891b8c6b2d582b58147ca7897d42aa0513a868b7f9",
+    "listCostUsd": 0.0015505,
+    "truePeakDbtp": -1.8,
+    "synthesizedAtIso": "2026-11-16T07:12:27.631Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Wayfarer",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 552,
+      "word": "Autonomous's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1327,
+      "word": "compliance",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1973,
+      "word": "counsel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2425,
+      "word": "noted",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2748,
+      "word": "that",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3006,
+      "word": "optical",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3458,
+      "word": "cameras",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3910,
+      "word": "white",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 4233,
+      "word": "out",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 4427,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4556,
+      "word": "coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5008,
+      "word": "fog,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 5202,
+      "word": "kiddo—toggle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5912,
+      "word": "your",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6170,
+      "word": "forensic",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6687,
+      "word": "viewer",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7075,
+      "word": "straight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7592,
+      "word": "over",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 7850,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7979,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8173,
+      "word": "905-nanometer",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8948,
+      "word": "3D",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9077,
+      "word": "laser",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9400,
+      "word": "point-cloud",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10046,
+      "word": "channel.",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10538,
+      "mouthShape": "REST"
+    }
+  ]
+}

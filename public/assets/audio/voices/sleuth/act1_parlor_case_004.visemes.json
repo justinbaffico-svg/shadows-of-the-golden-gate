@@ -1,0 +1,233 @@
+{
+  "lineId": "act1_parlor_case_004",
+  "speakerId": "sleuth",
+  "ttsContentHash": "49062a406a167343588e22c5199fc3d116137fab91bdd6bda514ddc86a1b151e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "9e1bd668e6c9654b7ec7ff7244adc9eef68b8748e66c2580d1b2357a51325233",
+    "listCostUsd": 0.0048505,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T06:44:07.461Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "'Ten-Inch",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 531,
+      "word": "Columbiad",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1089,
+      "word": "Brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1399,
+      "word": "Quadrant",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 1895,
+      "word": "&",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "Azimuth",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2453,
+      "word": "Sight",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "—",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2887,
+      "word": "Fort",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 3135,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3445,
+      "word": "&",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3569,
+      "word": "Alcatraz",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4065,
+      "word": "Harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4437,
+      "word": "Defense,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4871,
+      "word": "1864.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "Union",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 5429,
+      "word": "Signal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5801,
+      "word": "Corps",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "Index",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "Key:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6607,
+      "word": "Letter",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "G.'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7103,
+      "word": "That",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7351,
+      "word": "letter",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7723,
+      "word": "'G'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7909,
+      "word": "wasn't",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8281,
+      "word": "part",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8529,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 8653,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8839,
+      "word": "gun",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9025,
+      "word": "sight—it's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9583,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9707,
+      "word": "offset",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 10079,
+      "word": "key",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10265,
+      "word": "for",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10451,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10575,
+      "word": "Civil",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10885,
+      "word": "War",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11071,
+      "word": "Myer",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11319,
+      "word": "Wig-Wag",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 11691,
+      "word": "cipher",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12063,
+      "word": "disc!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12351,
+      "mouthShape": "REST"
+    }
+  ]
+}

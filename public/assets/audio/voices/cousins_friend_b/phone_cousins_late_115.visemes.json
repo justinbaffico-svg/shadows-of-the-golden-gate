@@ -1,0 +1,193 @@
+{
+  "lineId": "phone_cousins_late_115",
+  "speakerId": "cousins_friend_b",
+  "ttsContentHash": "951e390aca4baaf18e7b755c98b8ee670de157ba81e3a1afd4728927614ee432",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "71c03a4ec6eca588f2a51d8f14bbb4a9a37aebb13613d82d270906362f92f9f4",
+    "listCostUsd": 0.00170425,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T07:12:21.886Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "And",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 217,
+      "word": "tonight's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 764,
+      "word": "'Living",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1189,
+      "word": "City'",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1493,
+      "word": "keynote",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1918,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2040,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2222,
+      "word": "Hail",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2465,
+      "word": "Mary:",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2708,
+      "word": "lead",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2951,
+      "word": "investors",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3498,
+      "word": "threatened",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4106,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4228,
+      "word": "pull",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4471,
+      "word": "her",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4653,
+      "word": "$60M",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4835,
+      "word": "Series",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5200,
+      "word": "B",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5322,
+      "word": "term",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5565,
+      "word": "sheet",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5869,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5991,
+      "word": "midnight",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6477,
+      "word": "unless",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 6842,
+      "word": "she",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7024,
+      "word": "unveils",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7449,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7571,
+      "word": "unannounced,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8240,
+      "word": "world-historic",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9030,
+      "word": "physical",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9516,
+      "word": "artifact",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10002,
+      "word": "live",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10245,
+      "word": "under",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 10549,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10731,
+      "word": "rotunda!",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 11196,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "lineId": "act3_sluice_006",
+  "speakerId": "sleuth",
+  "ttsContentHash": "d296390afbef5c4b9f23d8c30dc5b152c72980c853c10ff263a3aea95682329e",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "1bc03f73cf7c13d3d7a727894c219a54c65803f0c814efeaba80ab0dd85e9c56",
+    "listCostUsd": 0.00173675,
+    "truePeakDbtp": -2.5,
+    "synthesizedAtIso": "2026-11-16T07:02:24.785Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 283,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 407,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 593,
+      "word": "chisel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 965,
+      "word": "marks",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1275,
+      "word": "emerging",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 1771,
+      "word": "from",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2019,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "barnacles",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2763,
+      "word": "along",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3073,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "arch:",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "an",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3631,
+      "word": "1896",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3879,
+      "word": "Sutro",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4189,
+      "word": "survey",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4561,
+      "word": "triangle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5057,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 5367,
+      "word": "beside",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5739,
+      "word": "Colonel",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6173,
+      "word": "Silas",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6483,
+      "word": "Hawthorne's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7165,
+      "word": "coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7599,
+      "word": "benchmark.",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8157,
+      "word": "Flashlight",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 8777,
+      "word": "on—let's",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9211,
+      "word": "see",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9397,
+      "word": "what",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9645,
+      "word": "survived",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10141,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10327,
+      "word": "1907",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10575,
+      "word": "fire.",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 10863,
+      "mouthShape": "REST"
+    }
+  ]
+}

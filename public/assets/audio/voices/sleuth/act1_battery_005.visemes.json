@@ -1,0 +1,238 @@
+{
+  "lineId": "act1_battery_005",
+  "speakerId": "sleuth",
+  "ttsContentHash": "e95b7310325e626de71699bd05371b6f7ed21e68989b69486d9d0b621f15bab4",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "f888af19b139e9401ee5da2729efe315556394b0bdcad4108e5fecbfa8bda0c4",
+    "listCostUsd": 0.0063445,
+    "truePeakDbtp": -2.2,
+    "synthesizedAtIso": "2026-11-16T06:38:43.586Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "'Harbor",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 473,
+      "word": "Triangle",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 974,
+      "word": "Reference",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1538,
+      "word": "—",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1663,
+      "word": "Traverse",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2164,
+      "word": "312",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2352,
+      "word": "Degrees",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2790,
+      "word": "Northwest,",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3354,
+      "word": "Elevation",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3918,
+      "word": "Plus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4169,
+      "word": "7.5",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4294,
+      "word": "Degrees.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4732,
+      "word": "Zero-Visibility",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5609,
+      "word": "Acoustic",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6110,
+      "word": "Stations:",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6611,
+      "word": "South",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6924,
+      "word": "Tower",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7237,
+      "word": "Low",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 7425,
+      "word": "B-Flat",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 7738,
+      "word": "Single",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8114,
+      "word": "Blast;",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8427,
+      "word": "Mid-Span",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8865,
+      "word": "E-Flat",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9178,
+      "word": "Double",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9554,
+      "word": "Blast;",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9867,
+      "word": "Lime",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 10118,
+      "word": "Point",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 10431,
+      "word": "G.'",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10556,
+      "word": "Even",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 10807,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10932,
+      "word": "pea-soup",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 11370,
+      "word": "fog,",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 11558,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11683,
+      "word": "trained",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 12121,
+      "word": "ear",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12309,
+      "word": "can",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 12497,
+      "word": "triangulate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13186,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13374,
+      "word": "Golden",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 13750,
+      "word": "Gate",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14001,
+      "word": "by",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14126,
+      "word": "pitch",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 14439,
+      "word": "alone!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 14792,
+      "mouthShape": "REST"
+    }
+  ]
+}

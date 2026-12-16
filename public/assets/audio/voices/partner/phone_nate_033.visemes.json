@@ -1,0 +1,263 @@
+{
+  "lineId": "phone_nate_033",
+  "speakerId": "partner",
+  "ttsContentHash": "1972feada998cc620c908e8dd0499b4246a2a856b8de73779ea000a324ca6fb5",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "b00d33d7f7b8cd096688f45d13117ee6890bdd79e5ea08d6489f819abe575583",
+    "listCostUsd": 0.0057745,
+    "truePeakDbtp": -2.3,
+    "synthesizedAtIso": "2026-12-14T17:11:14.947Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Set",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 219,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 403,
+      "word": "roof",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 649,
+      "word": "mirror",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1017,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1140,
+      "word": "258",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1324,
+      "word": "degrees",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1754,
+      "word": "WSW,",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 1938,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2122,
+      "word": "upper",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 2429,
+      "word": "meniscus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 2920,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3043,
+      "word": "+380",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3227,
+      "word": "mm,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3350,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3534,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3718,
+      "word": "lower",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 4025,
+      "word": "meniscus",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4516,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4639,
+      "word": "-190",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4823,
+      "word": "mm,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4946,
+      "word": "open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 5192,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5376,
+      "word": "cutter",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5744,
+      "word": "shutter,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6174,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6358,
+      "word": "plot",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 6604,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6788,
+      "word": "five",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7034,
+      "word": "flashing",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 7525,
+      "word": "coastal",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 7955,
+      "word": "grid",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8201,
+      "word": "pins",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 8447,
+      "word": "in",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8570,
+      "word": "order—C-17,",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 9061,
+      "word": "A-11,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9245,
+      "word": "E-23,",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 9429,
+      "word": "B-13,",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 9613,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9797,
+      "word": "D-19—giving",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10349,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10533,
+      "word": "17,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10656,
+      "word": "11,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10779,
+      "word": "23,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 10902,
+      "word": "13,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11025,
+      "word": "19",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11148,
+      "word": "cam",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 11332,
+      "word": "teeth!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 11679,
+      "mouthShape": "REST"
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "lineId": "act1_turret_007",
+  "speakerId": "sleuth",
+  "ttsContentHash": "cb795781f4864b4913f24bb28af3986250e14e32bc724ecbd1d3de0e9d22ac5b",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "2dfb42ff66d4ad2bc67dd5543db9adb7ce2e9f3ca8c2397c3466d4643ef0b26c",
+    "listCostUsd": 0.0017785,
+    "truePeakDbtp": -2.1,
+    "synthesizedAtIso": "2026-11-16T06:57:55.241Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "It's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 283,
+      "word": "locked.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 655,
+      "word": "I",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 779,
+      "word": "need",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1027,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1213,
+      "word": "right",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 1523,
+      "word": "key—or",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1833,
+      "word": "a",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 1957,
+      "word": "very",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 2205,
+      "word": "clever",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2577,
+      "word": "mechanism—to",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 3259,
+      "word": "open",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 3507,
+      "word": "this.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3755,
+      "word": "The",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3941,
+      "word": "brass",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4251,
+      "word": "cylinder",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 4747,
+      "word": "is",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4871,
+      "word": "stamped",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5305,
+      "word": "'E.H.",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5491,
+      "word": "—",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5615,
+      "word": "Study.'",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 5987,
+      "word": "No",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 6111,
+      "word": "key",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6297,
+      "word": "on",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 6421,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6607,
+      "word": "desk,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6855,
+      "word": "so",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 6979,
+      "word": "wherever",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7475,
+      "word": "Eleanor's",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8033,
+      "word": "study",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 8343,
+      "word": "is,",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8467,
+      "word": "that's",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 8839,
+      "word": "where",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 9149,
+      "word": "I'll",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 9397,
+      "word": "look.",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 9685,
+      "mouthShape": "REST"
+    }
+  ]
+}

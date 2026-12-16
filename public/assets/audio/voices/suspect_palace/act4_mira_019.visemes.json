@@ -1,0 +1,168 @@
+{
+  "lineId": "act4_mira_019",
+  "speakerId": "suspect_palace",
+  "ttsContentHash": "46ac8b65f0c535d8336968f79ec1912be739b9dfffa82b44b045ecc9a19253a6",
+  "synthesis": {
+    "engine": "gemini",
+    "synthesisHash": "1758d601186842e44ee7d9c2b4abb1868b1db1793f8166de8ceec2d42cbe401d",
+    "listCostUsd": 0.001247,
+    "truePeakDbtp": -2,
+    "synthesizedAtIso": "2026-11-16T07:03:23.744Z"
+  },
+  "fps": 30,
+  "frames": [
+    {
+      "offsetMs": 0,
+      "mouthShape": "REST"
+    },
+    {
+      "offsetMs": 35,
+      "word": "Ah—one",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 327,
+      "word": "of",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 444,
+      "word": "our",
+      "mouthShape": "O"
+    },
+    {
+      "offsetMs": 619,
+      "word": "early",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 911,
+      "word": "Marina",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 1262,
+      "word": "edge-inference",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 2022,
+      "word": "dev",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2197,
+      "word": "kits!",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2431,
+      "word": "Look",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 2665,
+      "word": "at",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2782,
+      "word": "the",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 2957,
+      "word": "rev",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 3132,
+      "word": "stamp:",
+      "mouthShape": "E"
+    },
+    {
+      "offsetMs": 3424,
+      "word": "we",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 3541,
+      "word": "donated",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 3950,
+      "word": "two",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4125,
+      "word": "dozen",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 4417,
+      "word": "beta",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 4651,
+      "word": "boards",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5002,
+      "word": "to",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5119,
+      "word": "Bay",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5294,
+      "word": "Area",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 5528,
+      "word": "museum",
+      "mouthShape": "MBP"
+    },
+    {
+      "offsetMs": 5879,
+      "word": "fellowships",
+      "mouthShape": "FV"
+    },
+    {
+      "offsetMs": 6522,
+      "word": "and",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 6697,
+      "word": "university",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 7282,
+      "word": "hackathons",
+      "mouthShape": "AI"
+    },
+    {
+      "offsetMs": 7867,
+      "word": "last",
+      "mouthShape": "L"
+    },
+    {
+      "offsetMs": 8101,
+      "word": "winter.",
+      "mouthShape": "U"
+    },
+    {
+      "offsetMs": 8492,
+      "mouthShape": "REST"
+    }
+  ]
+}
