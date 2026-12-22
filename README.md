@@ -1,12 +1,65 @@
-# Shadows of the Golden Gate
+# <picture><source media="(prefers-color-scheme: dark)" srcset="docs/github/header-dark.svg"><img src="docs/github/header-light.svg" alt="Shadows of the Golden Gate" width="100%"></picture>
 
-**[Play in Browser](https://drewcrew.baffico.me/)** · **[Project Page on baffico.me](https://baffico.me/projects/drewcrew/)** · **[Desktop Downloads (macOS & Windows)](https://github.com/justinbaffico-svg/shadows-of-the-golden-gate/releases/latest)** · **[MIT License](./LICENSE)**
+<p align="center">
+  <strong><a href="https://drewcrew.baffico.me/">Play in Browser</a></strong> &nbsp;·&nbsp;
+  <strong><a href="https://github.com/justinbaffico-svg/shadows-of-the-golden-gate/releases/latest">Desktop Downloads (macOS &amp; Windows)</a></strong><br>
+  <a href="https://baffico.me/projects/drewcrew/">Project Page on baffico.me</a> &nbsp;·&nbsp;
+  <a href="./LICENSE">MIT License</a>
+</p>
 
 ![Painted Ladies in San Francisco fog](public/assets/art/storyboards/P02_aerial_fog_painted_ladies.webp)
 
 A 3D voiced San Francisco detective mystery built with Three.js, React Three Fiber, TypeScript, Vite, and Electron — spanning eight iconic Bay Area landmarks, a playable 1907 Cliff House flashback, 24 tactile puzzles, and over 1,070 voiced dialogue lines.
 
 > **Homage Note:** *Shadows of the Golden Gate* is an original, non-commercial interactive mystery homage inspired by classic first-person detective adventure games.
+
+## Gallery
+
+### Inside the game
+
+Search the Eastlake parlor for a cufflink beside a smashed Civil War display case. At the lagoon, turn four glass filters to match the colors of six friezes to a set of notes from 1915.
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/screenshots/gameplay-hud-parlor.jpg" alt="Stained glass in the Eastlake parlor, framed by the current lead, notebook, inventory and movement controls" width="100%"><br>
+      <strong>Hawthorne House</strong> · Classic navigation
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/screenshots/gameplay-puzzle-searchlight.jpg" alt="Four brass dials aim colored searchlights at six friezes in the lagoon puzzle" width="100%"><br>
+      <strong>Searchlight puzzle</strong> · Color mixing
+    </td>
+  </tr>
+</table>
+
+### Around the bay
+
+<table>
+  <tr>
+    <th width="50%">3D gameplay</th>
+    <th width="50%">Storyboard art</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="docs/screenshots/gameplay-cliff-house-1907-3d.jpg" alt="First-person view of the Cliff House terrace and its illuminated towers" width="100%"><br>
+      <strong>Cliff House</strong> · Playable 1907 flashback
+    </td>
+    <td align="center">
+      <img src="public/assets/art/storyboards/P10_1907_cliff_house_storm_plate.webp" alt="Lightning over the Cliff House as waves break against the rocks" width="100%"><br>
+      <strong>1907 Cliff House Storm Flashback</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="docs/screenshots/gameplay-wharf-cable-car-3d.jpg" alt="A lit cable car on the waterfront at Fisherman's Wharf after dark" width="100%"><br>
+      <strong>Fisherman's Wharf</strong> · Cable car
+    </td>
+    <td align="center">
+      <img src="public/assets/art/storyboards/P17_speedboat_wakes_to_alcatraz.webp" alt="A speedboat cuts through the fog toward the Alcatraz lighthouse" width="100%"><br>
+      <strong>Midnight Crossing to Alcatraz</strong>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -18,14 +71,6 @@ A 3D voiced San Francisco detective mystery built with Three.js, React Three Fib
 - **Dual Navigation Modes:** Switch seamlessly between **3D Free Roam** and **Classic Point-and-Click** node navigation at any time.
 - **Amateur & Master Sleuth Difficulty:** Choose guided investigation checklists and forgiving puzzle hints (*Amateur Sleuth*) or unassisted deduction with tighter tolerances (*Master Sleuth*).
 - **Tri-Platform Controls:** Built from the ground up for **Keyboard + Mouse**, **Touch** (tablets and mobile), and **PS5 DualSense / Gamepad** with haptic feedback.
-
----
-
-## Gallery
-
-| 1907 Cliff House Storm Flashback | Midnight Crossing to Alcatraz |
-| :---: | :---: |
-| ![1907 Cliff House storm plate](public/assets/art/storyboards/P10_1907_cliff_house_storm_plate.webp) | ![Speedboat wakes to Alcatraz](public/assets/art/storyboards/P17_speedboat_wakes_to_alcatraz.webp) |
 
 ---
 
