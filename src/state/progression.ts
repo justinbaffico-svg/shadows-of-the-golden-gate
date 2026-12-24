@@ -566,6 +566,19 @@ function leadLandmarks(zoneId: ZoneId): ReadonlySet<LandmarkId> {
 }
 
 /**
+ * The place to travel to for a beat in `zoneId`, or null when the sleuth is already there. Alcatraz
+ * and 1907 are never map stops, so those answer with where the ride starts.
+ */
+export function leadDestination(progress: Pick<ProgressState, "zoneId">, zoneId: ZoneId): LandmarkId | null {
+  const target = CANONICAL_ZONES[zoneId].landmarkId;
+  const here = CANONICAL_ZONES[progress.zoneId].landmarkId;
+  if (here === target) return null;
+  const viaRide = target === ALCATRAZ_LANDMARK || target === "loc_5b_1907_cliff_house";
+  const stop = viaRide ? [...leadLandmarks(zoneId)].find((id) => id !== target) ?? target : target;
+  return stop === here ? null : stop;
+}
+
+/**
  * What the story offers at a place right now:
  *  - open: a critical-path beat there can be played this minute;
  *  - after_dark / by_day: one could be, at the other time of day;

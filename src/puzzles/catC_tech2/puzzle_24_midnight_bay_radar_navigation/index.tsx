@@ -95,6 +95,17 @@ export default function BayRadar(p: PuzzleComponentProps) {
   }, []);
   useEffect(() => {
     const key = (e: KeyboardEvent) => {
+      if (e.code === "KeyW" || e.code === "KeyS") {
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        if (e.repeat) return;
+        const notch = e.code === "KeyW" ? 1 : -1;
+        set((v) => ({
+          ...v,
+          throttle: clamp(v.throttle + notch, 0, 4),
+          started: v.started || notch > 0,
+        }));
+      }
       if (e.code === "KeyA" || e.code === "KeyD") {
         e.preventDefault();
         e.stopImmediatePropagation();
@@ -275,7 +286,10 @@ export default function BayRadar(p: PuzzleComponentProps) {
             (b) =>
               `${((Math.atan2(b.x - measured.x, measured.y - b.y) * 180) / Math.PI).toFixed(0)}°`,
           ).join(" / ")}
-          . R2/L2 change throttle; left stick steers.
+          .{" "}
+          {p.inputModality === "ps5_dualsense"
+            ? "R2/L2 change throttle; left stick steers."
+            : p.inputModality === "mouse_keyboard" && "Keys: A/D steer, W/S throttle."}
         </p>
       </div>
     </Rig>

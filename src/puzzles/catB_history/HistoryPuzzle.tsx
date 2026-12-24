@@ -13,6 +13,8 @@ import {
   TELEGRAPH,
   hazardLimit,
   initialHistory,
+  OBSCURA_PX_PER_DEGREE,
+  opticalError,
   opticalFocus,
   cutterFlashVisible,
   rangePosition,
@@ -485,8 +487,9 @@ function Cannon({ c }: { c: Controls }) {
       <Note>
         <b>1864 ordnance table</b>
         <p>
-          Traverse 312° NW · breech +7.5°. Use the 5° and 2.5° oak quoins. This
-          decommissioned cannon is a pointer.
+          {c.amateur
+            ? "Traverse 312° NW · breech +7.5°. Use the 5° and 2.5° oak quoins. This decommissioned cannon is a pointer."
+            : "This decommissioned cannon is a pointer. The Battery Overlook table in the Notebook gives its traverse and breech elevation; the oak quoins stack."}
         </p>
       </Note>
       <div className="hist-cannon">
@@ -568,6 +571,8 @@ function Cannon({ c }: { c: Controls }) {
     </>
   );
 }
+/** Longer than either mode's "rapid pull" window, so scrolling the cord is always a gentle pull. */
+export const CORD_WHEEL_INTERVAL_MS = 500;
 function Magazine({ c }: { c: Controls }) {
   return (
     <>
@@ -578,7 +583,8 @@ function Magazine({ c }: { c: Controls }) {
             ? "The percussion-cap wire binds the ramrod; the ramrod carries the hook to the exterior ringbolt. Suspend the shot canister only after the hook is seated."
             : "A ringbolt sits outside the high ventilation embrasure. The thin wire cannot span it alone, and the shot canister needs a secured pulley before it can carry a load."}{" "}
           Take up six gentle detents, pausing between pulls. Jerking the cord
-          can snap the lash. With R2, hold below 80% pressure.
+          can snap the lash.
+          {c.modality === "ps5_dualsense" && " With R2, hold below 80% pressure."}
         </p>
       </Note>
       <div className="hist-grate">
@@ -663,7 +669,7 @@ function Magazine({ c }: { c: Controls }) {
         <Part c={c} index={5}>
           Engage escape · start clock
         </Part>
-        <Part c={c} index={4} rotate>
+        <Part c={c} index={4} rotate wheelIntervalMs={CORD_WHEEL_INTERVAL_MS}>
           Counterweight cord · pull gently
           <b>{c.s.values[4]!.toFixed(1)}/6 tension detents</b>
           <span>Strain: {Math.round((c.s.values[6]! / 3) * 100)}%</span>
@@ -679,23 +685,26 @@ function Camera({ c }: { c: Controls }) {
   const focused = opticalFocus(c.s);
   const visible = cutterFlashVisible(c.s);
   const coordinate = COASTAL_GRID[FLASH_ORDER[c.s.stage] ?? 0];
+  const { panDegrees, softness } = opticalError(c.s);
   return (
     <>
       <Note>
         <b>Seal Rocks periscope · 1907</b>
         <p>
-          Roof mirror 258° WSW. Upper objective +380 mm; lower field −190 mm.
-          Resolve five cutter signals and plot each on the coastal grid.
+          {c.amateur
+            ? "Turn the roof mirror to 258° WSW to bring the cutter under the crosshair. Then sharpen the picture with the two lenses: the upper one goes up as the lower one goes down."
+            : "Bring the cutter under the crosshair with the roof mirror, then balance the two lenses by eye. The turret calibration sheet in the Notebook has the settings."}{" "}
+          Plot each of the five cutter signals on the coastal grid.
         </p>
-        {c.amateur && (
-          <p>Focus-lock lamp and continuous automatic replay engaged.</p>
-        )}
+        {c.amateur && <p>The lamp shows OPTICAL LOCK when all three agree.</p>}
       </Note>
-      <p className="hist-instructions">
-        Controller: focus either lens vernier, then use left stick for upper and
-        right stick for lower. R3 disables the optional cursor during fine
-        focus.
-      </p>
+      {c.modality === "ps5_dualsense" && (
+        <p className="hist-instructions">
+          Controller: focus either lens vernier, then use left stick for upper
+          and right stick for lower. R3 disables the optional cursor during fine
+          focus.
+        </p>
+      )}
       <div className="hist-projection">
         <svg
           viewBox="0 0 520 250"
@@ -706,6 +715,9 @@ function Camera({ c }: { c: Controls }) {
               : "Diffuse coastal projection; shutter closed or lenses unfocused"
           }
         >
+          <clipPath id="obscura-field">
+            <ellipse cx="260" cy="125" rx="240" ry="115" />
+          </clipPath>
           <ellipse cx="260" cy="125" rx="240" ry="115" fill="#bfd4b2" />
           {Array.from({ length: 9 }, (_, i) => (
             <path
@@ -715,14 +727,27 @@ function Camera({ c }: { c: Controls }) {
               opacity=".5"
             />
           ))}
-          <g style={{ filter: focused ? undefined : "blur(7px)" }}>
+          <g clipPath="url(#obscura-field)">
+            {/* The mirror pans the coast; the lenses soften it. Both answer every notch. */}
+            <g
+              data-testid="obscura-scene"
+              transform={`translate(${(-panDegrees * OBSCURA_PX_PER_DEGREE).toFixed(1)} 0)`}
+              style={{ filter: softness > 0 ? `blur(${softness.toFixed(1)}px)` : undefined }}
+            >
+              <path
+                d="M-900 160L-640 130L-420 160L-260 120L-120 160L40 150L110 95L150 160L360 150L420 90L470 160L640 125L800 160L1000 140L1200 160V170H-900Z"
+                fill="#3b514b"
+              />
+              <path
+                d="M220 180H295L280 200H230Z M255 180V130L285 170H255"
+                fill="#304542"
+              />
+            </g>
             <path
-              d="M40 160L110 95L135 160L290 150L350 90L400 160Z"
-              fill="#3b514b"
-            />
-            <path
-              d="M145 180H220L205 200H155Z M180 180V130L210 170H180"
-              fill="#304542"
+              d="M260 104V128M260 152V176M224 140H248M272 140H296"
+              stroke="#7a2f1d"
+              strokeWidth="2"
+              opacity=".75"
             />
             {visible && (
               <text
@@ -888,7 +913,7 @@ export function HistoryFrame(
   props: PuzzleComponentProps & { number: HistoryNumber; mechanism: HistoryMechanism; className: string },
 ) {
   const { s, send, root } = useHistory(props, props.number);
-  const c = { s, send, amateur: props.sleuthMode === "amateur" };
+  const c = { s, send, amateur: props.sleuthMode === "amateur", modality: props.inputModality };
   const Mechanism = props.mechanism;
   const hazard = props.number === 10 || props.number === 13;
   return (
@@ -910,7 +935,9 @@ export function HistoryFrame(
       <p className="hist-instructions">
         {props.inputModality === "ps5_dualsense"
           ? "D-Pad: focus · ✕: use · L1/R1: turn · ○: step back"
-          : "Tap / click: use · drag or wheel: turn · Tab: focus · Q/E: turn · Esc: step back"}
+          : props.inputModality === "mobile_touch"
+            ? "Tap: use · drag: turn"
+            : "Click: use · drag or scroll: turn · Tab: focus · Q/E: turn · Esc: step back"}
       </p>
       {hazard && (
         <div

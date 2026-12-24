@@ -8,6 +8,7 @@ import {
   useOutcome,
   useTechInput,
 } from "../shared.js";
+import { useWheelSteps } from "../../wheel.js";
 import {
   initialSafe,
   rotateSafe,
@@ -23,6 +24,8 @@ export default function ClipperSafe(p: PuzzleComponentProps) {
     set((v) => rotateSafe(v, d));
     feedback(p);
   };
+  const wheel = useRef<HTMLButtonElement>(null);
+  useWheelSteps(wheel, rotate);
   useTechInput(rotate);
   useOutcome(p, s.stage === 3);
   return (
@@ -97,6 +100,7 @@ export default function ClipperSafe(p: PuzzleComponentProps) {
       <div className="tech-row">
         <MetalButton onClick={() => rotate(-1)}>↶ PORT / Left</MetalButton>
         <MetalButton
+          ref={wheel}
           className="tech-wheel"
           aria-label="Drag brass safe dial"
           onPointerDown={(e) => {
@@ -116,7 +120,6 @@ export default function ClipperSafe(p: PuzzleComponentProps) {
           }}
           onPointerUp={() => (drag.current = null)}
           onPointerCancel={() => (drag.current = null)}
-          onWheel={(e) => rotate(e.deltaY > 0 ? 1 : -1)}
           onClick={() => {
             if (!dragged.current) rotate(s.direction || -1);
             dragged.current = false;

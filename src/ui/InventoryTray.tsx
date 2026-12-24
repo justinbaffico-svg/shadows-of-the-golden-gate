@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { availableItemArt } from "../art/items-manifest.js";
 import { CANONICAL_ITEMS, type ItemId } from "../contracts/items.js";
 import {
@@ -79,10 +79,36 @@ export function InventoryTray({ visibility = "visible" }: { readonly visibility?
 
   const hidden = visibility === "hidden";
 
+  // A long satchel scrolls. New finds join at the far end, so show that end when the tray appears
+  // and whenever something is added; cycling with the keys keeps the active item in view.
+  const tray = useRef<HTMLDivElement>(null);
+  const shown = visibility !== "collapsed";
+  const count = inventory.length;
+  useEffect(() => {
+    const element = tray.current;
+    if (element) element.scrollLeft = element.scrollWidth;
+  }, [count, shown]);
+  useEffect(() => {
+    if (selected) tray.current?.querySelector('[aria-pressed="true"]')?.scrollIntoView?.({ block: "nearest", inline: "nearest" });
+  }, [selected]);
+  // A plain mouse wheel only scrolls up and down; carry it across the tray.
+  useEffect(() => {
+    const element = tray.current;
+    if (!element) return undefined;
+    const onWheel = (event: WheelEvent) => {
+      if (Math.abs(event.deltaX) > Math.abs(event.deltaY) || element.scrollWidth <= element.clientWidth) return;
+      event.preventDefault();
+      element.scrollLeft += event.deltaMode === 1 ? event.deltaY * 16 : event.deltaY;
+    };
+    element.addEventListener("wheel", onWheel, { passive: false });
+    return () => element.removeEventListener("wheel", onWheel);
+  }, [shown]);
+
   return (
     <>
       {visibility !== "collapsed" && (
         <div
+          ref={tray}
           className="nd-hud-frame nd-inventory"
           data-hud-vis={visibility}
           aria-hidden={hidden ? "true" : undefined}

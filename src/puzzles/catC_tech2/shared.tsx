@@ -5,11 +5,14 @@ import {
   Children,
   type CSSProperties,
   type ReactNode,
-  type ButtonHTMLAttributes,
+  type ComponentProps,
 } from "react";
 import type { PuzzleComponentProps } from "../types.js";
 import "./tech.css";
 import { sleuthCursorStore } from "../../ui/focus-nav.js";
+import type { InputModality } from "../../contracts/puzzles.js";
+import { useGameStore } from "../../state/index.js";
+import { useWheelSteps } from "../wheel.js";
 export const TECH_TOUCH_TARGET = 52;
 export const clamp = (n: number, lo: number, hi: number) =>
   Math.max(lo, Math.min(hi, n));
@@ -18,7 +21,7 @@ export function MetalButton({
   children,
   className = "",
   ...props
-}: ButtonHTMLAttributes<HTMLButtonElement>) {
+}: ComponentProps<"button">) {
   return (
     <button
       type="button"
@@ -34,6 +37,12 @@ export function MetalButton({
     </button>
   );
 }
+/** How to work the panel, for the device in hand only. */
+const RIG_HELP: Readonly<Record<InputModality, string>> = {
+  mouse_keyboard: "Click: use · drag or scroll a dial: turn · [ ]: turn selected control · Tab / arrows: select · Esc: step back",
+  mobile_touch: "Tap: use · drag a dial: turn",
+  ps5_dualsense: "D-Pad: select · ✕: operate · L1/R1: turn selected control · ○: step back",
+};
 export function Rig({
   children,
   title,
@@ -60,6 +69,7 @@ export function Rig({
   noteLeft?: boolean;
 }) {
   const items = Children.toArray(children);
+  const modality = useGameStore((state) => state.engine.inputModality);
   const noteBlock = <div className="tech-note">{note}</div>;
   const cols = mid.length > 0 ? 3 : 2;
   return (
@@ -90,8 +100,7 @@ export function Rig({
         </output>
       </div>
       <p className="tech-help">
-        D-Pad / arrows: select · ✕ / Enter: operate · L1/R1 / [ ]: turn
-        selected control · ○ / Esc: step back
+        {RIG_HELP[modality]}
       </p>
     </section>
   );
@@ -115,6 +124,8 @@ export function Dial({
 }) {
   const drag = useRef<{ x: number; y: number; value: number } | null>(null);
   const dragged = useRef(false);
+  const face = useRef<HTMLButtonElement>(null);
+  useWheelSteps(face, (down) => onChange(clamp(value - down * step, min, max)));
   return (
     <div className="tech-dial-unit">
       <label>{label}</label>
@@ -126,6 +137,7 @@ export function Dial({
           −
         </MetalButton>
         <MetalButton
+          ref={face}
           className="tech-dial"
           aria-label={`${label}: ${display ?? value}. Drag to turn`}
           data-rotate-control
@@ -160,9 +172,6 @@ export function Dial({
           onPointerCancel={() => {
             drag.current = null;
           }}
-          onWheel={(e) =>
-            onChange(clamp(value + (e.deltaY > 0 ? -step : step), min, max))
-          }
         >
           <span
             className="tech-needle"

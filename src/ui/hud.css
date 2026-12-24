@@ -418,6 +418,12 @@
   font-weight: 600;
 }
 
+.nd-objective__place {
+  display: block;
+  color: var(--hud-text-muted);
+  font-size: 0.78rem;
+}
+
 .nd-toolbar {
   grid-column: 3;
   grid-row: 1;
@@ -1787,6 +1793,13 @@
   justify-content: space-between;
   font-size: 1.04rem;
   text-align: left;
+}
+
+.nd-title__resume {
+  flex: 1;
+  min-width: 0;
+  text-align: right;
+  font-size: 0.82rem;
 }
 
 .nd-title__menu .nd-btn > span[aria-hidden] {

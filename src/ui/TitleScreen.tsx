@@ -247,6 +247,9 @@ export function TitleScreen() {
   const continueCase = useGameStore((state) => state.continueCase);
   const resolve = useTokenResolver();
   const hasSave = saves.length > 0;
+  // The save Continue will open: the newest, by the same rule as `latestSave`.
+  const resume = saves.reduce<(typeof saves)[number] | null>(
+    (latest, save) => (!latest || save.savedAtIso > latest.savedAtIso ? save : latest), null);
 
   return (
     <div className="nd-ui-scale" onPointerDown={unlockAudio} onKeyDown={unlockAudio}>
@@ -275,7 +278,13 @@ export function TitleScreen() {
               disabled={!hasSave}
               onClick={() => continueCase()}
             >
-              Continue <span aria-hidden="true">›</span>
+              Continue
+              {resume && (
+                <span className="nd-muted nd-title__resume">
+                  {`Act ${ACT_NUMERALS[resume.act]} · ${resolve(CANONICAL_ZONES[resume.zoneId].displayTitle).split(" — ")[0]} · ${formatPlayTime(resume.playSeconds)}`}
+                </span>
+              )}
+              <span aria-hidden="true">›</span>
             </button>
             <button
               type="button"

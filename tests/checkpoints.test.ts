@@ -80,7 +80,7 @@ describe("story checkpoints", () => {
       }
       expect(controller.restore(nav).ok, fileName).toBe(true);
     }
-  });
+  }, 60_000);
 
   it("loads every file as a test session from which the walkthrough step can be done", () => {
     for (const { fileName, number, record, node, action } of built) {

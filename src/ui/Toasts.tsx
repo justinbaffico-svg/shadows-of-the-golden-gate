@@ -5,6 +5,7 @@ const TONE_LABELS: Readonly<Record<ToastTone, string>> = {
   item: "Added to inventory",
   clue: "New clue",
   objective: "Lead resolved",
+  lead: "New lead",
   info: "Note",
   locked: "Not yet",
 };
