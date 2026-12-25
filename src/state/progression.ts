@@ -1,3 +1,4 @@
+import type { TheoryEntry } from "./theory.js";
 import type { PhoneFriendContactId } from "../contracts/characters.js";
 import { CANONICAL_CLUES, type ClueId } from "../contracts/clues.js";
 import type { DialogueCondition, DialogueEffect } from "../contracts/dialogue.js";
@@ -73,6 +74,8 @@ export interface ProgressState {
   /** Highest progressive hint tier (1–3) revealed per hint chain. */
   readonly revealedHintTiers: Readonly<Record<string, number>>;
   readonly playSeconds: number;
+  /** The player's prime suspect, act by act (`theory.ts`). Absent until one is named. */
+  readonly theory?: readonly TheoryEntry[];
 }
 
 export type ProgressEvent =
@@ -563,6 +566,19 @@ function leadLandmarks(zoneId: ZoneId): ReadonlySet<LandmarkId> {
     if (boards) landmarks.add(zone.landmarkId);
   }
   return landmarks;
+}
+
+/**
+ * The place to travel to for a beat in `zoneId`, or null when the sleuth is already there. Alcatraz
+ * and 1907 are never map stops, so those answer with where the ride starts.
+ */
+export function leadDestination(progress: Pick<ProgressState, "zoneId">, zoneId: ZoneId): LandmarkId | null {
+  const target = CANONICAL_ZONES[zoneId].landmarkId;
+  const here = CANONICAL_ZONES[progress.zoneId].landmarkId;
+  if (here === target) return null;
+  const viaRide = target === ALCATRAZ_LANDMARK || target === "loc_5b_1907_cliff_house";
+  const stop = viaRide ? [...leadLandmarks(zoneId)].find((id) => id !== target) ?? target : target;
+  return stop === here ? null : stop;
 }
 
 /**

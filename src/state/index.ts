@@ -12,5 +12,6 @@ export * from "./save-transfer.js";
 export * from "./second-chance.js";
 export * from "./settings.js";
 export * from "./story-data.js";
+export * from "./theory.js";
 export { TRANSIT_LOCK_TEXT } from "./transit.js";
 export * from "./use-store.js";

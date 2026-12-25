@@ -1,3 +1,4 @@
+import { SF_TRANSIT_LANDMARK_PINS } from "../art/plates/sf-transit-coordinates.js";
 import { CinematicDirector } from "./CinematicDirector.js";
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { CANONICAL_PUZZLES, type InputModality } from "../contracts/puzzles.js";
@@ -9,6 +10,7 @@ import { doorPromptStore } from "../levels/runtime/session.js";
 import {
   computeHudVisibility,
   deriveObjectives,
+  leadDestination,
   getDialogueTree,
   hotspotVerb,
   hudVisibilityStore,
@@ -143,6 +145,9 @@ function ObjectiveTicker({
   const resolve = useTokenResolver();
   const objective = useMemo(() => deriveObjectives(progress)[0], [progress]);
   if (progress.sleuthMode !== "amateur" || !objective) return <span />;
+  // Across town the lead alone does not say where to go, so name the place as the map does.
+  const destination = leadDestination(progress, objective.zoneId);
+  const elsewhere = destination && SF_TRANSIT_LANDMARK_PINS[destination].label;
   return (
     <p
       key={objective.nodeId}
@@ -153,6 +158,7 @@ function ObjectiveTicker({
     >
       <strong>Current lead</strong>
       {resolve(objective.checklistLabel ?? objective.title)}
+      {elsewhere && <small className="nd-objective__place">{resolve(elsewhere)}</small>}
     </p>
   );
 }

@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { useWheelSteps } from "../../wheel.js";
 import * as THREE from "three";
 import { visibleScanPoints } from "./model.js";
 const MAX_SCAN_POINTS = 12000;
@@ -126,6 +127,7 @@ export function PointCloud({
     r.camera.lookAt(0, 1, 0);
     r.renderer.render(r.scene, r.camera);
   }, [orbit, zoom, frame, threshold, lidar, fallback]);
+  useWheelSteps(canvas, (down) => onZoom(Math.max(5, Math.min(18, zoom + down))));
   return (
     <div className="tech-screen">
       <canvas
@@ -166,9 +168,6 @@ export function PointCloud({
           pointers.current.delete(e.pointerId);
           pinch.current = 0;
         }}
-        onWheel={(e) =>
-          onZoom(Math.max(5, Math.min(18, zoom + Math.sign(e.deltaY))))
-        }
       />
       {!lidar && (
         <svg

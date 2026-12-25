@@ -75,7 +75,7 @@ export function hazardFromEvents(events: readonly ProgressEvent[]): HazardSource
 
 /**
  * Rewinding restores story state exactly as it was before the hazard. Wall-clock play time is
- * the one thing that is not rewound, so a save's "time played" never runs backwards.
+ * not rewound, so a save's "time played" never runs backwards; nor is the player's own theory.
  */
 export function rewindToSnapshot(
   snapshot: SecondChanceSnapshot,
@@ -83,6 +83,7 @@ export function rewindToSnapshot(
 ): ProgressState {
   return {
     ...snapshot.progress,
+    ...(current.theory ? { theory: current.theory } : {}),
     playSeconds: Math.max(snapshot.progress.playSeconds, current.playSeconds),
   };
 }

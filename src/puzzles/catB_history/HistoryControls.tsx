@@ -1,10 +1,13 @@
 import { useRef, type CSSProperties, type ReactNode } from "react";
+import type { InputModality } from "../../contracts/puzzles.js";
+import { useWheelSteps } from "../wheel.js";
 import type { HistoryAction, HistoryState } from "./model.js";
 
 export interface Controls {
   s: HistoryState;
   send: (action: HistoryAction) => void;
   amateur: boolean;
+  modality: InputModality;
 }
 
 export function Part({
@@ -15,6 +18,7 @@ export function Part({
   selected,
   style,
   rotate = false,
+  wheelIntervalMs = 0,
 }: {
   c: Controls;
   index: number;
@@ -23,11 +27,20 @@ export function Part({
   selected?: boolean;
   style?: CSSProperties;
   rotate?: boolean;
+  /** Fastest the wheel may turn this part; for loads that punish a jerk. */
+  wheelIntervalMs?: number;
 }) {
   const drag = useRef<{ x: number; y: number; moved: boolean } | null>(null);
   const suppress = useRef(false);
+  const button = useRef<HTMLButtonElement>(null);
+  useWheelSteps(
+    button,
+    rotate ? (down) => c.send({ type: "turn", index, delta: -down }) : undefined,
+    wheelIntervalMs,
+  );
   return (
     <button
+      ref={button}
       type="button"
       className={`hist-part nd-hud-interactive ${className}`}
       style={style}
@@ -40,10 +53,6 @@ export function Part({
           return;
         }
         c.send({ type: "press", index });
-      }}
-      onWheel={(event) => {
-        if (rotate)
-          c.send({ type: "turn", index, delta: event.deltaY > 0 ? -1 : 1 });
       }}
       onPointerDown={(event) => {
         if (!rotate) return;

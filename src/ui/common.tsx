@@ -36,14 +36,6 @@ export const PHONE_CONTACT_LABEL_TOKENS: Readonly<Record<PhoneFriendContactId, s
   client: "{{hostClient.fullName}}",
 };
 
-export const SUSPECT_MET_FLAGS: Readonly<Record<SuspectId, StateFlagId>> = {
-  suspect_victorian: "met_julian_croft",
-  suspect_presidio: "met_tessa_sterling",
-  suspect_wharf: "met_dante_castellano",
-  suspect_palace: "met_mira_bellamy",
-  suspect_cable: "met_otis_kowalski",
-};
-
 export const TIME_OF_DAY_LABELS: Readonly<Record<TimeOfDay, string>> = {
   day: "Foggy Day",
   night: "Gaslit Night",

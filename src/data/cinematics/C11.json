@@ -106,6 +106,15 @@
       "audioCue": "music_stem_01_fog_over_alamo"
     },
     {
+      "id": "theory",
+      "kind": "CARD",
+      "syncLineIds": [],
+      "durationMs": 8000,
+      "text": "Your theory",
+      "style": "caseClosed",
+      "decoration": "theory"
+    },
+    {
       "id": "credits",
       "kind": "CARD",
       "syncLineIds": [],

@@ -418,6 +418,12 @@
   font-weight: 600;
 }
 
+.nd-objective__place {
+  display: block;
+  color: var(--hud-text-muted);
+  font-size: 0.78rem;
+}
+
 .nd-toolbar {
   grid-column: 3;
   grid-row: 1;
@@ -1053,6 +1059,18 @@
 /* Settings rows carry a label, a slider and a button; they need wider cards than clue notes. */
 .nd-settings-grid {
   grid-template-columns: repeat(auto-fit, minmax(min(21rem, 100%), 1fr));
+}
+
+.nd-theory {
+  margin-bottom: 10px;
+}
+
+.nd-dossier[data-prime] {
+  border-color: var(--hud-accent-primary);
+}
+
+.nd-theory__pick {
+  margin-top: 8px;
 }
 
 .nd-dossier {
@@ -1787,6 +1805,13 @@
   justify-content: space-between;
   font-size: 1.04rem;
   text-align: left;
+}
+
+.nd-title__resume {
+  flex: 1;
+  min-width: 0;
+  text-align: right;
+  font-size: 0.82rem;
 }
 
 .nd-title__menu .nd-btn > span[aria-hidden] {

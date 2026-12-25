@@ -93,6 +93,9 @@ import {
 import { ALARM_CLOCK_READY_BARK_ID, STORY_INDEX, type StoryDagIndex } from "./story-data.js";
 import { streetExitTransitMode, TRANSIT_LOCK_TEXT } from "./transit.js";
 import { useStoreSelector } from "./use-store.js";
+import { nodeRefusal, puzzleRefusal } from "./refusals.js";
+import { namePrimeSuspect, shouldInviteTheory } from "./theory.js";
+import type { SuspectId } from "../contracts/characters.js";
 import { evidenceFor, type EvidenceId } from "../data/examine/evidence.js";
 import { FORT_STORY_DOORS, MAGAZINE_TRAP_CAMERA_NODE, MAGAZINE_TRAPPED } from "../data/finds/fort-point.js";
 import { storyShutDoorStore } from "../levels/runtime/level-driver.js";
@@ -106,7 +109,8 @@ import type { ExamineSubject } from "../data/examine/types.js";
 
 export type GamePhase = "title" | "playing";
 export type HudPanel = "inventory" | "notebook" | "phone" | "map" | "settings";
-export type ToastTone = "item" | "clue" | "objective" | "info" | "locked";
+/** `objective` is a lead just finished; `lead` is one the player should go and follow. */
+export type ToastTone = "item" | "clue" | "objective" | "lead" | "info" | "locked";
 
 export interface Toast {
   readonly id: number;
@@ -301,6 +305,8 @@ export interface GameState {
   openExamine(subject: NonNullable<GameState["examineSubject"]>): void;
   closeExamine(): void;
   requestHint(chainId: string): 0 | 1 | 2 | 3;
+  /** Write a prime suspect in the Notebook; ignored once the story has proved who did it. */
+  namePrimeSuspect(suspectId: SuspectId): void;
   pushToast(tone: ToastTone, text: string, options?: { readonly key?: string }): void;
   dismissToast(id: number): void;
   requestShimmer(): void;
@@ -611,6 +617,9 @@ export function createGameStore(options: GameStoreOptions = {}): GameStore {
       }
 
       const additions = toastsFor(events);
+      if (shouldInviteTheory(before, progress)) {
+        additions.push({ tone: "info", text: "Two suspects so far. Name your prime suspect in the Notebook, and change your mind any time." });
+      }
       if (additions.some((toast) => toast.tone === "clue")) {
         services.playCue?.("sfx_notebook_pencil_jot");
       }
@@ -706,7 +715,7 @@ export function createGameStore(options: GameStoreOptions = {}): GameStore {
         if (session.pendingZoneId) get().travelTo(session.pendingZoneId);
         if (session.treeId === OPENING_TREE_ID && session.completed && !get().cinematic) {
           services.nav?.handoff?.('zone_1a_parlor', 'parlor_center_rug', get().engine.navMode);
-          get().pushToast('objective', 'Inspect the smashed display case.');
+          get().pushToast('lead', 'Inspect the smashed display case.');
         }
         playPendingBridge();
         autosave();
@@ -904,7 +913,7 @@ export function createGameStore(options: GameStoreOptions = {}): GameStore {
             settleDialogue(get().progress, startDialogue(get().progress, {...tree, entryNodeId:handoff.nodeId}, 'world', index));
           }
         }
-        if (handoff.objective) get().pushToast('objective', handoff.objective);
+        if (handoff.objective) get().pushToast('lead', handoff.objective);
         autosave();
         if (handoff.mode === 'title') get().returnToTitle();
         else {
@@ -1075,8 +1084,9 @@ export function createGameStore(options: GameStoreOptions = {}): GameStore {
               get().openExamine({ kind: "evidence", id: reread });
               return "exhibit";
             }
-            if (!canUnlockClueFromWorld(progress, target.clueId, index).allowed) {
-              blocked("{{protagonist.catchphrases.cantTouchYet}}");
+            const allowed = canUnlockClueFromWorld(progress, target.clueId, index);
+            if (!allowed.allowed) {
+              blocked(nodeRefusal(progress, allowed.blockingNode, index));
               return "blocked";
             }
             commit(progress, unlockClue(progress, target.clueId, index));
@@ -1085,8 +1095,9 @@ export function createGameStore(options: GameStoreOptions = {}): GameStore {
             return "clue";
           }
           case "item": {
-            if (!canGrantItemFromWorld(progress, target.itemId, index).allowed) {
-              blocked("{{protagonist.catchphrases.cantTouchYet}}");
+            const allowed = canGrantItemFromWorld(progress, target.itemId, index);
+            if (!allowed.allowed) {
+              blocked(nodeRefusal(progress, allowed.blockingNode, index));
               return "blocked";
             }
             commit(progress, grantItem(progress, target.itemId, index));
@@ -1274,16 +1285,10 @@ export function createGameStore(options: GameStoreOptions = {}): GameStore {
         const { progress } = state;
         const check = canAttemptPuzzle(progress, puzzleId, index);
         if (!check.allowed) {
-          const missing = check.blockers?.items ?? [];
-          if (check.node && !check.blockers) {
-            // Already solved and not a repeatable chore: nothing left to do here.
-            get().pushToast("info", CANONICAL_PUZZLES[puzzleId].displayTitle);
-          } else if (progress.sleuthMode === "amateur" && missing.length > 0) {
-            const names = missing.map((itemId) => CANONICAL_ITEMS[itemId].displayName).join(", ");
-            blocked(`{{protagonist.catchphrases.needKey}} (${names})`);
-          } else {
-            blocked("{{protagonist.catchphrases.needKey}}");
-          }
+          const refusal = puzzleRefusal(progress, puzzleId, index);
+          // Already solved and not a repeatable chore: nothing left to do here.
+          if (refusal.solved) get().pushToast("info", refusal.text);
+          else blocked(refusal.text);
           return false;
         }
         // Automatic pre-hazard snapshot: taken before the first move can go wrong.
@@ -1474,6 +1479,16 @@ export function createGameStore(options: GameStoreOptions = {}): GameStore {
       },
 
       closeExamine: () => { if (get().examineSubject) set({ examineSubject: null }); },
+
+      namePrimeSuspect(suspectId) {
+        const { progress, phase } = get();
+        if (phase !== "playing") return;
+        const next = namePrimeSuspect(progress, suspectId);
+        if (next === progress) return;
+        services.playCue?.("sfx_notebook_pencil_jot");
+        set({ progress: next });
+        autosave();
+      },
 
       requestHint(chainId) {
         const { progress } = get();

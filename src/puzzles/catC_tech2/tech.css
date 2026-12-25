@@ -510,6 +510,13 @@
   }
 }
 
+/* Desktop: a button is never narrower than its own label; the row wraps instead. */
+@media (min-width: 900px) and (min-height: 501px) {
+  .tech-rig .tech-row > .tech-button:not(.tech-wheel) {
+    flex: 1 1 auto;
+  }
+}
+
 [data-ui-compact="true"] .tech-rig,
 [data-ui-short="true"] .tech-rig {
   box-sizing: border-box;

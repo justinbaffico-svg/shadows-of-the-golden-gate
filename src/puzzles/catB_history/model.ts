@@ -65,8 +65,27 @@ export const hazardLimit = (s: HistoryState) =>
     : s.mode === "amateur"
       ? 480000
       : 300000;
+const OBSCURA_TARGET = { mirror: 258, upper: 380, lower: -190 } as const;
 export const opticalFocus = (s: HistoryState) =>
-  s.values[0] === 258 && s.values[1] === 380 && s.values[2] === -190;
+  s.values[0] === OBSCURA_TARGET.mirror &&
+  s.values[1] === OBSCURA_TARGET.upper &&
+  s.values[2] === OBSCURA_TARGET.lower;
+/** SVG units the coast slides per degree of mirror; about 17 degrees puts the cutter out of view. */
+export const OBSCURA_PX_PER_DEGREE = 14;
+/**
+ * How far off the projection looks. The mirror only pans and each lens notch only softens or
+ * sharpens, so every control can be set by eye. Zero on both exactly when `opticalFocus` is true.
+ */
+export function opticalError(s: HistoryState): { panDegrees: number; softness: number } {
+  const turn = mod(s.values[0]! - OBSCURA_TARGET.mirror + 180, 360) - 180;
+  const notches =
+    Math.abs(s.values[1]! - OBSCURA_TARGET.upper) / 10 +
+    Math.abs(s.values[2]! - OBSCURA_TARGET.lower) / 10;
+  return {
+    panDegrees: Math.max(-45, Math.min(45, turn)),
+    softness: notches === 0 ? 0 : 0.8 + 11 * (1 - Math.exp(-notches / 14)),
+  };
+}
 export function initialHistory(
   puzzle: HistoryNumber,
   mode: SleuthMode,
@@ -326,9 +345,15 @@ export function reduceHistory(
         s.elapsed = 0;
         s.message =
           "The cutter shutters flash. Plot the current signal on the coastal grid.";
-      } else
+      } else {
+        const { panDegrees, softness } = opticalError(s);
         s.message =
-          "The image remains diffuse. Match the roof bearing and opposing focal verniers.";
+          panDegrees !== 0
+            ? `The cutter sits ${panDegrees < 0 ? "right" : "left"} of the crosshair. Turn the roof mirror ${panDegrees < 0 ? "up" : "down"} the scale.`
+            : softness > 0
+              ? "The cutter is centred but still soft. Balance the two lenses against each other."
+              : "The image remains diffuse.";
+      }
     }
     if (i >= 4 && i <= 8 && action.type === "press") {
       const current = FLASH_ORDER[s.stage];

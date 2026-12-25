@@ -221,7 +221,7 @@ export function Zone6bWhisperingRotundaProps(_props: ZoneSceneProps): ReactEleme
           <Pbr kind="plaster" color={PALACE_PALETTE.travertinePlinth} />
         </mesh>
         <mesh geometry={urn} position={[0, 1.81, 0]}>
-          <Pbr kind="brass" color="#7a5e3a" />
+          <Pbr kind="brass" color="#a07c4c" metalness={0.35} />
         </mesh>
       </group>
       <PalaceFindCards zone="6b" />
