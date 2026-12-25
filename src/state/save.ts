@@ -1,5 +1,6 @@
 import type { SecondChanceFailure } from "./game-store.js";
 import { z } from "zod";
+import { SuspectIdSchema } from "../contracts/characters.js";
 import { ClueIdSchema } from "../contracts/clues.js";
 import { StateFlagIdSchema } from "../contracts/flags.js";
 import { ItemIdSchema } from "../contracts/items.js";
@@ -59,6 +60,11 @@ const ProgressStateSchema = z.object({
   documentClueIds: z.array(ClueIdSchema).optional(),
   revealedHintTiers: z.record(z.string(), z.number().int().min(1).max(3)),
   playSeconds: z.number().min(0),
+  // Optional, so saves from before the feature load unchanged and older builds ignore it.
+  theory: z.array(z.object({
+    suspectId: SuspectIdSchema,
+    act: z.union([z.literal(1), z.literal(2), z.literal(3), z.literal(4), z.literal(5)]),
+  })).optional(),
 }).transform(progress => ({
   ...progress,
   acquiredItemIds: [...new Set([...progress.acquiredItemIds, ...progress.inventory])],

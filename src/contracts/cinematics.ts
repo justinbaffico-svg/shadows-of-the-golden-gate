@@ -72,7 +72,7 @@ export interface CardCinematicShot extends CinematicShotBase {
   readonly text: string;
   readonly style: "act" | "chapter" | "location" | "caseClosed";
   readonly panelId?: string;
-  readonly decoration?: "waveform" | "glitch" | "credits";
+  readonly decoration?: "waveform" | "glitch" | "credits" | "theory";
 }
 export type CinematicShot = EngineCinematicShot | PanelCinematicShot | InsertCinematicShot | CardCinematicShot;
 export interface CinematicHandoff {

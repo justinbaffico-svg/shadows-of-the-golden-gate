@@ -11,13 +11,17 @@ import {
   deriveCompletedObjectives,
   deriveObjectives,
   getDocument,
+  hasMetSuspect,
   isDocumentUnlocked,
+  primeSuspect,
+  theoryStage,
+  theoryVerdict,
   useCharacters,
   useGameStore,
   useTokenResolver,
 } from "../state/index.js";
 import { getSoundEngine } from "./audio.js";
-import { PanelFrame, SUSPECT_MET_FLAGS } from "./common.js";
+import { PanelFrame } from "./common.js";
 
 type NotebookTab = "tasks" | "clues" | "suspects" | "documents";
 
@@ -115,6 +119,32 @@ function DocumentBody({ markdown }: { markdown: string }) {
   );
 }
 
+/** The player's own theory, above the dossiers: how it works, that it is sealed, or how it held up. */
+function TheoryNote() {
+  const progress = useGameStore((state) => state.progress);
+  const resolve = useTokenResolver();
+  const prime = primeSuspect(progress);
+  const stage = theoryStage(progress);
+  const verdict = theoryVerdict(progress);
+  const named = prime && resolve(`{{suspects.${prime}.fullName}}`);
+  return (
+    <section className="nd-card nd-theory" aria-label="My theory">
+      <h4 className="nd-hud-heading">
+        {stage === "answered" ? resolve(verdict.headline) : named ? `My theory: ${named}` : "Who did it?"}
+      </h4>
+      <p className="nd-muted">
+        {stage === "answered"
+          ? resolve(verdict.detail)
+          : stage === "sealed"
+            ? named
+              ? "The proof is in, so this theory is sealed. The last page of the case says how it held up."
+              : "The proof is in. It is too late to name a prime suspect in this case."
+            : "Name one prime suspect. Change your mind as often as you like until the proof turns up. The last page of the case says how you did."}
+      </p>
+    </section>
+  );
+}
+
 /**
  * Detective Notebook: Amateur task checklist vs. Master open notes, gathered clues, suspect
  * dossiers and the 30-document lore viewer.
@@ -135,6 +165,9 @@ export function DetectiveNotebook() {
   const completed = useMemo(() => deriveCompletedObjectives(progress), [progress]);
   const activeDocument = activeDocumentId ? getDocument(activeDocumentId) : undefined;
   const shownTab: NotebookTab = activeDocument ? "documents" : tab;
+  const namePrimeSuspect = useGameStore((state) => state.namePrimeSuspect);
+  const prime = primeSuspect(progress);
+  const theoryOpen = theoryStage(progress) === "open";
 
   const tabs = (
     <div className="nd-tabs" role="tablist" aria-label="Notebook sections">
@@ -234,9 +267,13 @@ export function DetectiveNotebook() {
       )}
 
       {shownTab === "suspects" && (
+        <TheoryNote />
+      )}
+
+      {shownTab === "suspects" && (
         <div className="nd-grid-2" aria-label="Suspect dossiers">
           {SUSPECT_IDS.map((suspectId) => {
-            const met = progress.everSetFlags.includes(SUSPECT_MET_FLAGS[suspectId]);
+            const met = hasMetSuspect(progress, suspectId);
             const entry = characters.suspects.find((suspect) => suspect.id === suspectId);
             if (!entry) return null;
             if (!met) {
@@ -252,13 +289,24 @@ export function DetectiveNotebook() {
               .map((nodeId) => STORY_INDEX.nodesById.get(nodeId))
               .filter((node) => node?.suspectId === suspectId);
             return (
-              <article key={suspectId} className="nd-card nd-dossier">
+              <article key={suspectId} className="nd-card nd-dossier" data-prime={prime === suspectId || undefined}>
                 {portrait && <img className="nd-portrait" src={portrait.src} alt={portrait.alt} />}
                 <div>
                   <h4 className="nd-hud-heading">{entry.fullName}</h4>
                   <p>{entry.role}</p>
                   <p className="nd-muted">{entry.stationLocation}</p>
                   <p>{entry.publicPersona}</p>
+                  {(theoryOpen || prime === suspectId) && (
+                    <button
+                      type="button"
+                      className="nd-btn nd-hud-interactive nd-theory__pick"
+                      aria-pressed={prime === suspectId}
+                      disabled={!theoryOpen}
+                      onClick={() => namePrimeSuspect(suspectId)}
+                    >
+                      {prime === suspectId ? "★ Prime suspect" : "Name as prime suspect"}
+                    </button>
+                  )}
                   {beats.length > 0 && (
                     <ul className="nd-muted">
                       {beats.map((node) => node && <li key={node.nodeId}>{resolve(node.title)}</li>)}

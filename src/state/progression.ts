@@ -1,3 +1,4 @@
+import type { TheoryEntry } from "./theory.js";
 import type { PhoneFriendContactId } from "../contracts/characters.js";
 import { CANONICAL_CLUES, type ClueId } from "../contracts/clues.js";
 import type { DialogueCondition, DialogueEffect } from "../contracts/dialogue.js";
@@ -73,6 +74,8 @@ export interface ProgressState {
   /** Highest progressive hint tier (1–3) revealed per hint chain. */
   readonly revealedHintTiers: Readonly<Record<string, number>>;
   readonly playSeconds: number;
+  /** The player's prime suspect, act by act (`theory.ts`). Absent until one is named. */
+  readonly theory?: readonly TheoryEntry[];
 }
 
 export type ProgressEvent =

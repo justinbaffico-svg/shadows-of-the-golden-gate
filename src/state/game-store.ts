@@ -94,6 +94,8 @@ import { ALARM_CLOCK_READY_BARK_ID, STORY_INDEX, type StoryDagIndex } from "./st
 import { streetExitTransitMode, TRANSIT_LOCK_TEXT } from "./transit.js";
 import { useStoreSelector } from "./use-store.js";
 import { nodeRefusal, puzzleRefusal } from "./refusals.js";
+import { namePrimeSuspect, shouldInviteTheory } from "./theory.js";
+import type { SuspectId } from "../contracts/characters.js";
 import { evidenceFor, type EvidenceId } from "../data/examine/evidence.js";
 import { FORT_STORY_DOORS, MAGAZINE_TRAP_CAMERA_NODE, MAGAZINE_TRAPPED } from "../data/finds/fort-point.js";
 import { storyShutDoorStore } from "../levels/runtime/level-driver.js";
@@ -303,6 +305,8 @@ export interface GameState {
   openExamine(subject: NonNullable<GameState["examineSubject"]>): void;
   closeExamine(): void;
   requestHint(chainId: string): 0 | 1 | 2 | 3;
+  /** Write a prime suspect in the Notebook; ignored once the story has proved who did it. */
+  namePrimeSuspect(suspectId: SuspectId): void;
   pushToast(tone: ToastTone, text: string, options?: { readonly key?: string }): void;
   dismissToast(id: number): void;
   requestShimmer(): void;
@@ -613,6 +617,9 @@ export function createGameStore(options: GameStoreOptions = {}): GameStore {
       }
 
       const additions = toastsFor(events);
+      if (shouldInviteTheory(before, progress)) {
+        additions.push({ tone: "info", text: "Two suspects so far. Name your prime suspect in the Notebook, and change your mind any time." });
+      }
       if (additions.some((toast) => toast.tone === "clue")) {
         services.playCue?.("sfx_notebook_pencil_jot");
       }
@@ -1472,6 +1479,16 @@ export function createGameStore(options: GameStoreOptions = {}): GameStore {
       },
 
       closeExamine: () => { if (get().examineSubject) set({ examineSubject: null }); },
+
+      namePrimeSuspect(suspectId) {
+        const { progress, phase } = get();
+        if (phase !== "playing") return;
+        const next = namePrimeSuspect(progress, suspectId);
+        if (next === progress) return;
+        services.playCue?.("sfx_notebook_pencil_jot");
+        set({ progress: next });
+        autosave();
+      },
 
       requestHint(chainId) {
         const { progress } = get();

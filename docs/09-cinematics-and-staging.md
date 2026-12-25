@@ -205,7 +205,7 @@ Act cards are 2.5 s, skippable, and play only once per save.
 | 2 | PANEL | `P18_sf_layers_triptych`: 1854 brick, then 1907 brass clockwork, then 2026 code and fog. Slow vertical pan | **act5_epilogue_020** (second half) | — |
 | 3 | PANEL | `P19_cleared_cast_morning`: Dante, Otis, Julian, and Eleanor in the sunny parlor | **act5_epilogue_021** | — |
 | 4 | PANEL | `P20_lighthouse_postscript`: a forwarded postscript envelope from a Pacific-coast lighthouse keeper | **act5_epilogue_022** | — |
-| 5 | CARD | "Case Closed", then the credits roll | — | `music_stem_01_fog_over_alamo` |
+| 5 | CARD | "Case Closed", then "Your theory" (how the prime suspect named in the Notebook held up, `src/state/theory.ts`), then the credits roll | — | `music_stem_01_fog_over_alamo` |
 | 6 | Handoff | → Title Screen (the save is marked complete) | — | — |
 
 ---

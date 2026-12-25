@@ -69,6 +69,7 @@ Search the Eastlake parlor for a cufflink beside a smashed Civil War display cas
 - **24 Tactile Puzzles:** Hands-on electro-mechanical, historical, acoustic, and forensic puzzles — from Victorian fuse boxes, cable-car bell rhythms, and a 1907 Edison dynamo balancer to foghorn acoustic rangefinding, wigwag ciphers, camera obscura optics, AIS transponder spoof traces, and midnight Bay radar navigation.
 - **1,070+ Voiced Lines with Lip-Sync Visemes:** Full voice acting across 15 cast roles (bundled in Opus + MP3 fallback) synchronized with real-time mouth-shape visemes and animated character standees.
 - **Dual Navigation Modes:** Switch seamlessly between **3D Free Roam** and **Classic Point-and-Click** node navigation at any time.
+- **Name Your Prime Suspect:** Write a theory in the Notebook and revise it as the evidence builds. The closing card tells you how early you had it, or who fooled you.
 - **Amateur & Master Sleuth Difficulty:** Choose guided investigation checklists and forgiving puzzle hints (*Amateur Sleuth*) or unassisted deduction with tighter tolerances (*Master Sleuth*).
 - **Tri-Platform Controls:** Built from the ground up for **Keyboard + Mouse**, **Touch** (tablets and mobile), and **PS5 DualSense / Gamepad** with haptic feedback.
 

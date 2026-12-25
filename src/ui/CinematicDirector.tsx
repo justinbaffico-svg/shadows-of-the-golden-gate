@@ -5,7 +5,7 @@ import { useCharacters } from '../state/characters.js';
 import { getStoryboardAsset } from "../art/storyboards-manifest.js";
 import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import { activeShot, cinematicBeats, overlayFollowsClock, shotForFraction, SKIP_HOLD_MS } from '../cinematics/timeline.js';
-import { gameStore, getDialogueTree, getDocument, useGameStore, useSettings, useTokenResolver } from '../state/index.js';
+import { gameStore, getDialogueTree, getDocument, theoryVerdict, useGameStore, useSettings, useTokenResolver } from '../state/index.js';
 import { getSoundEngine, useVoiceState, voiceStore } from './audio.js';
 import { SPEAKER_NAME_TOKENS } from './common.js';
 import { useEraTheme } from './theme/index.js';
@@ -30,6 +30,17 @@ function Panel({panelId, style, variant}: {panelId:string; style?:CSSProperties;
   return <div className="nd-cinema__fog" data-panel-id={panelId} data-art-fallback={failed}>
     {!failed && <img className="nd-cinema__image" src={asset?.src ?? `/assets/art/storyboards/${panelId}.webp`} onError={() => setFailed(true)} alt="" style={style} />}
     {failed && import.meta.env.DEV && <small className="nd-cinema__placeholder">{panelId}</small>}
+  </div>;
+}
+
+/** Closing card: how the prime suspect named in the Notebook held up. */
+function TheoryCard() {
+  const resolve = useTokenResolver();
+  const progress = useGameStore(s => s.progress);
+  const { kind, headline, detail } = theoryVerdict(progress);
+  return <div className="nd-cinema__theory" data-verdict={kind}>
+    <h1>{resolve(headline)}</h1>
+    <p>{resolve(detail)}</p>
   </div>;
 }
 
@@ -226,8 +237,9 @@ export function CinematicDirector() {
     {shot.kind === 'PANEL' && <Panel panelId={shot.panelId} style={panelStyle} variant={shot.colorBloomMs ? 'color' : shot.variant} />}
     {shot.kind === 'CARD' && <div className="nd-cinema__card">
       {shot.panelId && <Panel panelId={shot.panelId} />}
-      <div><p className="nd-cinema__eyebrow">{resolve("{{meta.gameTitle}}")}</p><h1>{resolve(shot.text)}</h1>
+      <div><p className="nd-cinema__eyebrow">{resolve("{{meta.gameTitle}}")}</p>{shot.decoration === 'theory' ? <p className="nd-cinema__eyebrow">{resolve(shot.text)}</p> : <h1>{resolve(shot.text)}</h1>}
         {shot.decoration === 'waveform' && <div className="nd-cinema__waveform" aria-hidden="true">▂▃▁▆▂▇▃▅▁▂▃▁▆▂▇▃▅▁</div>}
+        {shot.decoration === 'theory' && <TheoryCard />}
         {shot.decoration === 'credits' && <div className="nd-cinema__credits" data-reduced-motion={reduced}>
           <p>Featuring</p>
           <p>{resolve('{{protagonist.fullName}} · {{throwbackProtagonist.fullName}}')}</p>

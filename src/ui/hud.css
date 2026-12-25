@@ -1061,6 +1061,18 @@
   grid-template-columns: repeat(auto-fit, minmax(min(21rem, 100%), 1fr));
 }
 
+.nd-theory {
+  margin-bottom: 10px;
+}
+
+.nd-dossier[data-prime] {
+  border-color: var(--hud-accent-primary);
+}
+
+.nd-theory__pick {
+  margin-top: 8px;
+}
+
 .nd-dossier {
   display: grid;
   grid-template-columns: 96px 1fr;
